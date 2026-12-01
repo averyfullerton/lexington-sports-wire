@@ -1,0 +1,56 @@
+{
+  "name": "Daniel Hill",
+  "espn_id": "5079506",
+  "team": "Alabama Crimson Tide",
+  "team_abbr": "ALA",
+  "number": "4",
+  "position": "Running Back",
+  "position_abbr": "RB",
+  "college": null,
+  "experience": null,
+  "class_year": "Junior",
+  "hometown": "Meridian, MS",
+  "league": "cfb",
+  "fun_facts": [
+    "Daniel ran for 141 yards and a 54-yard touchdown in the 2026 Iron Bowl.",
+    "He caught a fourth-down touchdown to seal Alabama\u2019s win over Missouri in 2025.",
+    "He ran for 284 yards and six touchdowns in 2025."
+  ],
+  "stats": {
+    "kind": "rushing",
+    "columns": [
+      "Season",
+      "Team",
+      "Carries",
+      "Yards",
+      "Avg",
+      "TDs"
+    ],
+    "rows": [
+      [
+        "2024",
+        "ALA",
+        "21",
+        "61",
+        "2.9",
+        "1"
+      ],
+      [
+        "2025",
+        "ALA",
+        "75",
+        "284",
+        "3.8",
+        "6"
+      ],
+      [
+        "2026",
+        "ALA",
+        "114",
+        "652",
+        "5.7",
+        "5"
+      ]
+    ]
+  }
+}

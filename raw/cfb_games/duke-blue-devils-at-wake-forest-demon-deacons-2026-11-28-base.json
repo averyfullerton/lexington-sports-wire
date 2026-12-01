@@ -1,0 +1,473 @@
+{
+  "run_id": "trun_bd5aff7f279040eab2890f341c7ca954",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 300.2,
+  "input": {
+    "away_team": "Duke Blue Devils",
+    "home_team": "Wake Forest Demon Deacons",
+    "game_date": "2026-11-28",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Duke Blue Devils",
+    "key_plays": [
+      "Q2: Nate Sheppard 9-yard rushing touchdown.",
+      "Q2: Gio Lopez 27-yard touchdown pass to Antonio Meeks.",
+      "Q3: Eli Potts returned Duke\u2019s onside kick 50 yards for a touchdown.",
+      "Q3: Gio Lopez scored on a 4-yard run.",
+      "Q4: Gio Lopez threw a touchdown pass to Jack Foley."
+    ],
+    "away_score": 7,
+    "storyline": "No. 8 Wake Forest won its 11th game while pursuing a College Football Playoff bid. Duke lost its third straight and finished 7-5.",
+    "top_performers": [
+      {
+        "stat_line": "13/22, 216 yards, 2 TD, 0 INT; 12 carries, 39 yards, 1 TD",
+        "team": "Wake Forest Demon Deacons",
+        "name": "Gio Lopez"
+      },
+      {
+        "stat_line": "22 carries, 72 yards, 1 TD; 9 catches, 75 yards",
+        "team": "Duke Blue Devils",
+        "name": "Nate Sheppard"
+      },
+      {
+        "stat_line": "1 onside-kick return, 50 yards, 1 TD",
+        "team": "Wake Forest Demon Deacons",
+        "name": "Eli Potts"
+      },
+      {
+        "stat_line": "19 carries, 82 yards",
+        "team": "Wake Forest Demon Deacons",
+        "name": "Deuce Lawrence"
+      }
+    ],
+    "home_record_after": "11-1",
+    "tough_day": [
+      {
+        "stat_line": "12/18, 109 yards, 0 TD, 1 INT",
+        "team": "Duke Blue Devils",
+        "name": "Dan Mahan"
+      },
+      {
+        "stat_line": "230 total yards, 2 turnovers",
+        "team": "Duke Blue Devils",
+        "name": "Duke offense"
+      }
+    ],
+    "away_record_after": "7-5",
+    "home_team": "Wake Forest Demon Deacons",
+    "home_score": 31
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game recap lists the matchup as final and gives a completed score table for both teams.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "[Gamecast](https://www.espn.com/college-football/game/_/gameId/401856874/baylor-houston) [Box Score](https://www.espn.com/college-football/boxscore/_/gameId/401856874) [* BAY 27 * 18 HOU 30](https://www.espn.com/college-football/game/_/gameId/401856874/baylor-houston) Final [Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard) [](https://www.espn.com/college-football/team/_/id/150/duke-blue-devils) [Duke Blue Devils Duke DUKE](https://www.espn.com/college-football/team/_/id/150/duke-blue-devils) 7-5 , 4-5 ACC 7 7-5 , 4-5 ACC Final |  | 1 | 2 | 3 | 4 | T | | [Duke](https://www.espn.com/college-football/team/_/id/150/duke-blue-devils) DUKE | 0 | 7 | 0 | 0 | 7 | | [Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) WAKE | 0 | 10 | 14 | 7 | 31 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The score table identifies Duke as the away team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "| [Duke](https://www.espn.com/college-football/team/_/id/150/duke-blue-devils) DUKE | 0 | 7 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The recap gives the second-quarter touchdown sequence and describes Potts\u2019s return at the start of the second half, Lopez\u2019s 4-yard scoring run, and a fourth-quarter scoring throw. The highlight descriptions identify the 9-yard Sheppard touchdown, Potts\u2019s 50-yard return, and Foley as the fourth-quarter touchdown receiver.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "Lopez threw a perfect 27-yard scoring strike to a leaping [Antonio Meeks](http://www.espn.com/college-football/player/_/id/5099305/antonio-meeks) at the near left pylon late in the first half for a 10-7 lead. Lopez struck again after Potts' return by bulling his way across the goal line for a 4-yard TD that gave Wake Forest a 24-7 lead. By the time Lopez struck with his second scoring throw midway through the fourth quarter, Wake Forest had gone from being locked in a first-half grind against Duke's defense to adding another lopsided margin to what has become a two-month haul of them. [Nate Sheppard](http://www.espn.com/college-football/player/_/id/5164332/nate-sheppard) , Duke's Heisman Trophy candidate at running back, ran for 72 yards and a second-quarter touchdown that handed Wake Forest its first deficit in seven weeks.",
+            "And when things got tight, they responded all the same \u2014 from the special-teams player making a momentum-seizing return to the star quarterback who helped the Demon Deacons stay on course. [Eli Potts](http://www.espn.com/college-football/player/_/id/5096845/eli-potts) returned Duke\u2019s surprise onside kick [for a 50-yard touchdown](https://x.com/WakeFB/status/2126805009585381677) to start the second half, and [Gio Lopez](http://www.espn.com/college-football/player/_/id/4920227/gio-lopez) accounted for three scores as Wake Forest pulled away after halftime to beat instate rival Duke 31-7 on Saturday. \u201cIt's just good to remind what team football really looks like, what it's going to take to win at a championship level,\u201d said second-year coach Jake Dickert, who battled back tears at one point during his postgame news conference. ... Lopez threw a perfect 27-yard scoring strike to a leaping [Antonio Meeks](http://www.espn.com/college-football/player/_/id/5099305/antonio-meeks) at the near left pylon late in the first half for a 10-7 lead. Lopez struck again after Potts' return by bulling his way across the goal line for a 4-yard TD that gave Wake Forest a 24-7 lead."
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/video/_/gameId/401858312",
+          "excerpts": [
+            "## Eli Potts takes the onside kick 50 yards to the house for Wake Forest\n\n0:34\n\n## Gio Lopez keeps it himself for a Demon Deacons TD\n\n0:44\n\n## Gio Lopez throws 27-yard TD pass to Antonio Meeks\n\n0:07\n\n## Connor Calvert makes 37-yard field goal\n\n0:37\n\n## Nate Sheppard scores 9-yard rushing TD\n\n## Game Information\n\n#### 8:30 PM, November 28, 2026\n\n#### Allegacy Federal Credit Union Stadium",
+            "Wake Forest Demon Deacons: Full Highlights\n\n0:18\n\n## Gio Lopez finds Jack Foley for his 2nd passing TD for Wake Forest\n\n0:33\n\n## Braylon Johnson grabs interception vs. Duke Blue Devils\n\n1:02\n\n## Eli Potts takes the onside kick 50 yards to the house for Wake Forest\n\n0:34\n\n## Gio Lopez keeps it himself for a Demon Deacons TD\n\n0:44\n\n## Gio Lopez throws 27-yard TD pass to Antonio Meeks\n\n0:07\n\n## Connor Calvert makes 37-yard field goal\n\n0:37\n\n## Nate Sheppard scores 9-yard rushing TD\n\n## Game Information\n\n#### 8:30 PM, November 28, 2026\n\n#### Allegacy Federal Credit Union Stadium"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Video Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final score table shows Duke with 7 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "|  | 1 | 2 | 3 | 4 | T | | [Duke](https://www.espn.com/college-football/team/_/id/150/duke-blue-devils) DUKE | 0 | 7 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap describes Wake Forest\u2019s CFP bid chase and its 11th win, and says Duke had lost three straight.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "By AP Updated: Nov 29, 2026, 01:42 am Facebook Facebook Messenger Twitter Email WINSTON-SALEM, N.C. -- \u2014 The past two months of lopsided wins had brought Wake Forest to this point, playing in a packed home stadium with a national spotlight locked on the eighth-ranked Demon Deacons in their unlikely chase of a College Football Playoff bid. And when things got tight, they responded all the same \u2014 from the special-teams player making a momentum-seizing return to the star quarterback who helped the Demon Deacons stay on course. [Eli Potts](http://www.espn.com/college-football/player/_/id/5096845/eli-potts) returned Duke\u2019s surprise onside kick [for a 50-yard touchdown](https://x.com/WakeFB/status/2126805009585381677) to start the second half, and [Gio Lopez](http://www.espn.com/college-football/player/_/id/4920227/gio-lopez) accounted for three scores as Wake Forest pulled away after halftime to beat instate rival Duke 31-7 on Saturday. \u201cIt's just good to remind what team football really looks like, what it's going to take to win at a championship level,\u201d said second-year coach Jake Dickert, who battled back tears at one point during his postgame news conference.",
+            "Diaz said he thought the Blue Devils \u201cbattled them tooth and nail\u201d through the first half. \u201cI think Wake Forest deserved to win the game,\u201d Diaz said. \u201cBut in terms of the effort, the toughness, the physicality that we asked them to play with, I thought it was just really, really good football teams going after each other.\u201d The takeaway Duke: The Blue Devils have lost three straight since a 7-2 start, the second being a home loss to Clemson in which the offense sputtered against the Tigers' all-out effort to slow Sheppard."
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box-score evidence gives Lopez\u2019s passing and rushing numbers, Lawrence\u2019s rushing total, and Potts\u2019s return touchdown. Sheppard\u2019s season-game record and the recap provide his rushing and receiving production.",
+      "citations": [
+        {
+          "url": "https://espn.com/college-football/boxscore/_/gameId/401858312",
+          "excerpts": [
+            "| [Gio Lopez](https://www.espn.com/college-football/player/_/id/4920227/gio-lopez) #3 | | team | | C/ATT | YDS | TD | INT |  | | 13/22 | 216 | 2 | 0 |",
+            "| [Deuce Lawrence](https://www.espn.com/college-football/player/_/id/5382529/deuce-lawrence) #22 | | [Gio Lopez](https://www.espn.com/college-football/player/_/id/4920227/gio-lopez) #3 | | [Jamar Searcy](https://www.espn.com/college-football/player/_/id/5216505/jamar-searcy) #29 | ... | CAR | YDS | TD | LONG | | 19 | 82 | 0 | 16 | | 12 | 39 | 1 | 21 |",
+            "| [Eli Potts](https://www.espn.com/college-football/player/_/id/5096845/eli-potts) #25 | | team | | NO | YDS | LONG | TD | | 1 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5164332/nate-sheppard",
+          "excerpts": [
+            "|Sat 11/28 |@ WAKE 8 [WAKE](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons \"Team - Wake Forest Demon Deacons\") |[L 31-7](https://www.espn.com/college-football/game/_/gameId/401858312/duke-wake-forest) |22 |72 |3\\.3 |1 |14 |\n\nLatest News"
+          ],
+          "title": "Nate Sheppard - Duke Blue Devils Running Back - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "Sheppard entered the day leading the country in all-purpose yardage (167.1) and had nine catches for 75 yards, but his rushing total was his second-lowest of the season."
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The standings row after the game lists Wake Forest\u2019s overall record as 11-1.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "| [Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) | 8-1 | 11-1 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The passing table records Mahan\u2019s interception. The team statistics show Duke finished with 230 total yards and two turnovers.",
+      "citations": [
+        {
+          "url": "https://espn.com/college-football/boxscore/_/gameId/401858312",
+          "excerpts": [
+            "| [Dan Mahan](https://www.espn.com/college-football/player/_/id/5185699/dan-mahan) #10 | | [Walker Eget](https://www.espn.com/college-football/player/_/id/4694149/walker-eget) #2 | | team | | C/ATT | YDS | TD | INT |  | | 12/18 | 109 | 0 | 1 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://espn.com/college-football/matchup/_/gameId/401858312",
+          "excerpts": [
+            "| Total Yards | 230 | 364 | | Passing | 159 | 216 | | Comp/Att | 18/29 | 13/22 | | Yards per pass | 5.5 | 9.8 | | Interceptions thrown | 1 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The standings row after the game lists Duke\u2019s overall record as 7-5.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "| [Duke](https://www.espn.com/college-football/team/_/id/150/duke-blue-devils) | 4-5 | 7-5 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The score table identifies Wake Forest as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "| [Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) WAKE | 0 | 10 | 14 | 7 | 31 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final score table shows Wake Forest with 31 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "| [Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) WAKE | 0 | 10 | 14 | 7 | 31 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The recap places Sheppard\u2019s touchdown in the second quarter, and the highlight description specifies a 9-yard rushing score.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "By the time Lopez struck with his second scoring throw midway through the fourth quarter, Wake Forest had gone from being locked in a first-half grind against Duke's defense to adding another lopsided margin to what has become a two-month haul of them. [Nate Sheppard](http://www.espn.com/college-football/player/_/id/5164332/nate-sheppard) , Duke's Heisman Trophy candidate at running back, ran for 72 yards and a second-quarter touchdown that handed Wake Forest its first deficit in seven weeks."
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/video/_/gameId/401858312",
+          "excerpts": [
+            "## Eli Potts takes the onside kick 50 yards to the house for Wake Forest\n\n0:34\n\n## Gio Lopez keeps it himself for a Demon Deacons TD\n\n0:44\n\n## Gio Lopez throws 27-yard TD pass to Antonio Meeks\n\n0:07\n\n## Connor Calvert makes 37-yard field goal\n\n0:37\n\n## Nate Sheppard scores 9-yard rushing TD\n\n## Game Information\n\n#### 8:30 PM, November 28, 2026\n\n#### Allegacy Federal Credit Union Stadium"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Video Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The recap describes Lopez\u2019s 27-yard touchdown pass to Meeks late in the first half, giving Wake Forest a 10-7 lead.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "Lopez threw a perfect 27-yard scoring strike to a leaping [Antonio Meeks](http://www.espn.com/college-football/player/_/id/5099305/antonio-meeks) at the near left pylon late in the first half for a 10-7 lead."
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/video/_/gameId/401858312",
+          "excerpts": [
+            "## Eli Potts takes the onside kick 50 yards to the house for Wake Forest\n\n0:34\n\n## Gio Lopez keeps it himself for a Demon Deacons TD\n\n0:44\n\n## Gio Lopez throws 27-yard TD pass to Antonio Meeks\n\n0:07\n\n## Connor Calvert makes 37-yard field goal\n\n0:37\n\n## Nate Sheppard scores 9-yard rushing TD\n\n## Game Information\n\n#### 8:30 PM, November 28, 2026\n\n#### Allegacy Federal Credit Union Stadium"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Video Highlights - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The recap says Potts returned Duke\u2019s onside kick 50 yards for a touchdown to start the second half.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "And when things got tight, they responded all the same \u2014 from the special-teams player making a momentum-seizing return to the star quarterback who helped the Demon Deacons stay on course. [Eli Potts](http://www.espn.com/college-football/player/_/id/5096845/eli-potts) returned Duke\u2019s surprise onside kick [for a 50-yard touchdown](https://x.com/WakeFB/status/2126805009585381677) to start the second half, and [Gio Lopez](http://www.espn.com/college-football/player/_/id/4920227/gio-lopez) accounted for three scores as Wake Forest pulled away after halftime to beat instate rival Duke 31-7 on Saturday. \u201cIt's just good to remind what team football really looks like, what it's going to take to win at a championship level,\u201d said second-year coach Jake Dickert, who battled back tears at one point during his postgame news conference."
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The recap identifies Lopez\u2019s 4-yard touchdown run after Potts\u2019s return, making the score 24-7.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "Lopez struck again after Potts' return by bulling his way across the goal line for a 4-yard TD that gave Wake Forest a 24-7 lead."
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The recap places Lopez\u2019s second scoring throw midway through the fourth quarter, and the highlight identifies Foley as the receiver of that touchdown pass.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "By the time Lopez struck with his second scoring throw midway through the fourth quarter, Wake Forest had gone from being locked in a first-half grind against Duke's defense to adding another lopsided margin to what has become a two-month haul of them. [Nate Sheppard](http://www.espn.com/college-football/player/_/id/5164332/nate-sheppard) , Duke's Heisman Trophy candidate at running back, ran for 72 yards and a second-quarter touchdown that handed Wake Forest its first deficit in seven weeks."
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/video/_/gameId/401858312",
+          "excerpts": [
+            "Wake Forest Demon Deacons: Full Highlights\n\n0:18\n\n## Gio Lopez finds Jack Foley for his 2nd passing TD for Wake Forest\n\n0:33\n\n## Braylon Johnson grabs interception vs. Duke Blue Devils\n\n1:02\n\n## Eli Potts takes the onside kick 50 yards to the house for Wake Forest\n\n0:34\n\n## Gio Lopez keeps it himself for a Demon Deacons TD\n\n0:44\n\n## Gio Lopez throws 27-yard TD pass to Antonio Meeks\n\n0:07\n\n## Connor Calvert makes 37-yard field goal\n\n0:37\n\n## Nate Sheppard scores 9-yard rushing TD\n\n## Game Information\n\n#### 8:30 PM, November 28, 2026\n\n#### Allegacy Federal Credit Union Stadium"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Video Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The box-score rows list Lopez at 13 of 22 for 216 yards and two touchdowns with no interceptions, plus 12 carries for 39 yards and a touchdown.",
+      "citations": [
+        {
+          "url": "https://espn.com/college-football/boxscore/_/gameId/401858312",
+          "excerpts": [
+            "| [Gio Lopez](https://www.espn.com/college-football/player/_/id/4920227/gio-lopez) #3 | | team | | C/ATT | YDS | TD | INT |  | | 13/22 | 216 | 2 | 0 |",
+            "| [Deuce Lawrence](https://www.espn.com/college-football/player/_/id/5382529/deuce-lawrence) #22 | | [Gio Lopez](https://www.espn.com/college-football/player/_/id/4920227/gio-lopez) #3 | | [Jamar Searcy](https://www.espn.com/college-football/player/_/id/5216505/jamar-searcy) #29 | ... | CAR | YDS | TD | LONG | | 19 | 82 | 0 | 16 | | 12 | 39 | 1 | 21 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "Sheppard\u2019s game record lists 22 carries, 72 yards, and one touchdown; the recap adds nine catches for 75 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5164332/nate-sheppard",
+          "excerpts": [
+            "|Sat 11/28 |@ WAKE 8 [WAKE](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons \"Team - Wake Forest Demon Deacons\") |[L 31-7](https://www.espn.com/college-football/game/_/gameId/401858312/duke-wake-forest) |22 |72 |3\\.3 |1 |14 |\n\nLatest News"
+          ],
+          "title": "Nate Sheppard - Duke Blue Devils Running Back - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "Sheppard entered the day leading the country in all-purpose yardage (167.1) and had nine catches for 75 yards, but his rushing total was his second-lowest of the season."
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The box score records Potts\u2019s 50-yard return touchdown, and the recap identifies it as the return of Duke\u2019s onside kick.",
+      "citations": [
+        {
+          "url": "https://espn.com/college-football/boxscore/_/gameId/401858312",
+          "excerpts": [
+            "| [Eli Potts](https://www.espn.com/college-football/player/_/id/5096845/eli-potts) #25 | | team | | NO | YDS | LONG | TD | | 1 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "And when things got tight, they responded all the same \u2014 from the special-teams player making a momentum-seizing return to the star quarterback who helped the Demon Deacons stay on course. [Eli Potts](http://www.espn.com/college-football/player/_/id/5096845/eli-potts) returned Duke\u2019s surprise onside kick [for a 50-yard touchdown](https://x.com/WakeFB/status/2126805009585381677) to start the second half, and [Gio Lopez](http://www.espn.com/college-football/player/_/id/4920227/gio-lopez) accounted for three scores as Wake Forest pulled away after halftime to beat instate rival Duke 31-7 on Saturday. \u201cIt's just good to remind what team football really looks like, what it's going to take to win at a championship level,\u201d said second-year coach Jake Dickert, who battled back tears at one point during his postgame news conference."
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The box-score rushing table lists Lawrence with 19 carries for 82 yards.",
+      "citations": [
+        {
+          "url": "https://espn.com/college-football/boxscore/_/gameId/401858312",
+          "excerpts": [
+            "| [Deuce Lawrence](https://www.espn.com/college-football/player/_/id/5382529/deuce-lawrence) #22 | | [Gio Lopez](https://www.espn.com/college-football/player/_/id/4920227/gio-lopez) #3 | | [Jamar Searcy](https://www.espn.com/college-football/player/_/id/5216505/jamar-searcy) #29 | ... | CAR | YDS | TD | LONG | | 19 | 82 | 0 | 16 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The passing table gives Mahan\u2019s line as 12 completions on 18 attempts for 109 yards, no touchdowns, and one interception.",
+      "citations": [
+        {
+          "url": "https://espn.com/college-football/boxscore/_/gameId/401858312",
+          "excerpts": [
+            "| [Dan Mahan](https://www.espn.com/college-football/player/_/id/5185699/dan-mahan) #10 | | [Walker Eget](https://www.espn.com/college-football/player/_/id/4694149/walker-eget) #2 | | team | | C/ATT | YDS | TD | INT |  | | 12/18 | 109 | 0 | 1 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The team-stat table lists Duke with 230 total yards and two turnovers.",
+      "citations": [
+        {
+          "url": "https://espn.com/college-football/matchup/_/gameId/401858312",
+          "excerpts": [
+            "| Total Yards | 230 | 364 | | Passing | 159 | 216 | | Comp/Att | 18/29 | 13/22 | | Yards per pass | 5.5 | 9.8 | | Interceptions thrown | 1 |"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "key_plays.0",
+      "key_plays.4",
+      "storyline",
+      "top_performers"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Eli Potts grabs Duke\u2019s onside kick and races 50 yards for a touchdown! No. 8 Wake Forest beats Duke 31-7 in North Carolina. Earlier, Nate Sheppard ran 9 yards for a Duke touchdown. Gio Lopez zipped a touchdown pass to Antonio Meeks. Lopez also ran for a score and threw another to Jack Foley! The win moved Wake Forest to 11-1 in its quest for a College Football Playoff bid.",
+    "big_words": [
+      {
+        "word": "quest",
+        "definition": "A journey to reach a goal.",
+        "example": "Zoe began a quest to find the biggest tomato in the garden."
+      }
+    ],
+    "opener": "Start with the single biggest play, told as action, as if it is happening now.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1313,
+        "output": 141
+      }
+    ]
+  }
+}

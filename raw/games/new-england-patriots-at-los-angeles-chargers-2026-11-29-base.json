@@ -1,0 +1,429 @@
+{
+  "run_id": "trun_64eebd575c4945058efae04945ea1183",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 115.1,
+  "input": {
+    "away_team": "New England Patriots",
+    "home_team": "Los Angeles Chargers",
+    "game_date": "2026-11-29",
+    "season": 2026,
+    "week": 12
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "New England Patriots",
+    "key_plays": [
+      "Q1 3:23: Omarion Hampton 4-yard rushing touchdown.",
+      "Q2 14:56: Rhamondre Stevenson 6-yard rushing touchdown, tying the game.",
+      "Q2 12:30: Rhamondre Stevenson 7-yard touchdown reception from Tommy DeVito, giving New England the lead.",
+      "Q3 12:28: Rhamondre Stevenson 15-yard rushing touchdown.",
+      "Q4 14:55: Rhamondre Stevenson 2-yard rushing touchdown, his fourth touchdown of the game."
+    ],
+    "away_score": 35,
+    "storyline": "New England improved to 6-5 while Los Angeles fell to 1-10. Rhamondre Stevenson became the first NFL player that season to score four touchdowns in a game, and the third Patriot in franchise history to do so.",
+    "top_performers": [
+      {
+        "stat_line": "18 carries, 109 yards, 3 rushing TD; 3 receptions, 32 yards, 1 receiving TD",
+        "team": "New England Patriots",
+        "name": "Rhamondre Stevenson"
+      },
+      {
+        "stat_line": "17/22, 188 yards, 2 TD, 1 INT",
+        "team": "New England Patriots",
+        "name": "Tommy DeVito"
+      },
+      {
+        "stat_line": "22 carries, 100 yards, 1 rushing TD; 1 reception, 24 yards",
+        "team": "Los Angeles Chargers",
+        "name": "Omarion Hampton"
+      },
+      {
+        "stat_line": "3 receptions, 69 yards",
+        "team": "New England Patriots",
+        "name": "Eli Raridon"
+      }
+    ],
+    "home_record_after": "1-10",
+    "tough_day": [
+      {
+        "stat_line": "15/34, 180 yards, 0 TD, 1 INT, 2 sacks for 9 yards",
+        "team": "Los Angeles Chargers",
+        "name": "DJ Uiagalelei"
+      },
+      {
+        "stat_line": "3 turnovers: 2 fumbles lost, 1 interception",
+        "team": "Los Angeles Chargers",
+        "name": "Los Angeles Chargers offense"
+      }
+    ],
+    "away_record_after": "6-5",
+    "home_team": "Los Angeles Chargers",
+    "home_score": 10
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary gives the Patriots and Chargers' period scores and totals, establishing that this matchup reached a final result.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfe0ab-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bergman, Brett (17) DeLeon, Gabriel (123) Heydt, Duane (42) Baynes, Allen (56) Edwards, Matt (96) **Lineups** VISITOR: New England Patriots 0 21 7 7 0 35 HOME: Los Angeles Chargers 7 0 3 0 0 10 **1 2 3 4 OT Total** Replay Official: Lambert, Andrew (0) **Game Day Weather** **Field Goals (made ( ) & missed)** **Scoring Plays"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game summary identifies New England as the visiting team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfe0ab-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bergman, Brett (17) DeLeon, Gabriel (123) Heydt, Duane (42) Baynes, Allen (56) Edwards, Matt (96) **Lineups** VISITOR: New England Patriots 0 21 7 7 0 35 HOME: Los Angeles Chargers 7 0 3 0 0 10 **1 2 3 4 OT Total** Replay Official: Lambert, Andrew (0) **Game Day Weather** **Field Goals (made ( ) & missed)** **Scoring Plays"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The scoring-play listing gives the touchdown scorers, play descriptions, quarters, and game-clock times used for the listed plays.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers",
+          "excerpts": [
+            "Rhamondre Stevenson's second TD gives the Patriots the lead [## Rhamondre Stevenson scores 4 TDs, Tommy DeVito shines as Patriots pound Chargers 35-10 \u2014 Rhamondre Stevenson sure helped take the pressure off New England backup quarterback Nov 30, 2026, 01:36 am - AP](https://www.espn.com/nfl/recap/_/gameId/401873093) Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 3:23 - 1st 0 NE 7 LAC Omarion Hampton 4 Yd Rush (Cameron Dicker Kick) 7 plays, 67 yards, 4:05 2nd Quarter Touchdown 14:56 - 2nd 7 NE 7 LAC Rhamondre Stevenson 6 Yd Rush (Andy Borregales Kick) 2 plays, 12 yards, 0:07 Touchdown 12:30 - 2nd 14 NE 7 LAC Rhamondre Stevenson 7 Yd pass from Tommy DeVito (Andy Borregales Kick) 3 plays, 14 yards, 0:57 Touchdown 1:46 - 2nd 21 NE 7 LAC Mack Hollins 11 Yd pass from Tommy DeVito (Andy Borregales Kick) 8 plays, 87 yards, 3:51 3rd Quarter Touchdown 12:28 - 3rd 28 NE 7 LAC Rhamondre Stevenson 15 Yd Rush (Andy Borregales Kick) 5 plays, 67 yards, 2:32 Field Goal 5:30 - 3rd 28 NE 10 LAC Cameron Dicker 28 Yd Field Goal 12 plays, 55 yards, 6:58 4th Quarter Touchdown 14:55 - 4th 35 NE 10 LAC Rhamondre Stevenson 2 Yd Rush (Andy Borregales Kick) 9 plays, 74 yards, 5:35 [Full Play-By-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873093)"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official game summary reports New England's total as 35.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfe0ab-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bergman, Brett (17) DeLeon, Gabriel (123) Heydt, Duane (42) Baynes, Allen (56) Edwards, Matt (96) **Lineups** VISITOR: New England Patriots 0 21 7 7 0 35 HOME: Los Angeles Chargers 7 0 3 0 0 10 **1 2 3 4 OT Total** Replay Official: Lambert, Andrew (0) **Game Day Weather** **Field Goals (made ( ) & missed)** **Scoring Plays"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The records listing shows New England at 6-5 and Los Angeles at 1-10. The recap says Stevenson was the season's first player with four touchdowns in a game and the third Patriot in team history to do so.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Back to top\n\nLoading...\n\nHighlights from the Week 12 matchup between the New England Patriots and the Los Angeles Chargers during the 2026 NFL season.\n\nSCORE\n\n35\n\n[New England Patriots 6-5](https://www.nfl.com/teams/new-england-patriots)\n\nSCORE\n\n10\n\n[Los Angeles Chargers 1-10](https://www.nfl.com/teams/los-angeles-chargers)"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873093",
+          "excerpts": [
+            "Stevenson became the first NFL player with four TDs in a game this season and the third in Patriots history with that many in a game. He had a career-best three on the ground, scoring untouched on runs of 6, 15 and 2 yards."
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box-score tables list the named players' passing, rushing, and receiving totals, including touchdowns where applicable.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873093",
+          "excerpts": [
+            "| [Rhamondre Stevenson](https://www.espn.com/nfl/player/_/id/4569173/rhamondre-stevenson) #38 | | [Corey Kiner](https://www.espn.com/nfl/player/_/id/4431431/corey-kiner) #9 | | [Tommy DeVito](https://www.espn.com/nfl/player/_/id/4240391/tommy-devito) #16 | | [Lan Larison](https://www.espn.com/nfl/player/_/id/4698253/lan-larison) #34 | ... | CAR | YDS | TD | LONG | | 18 | 109 | 3 | 24 |",
+            "| [Rhamondre Stevenson](https://www.espn.com/nfl/player/_/id/4569173/rhamondre-stevenson) #38 | ... | REC | YDS | TD | LONG | TGTS | | 3 | 69 | 0 | 34 | 3 | | 5 | 38 | 0 | 11 | 5 | | 3 | 32 | 1 | 16 | 3 |",
+            "| [Tommy DeVito](https://www.espn.com/nfl/player/_/id/4240391/tommy-devito) #16 | | team | | C/ATT | YDS | TD | INT | SACKS | | 17/22 | 188 | 2 | 1 | 2-14 | | 17/22 | 174 | 2 | 1 | 2-14 |",
+            "| [Omarion Hampton](https://www.espn.com/nfl/player/_/id/4685382/omarion-hampton) #8 | | [DJ Uiagalelei](https://www.espn.com/nfl/player/_/id/4429020/dj-uiagalelei) #7 | | [Kimani Vidal](https://www.espn.com/nfl/player/_/id/4430968/kimani-vidal) #28 | | [Derius Davis](https://www.espn.com/nfl/player/_/id/4362477/derius-davis) #12 | | team | | CAR | YDS | TD | LONG | | 22 | 100 | 1 | 24 | | 5 | 25 | 0 | 13 | | 5 | 19 | 0 | 10 | | 1 | -3 | 0 | -3 |",
+            "| [Omarion Hampton](https://www.espn.com/nfl/player/_/id/4685382/omarion-hampton) #8 | ... | REC | YDS | TD | LONG | TGTS | | 6 | 57 | 0 | 19 | 8 | | 2 | 38 | 0 | 22 | 6 | | 1 | 24 | 0 | 24 | 3 |",
+            "| [Eli Raridon](https://www.espn.com/nfl/player/_/id/4831959/eli-raridon) #82 | | [Hunter Henry](https://www.espn.com/nfl/player/_/id/3046439/hunter-henry) #85 | | [Rhamondre Stevenson](https://www.espn.com/nfl/player/_/id/4569173/rhamondre-stevenson) #38 | ... | REC | YDS | TD | LONG | TGTS | | 3 | 69 | 0 | 34 | 3 |"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The records listing gives the Los Angeles Chargers' record as 1-10 after the game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Back to top\n\nLoading...\n\nHighlights from the Week 12 matchup between the New England Patriots and the Los Angeles Chargers during the 2026 NFL season.\n\nSCORE\n\n35\n\n[New England Patriots 6-5](https://www.nfl.com/teams/new-england-patriots)\n\nSCORE\n\n10\n\n[Los Angeles Chargers 1-10](https://www.nfl.com/teams/los-angeles-chargers)"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The box score records Uiagalelei's passing line and sacks. The team statistics show Los Angeles had three turnovers, including two lost fumbles and one interception.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873093",
+          "excerpts": [
+            "| [DJ Uiagalelei](https://www.espn.com/nfl/player/_/id/4429020/dj-uiagalelei) #7 | | team | | C/ATT | YDS | TD | INT | SACKS | | 15/34 | 180 | 0 | 1 | 2-9 | | 15/34 | 171 | 0 | 1 | 2-9 |"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/matchup/_/gameId/401873093",
+          "excerpts": [
+            "|Sacks-Yards Lost |2-14 |2-9 |\n|Rushing |152 |141 |\n|Rushing Attempts |33 |33 |\n|Yards per rush |4\\.6 |4\\.3 |\n|Red Zone (Made-Att) |5-5 |1-3 |\n|Penalties |5-41 |7-56 |\n|Turnovers |1 |3 |\n|Fumbles lost |0 |2 |\n|Interceptions thrown |1 |1 |\n|Defensive / Special Teams TDs |0 |0 |\n|Possession |28:38 |31:22 |\n\n## Game Information\n\n#### 9:05 PM, November 29, 2026\n\n#### SoFi Stadium\n\nInglewood, CA\n\n#### Attendance: 68,021\n\n#### Where to Watch\n\nCBS\n\n#### Officiating Crew\n\nSide Judge: Allen Baynes\n\nReferee: John Hussey\n\nLine Judge: Tim Podraza\n\nBack Judge: Matt Edwards"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The records listing gives the New England Patriots' record as 6-5 after the game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Back to top\n\nLoading...\n\nHighlights from the Week 12 matchup between the New England Patriots and the Los Angeles Chargers during the 2026 NFL season.\n\nSCORE\n\n35\n\n[New England Patriots 6-5](https://www.nfl.com/teams/new-england-patriots)\n\nSCORE\n\n10\n\n[Los Angeles Chargers 1-10](https://www.nfl.com/teams/los-angeles-chargers)"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary identifies the Los Angeles Chargers as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfe0ab-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bergman, Brett (17) DeLeon, Gabriel (123) Heydt, Duane (42) Baynes, Allen (56) Edwards, Matt (96) **Lineups** VISITOR: New England Patriots 0 21 7 7 0 35 HOME: Los Angeles Chargers 7 0 3 0 0 10 **1 2 3 4 OT Total** Replay Official: Lambert, Andrew (0) **Game Day Weather** **Field Goals (made ( ) & missed)** **Scoring Plays"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official game summary reports the Los Angeles Chargers' total as 10.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfe0ab-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bergman, Brett (17) DeLeon, Gabriel (123) Heydt, Duane (42) Baynes, Allen (56) Edwards, Matt (96) **Lineups** VISITOR: New England Patriots 0 21 7 7 0 35 HOME: Los Angeles Chargers 7 0 3 0 0 10 **1 2 3 4 OT Total** Replay Official: Lambert, Andrew (0) **Game Day Weather** **Field Goals (made ( ) & missed)** **Scoring Plays"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring-play listing records Hampton's four-yard rushing touchdown at 3:23 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers",
+          "excerpts": [
+            "Rhamondre Stevenson's second TD gives the Patriots the lead [## Rhamondre Stevenson scores 4 TDs, Tommy DeVito shines as Patriots pound Chargers 35-10 \u2014 Rhamondre Stevenson sure helped take the pressure off New England backup quarterback Nov 30, 2026, 01:36 am - AP](https://www.espn.com/nfl/recap/_/gameId/401873093) Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 3:23 - 1st 0 NE 7 LAC Omarion Hampton 4 Yd Rush (Cameron Dicker Kick) 7 plays, 67 yards, 4:05 2nd Quarter Touchdown 14:56 - 2nd 7 NE 7 LAC Rhamondre Stevenson 6 Yd Rush (Andy Borregales Kick) 2 plays, 12 yards, 0:07 Touchdown 12:30 - 2nd 14 NE 7 LAC Rhamondre Stevenson 7 Yd pass from Tommy DeVito (Andy Borregales Kick) 3 plays, 14 yards, 0:57 Touchdown 1:46 - 2nd 21 NE 7 LAC Mack Hollins 11 Yd pass from Tommy DeVito (Andy Borregales Kick) 8 plays, 87 yards, 3:51 3rd Quarter Touchdown 12:28 - 3rd 28 NE 7 LAC Rhamondre Stevenson 15 Yd Rush (Andy Borregales Kick) 5 plays, 67 yards, 2:32 Field Goal 5:30 - 3rd 28 NE 10 LAC Cameron Dicker 28 Yd Field Goal 12 plays, 55 yards, 6:58 4th Quarter Touchdown 14:55 - 4th 35 NE 10 LAC Rhamondre Stevenson 2 Yd Rush (Andy Borregales Kick) 9 plays, 74 yards, 5:35 [Full Play-By-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873093)"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring-play listing records Stevenson's six-yard rushing touchdown at 14:56 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers",
+          "excerpts": [
+            "Rhamondre Stevenson's second TD gives the Patriots the lead [## Rhamondre Stevenson scores 4 TDs, Tommy DeVito shines as Patriots pound Chargers 35-10 \u2014 Rhamondre Stevenson sure helped take the pressure off New England backup quarterback Nov 30, 2026, 01:36 am - AP](https://www.espn.com/nfl/recap/_/gameId/401873093) Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 3:23 - 1st 0 NE 7 LAC Omarion Hampton 4 Yd Rush (Cameron Dicker Kick) 7 plays, 67 yards, 4:05 2nd Quarter Touchdown 14:56 - 2nd 7 NE 7 LAC Rhamondre Stevenson 6 Yd Rush (Andy Borregales Kick) 2 plays, 12 yards, 0:07 Touchdown 12:30 - 2nd 14 NE 7 LAC Rhamondre Stevenson 7 Yd pass from Tommy DeVito (Andy Borregales Kick) 3 plays, 14 yards, 0:57 Touchdown 1:46 - 2nd 21 NE 7 LAC Mack Hollins 11 Yd pass from Tommy DeVito (Andy Borregales Kick) 8 plays, 87 yards, 3:51 3rd Quarter Touchdown 12:28 - 3rd 28 NE 7 LAC Rhamondre Stevenson 15 Yd Rush (Andy Borregales Kick) 5 plays, 67 yards, 2:32 Field Goal 5:30 - 3rd 28 NE 10 LAC Cameron Dicker 28 Yd Field Goal 12 plays, 55 yards, 6:58 4th Quarter Touchdown 14:55 - 4th 35 NE 10 LAC Rhamondre Stevenson 2 Yd Rush (Andy Borregales Kick) 9 plays, 74 yards, 5:35 [Full Play-By-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873093)"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring-play listing records Stevenson's seven-yard touchdown reception from DeVito at 12:30 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers",
+          "excerpts": [
+            "Rhamondre Stevenson's second TD gives the Patriots the lead [## Rhamondre Stevenson scores 4 TDs, Tommy DeVito shines as Patriots pound Chargers 35-10 \u2014 Rhamondre Stevenson sure helped take the pressure off New England backup quarterback Nov 30, 2026, 01:36 am - AP](https://www.espn.com/nfl/recap/_/gameId/401873093) Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 3:23 - 1st 0 NE 7 LAC Omarion Hampton 4 Yd Rush (Cameron Dicker Kick) 7 plays, 67 yards, 4:05 2nd Quarter Touchdown 14:56 - 2nd 7 NE 7 LAC Rhamondre Stevenson 6 Yd Rush (Andy Borregales Kick) 2 plays, 12 yards, 0:07 Touchdown 12:30 - 2nd 14 NE 7 LAC Rhamondre Stevenson 7 Yd pass from Tommy DeVito (Andy Borregales Kick) 3 plays, 14 yards, 0:57 Touchdown 1:46 - 2nd 21 NE 7 LAC Mack Hollins 11 Yd pass from Tommy DeVito (Andy Borregales Kick) 8 plays, 87 yards, 3:51 3rd Quarter Touchdown 12:28 - 3rd 28 NE 7 LAC Rhamondre Stevenson 15 Yd Rush (Andy Borregales Kick) 5 plays, 67 yards, 2:32 Field Goal 5:30 - 3rd 28 NE 10 LAC Cameron Dicker 28 Yd Field Goal 12 plays, 55 yards, 6:58 4th Quarter Touchdown 14:55 - 4th 35 NE 10 LAC Rhamondre Stevenson 2 Yd Rush (Andy Borregales Kick) 9 plays, 74 yards, 5:35 [Full Play-By-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873093)"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring-play listing records Stevenson's 15-yard rushing touchdown at 12:28 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers",
+          "excerpts": [
+            "Rhamondre Stevenson's second TD gives the Patriots the lead [## Rhamondre Stevenson scores 4 TDs, Tommy DeVito shines as Patriots pound Chargers 35-10 \u2014 Rhamondre Stevenson sure helped take the pressure off New England backup quarterback Nov 30, 2026, 01:36 am - AP](https://www.espn.com/nfl/recap/_/gameId/401873093) Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 3:23 - 1st 0 NE 7 LAC Omarion Hampton 4 Yd Rush (Cameron Dicker Kick) 7 plays, 67 yards, 4:05 2nd Quarter Touchdown 14:56 - 2nd 7 NE 7 LAC Rhamondre Stevenson 6 Yd Rush (Andy Borregales Kick) 2 plays, 12 yards, 0:07 Touchdown 12:30 - 2nd 14 NE 7 LAC Rhamondre Stevenson 7 Yd pass from Tommy DeVito (Andy Borregales Kick) 3 plays, 14 yards, 0:57 Touchdown 1:46 - 2nd 21 NE 7 LAC Mack Hollins 11 Yd pass from Tommy DeVito (Andy Borregales Kick) 8 plays, 87 yards, 3:51 3rd Quarter Touchdown 12:28 - 3rd 28 NE 7 LAC Rhamondre Stevenson 15 Yd Rush (Andy Borregales Kick) 5 plays, 67 yards, 2:32 Field Goal 5:30 - 3rd 28 NE 10 LAC Cameron Dicker 28 Yd Field Goal 12 plays, 55 yards, 6:58 4th Quarter Touchdown 14:55 - 4th 35 NE 10 LAC Rhamondre Stevenson 2 Yd Rush (Andy Borregales Kick) 9 plays, 74 yards, 5:35 [Full Play-By-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873093)"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring-play listing records Stevenson's two-yard rushing touchdown at 14:55 of the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873093/patriots-chargers",
+          "excerpts": [
+            "Rhamondre Stevenson's second TD gives the Patriots the lead [## Rhamondre Stevenson scores 4 TDs, Tommy DeVito shines as Patriots pound Chargers 35-10 \u2014 Rhamondre Stevenson sure helped take the pressure off New England backup quarterback Nov 30, 2026, 01:36 am - AP](https://www.espn.com/nfl/recap/_/gameId/401873093) Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 3:23 - 1st 0 NE 7 LAC Omarion Hampton 4 Yd Rush (Cameron Dicker Kick) 7 plays, 67 yards, 4:05 2nd Quarter Touchdown 14:56 - 2nd 7 NE 7 LAC Rhamondre Stevenson 6 Yd Rush (Andy Borregales Kick) 2 plays, 12 yards, 0:07 Touchdown 12:30 - 2nd 14 NE 7 LAC Rhamondre Stevenson 7 Yd pass from Tommy DeVito (Andy Borregales Kick) 3 plays, 14 yards, 0:57 Touchdown 1:46 - 2nd 21 NE 7 LAC Mack Hollins 11 Yd pass from Tommy DeVito (Andy Borregales Kick) 8 plays, 87 yards, 3:51 3rd Quarter Touchdown 12:28 - 3rd 28 NE 7 LAC Rhamondre Stevenson 15 Yd Rush (Andy Borregales Kick) 5 plays, 67 yards, 2:32 Field Goal 5:30 - 3rd 28 NE 10 LAC Cameron Dicker 28 Yd Field Goal 12 plays, 55 yards, 6:58 4th Quarter Touchdown 14:55 - 4th 35 NE 10 LAC Rhamondre Stevenson 2 Yd Rush (Andy Borregales Kick) 9 plays, 74 yards, 5:35 [Full Play-By-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873093)"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The rushing and receiving box-score rows show Stevenson's 109 rushing yards and three rushing touchdowns, plus 32 receiving yards and a receiving touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873093",
+          "excerpts": [
+            "| [Rhamondre Stevenson](https://www.espn.com/nfl/player/_/id/4569173/rhamondre-stevenson) #38 | | [Corey Kiner](https://www.espn.com/nfl/player/_/id/4431431/corey-kiner) #9 | | [Tommy DeVito](https://www.espn.com/nfl/player/_/id/4240391/tommy-devito) #16 | | [Lan Larison](https://www.espn.com/nfl/player/_/id/4698253/lan-larison) #34 | ... | CAR | YDS | TD | LONG | | 18 | 109 | 3 | 24 |",
+            "| [Rhamondre Stevenson](https://www.espn.com/nfl/player/_/id/4569173/rhamondre-stevenson) #38 | ... | REC | YDS | TD | LONG | TGTS | | 3 | 69 | 0 | 34 | 3 | | 5 | 38 | 0 | 11 | 5 | | 3 | 32 | 1 | 16 | 3 |"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "DeVito's passing box-score row gives 17 completions on 22 attempts, 188 yards, two touchdowns, and one interception.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873093",
+          "excerpts": [
+            "| [Tommy DeVito](https://www.espn.com/nfl/player/_/id/4240391/tommy-devito) #16 | | team | | C/ATT | YDS | TD | INT | SACKS | | 17/22 | 188 | 2 | 1 | 2-14 | | 17/22 | 174 | 2 | 1 | 2-14 |"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "Hampton's rushing row gives 100 yards and a touchdown on 22 carries; his receiving row gives one catch for 24 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873093",
+          "excerpts": [
+            "| [Omarion Hampton](https://www.espn.com/nfl/player/_/id/4685382/omarion-hampton) #8 | | [DJ Uiagalelei](https://www.espn.com/nfl/player/_/id/4429020/dj-uiagalelei) #7 | | [Kimani Vidal](https://www.espn.com/nfl/player/_/id/4430968/kimani-vidal) #28 | | [Derius Davis](https://www.espn.com/nfl/player/_/id/4362477/derius-davis) #12 | | team | | CAR | YDS | TD | LONG | | 22 | 100 | 1 | 24 | | 5 | 25 | 0 | 13 | | 5 | 19 | 0 | 10 | | 1 | -3 | 0 | -3 |",
+            "| [Omarion Hampton](https://www.espn.com/nfl/player/_/id/4685382/omarion-hampton) #8 | ... | REC | YDS | TD | LONG | TGTS | | 6 | 57 | 0 | 19 | 8 | | 2 | 38 | 0 | 22 | 6 | | 1 | 24 | 0 | 24 | 3 |"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "Raridon's receiving box-score row records three catches for 69 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873093",
+          "excerpts": [
+            "| [Eli Raridon](https://www.espn.com/nfl/player/_/id/4831959/eli-raridon) #82 | | [Hunter Henry](https://www.espn.com/nfl/player/_/id/3046439/hunter-henry) #85 | | [Rhamondre Stevenson](https://www.espn.com/nfl/player/_/id/4569173/rhamondre-stevenson) #38 | ... | REC | YDS | TD | LONG | TGTS | | 3 | 69 | 0 | 34 | 3 |"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "Uiagalelei's passing row shows 15 completions on 34 attempts, 180 yards, no touchdowns, one interception, and two sacks for nine yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873093",
+          "excerpts": [
+            "| [DJ Uiagalelei](https://www.espn.com/nfl/player/_/id/4429020/dj-uiagalelei) #7 | | team | | C/ATT | YDS | TD | INT | SACKS | | 15/34 | 180 | 0 | 1 | 2-9 | | 15/34 | 171 | 0 | 1 | 2-9 |"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The Chargers team-stat line lists three turnovers, two fumbles lost, and one interception thrown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/matchup/_/gameId/401873093",
+          "excerpts": [
+            "|Sacks-Yards Lost |2-14 |2-9 |\n|Rushing |152 |141 |\n|Rushing Attempts |33 |33 |\n|Yards per rush |4\\.6 |4\\.3 |\n|Red Zone (Made-Att) |5-5 |1-3 |\n|Penalties |5-41 |7-56 |\n|Turnovers |1 |3 |\n|Fumbles lost |0 |2 |\n|Interceptions thrown |1 |1 |\n|Defensive / Special Teams TDs |0 |0 |\n|Possession |28:38 |31:22 |\n\n## Game Information\n\n#### 9:05 PM, November 29, 2026\n\n#### SoFi Stadium\n\nInglewood, CA\n\n#### Attendance: 68,021\n\n#### Where to Watch\n\nCBS\n\n#### Officiating Crew\n\nSide Judge: Allen Baynes\n\nReferee: John Hussey\n\nLine Judge: Tim Podraza\n\nBack Judge: Matt Edwards"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0",
+      "tough_day.1"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "In Los Angeles, the Patriots played for a winning record. The Chargers struck first as Omarion Hampton ran in for a touchdown. Then Rhamondre Stevenson took charge! He tied the game with a touchdown run, then snagged a touchdown pass from Tommy DeVito. Stevenson ran for 2 more touchdowns, making a total of 4! He was the first NFL player that season to reach that total in a game. The Patriots won 35-10 and improved to 6-5, while the Chargers fell to 1-10.",
+    "big_words": [
+      {
+        "word": "total",
+        "definition": "The whole amount when things are added together.",
+        "example": "Zoe stacked a total of 6 blocks to make a tall tower."
+      }
+    ],
+    "opener": "Start by setting the scene with drama: where the game was and what was at stake.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1268,
+        "output": 161
+      }
+    ]
+  }
+}

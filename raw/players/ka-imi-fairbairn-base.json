@@ -1,0 +1,176 @@
+{
+  "run_id": "trun_415f3f698c1f435b82367b7d0904a0e7",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 137.1,
+  "input": {
+    "player": "Ka'imi Fairbairn",
+    "team": "Houston Texans",
+    "position": "Place Kicker",
+    "season": 2026
+  },
+  "content": {
+    "college": "UCLA",
+    "fun_facts": [
+      "Ka'imi Fairbairn was born in Kailua, Hawaii.",
+      "As a true freshman at UCLA in 2012, Ka'imi Fairbairn made a 33-yard field goal as time ran out to give the Bruins a 45\u201343 road win over Arizona State.",
+      "In 2024, Ka'imi Fairbairn made a 59-yard game-winning field goal as time expired against Buffalo; it was the longest made field goal in the NFL that week.",
+      "Ka'imi Fairbairn made 44 field goals in 2025, tying the NFL record for most made field goals in a season.",
+      "Ka'imi Fairbairn made six field goals in a 2025 game, setting a Texans franchise record and tying the NFL record for most made in one game."
+    ],
+    "draft": "Undrafted"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The NFL player profile lists UCLA as Ka'imi Fairbairn's college.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/ka-imi-fairbairn",
+          "excerpts": [
+            "# Ka'imi Fairbairn Stats, News and Video - K | NFL.com\n\n# Ka'imi Fairbairn\n\nK \u2022 \\#15\n\n[Houston Texans](https://www.nfl.com/teams/houston-texans/)\n\n### active\n\n* [Info](https://www.nfl.com/players/ka-imi-fairbairn/)\n* [Stats](https://www.nfl.com/players/ka-imi-fairbairn/stats)\n\nAdvertising\n\n### Player Info\n\n* Height\n  \n  6-0\n* Weight\n  \n  183\n* Arms\n  \n  31 1/4\n* Hands\n  \n  9 1/4\n\n* Experience\n  \n  11\n* College\n  \n  UCLA\n* Age\n  \n  32\n* Hometown\n\n## Related Content - Articles\n\n[news ### 2026 NFL season, Week 12: What We Learned from Sunday's games Around The NFL breaks down what you need to know from Sunday's action in Week 12 of the 2026 NFL"
+          ],
+          "title": "Ka'imi Fairbairn Stats, News and Video - K | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages support the hometown, UCLA freshman game-winning kick, 2024 long game-winner, 2025 single-season field-goal record tie, and six-field-goal game record tie, respectively.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/2971573/kaimi-fairbairn",
+          "excerpts": [
+            "Birthplace Kailua, HI\n\n### Career History\n\n[Houston Texans Houston Texans 2017-CURRENT (10 Seasons)](https://www.espn.com/nfl/team/_/name/hou/houston-texans)\n\n### Career Highlights\n\nNCAAF"
+          ],
+          "title": "Ka'imi Fairbairn Biography - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/blog/ncfnation/post/_/id/69566/kaimi-fairbairns-leg-lefts-ucla",
+          "excerpts": [
+            "* [Print](https://www.espn.com/blog/ncfnation/print?id=69566)\n\nUCLA true freshman [Ka'imi Fairbairn](http://espn.com/college-football/player/_/id/531260/ka'imi-fairbairn) connected on a 33-yard field goal as time expired to give the visiting Bruins a [45-43 road victory](https://www.espn.com/college-football/boxscore?gameId=323010009) over the [Arizona State Sun"
+          ],
+          "title": "Ka'imi Fairbairn's leg lifts UCLA - ESPN - College Football Nation Blog- ESPN"
+        },
+        {
+          "url": "https://media.nfl.com/football-information/2024/awards/week-5---afc-players-of-the-week",
+          "excerpts": [
+            "* Fairbairn converted both point-after attempts and all three of his field goal attempts in Houston\u2019s 23-20 victory over Buffalo, including two from over 50 yards. Fairbairn\u2019s 59-yard game winner as time expired was the longest made field goal in the NFL in Week 5."
+          ],
+          "title": "Week 5 - AFC Players of the Week"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/46313872/most-field-goals-single-nfl-season",
+          "excerpts": [
+            "They can be just as -- if not more -- valuable than any of a team's every-down positions.\n\nIn 2025, [Ka'imi Fairbairn](https://www.espn.com/nfl/player/_/id/2971573/kaimi-fairbairn) made 44 of his 48 field goal attempts for the [Houston Texans](https://www.espn.com/nfl/team/_/name/hou/houston-texans) to tie the NFL record for most made field goals in a single season.\n\nKicker [David Akers](https://www.espn.com/nfl/player/_/id/1716/david-akers) made 44 of his 52 field goal attempts for the [San Francisco 49ers](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) in 2011."
+          ],
+          "title": "Who made the most field goals in a single NFL season? - ESPN"
+        },
+        {
+          "url": "http://insider.espn.com/nfl/story/_/id/48164626/texans-faibairn-now-nfl-highest-paid-k-13m-extension",
+          "excerpts": [
+            "Fairbairn ranked ninth in field goal percentage (91.7). He also had 22 kickoff touchbacks, which ranked fourth in the league.\n\nIn Week 18 against the [Indianapolis Colts](http://insider.espn.com/nfl/team/_/name/ind/indianapolis-colts) , Fairbairn nailed a career-high and [Houston Texans](http://insider.espn.com/nfl/team/_/name/hou/houston-texans) franchise-record six field goals. It also tied an NFL record for most makes in a game."
+          ],
+          "title": "Texans' Faibairn now NFL's highest-paid K with $13M extension - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL report explicitly says Ka'imi Fairbairn was undrafted out of UCLA in 2017.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/texans-make-ka-imi-fairbairn-highest-paid-kicker-in-nfl-with-two-year-13m-extension",
+          "excerpts": [
+            "It's become a familiar role for Fairbairn of late: In 2024, he attempted 42 field goals, succeeding on 36 tries.\n\nUndrafted out of UCLA in 2017, Fairbairn has spent his entire career in Houston, appearing in 138 games and converting 87.6 percent of his field goal attempts."
+          ],
+          "title": "Texans make Ka'imi Fairbairn highest-paid kicker in NFL with two-year, $13 million extension | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The ESPN biography identifies Kailua, Hawaii, as Ka'imi Fairbairn's birthplace.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/2971573/kaimi-fairbairn",
+          "excerpts": [
+            "Birthplace Kailua, HI\n\n### Career History\n\n[Houston Texans Houston Texans 2017-CURRENT (10 Seasons)](https://www.espn.com/nfl/team/_/name/hou/houston-texans)\n\n### Career Highlights\n\nNCAAF"
+          ],
+          "title": "Ka'imi Fairbairn Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The report says UCLA true freshman Ka'imi Fairbairn made a 33-yard field goal as time expired to secure a 45\u201343 road win over Arizona State.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/blog/ncfnation/post/_/id/69566/kaimi-fairbairns-leg-lefts-ucla",
+          "excerpts": [
+            "* [Print](https://www.espn.com/blog/ncfnation/print?id=69566)\n\nUCLA true freshman [Ka'imi Fairbairn](http://espn.com/college-football/player/_/id/531260/ka'imi-fairbairn) connected on a 33-yard field goal as time expired to give the visiting Bruins a [45-43 road victory](https://www.espn.com/college-football/boxscore?gameId=323010009) over the [Arizona State Sun"
+          ],
+          "title": "Ka'imi Fairbairn's leg lifts UCLA - ESPN - College Football Nation Blog- ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The NFL account says Fairbairn's 59-yard kick won the 2024 game against Buffalo as time expired and was the week's longest made field goal.",
+      "citations": [
+        {
+          "url": "https://media.nfl.com/football-information/2024/awards/week-5---afc-players-of-the-week",
+          "excerpts": [
+            "* Fairbairn converted both point-after attempts and all three of his field goal attempts in Houston\u2019s 23-20 victory over Buffalo, including two from over 50 yards. Fairbairn\u2019s 59-yard game winner as time expired was the longest made field goal in the NFL in Week 5."
+          ],
+          "title": "Week 5 - AFC Players of the Week"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "ESPN reports that Fairbairn made 44 field goals in 2025, tying the NFL single-season record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/46313872/most-field-goals-single-nfl-season",
+          "excerpts": [
+            "They can be just as -- if not more -- valuable than any of a team's every-down positions.\n\nIn 2025, [Ka'imi Fairbairn](https://www.espn.com/nfl/player/_/id/2971573/kaimi-fairbairn) made 44 of his 48 field goal attempts for the [Houston Texans](https://www.espn.com/nfl/team/_/name/hou/houston-texans) to tie the NFL record for most made field goals in a single season.\n\nKicker [David Akers](https://www.espn.com/nfl/player/_/id/1716/david-akers) made 44 of his 52 field goal attempts for the [San Francisco 49ers](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) in 2011."
+          ],
+          "title": "Who made the most field goals in a single NFL season? - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The report states that Fairbairn made six field goals in Week 18, setting a Houston Texans franchise record and tying the NFL record for a game.",
+      "citations": [
+        {
+          "url": "http://insider.espn.com/nfl/story/_/id/48164626/texans-faibairn-now-nfl-highest-paid-k-13m-extension",
+          "excerpts": [
+            "Fairbairn ranked ninth in field goal percentage (91.7). He also had 22 kickoff touchbacks, which ranked fourth in the league.\n\nIn Week 18 against the [Indianapolis Colts](http://insider.espn.com/nfl/team/_/name/ind/indianapolis-colts) , Fairbairn nailed a career-high and [Houston Texans](http://insider.espn.com/nfl/team/_/name/hou/houston-texans) franchise-record six field goals. It also tied an NFL record for most makes in a game."
+          ],
+          "title": "Texans' Faibairn now NFL's highest-paid K with $13M extension - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

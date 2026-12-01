@@ -1,0 +1,319 @@
+{
+  "run_id": "trun_1714e31eeb204d32b0ed942cf0dc653e",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 77.4,
+  "input": {
+    "away_team": "Philadelphia Eagles",
+    "home_team": "Arizona Cardinals",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "away_record": "4-7",
+    "away_team": "Philadelphia Eagles",
+    "storyline": "This pairs two NFC teams that are each fourth in their division: Philadelphia is 4-7 in the NFC East, while Arizona is 3-9 in the NFC West. Philadelphia enters after beating Dallas 39-38 in Week 12; Arizona comes off a 27-17 loss to Washington.",
+    "matchup_notes": [
+      "Philadelphia beat Dallas 39-38 in Week 12, improving to 4-7.",
+      "Arizona lost to Washington 27-17 in Week 12 and stands at 3-9.",
+      "Both teams are fourth in their divisions: the Eagles in the NFC East and the Cardinals in the NFC West."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "751 receiving yards, 53 receptions, 6 TD, including 200 yards and 2 TD in Week 12",
+        "team": "Philadelphia Eagles",
+        "name": "DeVonta Smith"
+      },
+      {
+        "stat_line": "756 receiving yards, 93 receptions, 6 TD",
+        "team": "Arizona Cardinals",
+        "name": "Trey McBride"
+      }
+    ],
+    "home_record": "3-9",
+    "home_team": "Arizona Cardinals",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The Eagles\u2019 official team page lists a 4-7-0 record before its Week 13 game, so the pregame win-loss record is 4-7.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/philadelphia-eagles",
+          "excerpts": [
+            "# Philadelphia Eagles News, Scores, Stats, Schedule | NFL.com\n\nPhiladelphia Eagles\n\n4th NFC East\n\n4 - 7 - 0"
+          ],
+          "title": "Philadelphia Eagles News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official team page identifies the team as the Philadelphia Eagles.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/philadelphia-eagles",
+          "excerpts": [
+            "# Philadelphia Eagles News, Scores, Stats, Schedule | NFL.com\n\nPhiladelphia Eagles\n\n4th NFC East\n\n4 - 7 - 0"
+          ],
+          "title": "Philadelphia Eagles News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The team pages place Philadelphia and Arizona fourth in their respective divisions and list their records. The Week 12 schedule and results report Philadelphia\u2019s 39-38 win over Dallas and Arizona\u2019s 27-17 loss to Washington.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/philadelphia-eagles",
+          "excerpts": [
+            "# Philadelphia Eagles News, Scores, Stats, Schedule | NFL.com\n\nPhiladelphia Eagles\n\n4th NFC East\n\n4 - 7 - 0"
+          ],
+          "title": "Philadelphia Eagles News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/arizona-cardinals",
+          "excerpts": [
+            "# Arizona Cardinals News, Scores, Stats, Schedule | NFL.com\n\nArizona Cardinals\n\n4th NFC West\n\n3 - 9 - 0"
+          ],
+          "title": "Arizona Cardinals News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/philadelphia-eagles",
+          "excerpts": [
+            "### Week 13\n\n* [Eagles at Cardinals, Sunday, December 6th, 4:05 PM, FOX](https://www.nfl.com/games/eagles-at-cardinals-2026-reg-13)\n  \n  LOCAL\n  \n  Philadelphia Eagles Team Logo EAGLES\n  \n  Arizona Cardinals Team Logo CARDINALS\n  \n* * *\n  \n  LOCAL\n  \n  [Tickets](https://www.ticketmaster.com/event/1900646DDA05C00B?wt.mc_id=NFL_LEAGUE_SCHED_PG_ARI_LINK9&utm_source=NFL.com&utm"
+          ],
+          "title": "NFL 2026 Philadelphia Eagles Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Minnesota Vikings 28, Atlanta Falcons 14\n* Jacksonville Jaguars 37, Tennessee Titans 20\n\n**Late Window**\n\n* New England Patriots 35, Los Angeles Chargers 10\n* Washington Commanders 27, Arizona Cardinals 17\n* San Francisco 49ers 20, Seattle Seahawks 17\n\n**Sunday Night**\n\n* Las Vegas Raiders 16, Cleveland Browns 13\n\nSCORE\n\n9"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited Week 12 result lists establish each team\u2019s latest result; the official team pages give their records and division positions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/philadelphia-eagles",
+          "excerpts": [
+            "### Week 13\n\n* [Eagles at Cardinals, Sunday, December 6th, 4:05 PM, FOX](https://www.nfl.com/games/eagles-at-cardinals-2026-reg-13)\n  \n  LOCAL\n  \n  Philadelphia Eagles Team Logo EAGLES\n  \n  Arizona Cardinals Team Logo CARDINALS\n  \n* * *\n  \n  LOCAL\n  \n  [Tickets](https://www.ticketmaster.com/event/1900646DDA05C00B?wt.mc_id=NFL_LEAGUE_SCHED_PG_ARI_LINK9&utm_source=NFL.com&utm"
+          ],
+          "title": "NFL 2026 Philadelphia Eagles Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Minnesota Vikings 28, Atlanta Falcons 14\n* Jacksonville Jaguars 37, Tennessee Titans 20\n\n**Late Window**\n\n* New England Patriots 35, Los Angeles Chargers 10\n* Washington Commanders 27, Arizona Cardinals 17\n* San Francisco 49ers 20, Seattle Seahawks 17\n\n**Sunday Night**\n\n* Las Vegas Raiders 16, Cleveland Browns 13\n\nSCORE\n\n9"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/philadelphia-eagles",
+          "excerpts": [
+            "# Philadelphia Eagles News, Scores, Stats, Schedule | NFL.com\n\nPhiladelphia Eagles\n\n4th NFC East\n\n4 - 7 - 0"
+          ],
+          "title": "Philadelphia Eagles News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/arizona-cardinals",
+          "excerpts": [
+            "# Arizona Cardinals News, Scores, Stats, Schedule | NFL.com\n\nArizona Cardinals\n\n4th NFC West\n\n3 - 9 - 0"
+          ],
+          "title": "Arizona Cardinals News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The game preview lists DeVonta Smith\u2019s 551 yards, 42 receptions and 4 touchdowns before Week 12; the Week 12 recap adds 200 yards, 11 receptions and 2 touchdowns, yielding the season-to-date totals shown. The same preview lists Trey McBride\u2019s 756 yards, 93 receptions and 6 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/eagles-at-cardinals-2026-reg-13?tab=preview",
+          "excerpts": [
+            "## TEAM LEADERS\n\nPASSING\n\n[J. Hurts 933 YDS 57\\.8%CMP 8TD 3INT](https://www.nfl.com/players/jalen-hurts/stats)\n\nPASSING\n\n[G. Minshew 354 YDS 71\\.7%CMP 3TD 0INT](https://www.nfl.com/players/gardner-minshew/stats)\n\nRUSHING\n\n[S. Barkley 378 YDS 91ATT 4TD 4\\.2AVG](https://www.nfl.com/players/saquon-barkley/stats)\n\nRUSHING\n\n[T. Allgeier 489 YDS 122ATT 2TD 4AVG](https://www.nfl.com/players/tyler-allgeier/stats)\n\nRECEIVING\n\n[D. Smith 551 YDS 42REC 4TD 13\\.1AVG](https://www.nfl.com/players/devonta-smith/stats)\n\nRECEIVING\n\n[T. McBride 756 YDS 93REC 6TD 8\\.1AVG](https://www.nfl.com/players/trey-mcbride/stats)\n\n## Injury Report\n\nEagles\n\n### Eagles\n\nEagles\u2019 Injury Report is not available at this time.\n\nCardinals"
+          ],
+          "title": "Philadelphia Eagles at Arizona Cardinals 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/news/thanksgiving-tripleheader-what-we-learned-from-bears-lions-eagles-cowboys-chiefs-bills",
+          "excerpts": [
+            "With [Saquon Barkley](https://www.nfl.com/players/saquon-barkley) out early with an injury, Milton diced up the Dallas defense, completing 21 of 31 passes for 331 yards, three TDs and an INT. Several of his heaves to [DeVonta Smith](https://www.nfl.com/players/devonta-smith) (11 catches, 200 receiving yards, two TDs) were perfectly dropped in the bucket."
+          ],
+          "title": "Thanksgiving tripleheader: What We Learned from Bears-Lions, Eagles-Cowboys, Chiefs-Bills | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "Arizona\u2019s official team page lists a 3-9-0 record before its Week 13 game, so the pregame win-loss record is 3-9.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/arizona-cardinals",
+          "excerpts": [
+            "# Arizona Cardinals News, Scores, Stats, Schedule | NFL.com\n\nArizona Cardinals\n\n4th NFC West\n\n3 - 9 - 0"
+          ],
+          "title": "Arizona Cardinals News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official team page identifies the team as the Arizona Cardinals.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/arizona-cardinals",
+          "excerpts": [
+            "# Arizona Cardinals News, Scores, Stats, Schedule | NFL.com\n\nArizona Cardinals\n\n4th NFC West\n\n3 - 9 - 0"
+          ],
+          "title": "Arizona Cardinals News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists Eagles at Cardinals for Sunday, December 6. That scheduled date is after the stated current date of December 1, so the game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "* [Eagles at Cardinals, Sunday, December 6th, 4:05 PM, FOX](https://www.nfl.com/games/eagles-at-cardinals-2026-reg-13)\n  \n  LOCAL\n  \n  Philadelphia Eagles Team Logo EAGLES\n  \n  Arizona Cardinals Team Logo CARDINALS"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Week 12 schedule entry reports Philadelphia\u2019s 39-38 final over Dallas and its resulting 4-7 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/philadelphia-eagles",
+          "excerpts": [
+            "### Week 13\n\n* [Eagles at Cardinals, Sunday, December 6th, 4:05 PM, FOX](https://www.nfl.com/games/eagles-at-cardinals-2026-reg-13)\n  \n  LOCAL\n  \n  Philadelphia Eagles Team Logo EAGLES\n  \n  Arizona Cardinals Team Logo CARDINALS\n  \n* * *\n  \n  LOCAL\n  \n  [Tickets](https://www.ticketmaster.com/event/1900646DDA05C00B?wt.mc_id=NFL_LEAGUE_SCHED_PG_ARI_LINK9&utm_source=NFL.com&utm"
+          ],
+          "title": "NFL 2026 Philadelphia Eagles Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Week 12 results list Washington\u2019s 27-17 win over Arizona, and Arizona\u2019s official page gives its 3-9 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Minnesota Vikings 28, Atlanta Falcons 14\n* Jacksonville Jaguars 37, Tennessee Titans 20\n\n**Late Window**\n\n* New England Patriots 35, Los Angeles Chargers 10\n* Washington Commanders 27, Arizona Cardinals 17\n* San Francisco 49ers 20, Seattle Seahawks 17\n\n**Sunday Night**\n\n* Las Vegas Raiders 16, Cleveland Browns 13\n\nSCORE\n\n9"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/arizona-cardinals",
+          "excerpts": [
+            "# Arizona Cardinals News, Scores, Stats, Schedule | NFL.com\n\nArizona Cardinals\n\n4th NFC West\n\n3 - 9 - 0"
+          ],
+          "title": "Arizona Cardinals News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The official team pages list Philadelphia fourth in the NFC East and Arizona fourth in the NFC West.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/philadelphia-eagles",
+          "excerpts": [
+            "# Philadelphia Eagles News, Scores, Stats, Schedule | NFL.com\n\nPhiladelphia Eagles\n\n4th NFC East\n\n4 - 7 - 0"
+          ],
+          "title": "Philadelphia Eagles News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/arizona-cardinals",
+          "excerpts": [
+            "# Arizona Cardinals News, Scores, Stats, Schedule | NFL.com\n\nArizona Cardinals\n\n4th NFC West\n\n3 - 9 - 0"
+          ],
+          "title": "Arizona Cardinals News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The preview lists Smith at 551 receiving yards, 42 receptions and 4 touchdowns; the Week 12 recap reports 200 yards, 11 receptions and 2 touchdowns, which add to the season totals stated.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/eagles-at-cardinals-2026-reg-13?tab=preview",
+          "excerpts": [
+            "## TEAM LEADERS\n\nPASSING\n\n[J. Hurts 933 YDS 57\\.8%CMP 8TD 3INT](https://www.nfl.com/players/jalen-hurts/stats)\n\nPASSING\n\n[G. Minshew 354 YDS 71\\.7%CMP 3TD 0INT](https://www.nfl.com/players/gardner-minshew/stats)\n\nRUSHING\n\n[S. Barkley 378 YDS 91ATT 4TD 4\\.2AVG](https://www.nfl.com/players/saquon-barkley/stats)\n\nRUSHING\n\n[T. Allgeier 489 YDS 122ATT 2TD 4AVG](https://www.nfl.com/players/tyler-allgeier/stats)\n\nRECEIVING\n\n[D. Smith 551 YDS 42REC 4TD 13\\.1AVG](https://www.nfl.com/players/devonta-smith/stats)\n\nRECEIVING\n\n[T. McBride 756 YDS 93REC 6TD 8\\.1AVG](https://www.nfl.com/players/trey-mcbride/stats)\n\n## Injury Report\n\nEagles\n\n### Eagles\n\nEagles\u2019 Injury Report is not available at this time.\n\nCardinals"
+          ],
+          "title": "Philadelphia Eagles at Arizona Cardinals 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/news/thanksgiving-tripleheader-what-we-learned-from-bears-lions-eagles-cowboys-chiefs-bills",
+          "excerpts": [
+            "With [Saquon Barkley](https://www.nfl.com/players/saquon-barkley) out early with an injury, Milton diced up the Dallas defense, completing 21 of 31 passes for 331 yards, three TDs and an INT. Several of his heaves to [DeVonta Smith](https://www.nfl.com/players/devonta-smith) (11 catches, 200 receiving yards, two TDs) were perfectly dropped in the bucket."
+          ],
+          "title": "Thanksgiving tripleheader: What We Learned from Bears-Lions, Eagles-Cowboys, Chiefs-Bills | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The game preview directly lists McBride\u2019s season totals of 756 receiving yards, 93 receptions and 6 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/eagles-at-cardinals-2026-reg-13?tab=preview",
+          "excerpts": [
+            "## TEAM LEADERS\n\nPASSING\n\n[J. Hurts 933 YDS 57\\.8%CMP 8TD 3INT](https://www.nfl.com/players/jalen-hurts/stats)\n\nPASSING\n\n[G. Minshew 354 YDS 71\\.7%CMP 3TD 0INT](https://www.nfl.com/players/gardner-minshew/stats)\n\nRUSHING\n\n[S. Barkley 378 YDS 91ATT 4TD 4\\.2AVG](https://www.nfl.com/players/saquon-barkley/stats)\n\nRUSHING\n\n[T. Allgeier 489 YDS 122ATT 2TD 4AVG](https://www.nfl.com/players/tyler-allgeier/stats)\n\nRECEIVING\n\n[D. Smith 551 YDS 42REC 4TD 13\\.1AVG](https://www.nfl.com/players/devonta-smith/stats)\n\nRECEIVING\n\n[T. McBride 756 YDS 93REC 6TD 8\\.1AVG](https://www.nfl.com/players/trey-mcbride/stats)\n\n## Injury Report\n\nEagles\n\n### Eagles\n\nEagles\u2019 Injury Report is not available at this time.\n\nCardinals"
+          ],
+          "title": "Philadelphia Eagles at Arizona Cardinals 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "players_to_watch",
+      "players_to_watch.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Who will sparkle on Sunday? The 4-7 Philadelphia Eagles face the 3-9 Arizona Cardinals. Both teams are fourth in their divisions. Eagles star DeVonta Smith has 751 receiving yards and 6 TDs! Cardinals star Trey McBride has 756 receiving yards and 6 TDs. Kickoff is Sunday, Dec 6, in Arizona.",
+    "big_words": [
+      {
+        "word": "sparkle",
+        "definition": "To shine brightly.",
+        "example": "Leo watched the campfire sparkle on his camping trip."
+      }
+    ],
+    "opener": "Start with a short question a fan might ask about this game.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1053,
+        "output": 218
+      }
+    ]
+  }
+}

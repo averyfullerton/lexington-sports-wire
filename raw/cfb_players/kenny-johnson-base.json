@@ -1,0 +1,186 @@
+{
+  "run_id": "trun_1d63cf7e4268416e9c5c164e931ef9c7",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 53.7,
+  "input": {
+    "player": "Kenny Johnson",
+    "team": "Texas Tech Red Raiders",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "fun_facts": [
+      "ESPN lists Kenny Johnson\u2019s hometown as York, Pennsylvania.",
+      "In 2026, he caught 48 passes for 803 yards and six touchdowns for Texas Tech.",
+      "In 2025, he returned a punt 66 yards for a touchdown against Syracuse.",
+      "Against NC State in 2025, he caught seven passes for 112 yards and a touchdown.",
+      "In Texas Tech\u2019s 2026 win over West Virginia, his score with 2:44 remaining put the Red Raiders ahead."
+    ],
+    "high_school": "Dallastown High School",
+    "hometown": "York, Pennsylvania"
+  },
+  "basis": [
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited ESPN profile gives Johnson\u2019s York birthplace and 2026 receiving totals. ESPN\u2019s game coverage records his 66-yard punt-return touchdown against Syracuse, his seven-catch, 112-yard game with a touchdown against NC State, and his go-ahead score against West Virginia with 2:44 left.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/bio/_/id/4923295/kenny-johnson",
+          "excerpts": [
+            "10-2\n* 9\n  \n  UCLA\n  \n  10-2\n\nSun\n\n1:00 AM\n\nFox\n\n[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard)\n\n# Kenny Johnson\n\nTexas Tech Red Raiders\n\n* [Texas Tech Red Raiders](https://www.espn.com/college-football/team/_/id/2641/texas-tech-red-raiders)\n* \\#2\n* Wide Receiver WR\n\n* Class\n  \n  Senior\n* HT/WT\n  \n  6' 1\", 200 lbs\n* Birthplace\n  \n  York, PA\n\nFollow\n\n* Class\n  \n  Senior\n* HT/WT\n  \n  6' 1\", 200 lbs\n* Birthplace\n  \n  York, PA\n* Status\n  \n  Active\n\n## 2026 season stats\n\n* REC\n  \n  48\n  \n  Tied-107th\n  \n  YDS\n  \n  803\n  \n  54th\n  \n  TD\n  \n  6\n  \n  Tied-59th\n  \n  AVG\n  \n  16\\.7\n  \n  Tied-41st"
+          ],
+          "title": "Kenny Johnson Biography - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401754568",
+          "excerpts": [
+            "Touchdown\n\n0:02 - 2nd\n\n17\n\nPITT\n\n7\n\nSYR\n\nKenny Johnson 66 Yd Punt Return (Trey Butkowski Kick)\n\n3 plays, 3 yards, 0:28\n\n3rd Quarter\n\nPittsburgh Panthers\n\nField Goal\n\n11:20 - 3rd\n\n20\n\nPITT\n\n7\n\nSYR"
+          ],
+          "title": "Pittsburgh 30-13 Syracuse (Oct 18, 2025) Final Score - ESPN"
+        },
+        {
+          "url": "https://africa.espn.com/college-football/recap/_/gameId/401754574",
+          "excerpts": [
+            "PITTSBURGH -- \u2014 [Mason Heintschel](http://www.espn.com/college-football/player/_/id/5208095/mason-heintschel) set a freshman school record by passing for 423 yards and Pittsburgh pushed its winning streak to four by racing past North Carolina State 53-34 on Saturday night."
+          ],
+          "title": "Pittsburgh 53-34 NC State (25 Oct, 2025) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856856",
+          "excerpts": [
+            "# Thomas Castellanos throws 5 TD passes as No. 13 Texas Tech holds off West Virginia 53-48\n\n* * *\n\nBy AP\n\nUpdated: Nov 8, 2026, 02:17 am\n\nFacebook Facebook Messenger Twitter Email\n\nLUBBOCK, Texas -- \u2014 [Thomas Castellanos](http://www.espn.com/college-football/player/_/id/4773919/thomas-castellanos) threw for a career-high five touchdowns, including the go-ahead score to [Kenny Johnson](http://www.espn.com/college-football/player/_/id/2982052/kenny-johnson) with 2:44 remaining, and No. 13 Texas Tech held on for a 53-48 victory over West Virginia in an old-school Big 12 offensive slugfest that ended early Sunday morning.\n\nThe Red Raiders (8-1, 5-1 Big 12) stayed on track for a shot at a second consecutive conference title, and the College Football Playoff spot that would come with it, by rallying from seven points"
+          ],
+          "title": "Texas Tech 53-48 West Virginia (Nov 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The ESPN recruiting listing identifies Dallastown, Pennsylvania, and Dallastown High School in the row for a wide receiver named Johnson who signed with Pittsburgh, matching Kenny Johnson\u2019s school history.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/rankings/scnext300boys/_/class/2023/view/state/state/pennsylvania",
+          "excerpts": [
+            "johnson) |WR |Dallastown, PA Dallastown High School |6'1'' |190 |* |77 |[](https://www.espn.com/college-sports/football/recruiting/school/_/id/221/class/2023/pittsburgh-panthers) Pittsburgh Signed |"
+          ],
+          "title": "ESPN Football Recruiting - Player Rankings - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "hometown",
+      "reasoning": "ESPN\u2019s player profile lists York, Pennsylvania as Johnson\u2019s birthplace, and its Texas Tech roster listing gives York, PA for him.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/bio/_/id/4923295/kenny-johnson",
+          "excerpts": [
+            "10-2\n* 9\n  \n  UCLA\n  \n  10-2\n\nSun\n\n1:00 AM\n\nFox\n\n[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard)\n\n# Kenny Johnson\n\nTexas Tech Red Raiders\n\n* [Texas Tech Red Raiders](https://www.espn.com/college-football/team/_/id/2641/texas-tech-red-raiders)\n* \\#2\n* Wide Receiver WR\n\n* Class\n  \n  Senior\n* HT/WT\n  \n  6' 1\", 200 lbs\n* Birthplace\n  \n  York, PA\n\nFollow\n\n* Class\n  \n  Senior\n* HT/WT\n  \n  6' 1\", 200 lbs\n* Birthplace\n  \n  York, PA\n* Status\n  \n  Active\n\n## 2026 season stats\n\n* REC\n  \n  48\n  \n  Tied-107th\n  \n  YDS\n  \n  803\n  \n  54th\n  \n  TD\n  \n  6\n  \n  Tied-59th\n  \n  AVG\n  \n  16\\.7\n  \n  Tied-41st"
+          ],
+          "title": "Kenny Johnson Biography - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/team/roster/_/id/2641/texas-tech-red-raiders",
+          "excerpts": [
+            "Jehiel](https://www.espn.com/college-football/player/_/id/5290995/imari-jehiel) 84 |WR |6' 0\" |190 lbs |FR |Forney, TX |\n|[https://a.espncdn.com/i/headshots/college-football/players/full/4923295.png](https://www.espn.com/college-football/player/_/id/4923295/kenny-johnson) |[Kenny Johnson](https://www.espn.com/college-football/player/_/id/4923295/kenny-johnson) 2 |WR |6' 1\" |200 lbs |SR |York, PA |"
+          ],
+          "title": "Texas Tech Red Raiders College Football Roster - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The profile lists York, PA as Johnson\u2019s birthplace, and the roster entry identifies York, PA as his hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/bio/_/id/4923295/kenny-johnson",
+          "excerpts": [
+            "10-2\n* 9\n  \n  UCLA\n  \n  10-2\n\nSun\n\n1:00 AM\n\nFox\n\n[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard)\n\n# Kenny Johnson\n\nTexas Tech Red Raiders\n\n* [Texas Tech Red Raiders](https://www.espn.com/college-football/team/_/id/2641/texas-tech-red-raiders)\n* \\#2\n* Wide Receiver WR\n\n* Class\n  \n  Senior\n* HT/WT\n  \n  6' 1\", 200 lbs\n* Birthplace\n  \n  York, PA\n\nFollow\n\n* Class\n  \n  Senior\n* HT/WT\n  \n  6' 1\", 200 lbs\n* Birthplace\n  \n  York, PA\n* Status\n  \n  Active\n\n## 2026 season stats\n\n* REC\n  \n  48\n  \n  Tied-107th\n  \n  YDS\n  \n  803\n  \n  54th\n  \n  TD\n  \n  6\n  \n  Tied-59th\n  \n  AVG\n  \n  16\\.7\n  \n  Tied-41st"
+          ],
+          "title": "Kenny Johnson Biography - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/team/roster/_/id/2641/texas-tech-red-raiders",
+          "excerpts": [
+            "Jehiel](https://www.espn.com/college-football/player/_/id/5290995/imari-jehiel) 84 |WR |6' 0\" |190 lbs |FR |Forney, TX |\n|[https://a.espncdn.com/i/headshots/college-football/players/full/4923295.png](https://www.espn.com/college-football/player/_/id/4923295/kenny-johnson) |[Kenny Johnson](https://www.espn.com/college-football/player/_/id/4923295/kenny-johnson) 2 |WR |6' 1\" |200 lbs |SR |York, PA |"
+          ],
+          "title": "Texas Tech Red Raiders College Football Roster - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The 2026 season statistics list 48 receptions, 803 receiving yards, six touchdowns, and a 16.7-yard average.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/bio/_/id/4923295/kenny-johnson",
+          "excerpts": [
+            "10-2\n* 9\n  \n  UCLA\n  \n  10-2\n\nSun\n\n1:00 AM\n\nFox\n\n[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard)\n\n# Kenny Johnson\n\nTexas Tech Red Raiders\n\n* [Texas Tech Red Raiders](https://www.espn.com/college-football/team/_/id/2641/texas-tech-red-raiders)\n* \\#2\n* Wide Receiver WR\n\n* Class\n  \n  Senior\n* HT/WT\n  \n  6' 1\", 200 lbs\n* Birthplace\n  \n  York, PA\n\nFollow\n\n* Class\n  \n  Senior\n* HT/WT\n  \n  6' 1\", 200 lbs\n* Birthplace\n  \n  York, PA\n* Status\n  \n  Active\n\n## 2026 season stats\n\n* REC\n  \n  48\n  \n  Tied-107th\n  \n  YDS\n  \n  803\n  \n  54th\n  \n  TD\n  \n  6\n  \n  Tied-59th\n  \n  AVG\n  \n  16\\.7\n  \n  Tied-41st"
+          ],
+          "title": "Kenny Johnson Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The scoring play is identified as Kenny Johnson\u2019s 66-yard punt-return touchdown against Syracuse.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401754568",
+          "excerpts": [
+            "Touchdown\n\n0:02 - 2nd\n\n17\n\nPITT\n\n7\n\nSYR\n\nKenny Johnson 66 Yd Punt Return (Trey Butkowski Kick)\n\n3 plays, 3 yards, 0:28\n\n3rd Quarter\n\nPittsburgh Panthers\n\nField Goal\n\n11:20 - 3rd\n\n20\n\nPITT\n\n7\n\nSYR"
+          ],
+          "title": "Pittsburgh 30-13 Syracuse (Oct 18, 2025) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The game recap says Johnson had seven catches for 112 yards and a 10-yard score against NC State.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/college-football/recap/_/gameId/401754574",
+          "excerpts": [
+            "PITTSBURGH -- \u2014 [Mason Heintschel](http://www.espn.com/college-football/player/_/id/5208095/mason-heintschel) set a freshman school record by passing for 423 yards and Pittsburgh pushed its winning streak to four by racing past North Carolina State 53-34 on Saturday night."
+          ],
+          "title": "Pittsburgh 53-34 NC State (25 Oct, 2025) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The recap identifies Johnson as the recipient of Texas Tech\u2019s go-ahead score against West Virginia with 2:44 remaining.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856856",
+          "excerpts": [
+            "# Thomas Castellanos throws 5 TD passes as No. 13 Texas Tech holds off West Virginia 53-48\n\n* * *\n\nBy AP\n\nUpdated: Nov 8, 2026, 02:17 am\n\nFacebook Facebook Messenger Twitter Email\n\nLUBBOCK, Texas -- \u2014 [Thomas Castellanos](http://www.espn.com/college-football/player/_/id/4773919/thomas-castellanos) threw for a career-high five touchdowns, including the go-ahead score to [Kenny Johnson](http://www.espn.com/college-football/player/_/id/2982052/kenny-johnson) with 2:44 remaining, and No. 13 Texas Tech held on for a 53-48 victory over West Virginia in an old-school Big 12 offensive slugfest that ended early Sunday morning.\n\nThe Red Raiders (8-1, 5-1 Big 12) stayed on track for a shot at a second consecutive conference title, and the College Football Playoff spot that would come with it, by rallying from seven points"
+          ],
+          "title": "Texas Tech 53-48 West Virginia (Nov 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

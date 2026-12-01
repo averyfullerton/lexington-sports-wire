@@ -1,0 +1,290 @@
+{
+  "run_id": "trun_1714e31eeb204d32aa4036a957b1fbb4",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 116.2,
+  "input": {
+    "away_team": "Buffalo Bills",
+    "home_team": "New England Patriots",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "away_record": "10-1",
+    "away_team": "Buffalo Bills",
+    "storyline": "The AFC East-leading Bills (10-1) visit the second-place Patriots (6-5), who won the teams\u2019 first meeting of the 2026 season, 29-26.",
+    "matchup_notes": [
+      "Buffalo leads the AFC East at 10-1 and has a seven-game winning streak; New England is second at 6-5.",
+      "Buffalo beat Kansas City 13-10 in Week 12.",
+      "New England beat the Los Angeles Chargers 35-10 in Week 12."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "2,608 passing yards, 14 passing TD, 11 INT",
+        "team": "Buffalo Bills",
+        "name": "Josh Allen"
+      },
+      {
+        "stat_line": "2,330 passing yards, 18 passing TD, 11 INT",
+        "team": "New England Patriots",
+        "name": "Drake Maye"
+      }
+    ],
+    "home_record": "6-5",
+    "home_team": "New England Patriots",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The NFL game center lists Buffalo at 10-1 before the scheduled Week 13 matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bills-at-patriots-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nBuffalo Bills\n\nBUF\n\nBuffalo Bills\n\nBILLS\n\nBuffalo Bills\n\nBUFFALO\n\nBILLS\n\n10-1\n\n10 wins, 1 loss, 0 ties\n\nNew England Patriots\n\nNE\n\nNew England Patriots\n\nPATRIOTS\n\nNew England Patriots\n\nNEW ENGLAND\n\nPATRIOTS\n\n6-5\n\n6 wins, 5 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nBuffalo Bills\n\nNew England Patriots"
+          ],
+          "title": "Buffalo Bills at New England Patriots 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game center identifies Buffalo Bills as the visiting team in this matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bills-at-patriots-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nBuffalo Bills\n\nBUF\n\nBuffalo Bills\n\nBILLS\n\nBuffalo Bills\n\nBUFFALO\n\nBILLS\n\n10-1\n\n10 wins, 1 loss, 0 ties\n\nNew England Patriots\n\nNE\n\nNew England Patriots\n\nPATRIOTS\n\nNew England Patriots\n\nNEW ENGLAND\n\nPATRIOTS\n\n6-5\n\n6 wins, 5 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nBuffalo Bills\n\nNew England Patriots"
+          ],
+          "title": "Buffalo Bills at New England Patriots 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The AFC East standings place Buffalo first at 10-1 and New England second at 6-5. The Patriots\u2019 schedule records their 29-26 win over Buffalo earlier in the 2026 season.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings",
+          "excerpts": [
+            "|[Buffalo Bills Bills](https://www.nfl.com/teams/buffalo-bills/) |10 |1 |0 |0\\.909 |326 |218 |108 |5 - 1 - 0 |5 - 0 - 0 |2 - 1 - 0 |0\\.667 |7 - 1 - 0 |0\\.875 |3 - 0 - 0 |7W |5 - 0 - 0 |\n|[New England Patriots Patriots](https://www.nfl.com/teams/new-england-patriots/) |6 |5 |0 |0\\.545 |256 |252 |4 |3 - 1 - 0 |3 - 4 - 0 |3 - 0 - 0 |1\\.000 |6 - 1 - 0 |0\\.857 |0 - 4 - 0 |1W |2 - 3 - 0 |\n|[New York Jets Jets](https://www.nfl.com/teams/new-york-jets/) |4 |8 |0 |0\\.333 |244 |290 |\\-46 |1 - 4 - 0 |3 - 4 - 0 |1 - 3 - 0 |0\\.250 |4 - 5 - 0 |0\\.444 |0 - 3 - 0 |2W |2 - 3 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        },
+        {
+          "url": "http://www.nfl.com/schedules/2026/by-team/new-england-patriots",
+          "excerpts": [
+            "* [Patriots 29, Bills 26, FINAL, Sunday, October 4th](http://www.nfl.com/games/patriots-at-bills-2026-reg-4)\n  \n  Final\n  \n  New England Patriots Team Logo PATRIOTS 2-2\n  \n  Hidden Score\n  \n  Buffalo Bills Team Logo BILLS 3-1\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](http://www.nfl.com/games/patriots-at-bills-2026-reg-4)\n\n### Week 5\n\n* [Raiders 17, Patriots 45, FINAL, Sunday, October 11th](http://www.nfl.com/games/raiders-at-patriots-2026-reg-5)"
+          ],
+          "title": "NFL 2026 New England Patriots Schedule | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The standings record Buffalo\u2019s seven-game winning streak and both teams\u2019 AFC East positions and records. The Week 12 results list Buffalo\u2019s 13-10 win over Kansas City and New England\u2019s 35-10 win over the Chargers.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings",
+          "excerpts": [
+            "|[Buffalo Bills Bills](https://www.nfl.com/teams/buffalo-bills/) |10 |1 |0 |0\\.909 |326 |218 |108 |5 - 1 - 0 |5 - 0 - 0 |2 - 1 - 0 |0\\.667 |7 - 1 - 0 |0\\.875 |3 - 0 - 0 |7W |5 - 0 - 0 |\n|[New England Patriots Patriots](https://www.nfl.com/teams/new-england-patriots/) |6 |5 |0 |0\\.545 |256 |252 |4 |3 - 1 - 0 |3 - 4 - 0 |3 - 0 - 0 |1\\.000 |6 - 1 - 0 |0\\.857 |0 - 4 - 0 |1W |2 - 3 - 0 |\n|[New York Jets Jets](https://www.nfl.com/teams/new-york-jets/) |4 |8 |0 |0\\.333 |244 |290 |\\-46 |1 - 4 - 0 |3 - 4 - 0 |1 - 3 - 0 |0\\.250 |4 - 5 - 0 |0\\.444 |0 - 3 - 0 |2W |2 - 3 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        },
+        {
+          "url": "https://espn.com/nfl/recap/_/gameId/401873082",
+          "excerpts": [
+            "ORCHARD PARK, N.Y. -- \u2014 [Tyler Bass](http://www.espn.com/nfl/player/_/id/3917232/tyler-bass) hit a 57-yard field goal as time expired and the [Buffalo Bills](http://www.espn.com/nfl/team/_/name/buf/buffalo-bills) improved their AFC-leading record to 10-1 with a 13-10 victory over the rival [Kansas City Chiefs](http://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs) on a rainy, windy and chilly Thursday night."
+          ],
+          "title": "Bills 13-10 Chiefs (Nov 26, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Minnesota Vikings 28, Atlanta Falcons 14\n* Jacksonville Jaguars 37, Tennessee Titans 20\n\n**Late Window**\n\n* New England Patriots 35, Los Angeles Chargers 10\n* Washington Commanders 27, Arizona Cardinals 17\n* San Francisco 49ers 20, Seattle Seahawks 17\n\n**Sunday Night**\n\n* Las Vegas Raiders 16, Cleveland Browns 13\n\nSCORE\n\n9"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NFL\u2019s 2026 passing statistics list Josh Allen with 2,608 yards, 14 touchdowns and 11 interceptions. Drake Maye\u2019s player page identifies him, and his 2026 passing line lists 2,330 yards, 18 touchdowns and 11 interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/stats/player-stats/category/passing/2026/reg/all/passingyards/desc",
+          "excerpts": [
+            "|[Josh Allen](https://www.nfl.com/players/josh-allen/) |2608 |8\\.1 |323 |204 |63\\.2 |14 |11 |88\\.6 |118 |36\\.5 |39 |10 |57 |23 |158 |"
+          ],
+          "title": "2026 NFL passing stats - Players | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/drake-maye/stats",
+          "excerpts": [
+            "# Drake Maye Stats Summary | NFL.com\n\n# Drake Maye\n\nQB \u2022 \\#10\n\n[New England Patriots](https://www.nfl.com/teams/new-england-patriots/)\n\n### active\n\n* [Info](https://www.nfl.com/players/drake-maye/)"
+          ],
+          "title": "Drake Maye Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/drake-maye/stats/career",
+          "excerpts": [
+            "|2026 |New England Patriots |10 |276 |181 |65\\.6 |2330 |8\\.4 |63 |18 |11 |101 |36\\.6 |32 |21 |105 |97 |\n|2025 |New England Patriots |17 |492 |354 |72 |4394 |8\\.9 |72 |31 |8 |203 |41\\.3 |67 |47 |201 |113\\.5 |"
+          ],
+          "title": "Drake Maye Career Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The NFL game center lists New England at 6-5 before the scheduled Week 13 matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bills-at-patriots-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nBuffalo Bills\n\nBUF\n\nBuffalo Bills\n\nBILLS\n\nBuffalo Bills\n\nBUFFALO\n\nBILLS\n\n10-1\n\n10 wins, 1 loss, 0 ties\n\nNew England Patriots\n\nNE\n\nNew England Patriots\n\nPATRIOTS\n\nNew England Patriots\n\nNEW ENGLAND\n\nPATRIOTS\n\n6-5\n\n6 wins, 5 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nBuffalo Bills\n\nNew England Patriots"
+          ],
+          "title": "Buffalo Bills at New England Patriots 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game center identifies the New England Patriots as the home team in this matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bills-at-patriots-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nBuffalo Bills\n\nBUF\n\nBuffalo Bills\n\nBILLS\n\nBuffalo Bills\n\nBUFFALO\n\nBILLS\n\n10-1\n\n10 wins, 1 loss, 0 ties\n\nNew England Patriots\n\nNE\n\nNew England Patriots\n\nPATRIOTS\n\nNew England Patriots\n\nNEW ENGLAND\n\nPATRIOTS\n\n6-5\n\n6 wins, 5 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nBuffalo Bills\n\nNew England Patriots"
+          ],
+          "title": "Buffalo Bills at New England Patriots 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists Bills at Patriots for Sunday, December 6; with the stated current date of December 1, the game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "* [Bills at Patriots, Sunday, December 6th, 4:25 PM, CBS](https://www.nfl.com/games/bills-at-patriots-2026-reg-13)\n  \n  LOCAL\n  \n  Buffalo Bills Team Logo BILLS\n  \n  New England Patriots Team Logo PATRIOTS\n  \n* * *\n  \n  LOCAL\n  \n  [Tickets](https://www.ticketmaster.com/event/0100648189D38193?wt.mc_id=NFL_LEAGUE_SCHED_PG_NE_LINK3&utm_source=NFL.com&utm_medium=client"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The AFC East standings show Buffalo first at 10-1 with a seven-game streak and New England second at 6-5.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings",
+          "excerpts": [
+            "|[Buffalo Bills Bills](https://www.nfl.com/teams/buffalo-bills/) |10 |1 |0 |0\\.909 |326 |218 |108 |5 - 1 - 0 |5 - 0 - 0 |2 - 1 - 0 |0\\.667 |7 - 1 - 0 |0\\.875 |3 - 0 - 0 |7W |5 - 0 - 0 |\n|[New England Patriots Patriots](https://www.nfl.com/teams/new-england-patriots/) |6 |5 |0 |0\\.545 |256 |252 |4 |3 - 1 - 0 |3 - 4 - 0 |3 - 0 - 0 |1\\.000 |6 - 1 - 0 |0\\.857 |0 - 4 - 0 |1W |2 - 3 - 0 |\n|[New York Jets Jets](https://www.nfl.com/teams/new-york-jets/) |4 |8 |0 |0\\.333 |244 |290 |\\-46 |1 - 4 - 0 |3 - 4 - 0 |1 - 3 - 0 |0\\.250 |4 - 5 - 0 |0\\.444 |0 - 3 - 0 |2W |2 - 3 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The game account states Buffalo beat Kansas City 13-10.",
+      "citations": [
+        {
+          "url": "https://espn.com/nfl/recap/_/gameId/401873082",
+          "excerpts": [
+            "ORCHARD PARK, N.Y. -- \u2014 [Tyler Bass](http://www.espn.com/nfl/player/_/id/3917232/tyler-bass) hit a 57-yard field goal as time expired and the [Buffalo Bills](http://www.espn.com/nfl/team/_/name/buf/buffalo-bills) improved their AFC-leading record to 10-1 with a 13-10 victory over the rival [Kansas City Chiefs](http://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs) on a rainy, windy and chilly Thursday night."
+          ],
+          "title": "Bills 13-10 Chiefs (Nov 26, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Week 12 results list New England\u2019s 35-10 win over the Los Angeles Chargers.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Minnesota Vikings 28, Atlanta Falcons 14\n* Jacksonville Jaguars 37, Tennessee Titans 20\n\n**Late Window**\n\n* New England Patriots 35, Los Angeles Chargers 10\n* Washington Commanders 27, Arizona Cardinals 17\n* San Francisco 49ers 20, Seattle Seahawks 17\n\n**Sunday Night**\n\n* Las Vegas Raiders 16, Cleveland Browns 13\n\nSCORE\n\n9"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The 2026 passing table identifies Josh Allen and lists his passing yards, touchdowns and interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/stats/player-stats/category/passing/2026/reg/all/passingyards/desc",
+          "excerpts": [
+            "|[Josh Allen](https://www.nfl.com/players/josh-allen/) |2608 |8\\.1 |323 |204 |63\\.2 |14 |11 |88\\.6 |118 |36\\.5 |39 |10 |57 |23 |158 |"
+          ],
+          "title": "2026 NFL passing stats - Players | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The Patriots player page identifies Drake Maye; his 2026 passing line gives 2,330 yards, 18 touchdowns and 11 interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/drake-maye/stats",
+          "excerpts": [
+            "# Drake Maye Stats Summary | NFL.com\n\n# Drake Maye\n\nQB \u2022 \\#10\n\n[New England Patriots](https://www.nfl.com/teams/new-england-patriots/)\n\n### active\n\n* [Info](https://www.nfl.com/players/drake-maye/)"
+          ],
+          "title": "Drake Maye Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/drake-maye/stats/career",
+          "excerpts": [
+            "|2026 |New England Patriots |10 |276 |181 |65\\.6 |2330 |8\\.4 |63 |18 |11 |101 |36\\.6 |32 |21 |105 |97 |\n|2025 |New England Patriots |17 |492 |354 |72 |4394 |8\\.9 |72 |31 |8 |203 |41\\.3 |67 |47 |201 |113\\.5 |"
+          ],
+          "title": "Drake Maye Career Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "In New England on Sunday, Dec 6, the Bills visit the Patriots. Buffalo is 10-1, and New England is 6-5. The Bills lead the AFC East, with the Patriots in second. This rematch is special: the Patriots won the first game! Josh Allen has 2,608 passing yards, and Drake Maye has 2,330. Can either QB add a passing TD?",
+    "big_words": [
+      {
+        "word": "special",
+        "definition": "Different in a good way.",
+        "example": "Marcus made a special volcano for his science project."
+      }
+    ],
+    "opener": "Start by setting the scene: where the game is and when.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1029,
+        "output": 299
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Tommy DeVito",
+  "espn_id": "4240391",
+  "team": "New England Patriots",
+  "team_abbr": "NE",
+  "number": "16",
+  "position": "Quarterback",
+  "position_abbr": "QB",
+  "college": "Illinois",
+  "experience": 4,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "Tommy threw four touchdown passes and ran for another score in college.",
+    "Tommy tied an NFL record with three wins as an undrafted rookie quarterback.",
+    "Tommy\u2019s nickname is \u201cTommy Cutlets.\u201d"
+  ],
+  "stats": {
+    "kind": "passing",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Completions",
+      "Attempts",
+      "Yards",
+      "TDs",
+      "INTs"
+    ],
+    "rows": [
+      [
+        "2023",
+        "NYG",
+        "9",
+        "114",
+        "178",
+        "1,101",
+        "8",
+        "3"
+      ],
+      [
+        "2024",
+        "NYG",
+        "3",
+        "31",
+        "44",
+        "257",
+        "0",
+        "0"
+      ],
+      [
+        "2026",
+        "NE",
+        "4",
+        "33",
+        "54",
+        "320",
+        "3",
+        "2"
+      ]
+    ]
+  }
+}

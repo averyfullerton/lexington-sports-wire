@@ -1,0 +1,328 @@
+{
+  "run_id": "trun_1714e31eeb204d32acac82af48d011ea",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 101.4,
+  "input": {
+    "away_team": "Green Bay Packers",
+    "home_team": "New Orleans Saints",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "away_record": "6-5",
+    "away_team": "Green Bay Packers",
+    "storyline": "The 6-5 Packers and 3-8 Saints both enter fourth in their divisions, and Green Bay\u2019s postseason probability fell to 21% after its Week 12 loss. The game is a chance for each team to improve its position in the late-season NFC race.",
+    "matchup_notes": [
+      "Green Bay is fourth in the NFC North at 6-5.",
+      "New Orleans is fourth in the NFC South at 3-8.",
+      "Both teams lost in Week 12: Green Bay at the Rams and New Orleans at the Bengals.",
+      "Chris Olave had 129 receiving yards against Cincinnati in Week 12."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "3,036 passing yards, 21 TD, 9 INT",
+        "team": "Green Bay Packers",
+        "name": "Jordan Love"
+      },
+      {
+        "stat_line": "2,633 passing yards, 17 TD, 9 INT",
+        "team": "New Orleans Saints",
+        "name": "Tyler Shough"
+      },
+      {
+        "stat_line": "995 receiving yards, 75 receptions, 2 TD",
+        "team": "New Orleans Saints",
+        "name": "Chris Olave"
+      }
+    ],
+    "home_record": "3-8",
+    "home_team": "New Orleans Saints",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The upcoming matchup listing identifies Green Bay and gives its record as six wins, five losses, and no ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/packers-at-saints-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Green Bay Packers GB Green Bay Packers PACKERS Green Bay Packers GREEN BAY PACKERS 6-5 6 wins, 5 losses, 0 ties"
+          ],
+          "title": "Green Bay Packers at New Orleans Saints 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The matchup listing names Green Bay Packers as the visiting team and presents it before the home team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/packers-at-saints-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Green Bay Packers GB Green Bay Packers PACKERS Green Bay Packers GREEN BAY PACKERS 6-5 6 wins, 5 losses, 0 ties"
+          ],
+          "title": "Green Bay Packers at New Orleans Saints 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The sources place Green Bay fourth in the NFC North and New Orleans fourth in the NFC South, and report that Green Bay\u2019s playoff probability dropped to 21% after its Week 12 loss. Together, those facts support the late-season NFC-race significance described.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/packers-at-saints-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Standings NFC NORTH NFC SOUTH TEAM W Wins L Losses T Ties PCT Win Percentage [BEARS CHI BEARS BEARS 9 9 wins 2 2 losses 0 0 ties 0\\.818 0\\.818 win percentage](https://www.nfl.com/teams/chicago-bears) [LIONS DET LIONS LIONS 8 8 wins 3 3 losses 0 0 ties 0\\.727 0\\.727 win percentage](https://www.nfl.com/teams/detroit-lions) [VIKINGS MIN VIKINGS VIKINGS 8 8 wins 3 3 losses 0 0 ties 0\\.727 0\\.727 win percentage](https://www.nfl.com/teams/minnesota-vikings) [PACKERS GB PACKERS PACKERS 6 6 wins 5 5 losses 0 0 ties 0\\.545 0\\.545 win percentage](https://www.nfl.com/teams/green-bay-packers)"
+          ],
+          "title": "Green Bay Packers at New Orleans Saints 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/teams/new-orleans-saints",
+          "excerpts": [
+            "# New Orleans Saints News, Scores, Stats, Schedule | NFL.com\n\nNew Orleans Saints\n\n4th NFC South\n\n3 - 8 - 0"
+          ],
+          "title": "New Orleans Saints News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/micah-parsons-on-packers-playoff-hopes-we-probably-have-to-win-out",
+          "excerpts": [
+            "It's coaches, the whole thing, we have to all be better. I definitely look at that.\"\n\nWith Wednesday\u2019s loss to the Rams (7-4), Green Bay and Los Angeles switched spots in the current NFC [playoff picture](https://www.nfl.com/standings/playoff-picture) , the victors\u2019 playoff probability swelling to 58%, while the Packers\u2019 chances shrank to 21%, per Next Gen Stats.\n\nGreen Bay is currently last in the NFC North, the NFL\u2019s premier division.\n\nNext week, the Packers travel to face the New Orleans Saints and they host the Miami Dolphins two weeks later."
+          ],
+          "title": "Micah Parsons on Packers' playoff hopes: 'We probably have to win out' | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited standings show each team's division position and record. The recent-game evidence records both Week 12 losses, and the Saints-Bengals highlight identifies Olave's 129-yard receiving game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/packers-at-saints-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Standings NFC NORTH NFC SOUTH TEAM W Wins L Losses T Ties PCT Win Percentage [BEARS CHI BEARS BEARS 9 9 wins 2 2 losses 0 0 ties 0\\.818 0\\.818 win percentage](https://www.nfl.com/teams/chicago-bears) [LIONS DET LIONS LIONS 8 8 wins 3 3 losses 0 0 ties 0\\.727 0\\.727 win percentage](https://www.nfl.com/teams/detroit-lions) [VIKINGS MIN VIKINGS VIKINGS 8 8 wins 3 3 losses 0 0 ties 0\\.727 0\\.727 win percentage](https://www.nfl.com/teams/minnesota-vikings) [PACKERS GB PACKERS PACKERS 6 6 wins 5 5 losses 0 0 ties 0\\.545 0\\.545 win percentage](https://www.nfl.com/teams/green-bay-packers)",
+            "Week 12 Wk 12 @ at Los Angeles Rams Logo RAMS L Loss 13-26 13 to 26 points Watch Replay Replay Button"
+          ],
+          "title": "Green Bay Packers at New Orleans Saints 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/teams/new-orleans-saints",
+          "excerpts": [
+            "# New Orleans Saints News, Scores, Stats, Schedule | NFL.com\n\nNew Orleans Saints\n\n4th NFC South\n\n3 - 8 - 0"
+          ],
+          "title": "New Orleans Saints News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Early Window**\n\n* Cincinnati Bengals 19, New Orleans Saints 9\n* Houston Texans 26, Baltimore Ravens 23 (OT)\n* New York Giants 34, Indianapolis Colts 30\n* New York Jets 23, Miami Dolphins 12"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/saints-at-bengals-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Cincinnati Bengals\n\nCINCINNATI\n\nBENGALS\n\nHidden Score\n\nFinal\n\nWEEK 12\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n## HIGHLIGHTS\n\n1:49\n\nPLAYER HIGHLIGHT\n\nChris Olave's best catches in 129-yard game vs. Bengals | Week 12 3:23\n\nPLAYER HIGHLIGHT\n\nJoe Burrow's best plays from 2-TD game vs. Saints | Week 12 6:27\n\nGAME HIGHLIGHT\n\nSaints vs. Bengals highlights | Week 12 0:37\n\nIN GAME HIGHLIGHT\n\nShough\u2019s 17th TD pass of 2026 hits Devaughn Vele, trimming Bengals\u2019 lead to 19-9 0:27\n\nDIARIES\n\nCan\u2019t-Miss Play: Shough dials launch codes to Olave for 40-yard pickup in Cincinnati 0:26"
+          ],
+          "title": "New Orleans Saints at Cincinnati Bengals 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The matchup page lists Jordan Love, Tyler Shough, and Chris Olave as team leaders and gives the season-to-date passing or receiving totals used in their stat lines.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/packers-at-saints-2026-reg-13?tab=preview",
+          "excerpts": [
+            "TEAM LEADERS PASSING [J. Love 3036 YDS 62\\.7%CMP 21TD 9INT](https://www.nfl.com/players/jordan-love/stats)",
+            "PASSING [T. Shough 2633 YDS 64\\.8%CMP 17TD 9INT](https://www.nfl.com/players/tyler-shough/stats)",
+            "RECEIVING [C. Watson 981 YDS 56REC 8TD 17\\.5AVG](https://www.nfl.com/players/christian-watson/stats) RECEIVING [C. Olave 995 YDS 75REC 2TD 13\\.3AVG](https://www.nfl.com/players/chris-olave/stats)"
+          ],
+          "title": "Green Bay Packers at New Orleans Saints 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The upcoming matchup listing identifies New Orleans and gives its record as three wins, eight losses, and no ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/packers-at-saints-2026-reg-13?tab=preview",
+          "excerpts": [
+            "New Orleans Saints NO New Orleans Saints SAINTS New Orleans Saints NEW ORLEANS SAINTS 3-8 3 wins, 8 losses, 0 ties"
+          ],
+          "title": "Green Bay Packers at New Orleans Saints 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The matchup listing names New Orleans Saints as the home team, following the visiting Packers.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/packers-at-saints-2026-reg-13?tab=preview",
+          "excerpts": [
+            "New Orleans Saints NO New Orleans Saints SAINTS New Orleans Saints NEW ORLEANS SAINTS 3-8 3 wins, 8 losses, 0 ties"
+          ],
+          "title": "Green Bay Packers at New Orleans Saints 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The schedule lists Packers at Saints for December 6, 2026. Since the stated current date is December 1, the scheduled game has not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "* [Packers at Saints, Sunday, December 6th, 1:00 PM, FOX](https://www.nfl.com/games/packers-at-saints-2026-reg-13)\n  \n  LOCAL\n  \n  Green Bay Packers Team Logo PACKERS"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The standings list the Packers fourth in the NFC North and show their 6-5 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/packers-at-saints-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Standings NFC NORTH NFC SOUTH TEAM W Wins L Losses T Ties PCT Win Percentage [BEARS CHI BEARS BEARS 9 9 wins 2 2 losses 0 0 ties 0\\.818 0\\.818 win percentage](https://www.nfl.com/teams/chicago-bears) [LIONS DET LIONS LIONS 8 8 wins 3 3 losses 0 0 ties 0\\.727 0\\.727 win percentage](https://www.nfl.com/teams/detroit-lions) [VIKINGS MIN VIKINGS VIKINGS 8 8 wins 3 3 losses 0 0 ties 0\\.727 0\\.727 win percentage](https://www.nfl.com/teams/minnesota-vikings) [PACKERS GB PACKERS PACKERS 6 6 wins 5 5 losses 0 0 ties 0\\.545 0\\.545 win percentage](https://www.nfl.com/teams/green-bay-packers)"
+          ],
+          "title": "Green Bay Packers at New Orleans Saints 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Saints team listing shows the team fourth in the NFC South with a 3-8 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/new-orleans-saints",
+          "excerpts": [
+            "# New Orleans Saints News, Scores, Stats, Schedule | NFL.com\n\nNew Orleans Saints\n\n4th NFC South\n\n3 - 8 - 0"
+          ],
+          "title": "New Orleans Saints News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Packers matchup listing records their Week 12 loss at the Rams, and the Week 12 results list the Saints' loss to Cincinnati.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/packers-at-saints-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Week 12 Wk 12 @ at Los Angeles Rams Logo RAMS L Loss 13-26 13 to 26 points Watch Replay Replay Button"
+          ],
+          "title": "Green Bay Packers at New Orleans Saints 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Early Window**\n\n* Cincinnati Bengals 19, New Orleans Saints 9\n* Houston Texans 26, Baltimore Ravens 23 (OT)\n* New York Giants 34, Indianapolis Colts 30\n* New York Jets 23, Miami Dolphins 12"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The Week 12 game highlights describe Olave's game against Cincinnati as a 129-yard receiving performance.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/saints-at-bengals-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Cincinnati Bengals\n\nCINCINNATI\n\nBENGALS\n\nHidden Score\n\nFinal\n\nWEEK 12\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n## HIGHLIGHTS\n\n1:49\n\nPLAYER HIGHLIGHT\n\nChris Olave's best catches in 129-yard game vs. Bengals | Week 12 3:23\n\nPLAYER HIGHLIGHT\n\nJoe Burrow's best plays from 2-TD game vs. Saints | Week 12 6:27\n\nGAME HIGHLIGHT\n\nSaints vs. Bengals highlights | Week 12 0:37\n\nIN GAME HIGHLIGHT\n\nShough\u2019s 17th TD pass of 2026 hits Devaughn Vele, trimming Bengals\u2019 lead to 19-9 0:27\n\nDIARIES\n\nCan\u2019t-Miss Play: Shough dials launch codes to Olave for 40-yard pickup in Cincinnati 0:26"
+          ],
+          "title": "New Orleans Saints at Cincinnati Bengals 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The matchup page lists Jordan Love as the Packers' passing leader with 3,036 yards, 21 touchdowns, and nine interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/packers-at-saints-2026-reg-13?tab=preview",
+          "excerpts": [
+            "TEAM LEADERS PASSING [J. Love 3036 YDS 62\\.7%CMP 21TD 9INT](https://www.nfl.com/players/jordan-love/stats)"
+          ],
+          "title": "Green Bay Packers at New Orleans Saints 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The matchup page lists Tyler Shough as the Saints' passing leader with 2,633 yards, 17 touchdowns, and nine interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/packers-at-saints-2026-reg-13?tab=preview",
+          "excerpts": [
+            "PASSING [T. Shough 2633 YDS 64\\.8%CMP 17TD 9INT](https://www.nfl.com/players/tyler-shough/stats)"
+          ],
+          "title": "Green Bay Packers at New Orleans Saints 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "The matchup page lists Chris Olave as the Saints' receiving leader with 995 yards, 75 receptions, and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/packers-at-saints-2026-reg-13?tab=preview",
+          "excerpts": [
+            "RECEIVING [C. Watson 981 YDS 56REC 8TD 17\\.5AVG](https://www.nfl.com/players/christian-watson/stats) RECEIVING [C. Olave 995 YDS 75REC 2TD 13\\.3AVG](https://www.nfl.com/players/chris-olave/stats)"
+          ],
+          "title": "Green Bay Packers at New Orleans Saints 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "game_was_played",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The Packers lost their last game. Now the 6-5 Green Bay Packers play the 3-8 New Orleans Saints in New Orleans. Both teams hope to climb in the NFC race! The spotlight shines on Jordan Love, with 3,036 passing yards and 21 TDs. Watch Chris Olave catch passes: he has 995 receiving yards!",
+    "big_words": [
+      {
+        "word": "spotlight",
+        "definition": "A bright light that shines on someone or something.",
+        "example": "Ethan\u2019s dog sat in the spotlight during the school pet show."
+      }
+    ],
+    "opener": "Start with one team's streak or last game.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1076,
+        "output": 248
+      }
+    ]
+  }
+}

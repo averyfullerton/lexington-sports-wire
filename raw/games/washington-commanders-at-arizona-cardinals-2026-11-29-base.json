@@ -1,0 +1,441 @@
+{
+  "run_id": "trun_64eebd575c4945059a0f7a72905701e2",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 215.4,
+  "input": {
+    "away_team": "Washington Commanders",
+    "home_team": "Arizona Cardinals",
+    "game_date": "2026-11-29",
+    "season": 2026,
+    "week": 12
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Washington Commanders",
+    "key_plays": [
+      "Q2 10:25: Jacory Croskey-Merritt 5-yard rushing touchdown.",
+      "Q2 7:04: Tyler Allgeier caught a 13-yard touchdown pass from Josh Johnson, tying the game 7-7.",
+      "Q3 1:23: Drew Stevens made a 52-yard field goal to put Washington ahead 10-7.",
+      "Q4 7:26: Jacory Croskey-Merritt scored on a 2-yard run, extending Washington's lead to 17-7.",
+      "Q4 7:15: Jordan Magee returned a fumble 24 yards for a touchdown, making it 24-7."
+    ],
+    "away_score": 27,
+    "storyline": "Washington won its third straight game and remained two games behind the Giants in the NFC East. Arizona's loss was its franchise-record 12th consecutive home defeat.",
+    "top_performers": [
+      {
+        "stat_line": "12 carries, 14 yards, 2 TD",
+        "team": "Washington Commanders",
+        "name": "Jacory Croskey-Merritt"
+      },
+      {
+        "stat_line": "21 of 30, 160 yards, 1 TD, 1 INT",
+        "team": "Washington Commanders",
+        "name": "Jayden Daniels"
+      },
+      {
+        "stat_line": "21 carries, 83 yards",
+        "team": "Arizona Cardinals",
+        "name": "Tyler Allgeier"
+      },
+      {
+        "stat_line": "7 receptions, 66 yards",
+        "team": "Washington Commanders",
+        "name": "Stefon Diggs"
+      },
+      {
+        "stat_line": "6 receptions, 67 yards, 1 TD",
+        "team": "Arizona Cardinals",
+        "name": "Trey McBride"
+      }
+    ],
+    "home_record_after": "3-9",
+    "tough_day": [
+      {
+        "stat_line": "7 of 16, 66 yards, 3 INT, 1 fumble lost",
+        "team": "Arizona Cardinals",
+        "name": "Josh Johnson"
+      }
+    ],
+    "away_record_after": "5-5-1",
+    "home_team": "Arizona Cardinals",
+    "home_score": 17
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary records a final score of 27-17, establishing that the matchup was completed.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "27 17 **FINAL SCORE**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game summary identifies Washington as the visiting team against Arizona.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Washington Commanders at Arizona Cardinals** Start Time: 2:25 PM MST at State Farm Stadium, Glendale, AZ"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring summary lists the scoring plays and their quarters and times, supporting the chronological sequence selected.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Commanders J.Croskey-Merritt 5 yd. run (D.Stevens kick) (10-46, 5:24) 7 0 2 10:25 Cardinals T.Allgeier 13 yd. pass from J.Johnson (C.Ryland kick) (6-46, 3:21) 7 7 2 7:04 Commanders D.Stevens 52 yd. Field Goal (7-35, 2:44) 10 7 3 1:23 Commanders J.Croskey-Merritt 2 yd. run (D.Stevens kick) (13-81, 7:48) 17 7 4 7:26 Commanders J.Magee 24 yd. fumble return (D.Stevens kick) 24 7 4 7:15 Cardinals C.Ryland 28 yd. Field Goal (10-53, 3:17) 24 10 4 3:58 Commanders D.Stevens 53 yd. Field Goal (4-6, 0:57) 27 10 4 3:01 Cardinals T.McBride 6 yd. pass from K.Slovis (C.Ryland kick) (5-65, 1:12) 27 17 4 1:49"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official summary lists Washington as the visitor and gives its final total as 27.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Washington Commanders 0 7 3 17 0 27"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states Washington had won three straight and remained two games behind the NFC East leader; it also describes Arizona's loss as its franchise-record 12th straight at home.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/recap/_/gameId/401873092",
+          "excerpts": [
+            "Nov 30, 2026, 12:35 am\n\nFacebook Facebook Messenger Twitter Email\n\nGLENDALE, Ariz. -- \u2014 [Jacory Croskey-Merritt](http://www.espn.com/nfl/player/_/id/4575131/jacory-croskey-merritt) ran for two touchdowns, Washington took advantage of six turnovers by Arizona and the Commanders overcame a slow start for a 27-17 win on Sunday over the Cardinals, who lost a franchise-record 12th straight home game.\n\nWashington (5-5-1) won its third in a row to remain two games behind the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) for the NFC East lead."
+          ],
+          "title": "Commanders 27-17 Cardinals (29 Nov, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The cited game statistics report Croskey-Merritt's two rushing touchdowns, Daniels' passing line, Allgeier's rushing total, Diggs' receiving total, and McBride's receptions, yards, and touchdown.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/commanders-cardinals-stats-snaps-2026",
+          "excerpts": [
+            "* **QB Jayden Daniels** completed 21-of-30 passes for 160 yards and one interception. He also rushed for 27 yards.\n* **RB Jacory Croskey-Merritt** rushed for 14 yards and two touchdowns.\n* **Croskey-Merritt** rushed for his fourth touchdown of the season. He has rushed for a touchdown in three consecutive games for the second time in his career and first since Weeks 15-17 of the 2025",
+            "* **Croskey-Merritt** is the first Washington player to rush for multiple touchdowns against Arizona since Jeremy McNichols did so in 2024.\n* **WR Stefon Diggs** caught seven passes for 66 yards."
+          ],
+          "title": "Commanders-Cardinals Stats & Snaps"
+        },
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Daniels 160 0 30 21 1/6 1 68.8 J.Johnson 66 1 16 7 0/0 3 37.0 22 18 K.Slovis 98 1 11 8 1/0 1 92.2 28 27 164 2 15 1/0 4 58.8 21 160 0 30 1/6 1 68.8 Total Total 28 18"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873092/commanders-cardinals",
+          "excerpts": [
+            "Rushing Yards [83 T. Allgeier RB 21 CAR 83]",
+            "Receiving Yards [67 T. McBride TE 6 REC, 1 TD 67]"
+          ],
+          "title": "Commanders 27-17 Cardinals (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The official team page shows Arizona with a 3-9 record after the final.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/",
+          "excerpts": [
+            "WEEK 12 \u2022 SUN 11/29 \u2022 FINAL\n\n\u2022\n\n27\n\n17\n\nCommanders Washington Commanders 5-5-1\n\nCardinals Arizona Cardinals 3-9\n\nFOX\n\nBIG 100.3 FM\n\n[GAME CENTER](https://www.commanders.com/game-day/washington-commanders-at-arizona-cardinals/index)\n\n[NFL+](https://id.nfl.com/select-subscription?campaign=was-nfl-np-af-ot-3000578&p=gc-al-dt-al \"NFL+\")\n\n[BROADCAST INFO](https://www.commanders.com/watch-live-games/ways-to-watch \"Broadcast Info\")"
+          ],
+          "title": "Official Site of the Washington Commanders"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The official passing table gives Johnson's completion and interception totals; the play-by-play records his fumble being recovered by Washington.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Daniels 160 0 30 21 1/6 1 68.8 J.Johnson 66 1 16 7 0/0 3 37.0 22 18 K.Slovis 98 1 11 8 1/0 1 92.2 28 27 164 2 15 1/0 4 58.8 21 160 0 30 1/6 1 68.8 Total Total 28 18",
+            "(7:04) J.Johnson FUMBLES (Aborted) at WAS 40, RECOVERED by WAS-J.Newton at WAS 38. 2-10-WAS 34"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The official team page lists Washington at 5-5-1 after the final.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/",
+          "excerpts": [
+            "WEEK 12 \u2022 SUN 11/29 \u2022 FINAL\n\n\u2022\n\n27\n\n17\n\nCommanders Washington Commanders 5-5-1\n\nCardinals Arizona Cardinals 3-9\n\nFOX\n\nBIG 100.3 FM\n\n[GAME CENTER](https://www.commanders.com/game-day/washington-commanders-at-arizona-cardinals/index)\n\n[NFL+](https://id.nfl.com/select-subscription?campaign=was-nfl-np-af-ot-3000578&p=gc-al-dt-al \"NFL+\")\n\n[BROADCAST INFO](https://www.commanders.com/watch-live-games/ways-to-watch \"Broadcast Info\")"
+          ],
+          "title": "Official Site of the Washington Commanders"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary identifies Arizona as the home team at State Farm Stadium.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Washington Commanders at Arizona Cardinals** Start Time: 2:25 PM MST at State Farm Stadium, Glendale, AZ"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official summary lists Arizona as the home team and gives its final total as 17.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Arizona Cardinals 0 7 0 10 0 17"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records Croskey-Merritt's 5-yard rushing touchdown in the second quarter at 10:25.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Commanders J.Croskey-Merritt 5 yd. run (D.Stevens kick) (10-46, 5:24) 7 0 2 10:25"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records Allgeier's 13-yard touchdown reception from Johnson in the second quarter at 7:04.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Cardinals T.Allgeier 13 yd. pass from J.Johnson (C.Ryland kick) (6-46, 3:21) 7 7 2 7:04"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records Stevens' 52-yard field goal in the third quarter at 1:23.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Commanders D.Stevens 52 yd. Field Goal (7-35, 2:44) 10 7 3 1:23"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records Croskey-Merritt's 2-yard rushing touchdown in the fourth quarter at 7:26.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Commanders J.Croskey-Merritt 2 yd. run (D.Stevens kick) (13-81, 7:48) 17 7 4 7:26"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary records Magee's 24-yard fumble-return touchdown in the fourth quarter at 7:15.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Commanders J.Magee 24 yd. fumble return (D.Stevens kick) 24 7 4 7:15"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The official team stat note gives Daniels' 21-of-30, 160-yard line with one interception, and the game summary supplies his touchdown total.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/commanders-cardinals-stats-snaps-2026",
+          "excerpts": [
+            "* **QB Jayden Daniels** completed 21-of-30 passes for 160 yards and one interception. He also rushed for 27 yards.\n* **RB Jacory Croskey-Merritt** rushed for 14 yards and two touchdowns.\n* **Croskey-Merritt** rushed for his fourth touchdown of the season. He has rushed for a touchdown in three consecutive games for the second time in his career and first since Weeks 15-17 of the 2025"
+          ],
+          "title": "Commanders-Cardinals Stats & Snaps"
+        },
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Daniels 160 0 30 21 1/6 1 68.8 J.Johnson 66 1 16 7 0/0 3 37.0 22 18 K.Slovis 98 1 11 8 1/0 1 92.2 28 27 164 2 15 1/0 4 58.8 21 160 0 30 1/6 1 68.8 Total Total 28 18"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The rushing box-score row gives Croskey-Merritt 12 carries, 14 yards, and two touchdowns; the team note confirms the yardage and scores.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873092",
+          "excerpts": [
+            "|15/27 |164 |2 |4 |1-0 |\n\nCommanders\n\nWashington Rushing\n\n| |\n| --- |\n|[Austin Ekeler](https://www.espn.com/nfl/player/_/id/3068267/austin-ekeler) \\#30 |\n|[Jayden Daniels](https://www.espn.com/nfl/player/_/id/4426348/jayden-daniels) \\#5 |\n|[Jacory Croskey-Merritt](https://www.espn.com/nfl/player/_/id/4575131/jacory-croskey-merritt) \\#22 |",
+            "| --- | --- | --- | --- |\n|6 |30 |0 |8 |\n|5 |27 |0 |11 |\n|12 |14 |2 |5 |\n|4 |12 |0 |6 |\n|3 |\\-3 |0 |\\-1 |\n|30 |80 |2 |11 |\n\nCardinals\n\nArizona Rushing\n\n| |\n| --- |"
+          ],
+          "title": "Commanders 27-17 Cardinals (Nov 29, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.commanders.com/news/commanders-cardinals-stats-snaps-2026",
+          "excerpts": [
+            "* **QB Jayden Daniels** completed 21-of-30 passes for 160 yards and one interception. He also rushed for 27 yards.\n* **RB Jacory Croskey-Merritt** rushed for 14 yards and two touchdowns.\n* **Croskey-Merritt** rushed for his fourth touchdown of the season. He has rushed for a touchdown in three consecutive games for the second time in his career and first since Weeks 15-17 of the 2025"
+          ],
+          "title": "Commanders-Cardinals Stats & Snaps"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The game leaders identify Allgeier with 21 carries for 83 rushing yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873092/commanders-cardinals",
+          "excerpts": [
+            "Rushing Yards [83 T. Allgeier RB 21 CAR 83]"
+          ],
+          "title": "Commanders 27-17 Cardinals (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The team stat note states Diggs caught seven passes for 66 yards.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/commanders-cardinals-stats-snaps-2026",
+          "excerpts": [
+            "* **Croskey-Merritt** is the first Washington player to rush for multiple touchdowns against Arizona since Jeremy McNichols did so in 2024.\n* **WR Stefon Diggs** caught seven passes for 66 yards."
+          ],
+          "title": "Commanders-Cardinals Stats & Snaps"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The game leaders identify McBride with 67 receiving yards, six receptions, and a touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873092/commanders-cardinals",
+          "excerpts": [
+            "Receiving Yards [67 T. McBride TE 6 REC, 1 TD 67]"
+          ],
+          "title": "Commanders 27-17 Cardinals (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The official game summary reports Johnson's 7-of-16 passing line and three interceptions, and the play-by-play records his fumble being recovered by Washington.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abdfd959-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Daniels 160 0 30 21 1/6 1 68.8 J.Johnson 66 1 16 7 0/0 3 37.0 22 18 K.Slovis 98 1 11 8 1/0 1 92.2 28 27 164 2 15 1/0 4 58.8 21 160 0 30 1/6 1 68.8 Total Total 28 18",
+            "(7:04) J.Johnson FUMBLES (Aborted) at WAS 40, RECOVERED by WAS-J.Newton at WAS 38. 2-10-WAS 34"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Who won in Arizona? Washington beat the Cardinals 27-17! Jacory Croskey-Merritt ran in for the first touchdown. Tyler Allgeier caught a touchdown pass to tie it 7-7. Drew Stevens kicked Washington ahead with a 52-yard field goal. Croskey-Merritt ran in for another touchdown. Then Jordan Magee scooped up a fumble and raced 24 yards for a touchdown! The victory was Washington\u2019s third win in a row, leaving it 2 games behind the Giants.",
+    "big_words": [
+      {
+        "word": "victory",
+        "definition": "A win.",
+        "example": "Ethan cheered for his victory after putting up the tent on his camping trip."
+      }
+    ],
+    "opener": "Start with a short question a fan might ask, then answer it.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1236,
+        "output": 243
+      }
+    ]
+  }
+}

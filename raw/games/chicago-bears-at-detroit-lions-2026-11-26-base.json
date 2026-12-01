@@ -1,0 +1,472 @@
+{
+  "run_id": "trun_64eebd575c494505b2ece7e16cebe653",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 200.5,
+  "input": {
+    "away_team": "Chicago Bears",
+    "home_team": "Detroit Lions",
+    "game_date": "2026-11-26",
+    "season": 2026,
+    "week": 12
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Chicago Bears",
+    "key_plays": [
+      "Q4 8:30: Jahmyr Gibbs ran 70 yards for a Lions touchdown.",
+      "Q4 7:27: Caleb Williams threw a 41-yard touchdown pass to Rome Odunze; Williams then ran in the two-point conversion.",
+      "Q4 5:34: Dillon Thieneman intercepted Jared Goff, returning the ball 18 yards.",
+      "Q4 0:03: Williams threw a 6-yard touchdown pass to Odunze for the go-ahead score."
+    ],
+    "away_score": 39,
+    "storyline": "Chicago came back from an 11-point fourth-quarter deficit, taking its first lead on Williams\u2019 touchdown pass to Odunze with three seconds left. The win broke a first-place tie and put the Bears alone atop the NFC North.",
+    "top_performers": [
+      {
+        "stat_line": "30 of 44, 345 yards, 2 TD, 0 INT",
+        "team": "Chicago Bears",
+        "name": "Caleb Williams"
+      },
+      {
+        "stat_line": "21 carries, 205 yards, 3 TD",
+        "team": "Detroit Lions",
+        "name": "Jahmyr Gibbs"
+      },
+      {
+        "stat_line": "6 receptions, 87 yards, 2 TD",
+        "team": "Chicago Bears",
+        "name": "Rome Odunze"
+      },
+      {
+        "stat_line": "9 carries, 65 yards, 1 TD; 7 receptions, 97 yards",
+        "team": "Chicago Bears",
+        "name": "D'Andre Swift"
+      }
+    ],
+    "home_record_after": "8-3",
+    "tough_day": [
+      {
+        "stat_line": "25 of 36, 313 yards, 1 TD, 1 INT",
+        "team": "Detroit Lions",
+        "name": "Jared Goff"
+      }
+    ],
+    "away_record_after": "9-2",
+    "home_team": "Detroit Lions",
+    "home_score": 35
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary labels the Bears\u2019 39\u201335 result as the final score, confirming that the game was played to completion.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "39 35 **FINAL SCORE"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game summary labels Chicago as the visitor, identifying the Chicago Bears as the away team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Chicago Bears 0 10 14 15 0 39"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official play-by-play records Gibbs\u2019 70-yard touchdown, Williams\u2019 41-yard touchdown pass and successful two-point conversion, Thieneman\u2019s interception and return, and Odunze\u2019s final touchdown. Separate name references identify the players\u2019 full names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(8:30) J.Gibbs left tackle for 70 yards, TOUCHDOWN.",
+            "(7:27) (No Huddle, Shotgun) C.Williams pass deep right to R.Odunze for 41 yards, TOUCHDOWN.** 1-10-DET 41 P20 TWO-POINT CONVERSION ATTEMPT. C.Williams rushes left end. ATTEMPT SUCCEEDS. **CHI 32 DET 35, 3 plays, 71 yards, 1:00 drive, 7:40 elapsed",
+            "(5:34) J.Goff pass short left intended for J.Williams INTERCEPTED by D.Thieneman (T.Edwards) at CHI 21. D.Thieneman to CHI 39 for 18 yards",
+            "Bears R.Odunze 6 yd. pass from C.Williams (C.Santos kick) (13-68, 2:14) 39 35 4 0:03"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official summary\u2019s visitor scoring row shows Chicago finishing with 39 points.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Chicago Bears 0 10 14 15 0 39"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The game recap describes Chicago\u2019s first lead coming on Williams\u2019 late touchdown pass to Odunze after the Bears trailed by 11. The NFL recap says the win put Chicago alone atop the division after the teams had been tied for first.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/thanksgiving-tripleheader-what-we-learned-from-bears-lions-eagles-cowboys-chiefs-bills?remove_header",
+          "excerpts": [
+            "_Around The NFL breaks down what you need to know from Thanksgiving's tripleheader in Week 12 of the 2026 NFL season._\n\nSCORE\n\n39\n\n[Chicago Bears 9-2](https://www.nfl.com/teams/chicago-bears)\n\nSCORE\n\n35\n\n[Detroit Lions 8-3](https://www.nfl.com/teams/detroit-lions)\n\n**REWATCH** : [Bears-Lions on NFL+ Premium](https://www.nfl.com/plus/replays/2026/reg12/)\n\n[FULL BOX SCORE](https://www.nfl.com/games/bears-at-lions-2026-reg-12)\n\n_Dan Parr's takeaways:_\n\n1. **The Bears exorcise Ford Field demons, stand alone atop league\u2019s best division.** And did they ever have to earn it in a drama-filled battle that turned into an instant Thanksgiving classic. Chicago trailed for almost the entire contest on Thursday (53 minutes, 31 seconds of game time, to be exact) before taking their first lead with three seconds remaining, when [Rome",
+            "Chicago took advantage of one last chance to move ahead, driving 68 yards on 13 plays in 2 minutes,14 seconds for the clinching score."
+          ],
+          "title": "Thanksgiving tripleheader: What We Learned from Bears-Lions, Eagles-Cowboys, Chiefs-Bills | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50606291",
+          "excerpts": [
+            "Williams threw the go-ahead, 6-yard touchdown pass to Odunze with 3 seconds left to give the",
+            "/chi/chicago-bears) their first lead of the game in a 39-35 win over the [](https://apnews.com/hub/detroit-lions) [Detroit Lions](http://www.espn.com/nfl/team/_/name/det/detroit-lions) on Thursday to",
+            "\u201cNothing showed up on the scans,\u201d Williams said.\n\nWilliams led the way, completing 30 of 44 passes for 345 yards with two touchdown passes after trailing by 11 points midway through the fourth"
+          ],
+          "title": "Caleb Williams' TD pass with 3 seconds left gives Bears 39-35 win over Lions - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official game statistics give the players\u2019 passing, rushing, and receiving production. The cited player references provide the corresponding full names; the chosen performers include the leading quarterback, a three-touchdown rusher, a two-touchdown receiver, and a productive dual-threat back.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "D.Swift 65 7.2 1 9 **30** J.Gibbs 205 9.8 3 21 **70** S.Ahmed 50 16.7 0 3 46 S.Vaki 19 3.2 0 6 6 K.Monangai 15 1.9 2 8 8 J.Williams 12 12.0 0 1 12 C.Williams 15 5.0 0 3 8 J.Goff 10 3.3 0 3 5 L.Burden 1 1.0 0 1 1 24 146 6.1 46 3 Total 31 246 7.9 70 3 Total **PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** C.Williams 345 2 44 30 4/33 0 106.7 J.Goff 313 1 36 25 1/10 1 93.9 39 **41** 36 313 1 25 1/10 1 93.9 30 345 2 44 4/33 0 106.7 Total Total 39 41 **PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** D.Swift 97 13.9 0 7 8 A.St. Brown 146 20.9 0 7 10 28 33 R.Odunze 87 14.5 2 6 9 J.Williams 68 11.3 0 6 9 39 **41** S.Roush 31 6.2 0 5 5 J.Gibbs 47 9.4 0 5 5 14 11 L.Burden 44 14.7 0 3 7"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873081",
+          "excerpts": [
+            "| [Caleb Williams](https://www.espn.com/nfl/player/_/id/4431611/caleb-williams) #18 | | team | | C/ATT | YDS | TD | INT | SACKS | | 30/44 | 345 | 2 | 0 | 4-33 |",
+            "| [D'Andre Swift](https://www.espn.com/nfl/player/_/id/4259545/dandre-swift) #4 |"
+          ],
+          "title": "Bears 39-35 Lions (Nov 26, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/stats/ngs/trends/teams/chicago-bears",
+          "excerpts": [
+            "WEEK 12\n  \n  NOV 26TH, 2026\n* ### ROME ODUNZE WR #15 - CHI vs LIONS\n  \n  [Rome Odunze caught six of his nine targets for 87 yards and two touchdowns in Week 12 against the Lions, catching three of six targets for 62 yards and two touchdowns when targeted downfield (10+ air yards).](https://pro.nfl.com/)\n  \n  He was also targeted five times in tight windows (less than one yard of separation), catching four of those targets for 67 yards and two touchdowns."
+          ],
+          "title": "Chicago Bears Tendencies & Stats | NFL Next Gen Trends"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873081/bears-lions",
+          "excerpts": [
+            "Jahmyr Gibbs\n\nJahmyr Gibbs 38,317 votes\n\n82% D'Andre Swift\n\nD'Andre Swift 5,363 votes\n\n11% Kyle Monangai\n\nKyle Monangai 2,583 votes\n\n5% Other 755 votes\n\n2%\n\nWill Amon-Ra St. Brown score a Touchdown?\n\nYes 21,502 votes\n\n83% No 4,489 votes\n\n17%\n\nWho will win?\n\nBears\n\nBears 10,629 votes\n\n40% Lions\n\nLions 15,839 votes\n\n60%\n\n## Game Information\n\n#### 6:00 PM, November 26, 2026\n\n#### Ford Field\n\nDetroit, MI\n\n#### Attendance: 64,316\n\n#### Where to Watch\n\nCBS\n\n#### Officiating Crew\n\nLine Judge: Carl Johnson\n\nUmpire: Tab Slaughter"
+          ],
+          "title": "Bears 39-35 Lions (Nov 26, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The official game-center standings after the final show Detroit with eight wins and three losses.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bears-at-lions-2026-reg-12",
+          "excerpts": [
+            "Hidden Score\n\nDetroit Lions\n\nHidden Score\n\nHidden Score\n\nHidden Score\n\nHidden Score\n\nHidden Score\n\n## Game Info\n\nLOCATION\n    DETROIT, MI\n\nSTADIUM\n    FORD FIELD\n\n## Standings\n\nNFC NORTH\n\nTEAM\n\nW Wins L Losses T Ties\n\nPCT Win Percentage\n\n[BEARS CHI BEARS BEARS 9 9 wins 2 2 losses 0 0 ties 0\\.818 0\\.818 win percentage](https://www.nfl.com/teams/chicago-bears) [LIONS DET LIONS LIONS 8 8 wins 3 3 losses 0 0 ties 0\\.727 0\\.727 win",
+            "PACKERS PACKERS 6 6 wins 5 5 losses 0 0 ties 0\\.545 0\\.545 win percentage](https://www.nfl.com/teams/green-bay-packers)\n\n[See All](https://www.nfl.com/standings)\n\n## Previous Matchup"
+          ],
+          "title": "Chicago Bears at Detroit Lions 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "Goff\u2019s box-score line includes one interception, and the play-by-play records Thieneman intercepting his pass in the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873081",
+          "excerpts": [
+            "| [Jared Goff](https://www.espn.com/nfl/player/_/id/3046779/jared-goff) #16 | | team | | C/ATT | YDS | TD | INT | SACKS | | 25/36 | 313 | 1 | 1 | 1-10 |"
+          ],
+          "title": "Bears 39-35 Lions (Nov 26, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(5:34) J.Goff pass short left intended for J.Williams INTERCEPTED by D.Thieneman (T.Edwards) at CHI 21. D.Thieneman to CHI 39 for 18 yards"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The official game-center standings after the final show Chicago with nine wins and two losses.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bears-at-lions-2026-reg-12",
+          "excerpts": [
+            "Hidden Score\n\nDetroit Lions\n\nHidden Score\n\nHidden Score\n\nHidden Score\n\nHidden Score\n\nHidden Score\n\n## Game Info\n\nLOCATION\n    DETROIT, MI\n\nSTADIUM\n    FORD FIELD\n\n## Standings\n\nNFC NORTH\n\nTEAM\n\nW Wins L Losses T Ties\n\nPCT Win Percentage\n\n[BEARS CHI BEARS BEARS 9 9 wins 2 2 losses 0 0 ties 0\\.818 0\\.818 win percentage](https://www.nfl.com/teams/chicago-bears) [LIONS DET LIONS LIONS 8 8 wins 3 3 losses 0 0 ties 0\\.727 0\\.727 win",
+            "PACKERS PACKERS 6 6 wins 5 5 losses 0 0 ties 0\\.545 0\\.545 win percentage](https://www.nfl.com/teams/green-bay-packers)\n\n[See All](https://www.nfl.com/standings)\n\n## Previous Matchup"
+          ],
+          "title": "Chicago Bears at Detroit Lions 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary labels Detroit as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Detroit Lions 3 16 7 9 0 35"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official summary\u2019s home scoring row shows Detroit finishing with 35 points.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Detroit Lions 3 16 7 9 0 35"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The official play-by-play records Gibbs\u2019 70-yard touchdown run; the player reference gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(8:30) J.Gibbs left tackle for 70 yards, TOUCHDOWN."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873081/bears-lions",
+          "excerpts": [
+            "Jahmyr Gibbs\n\nJahmyr Gibbs 38,317 votes\n\n82% D'Andre Swift\n\nD'Andre Swift 5,363 votes\n\n11% Kyle Monangai\n\nKyle Monangai 2,583 votes\n\n5% Other 755 votes\n\n2%\n\nWill Amon-Ra St. Brown score a Touchdown?\n\nYes 21,502 votes\n\n83% No 4,489 votes\n\n17%\n\nWho will win?\n\nBears\n\nBears 10,629 votes\n\n40% Lions\n\nLions 15,839 votes\n\n60%\n\n## Game Information\n\n#### 6:00 PM, November 26, 2026\n\n#### Ford Field\n\nDetroit, MI\n\n#### Attendance: 64,316\n\n#### Where to Watch\n\nCBS\n\n#### Officiating Crew\n\nLine Judge: Carl Johnson\n\nUmpire: Tab Slaughter"
+          ],
+          "title": "Bears 39-35 Lions (Nov 26, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The play-by-play records the 41-yard touchdown pass and successful two-point conversion; the game coverage identifies Williams and Odunze by their full names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(7:27) (No Huddle, Shotgun) C.Williams pass deep right to R.Odunze for 41 yards, TOUCHDOWN.** 1-10-DET 41 P20 TWO-POINT CONVERSION ATTEMPT. C.Williams rushes left end. ATTEMPT SUCCEEDS. **CHI 32 DET 35, 3 plays, 71 yards, 1:00 drive, 7:40 elapsed"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50599365/nfl-week-12-highlights-touchdowns-plays?startAfter=1795739587472",
+          "excerpts": [
+            "26/11/2026 09:58 pm November 26, 2026 21:58 UTC\n\n## CeeDee Lamb picks up big first down for Dallas\n\n9\n\n4\n\nSHARE\n\n26/11/2026 09:37 pm November 26, 2026 21:37 UTC\n\n## Williams connects with Odunze to win it for Bears\n\n22\n\n6\n\nSHARE\n\n26/11/2026 08:59 pm November 26, 2026 20:59 UTC\n\n## Williams finds Odunze for 41-yard TD\n\n[Caleb Williams](https://www.espn.com/nfl/player/_/id/4431611/caleb-williams) didn't take long to answer a Lions score with one of his own. Capping a three-play drive, he found [Rome Odunze](https://www.espn.com/nfl/player/_/id/4431299/rome-odunze) deep down the sideline for a 41-yard TD catch, then converted the two-point conversion to pull the Bears within three points.\n\n23\n\n3\n\nSHARE\n\n26/11/2026 08:54 pm November 26, 2026 20:54 UTC\n\n## Gibbs scores electrifying 70-yarder for third TD of the day\n\n41\n\n18\n\nSHARE"
+          ],
+          "title": "NFL Week 12: Highlights of Thanksgiving weekend games - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The play-by-play records the interception and 18-yard return, while the Bears\u2019 interception listing identifies Dillon Thieneman.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(5:34) J.Goff pass short left intended for J.Williams INTERCEPTED by D.Thieneman (T.Edwards) at CHI 21. D.Thieneman to CHI 39 for 18 yards"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://africa.espn.com/nfl/boxscore/_/gameId/401873081",
+          "excerpts": [
+            "|1 |0 |0 |0 |\n|1 |0 |0 |0 |\n|71 |43 |4 |6 |\n\nBears\n\nChicago Interceptions\n\n| |\n| --- |\n|[Dillon Thieneman](https://africa.espn.com/nfl/player/_/id/4954445/dillon-thieneman) \\#31 |\n|team |\n\n|INT |YDS |TD |"
+          ],
+          "title": "Bears 39-35 Lions (26 Nov, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The official scoring summary records Odunze\u2019s six-yard touchdown at 0:03; the recap identifies Williams and Odunze and describes it as the go-ahead score.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bears R.Odunze 6 yd. pass from C.Williams (C.Santos kick) (13-68, 2:14) 39 35 4 0:03"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50606291",
+          "excerpts": [
+            "Williams threw the go-ahead, 6-yard touchdown pass to Odunze with 3 seconds left to give the",
+            "/chi/chicago-bears) their first lead of the game in a 39-35 win over the [](https://apnews.com/hub/detroit-lions) [Detroit Lions](http://www.espn.com/nfl/team/_/name/det/detroit-lions) on Thursday to"
+          ],
+          "title": "Caleb Williams' TD pass with 3 seconds left gives Bears 39-35 win over Lions - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The box score identifies Caleb Williams and records 30 completions on 44 attempts, 345 yards, two touchdowns, and no interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873081",
+          "excerpts": [
+            "| [Caleb Williams](https://www.espn.com/nfl/player/_/id/4431611/caleb-williams) #18 | | team | | C/ATT | YDS | TD | INT | SACKS | | 30/44 | 345 | 2 | 0 | 4-33 |"
+          ],
+          "title": "Bears 39-35 Lions (Nov 26, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The official rushing table records Gibbs\u2019 21 carries, 205 yards, and three touchdowns; the player reference gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "D.Swift 65 7.2 1 9 **30** J.Gibbs 205 9.8 3 21 **70**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873081/bears-lions",
+          "excerpts": [
+            "Jahmyr Gibbs\n\nJahmyr Gibbs 38,317 votes\n\n82% D'Andre Swift\n\nD'Andre Swift 5,363 votes\n\n11% Kyle Monangai\n\nKyle Monangai 2,583 votes\n\n5% Other 755 votes\n\n2%\n\nWill Amon-Ra St. Brown score a Touchdown?\n\nYes 21,502 votes\n\n83% No 4,489 votes\n\n17%\n\nWho will win?\n\nBears\n\nBears 10,629 votes\n\n40% Lions\n\nLions 15,839 votes\n\n60%\n\n## Game Information\n\n#### 6:00 PM, November 26, 2026\n\n#### Ford Field\n\nDetroit, MI\n\n#### Attendance: 64,316\n\n#### Where to Watch\n\nCBS\n\n#### Officiating Crew\n\nLine Judge: Carl Johnson\n\nUmpire: Tab Slaughter"
+          ],
+          "title": "Bears 39-35 Lions (Nov 26, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The NFL player-performance summary identifies Rome Odunze and reports six catches for 87 yards and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/stats/ngs/trends/teams/chicago-bears",
+          "excerpts": [
+            "WEEK 12\n  \n  NOV 26TH, 2026\n* ### ROME ODUNZE WR #15 - CHI vs LIONS\n  \n  [Rome Odunze caught six of his nine targets for 87 yards and two touchdowns in Week 12 against the Lions, catching three of six targets for 62 yards and two touchdowns when targeted downfield (10+ air yards).](https://pro.nfl.com/)\n  \n  He was also targeted five times in tight windows (less than one yard of separation), catching four of those targets for 67 yards and two touchdowns."
+          ],
+          "title": "Chicago Bears Tendencies & Stats | NFL Next Gen Trends"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The official stat table records Swift\u2019s 65 rushing yards and touchdown, plus 97 receiving yards on seven catches. The box score gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "D.Swift 65 7.2 1 9 **30** J.Gibbs 205 9.8 3 21 **70**",
+            "D.Swift 97 13.9 0 7 8 A.St."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873081",
+          "excerpts": [
+            "| [D'Andre Swift](https://www.espn.com/nfl/player/_/id/4259545/dandre-swift) #4 |"
+          ],
+          "title": "Bears 39-35 Lions (Nov 26, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "Goff\u2019s box-score line includes an interception, and the play-by-play records the fourth-quarter interception by Thieneman.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873081",
+          "excerpts": [
+            "| [Jared Goff](https://www.espn.com/nfl/player/_/id/3046779/jared-goff) #16 | | team | | C/ATT | YDS | TD | INT | SACKS | | 25/36 | 313 | 1 | 1 | 1-10 |"
+          ],
+          "title": "Bears 39-35 Lions (Nov 26, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2c16-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(5:34) J.Goff pass short left intended for J.Williams INTERCEPTED by D.Thieneman (T.Edwards) at CHI 21. D.Thieneman to CHI 39 for 18 yards"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Caleb Williams threw the winning touchdown with 3 seconds left! The Bears beat the Lions 39-35 in Detroit. Jahmyr Gibbs had rumbled 70 yards for a Lions touchdown. Down 11 in the fourth quarter, Chicago started its comeback. Williams hit Rome Odunze for a 41-yard touchdown, then ran in 2 points. Dillon Thieneman snagged an interception, and Williams later found Odunze for the lead! The win put the Bears alone atop the NFC North.",
+    "big_words": [
+      {
+        "word": "comeback",
+        "definition": "A return after falling behind.",
+        "example": "Priya led a comeback in her soccer game at recess."
+      }
+    ],
+    "opener": "Start with the star player's name and what he did.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1158,
+        "output": 146
+      }
+    ]
+  }
+}

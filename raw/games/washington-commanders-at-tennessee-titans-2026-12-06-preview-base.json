@@ -1,0 +1,325 @@
+{
+  "run_id": "trun_1714e31eeb204d32985450c99e9003b3",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 167.7,
+  "input": {
+    "away_team": "Washington Commanders",
+    "home_team": "Tennessee Titans",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "away_record": "5-5-1",
+    "away_team": "Washington Commanders",
+    "storyline": "Washington enters on a three-game winning streak and remains two games behind the NFC East lead; Tennessee arrives after five consecutive losses. The result matters to Washington\u2019s division pursuit and gives Tennessee an opportunity to stop its skid.",
+    "matchup_notes": [
+      "Washington beat Arizona 27-17 in Week 12, its third consecutive win.",
+      "Tennessee lost 37-20 to Jacksonville in Week 12 and has lost five straight.",
+      "Washington is second in the NFC East at 5-5-1, two games behind the division lead.",
+      "Washington has a +12 turnover differential, ranked first; Tennessee\u2019s is -2, ranked 19th."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "1,948 passing yards, 10 passing TD, 3 INT; 362 rushing yards, 2 TD",
+        "team": "Washington Commanders",
+        "name": "Jayden Daniels"
+      },
+      {
+        "stat_line": "2,215 passing yards, 11 passing TD, 6 INT",
+        "team": "Tennessee Titans",
+        "name": "Cam Ward"
+      }
+    ],
+    "home_record": "1-10",
+    "home_team": "Tennessee Titans",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The NFL game page lists Washington as 5-5-1, or five wins, five losses, and one tie.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/commanders-at-titans-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nWashington Commanders\n\nWAS\n\nWashington Commanders\n\nCOMMANDERS\n\nWashington Commanders\n\nWASHINGTON\n\nCOMMANDERS\n\n5-5-1\n\n5 wins, 5 losses, 1 tie\n\nTennessee Titans\n\nTEN\n\nTennessee Titans\n\nTITANS\n\nTennessee Titans\n\nTENNESSEE\n\nTITANS\n\n1-10\n\n1 win, 10 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nWashington Commanders\n\nTennessee Titans\n\nWashington Commanders, POINTS PER GAME, 22.3, ranked 15th.\n\n22\\.3\n\n15TH\n\nPOINTS PER GAME\n\nTennessee Titans, POINTS PER GAME, 19.7, ranked 25th.\n\n19\\.7\n\n25TH"
+          ],
+          "title": "Washington Commanders at Tennessee Titans 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game page identifies Washington as the Washington Commanders and places it in the away-team position for this matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/commanders-at-titans-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nWashington Commanders\n\nWAS\n\nWashington Commanders\n\nCOMMANDERS\n\nWashington Commanders\n\nWASHINGTON\n\nCOMMANDERS\n\n5-5-1\n\n5 wins, 5 losses, 1 tie\n\nTennessee Titans\n\nTEN\n\nTennessee Titans\n\nTITANS\n\nTennessee Titans\n\nTENNESSEE\n\nTITANS\n\n1-10\n\n1 win, 10 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nWashington Commanders\n\nTennessee Titans\n\nWashington Commanders, POINTS PER GAME, 22.3, ranked 15th.\n\n22\\.3\n\n15TH\n\nPOINTS PER GAME\n\nTennessee Titans, POINTS PER GAME, 19.7, ranked 25th.\n\n19\\.7\n\n25TH"
+          ],
+          "title": "Washington Commanders at Tennessee Titans 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The game recap states that Washington won its third straight and remained two games behind the NFC East lead. The standings list Tennessee at 1-10 with a five-game losing streak, supporting the matchup\u2019s division-race and skid context.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873092",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873092)\n\n# Commanders shake off slow start, force 6 turnovers in 27-17 win over Cardinals\n\n* * *\n\nBy AP\n\nNov 29, 2026, 07:35 pm",
+            "-- \u2014 [Jacory Croskey-Merritt](http://www.espn.com/nfl/player/_/id/4575131/jacory-croskey-merritt) ran for two touchdowns, Washington took advantage of six turnovers by Arizona and the Commanders overcame a slow start for a 27-17 win on Sunday over the Cardinals, who lost a franchise-record 12th straight home game.\n\nWashington (5-5-1) won its third in a row to remain two games behind the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) for the NFC East lead."
+          ],
+          "title": "Commanders 27-17 Cardinals (Nov 29, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/standings",
+          "excerpts": [
+            "|[Tennessee Titans Titans](https://www.nfl.com/teams/tennessee-titans/) |1 |10 |0 |0\\.091 |217 |327 |\\-110 |0 - 5 - 0 |1 - 5 - 0 |1 - 3 - 0 |0\\.250 |1 - 7 - 0 |0\\.125 |0 - 3 - 0 |5L |0 - 5 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited recap and game report give the Week 12 results and Washington\u2019s three-win streak; the standings show Tennessee\u2019s five-game skid and Washington\u2019s record and division position. The NFL matchup page lists both teams\u2019 turnover differentials and ranks.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873092",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873092)\n\n# Commanders shake off slow start, force 6 turnovers in 27-17 win over Cardinals\n\n* * *\n\nBy AP\n\nNov 29, 2026, 07:35 pm",
+            "-- \u2014 [Jacory Croskey-Merritt](http://www.espn.com/nfl/player/_/id/4575131/jacory-croskey-merritt) ran for two touchdowns, Washington took advantage of six turnovers by Arizona and the Commanders overcame a slow start for a 27-17 win on Sunday over the Cardinals, who lost a franchise-record 12th straight home game.\n\nWashington (5-5-1) won its third in a row to remain two games behind the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) for the NFC East lead."
+          ],
+          "title": "Commanders 27-17 Cardinals (Nov 29, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-12-jaguars-37-titans-20",
+          "excerpts": [
+            "**JACKSONVILLE** \u2013 The Jaguars got done what they needed to get done.\n\nThey did it with an early offensive flurry and a few late stops, playing through multiple key injuries for a key division victory as November turns into December.\n\nChris Rodriguez Jr. rushed for three touchdowns and quarterback Trevor Lawrence ran for another, with the AFC South-leading Jaguars overcoming an early deficit before pulling away for a 37-20 victory over the Tennessee Titans on a gray, cool Sunday at EverBank Stadium."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 37, Tennessee Titans 20"
+        },
+        {
+          "url": "https://www.nfl.com/standings",
+          "excerpts": [
+            "|[Tennessee Titans Titans](https://www.nfl.com/teams/tennessee-titans/) |1 |10 |0 |0\\.091 |217 |327 |\\-110 |0 - 5 - 0 |1 - 5 - 0 |1 - 3 - 0 |0\\.250 |1 - 7 - 0 |0\\.125 |0 - 3 - 0 |5L |0 - 5 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        },
+        {
+          "url": "https://www.nfl.com/teams/washington-commanders",
+          "excerpts": [
+            "# Washington Commanders News, Scores, Stats, Schedule | NFL.com\n\nWashington Commanders\n\n2nd NFC East\n\n5 - 5 - 1\n\n[Buy Gear](https://store.washingtonfootball.com/)"
+          ],
+          "title": "Washington Commanders News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/commanders-at-titans-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Washington Commanders, TOTAL TURNOVER DIFFERENTIAL, +12, ranked 1st.\n\n\\+12\n\n1ST\n\nTOTAL TURNOVER DIFFERENTIAL\n\nTennessee Titans, TOTAL TURNOVER DIFFERENTIAL, -2, ranked 19th.\n\n\\-2\n\n19TH"
+          ],
+          "title": "Washington Commanders at Tennessee Titans 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NFL player statistics list Jayden Daniels\u2019s passing and rushing totals. Cam Ward\u2019s 2026 player statistics list 2,215 passing yards, 11 touchdowns, and six interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/jayden-daniels/stats",
+          "excerpts": [
+            "|2025 |Washington Commanders |7 |7 |114 |188 |1262 |6\\.7 |8 |3 |18 |79 |88\\.1 |58 |278 |4\\.8 |2 |3 |2 |\n|2026 |Washington Commanders |9 |9 |182 |278 |1948 |7 |10 |3 |21 |128 |93\\.3 |53 |362 |6\\.8 |2 |2 |1 |\n|TOTAL | |33 |33 |627 |946 |6778 |7\\.2 |43 |15 |86 |445 |95\\.7 |259 |1531 |5\\.9 |10 |10 |3 |"
+          ],
+          "title": "Jayden Daniels Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/player/_/id/4688380/cam-ward",
+          "excerpts": [
+            "[Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes)\n* Draft Info\n  \n  2025: Rd 1, Pk 1 (TEN)\n* Status\n  \n  Active\n\n## 2026 regular season stats\n\n* YDS\n  \n  2,215\n  \n  19th\n  \n  TD\n  \n  11\n  \n  21st\n  \n  INT\n  \n  6\n  \n  Tied-13th\n  \n  QBR\n  \n  56\\.8\n  \n  18th\n\n* [Overview](https://www.espn.com/nfl/player/_/id/4688380/cam-ward)"
+          ],
+          "title": "Cam Ward - Tennessee Titans Quarterback - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The NFL game page lists Tennessee as 1-10, or one win and ten losses.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/commanders-at-titans-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nWashington Commanders\n\nWAS\n\nWashington Commanders\n\nCOMMANDERS\n\nWashington Commanders\n\nWASHINGTON\n\nCOMMANDERS\n\n5-5-1\n\n5 wins, 5 losses, 1 tie\n\nTennessee Titans\n\nTEN\n\nTennessee Titans\n\nTITANS\n\nTennessee Titans\n\nTENNESSEE\n\nTITANS\n\n1-10\n\n1 win, 10 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nWashington Commanders\n\nTennessee Titans\n\nWashington Commanders, POINTS PER GAME, 22.3, ranked 15th.\n\n22\\.3\n\n15TH\n\nPOINTS PER GAME\n\nTennessee Titans, POINTS PER GAME, 19.7, ranked 25th.\n\n19\\.7\n\n25TH"
+          ],
+          "title": "Washington Commanders at Tennessee Titans 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game page identifies Tennessee as the Tennessee Titans and places it in the home-team position for this matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/commanders-at-titans-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nWashington Commanders\n\nWAS\n\nWashington Commanders\n\nCOMMANDERS\n\nWashington Commanders\n\nWASHINGTON\n\nCOMMANDERS\n\n5-5-1\n\n5 wins, 5 losses, 1 tie\n\nTennessee Titans\n\nTEN\n\nTennessee Titans\n\nTITANS\n\nTennessee Titans\n\nTENNESSEE\n\nTITANS\n\n1-10\n\n1 win, 10 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nWashington Commanders\n\nTennessee Titans\n\nWashington Commanders, POINTS PER GAME, 22.3, ranked 15th.\n\n22\\.3\n\n15TH\n\nPOINTS PER GAME\n\nTennessee Titans, POINTS PER GAME, 19.7, ranked 25th.\n\n19\\.7\n\n25TH"
+          ],
+          "title": "Washington Commanders at Tennessee Titans 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The official schedule lists the Week 13 game at Tennessee for Sunday, December 6. The stated current date is December 1, so the scheduled game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/schedule",
+          "excerpts": [
+            "**WEEK 13** \u00b7 Sun 12/06 \u00b7 1:00 PM EST\n\nAT\n\nTitans\n\nTennessee Titans\n\nCBS\n\nBIG 100.3 FM\n\n[Add to Calendar](https://stanzacal.com/nfl-washington/)\n\nNissan Stadium"
+          ],
+          "title": "Commanders 2026 Schedule: NFL Season Schedule"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The recap reports Washington\u2019s 27-17 Week 12 win over Arizona and says it was the team\u2019s third consecutive victory.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873092",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873092)\n\n# Commanders shake off slow start, force 6 turnovers in 27-17 win over Cardinals\n\n* * *\n\nBy AP\n\nNov 29, 2026, 07:35 pm",
+            "-- \u2014 [Jacory Croskey-Merritt](http://www.espn.com/nfl/player/_/id/4575131/jacory-croskey-merritt) ran for two touchdowns, Washington took advantage of six turnovers by Arizona and the Commanders overcame a slow start for a 27-17 win on Sunday over the Cardinals, who lost a franchise-record 12th straight home game.\n\nWashington (5-5-1) won its third in a row to remain two games behind the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) for the NFC East lead."
+          ],
+          "title": "Commanders 27-17 Cardinals (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The game report records Jacksonville\u2019s 37-20 win over Tennessee, and the standings show Tennessee\u2019s five-game losing streak.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-12-jaguars-37-titans-20",
+          "excerpts": [
+            "**JACKSONVILLE** \u2013 The Jaguars got done what they needed to get done.\n\nThey did it with an early offensive flurry and a few late stops, playing through multiple key injuries for a key division victory as November turns into December.\n\nChris Rodriguez Jr. rushed for three touchdowns and quarterback Trevor Lawrence ran for another, with the AFC South-leading Jaguars overcoming an early deficit before pulling away for a 37-20 victory over the Tennessee Titans on a gray, cool Sunday at EverBank Stadium."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 37, Tennessee Titans 20"
+        },
+        {
+          "url": "https://www.nfl.com/standings",
+          "excerpts": [
+            "|[Tennessee Titans Titans](https://www.nfl.com/teams/tennessee-titans/) |1 |10 |0 |0\\.091 |217 |327 |\\-110 |0 - 5 - 0 |1 - 5 - 0 |1 - 3 - 0 |0\\.250 |1 - 7 - 0 |0\\.125 |0 - 3 - 0 |5L |0 - 5 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The NFL team page lists Washington second in the NFC East at 5-5-1; the recap says the team remained two games behind the division lead.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/washington-commanders",
+          "excerpts": [
+            "# Washington Commanders News, Scores, Stats, Schedule | NFL.com\n\nWashington Commanders\n\n2nd NFC East\n\n5 - 5 - 1\n\n[Buy Gear](https://store.washingtonfootball.com/)"
+          ],
+          "title": "Washington Commanders News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873092",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873092)\n\n# Commanders shake off slow start, force 6 turnovers in 27-17 win over Cardinals\n\n* * *\n\nBy AP\n\nNov 29, 2026, 07:35 pm",
+            "-- \u2014 [Jacory Croskey-Merritt](http://www.espn.com/nfl/player/_/id/4575131/jacory-croskey-merritt) ran for two touchdowns, Washington took advantage of six turnovers by Arizona and the Commanders overcame a slow start for a 27-17 win on Sunday over the Cardinals, who lost a franchise-record 12th straight home game.\n\nWashington (5-5-1) won its third in a row to remain two games behind the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) for the NFC East lead."
+          ],
+          "title": "Commanders 27-17 Cardinals (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The NFL matchup page lists Washington\u2019s +12 turnover differential as first-ranked and Tennessee\u2019s -2 as 19th-ranked.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/commanders-at-titans-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Washington Commanders, TOTAL TURNOVER DIFFERENTIAL, +12, ranked 1st.\n\n\\+12\n\n1ST\n\nTOTAL TURNOVER DIFFERENTIAL\n\nTennessee Titans, TOTAL TURNOVER DIFFERENTIAL, -2, ranked 19th.\n\n\\-2\n\n19TH"
+          ],
+          "title": "Washington Commanders at Tennessee Titans 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The NFL player-stat table lists Daniels with 1,948 passing yards, 10 passing touchdowns, three interceptions, 362 rushing yards, and two rushing touchdowns for 2026.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/jayden-daniels/stats",
+          "excerpts": [
+            "|2025 |Washington Commanders |7 |7 |114 |188 |1262 |6\\.7 |8 |3 |18 |79 |88\\.1 |58 |278 |4\\.8 |2 |3 |2 |\n|2026 |Washington Commanders |9 |9 |182 |278 |1948 |7 |10 |3 |21 |128 |93\\.3 |53 |362 |6\\.8 |2 |2 |1 |\n|TOTAL | |33 |33 |627 |946 |6778 |7\\.2 |43 |15 |86 |445 |95\\.7 |259 |1531 |5\\.9 |10 |10 |3 |"
+          ],
+          "title": "Jayden Daniels Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "Ward\u2019s 2026 regular-season statistics list 2,215 passing yards, 11 touchdowns, and six interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/_/id/4688380/cam-ward",
+          "excerpts": [
+            "[Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes)\n* Draft Info\n  \n  2025: Rd 1, Pk 1 (TEN)\n* Status\n  \n  Active\n\n## 2026 regular season stats\n\n* YDS\n  \n  2,215\n  \n  19th\n  \n  TD\n  \n  11\n  \n  21st\n  \n  INT\n  \n  6\n  \n  Tied-13th\n  \n  QBR\n  \n  56\\.8\n  \n  18th\n\n* [Overview](https://www.espn.com/nfl/player/_/id/4688380/cam-ward)"
+          ],
+          "title": "Cam Ward - Tennessee Titans Quarterback - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "players_to_watch",
+      "players_to_watch.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "On Sunday, the Tennessee Titans host the Washington Commanders in Tennessee. The Titans are 1-10, and the Commanders are 5-5-1. Keep a watchful eye on Jayden Daniels, who has 1,948 passing yards and 10 passing touchdowns! Washington is 2 games behind the NFC East lead. Can the Commanders move closer to the top?",
+    "big_words": [
+      {
+        "word": "watchful",
+        "definition": "Paying close attention to what is happening.",
+        "example": "Zoe kept a watchful eye on the cups at her lemonade stand."
+      }
+    ],
+    "opener": "Start by setting the scene: where the game is and when.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1055,
+        "output": 221
+      }
+    ]
+  }
+}

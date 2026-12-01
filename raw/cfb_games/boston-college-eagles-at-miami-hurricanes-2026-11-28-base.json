@@ -1,0 +1,443 @@
+{
+  "run_id": "trun_bd5aff7f279040eaade5b8d63e195525",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 127.5,
+  "input": {
+    "away_team": "Boston College Eagles",
+    "home_team": "Miami Hurricanes",
+    "game_date": "2026-11-28",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Boston College Eagles",
+    "key_plays": [
+      "Q1 5:48: Darian Mensah 33-yard TD pass to Cooper Barkate.",
+      "Q2 8:11: Darian Mensah 5-yard TD pass to Cooper Barkate.",
+      "Q2 4:31: Darian Mensah 23-yard TD pass to Vandrevius Jacobs.",
+      "Q3 6:09: Bo MacCormack III 16-yard TD run; Johnathan Montague Jr. ran in the two-point conversion.",
+      "Q4 1:55: Javian Mallory 1-yard rushing TD."
+    ],
+    "away_score": 11,
+    "storyline": "Miami finished 11-1 and unbeaten in ACC play at 9-0, then advanced to face Wake Forest in the ACC title game. The Hurricanes also had three 100-yard receivers in a game for the first time since 2012.",
+    "top_performers": [
+      {
+        "stat_line": "29 of 40, 431 yards, 5 TD, 0 INT",
+        "team": "Miami Hurricanes",
+        "name": "Darian Mensah"
+      },
+      {
+        "stat_line": "8 receptions, 173 yards, 0 TD",
+        "team": "Miami Hurricanes",
+        "name": "Daylyn Upshaw"
+      },
+      {
+        "stat_line": "8 receptions, 113 yards, 2 TD",
+        "team": "Miami Hurricanes",
+        "name": "Cooper Barkate"
+      },
+      {
+        "stat_line": "101 receiving yards, 2 TD",
+        "team": "Miami Hurricanes",
+        "name": "Vandrevius Jacobs"
+      }
+    ],
+    "home_record_after": "11-1",
+    "tough_day": [
+      {
+        "stat_line": "7 of 19, 67 yards, 2 INT",
+        "team": "Boston College Eagles",
+        "name": "Mason McKenzie"
+      }
+    ],
+    "away_record_after": "5-7",
+    "home_team": "Miami Hurricanes",
+    "home_score": 45
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game page labels the matchup final and shows the completed quarter-by-quarter score, confirming that the game was played to a final score.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "[Gamecast](https://www.espn.com/college-football/game/_/gameId/401856874/baylor-houston) [Box Score](https://www.espn.com/college-football/boxscore/_/gameId/401856874) [* BAY 27 * 18 HOU 30](https://www.espn.com/college-football/game/_/gameId/401856874/baylor-houston) Final [Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard) [](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles) [Boston College Eagles Boston College BC](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles) 5-7 , 3-5 ACC 11 5-7 , 3-5 ACC Final |  | 1 | 2 | 3 | 4 | T | | [Boston College](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles) BC | 3 | 0 | 8 | 0 | 11 | | [Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) MIA | 7 | 21 | 10 | 7 | 45 |"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The final recap identifies Boston College Eagles as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858311",
+          "excerpts": [
+            "[Boston College Eagles Boston College BC](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles)\n\n5-7 , 3-5 ACC\n\n11\n\n5-7 , 3-5 ACC\n\nFinal\n\n| |1 |2 |3 |4 |T |"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The scoring-play listing gives the quarter, game clock, scorer or passer and receiver, and scoring description for the listed plays.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Field Goal 7:52 - 1st 3 BC 0 MIA Luca Lombardo 40 Yd Field Goal 7 plays, 25 yards, 2:40 Touchdown 5:48 - 1st 3 BC 7 MIA Cooper Barkate 33 Yd pass from Darian Mensah (Jake Weinberg Kick) 5 plays, 77 yards, 1:57 2nd Quarter Touchdown 8:11 - 2nd 3 BC 14 MIA Cooper Barkate 5 Yd pass from Darian Mensah (Jake Weinberg Kick) 12 plays, 81 yards, 6:40 Touchdown 4:31 - 2nd 3 BC 21 MIA Vandrevius Jacobs 23 Yd pass from Darian Mensah (Jake Weinberg Kick) 3 plays, 63 yards, 1:23 Touchdown 2:09 - 2nd 3 BC 28 MIA Israel Briggs 10 Yd pass from Darian Mensah (Jake Weinberg Kick) 4 plays, 25 yards, 1:25 3rd Quarter Field Goal 11:56 - 3rd 3 BC 31 MIA Jake Weinberg 41 Yd Field Goal 9 plays, 52 yards, 3:04 Touchdown 6:09 - 3rd 11 BC 31 MIA Bo MacCormack III 16 Yd Run (Johnathan Montague Jr. Run for Two-Point Conversion) 11 plays, 75 yards, 5:47 Touchdown 2:47 - 3rd 11 BC 38 MIA Vandrevius Jacobs 18 Yd pass from Darian Mensah (Jake Weinberg Kick) 5 plays, 80 yards, 3:16 4th Quarter Touchdown 1:55 - 4th 11 BC 45 MIA Javian Mallory 1 Yd Run (Jack Olsen Kick) 12 plays, 42 yards, 7:36"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final scoreboard row for Boston College shows 11 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "[Boston College](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles) BC | 3 | 0 | 8 | 0 | 11 |"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states Miami's 11-1, 9-0 ACC record, its upcoming ACC title game against Wake Forest, and the first-time-since-2012 milestone for three 100-yard receivers.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858311",
+          "excerpts": [
+            "Darian Mensah](http://www.espn.com/college-football/player/_/id/5121169/darian-mensah) tied a career-high with five touchdown passes and threw for 431 yards, [Vandrevius Jacobs](http://www.espn.com/college-football/player/_/id/4870842/vandrevius-jacobs) and [Cooper Barkate](http://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) each caught a pair of scoring throws and No. 4 Miami rolled past Boston College 45-11 on Saturday \u2014 the final tune-up before playing for the Atlantic Coast Conference title next weekend."
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The game log and recap report Mensah's passing total, Upshaw's receptions and yardage, Barkate's receiving line, and Jacobs' receiving yardage and two scoring catches.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/gamelog/_/id/5121169/darian-mensah",
+          "excerpts": [
+            "/_/id/103/boston-college-eagles \"Team - Boston College Eagles\") |[W 45-11](https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami) |29 |40 |431 |72\\.5 |5 |0 |42 |1 |204\\.3 |94\\.9 |2 |\\-4 |\\-2.0 |0 |2 |\n|Total | | |296 |394 |3,748 |75\\.1 |34 |4 |63 |14 |181\\.4 |87\\.2 |48 |164 |3\\.4 |2 |34 |\n\n### Glossary\n\n* ATT: Passing Attempts\n* AVG: Yards Per Rush Attempt"
+          ],
+          "title": "Darian Mensah 2026 Stats per Game - NCAAF - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5164365/daylyn-upshaw",
+          "excerpts": [
+            "|Sat 11/28 |vs BC [BC](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles \"Team - Boston College Eagles\") |[W 45-11](https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami) |8 |173 |21\\.6 |0 |37 |\n\nLatest News"
+          ],
+          "title": "Daylyn Upshaw - Miami Hurricanes Wide Receiver - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/4804878/cooper-barkate",
+          "excerpts": [
+            "|Sat 11/28 |vs BC [BC](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles \"Team - Boston College Eagles\") |[W 45-11](https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami) |8 |113 |14\\.1 |2 |42 |\n\nLatest News"
+          ],
+          "title": "Cooper Barkate - Miami Hurricanes Wide Receiver - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858311",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/college-football/video/_/gameId/401858311)\n\n# Mensah throws for 431 yards and 5 TDs, No. 4 Miami rolls past Boston College 45-11\n\n* * *\n\nBy AP\n\nNov 28, 2026, 03:31 pm\n\nFacebook Facebook Messenger Twitter Email\n\nMIAMI GARDENS, Fla. -- \u2014 [Darian Mensah](http://www.espn.com/college-football/player/_/id/5121169/darian-mensah) tied a career-high with five touchdown passes and threw for 431 yards, [Vandrevius Jacobs](http://www.espn.com/college-football/player/_/id/4870842/vandrevius-jacobs) and [Cooper Barkate](http://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) each caught a pair of scoring throws and No. 4 Miami rolled past Boston College 45-11 on Saturday.\n\nDaylin Upshaw caught eight passes for 173 yards for Miami (11-1, 9-0 Atlantic Coast Conference, No. 7 CFP). Upshaw, Barkate (113) and Jacobs (101) gave the Hurricanes three 100-yard receivers in a game for the first time since 2012."
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final recap lists Miami at 11-1 after the game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858311",
+          "excerpts": [
+            "[Miami Hurricanes Miami MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes)\n\n11-1 , 9-0 ACC\n\n45\n\n11-1 , 9-0 ACC\n\n## Boston College Eagles @ Miami Hurricanes"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The game leaders list McKenzie at 7 of 19 for 67 yards with two interceptions; the roster listing gives his full name.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "[BC](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles) [MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) Passing Yards [67 M. McKenzie QB 7/19, 2 INT 67](https://www.espn.com/college-football/player/_/id/5307005/mason-mckenzie) Passing Yards [431 D. Mensah QB 29/40, 5 TD 431](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah) Rushing Yards [69 B."
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://espn.com/college-football/boxscore/_/gameId/401858311",
+          "excerpts": [
+            "|[Mason McKenzie](https://espn.com/college-football/player/_/id/5307005/mason-mckenzie) \\#10 |\n|team |\n\n|CAR |YDS |AVG |TD |LONG |\n| --- | --- | --- | --- | --- |\n|10 |28 |2\\.8 |0 |5 |\n|6 |3 |0\\.5 |0 |16 |"
+          ],
+          "title": "Boston College vs. Miami (Nov 28, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final recap lists Boston College at 5-7 after the game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858311",
+          "excerpts": [
+            "[Boston College Eagles Boston College BC](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles)\n\n5-7 , 3-5 ACC\n\n11\n\n5-7 , 3-5 ACC\n\nFinal\n\n| |1 |2 |3 |4 |T |"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The final recap identifies Miami Hurricanes as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858311",
+          "excerpts": [
+            "[Miami Hurricanes Miami MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes)\n\n11-1 , 9-0 ACC\n\n45\n\n11-1 , 9-0 ACC\n\n## Boston College Eagles @ Miami Hurricanes"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final scoreboard row for Miami shows 45 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "[Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) MIA | 7 | 21 | 10 | 7 | 45 |"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring listing records the first-quarter 5:48 touchdown pass from Mensah to Barkate for 33 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Field Goal 7:52 - 1st 3 BC 0 MIA Luca Lombardo 40 Yd Field Goal 7 plays, 25 yards, 2:40 Touchdown 5:48 - 1st 3 BC 7 MIA Cooper Barkate 33 Yd pass from Darian Mensah (Jake Weinberg Kick) 5 plays, 77 yards, 1:57 2nd Quarter Touchdown 8:11 - 2nd 3 BC 14 MIA Cooper Barkate 5 Yd pass from Darian Mensah (Jake Weinberg Kick) 12 plays, 81 yards, 6:40 Touchdown 4:31 - 2nd 3 BC 21 MIA Vandrevius Jacobs 23 Yd pass from Darian Mensah (Jake Weinberg Kick) 3 plays, 63 yards, 1:23 Touchdown 2:09 - 2nd 3 BC 28 MIA Israel Briggs 10 Yd pass from Darian Mensah (Jake Weinberg Kick) 4 plays, 25 yards, 1:25 3rd Quarter Field Goal 11:56 - 3rd 3 BC 31 MIA Jake Weinberg 41 Yd Field Goal 9 plays, 52 yards, 3:04 Touchdown 6:09 - 3rd 11 BC 31 MIA Bo MacCormack III 16 Yd Run (Johnathan Montague Jr. Run for Two-Point Conversion) 11 plays, 75 yards, 5:47 Touchdown 2:47 - 3rd 11 BC 38 MIA Vandrevius Jacobs 18 Yd pass from Darian Mensah (Jake Weinberg Kick) 5 plays, 80 yards, 3:16 4th Quarter Touchdown 1:55 - 4th 11 BC 45 MIA Javian Mallory 1 Yd Run (Jack Olsen Kick) 12 plays, 42 yards, 7:36"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring listing records the second-quarter 8:11 five-yard touchdown pass from Mensah to Barkate.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Field Goal 7:52 - 1st 3 BC 0 MIA Luca Lombardo 40 Yd Field Goal 7 plays, 25 yards, 2:40 Touchdown 5:48 - 1st 3 BC 7 MIA Cooper Barkate 33 Yd pass from Darian Mensah (Jake Weinberg Kick) 5 plays, 77 yards, 1:57 2nd Quarter Touchdown 8:11 - 2nd 3 BC 14 MIA Cooper Barkate 5 Yd pass from Darian Mensah (Jake Weinberg Kick) 12 plays, 81 yards, 6:40 Touchdown 4:31 - 2nd 3 BC 21 MIA Vandrevius Jacobs 23 Yd pass from Darian Mensah (Jake Weinberg Kick) 3 plays, 63 yards, 1:23 Touchdown 2:09 - 2nd 3 BC 28 MIA Israel Briggs 10 Yd pass from Darian Mensah (Jake Weinberg Kick) 4 plays, 25 yards, 1:25 3rd Quarter Field Goal 11:56 - 3rd 3 BC 31 MIA Jake Weinberg 41 Yd Field Goal 9 plays, 52 yards, 3:04 Touchdown 6:09 - 3rd 11 BC 31 MIA Bo MacCormack III 16 Yd Run (Johnathan Montague Jr. Run for Two-Point Conversion) 11 plays, 75 yards, 5:47 Touchdown 2:47 - 3rd 11 BC 38 MIA Vandrevius Jacobs 18 Yd pass from Darian Mensah (Jake Weinberg Kick) 5 plays, 80 yards, 3:16 4th Quarter Touchdown 1:55 - 4th 11 BC 45 MIA Javian Mallory 1 Yd Run (Jack Olsen Kick) 12 plays, 42 yards, 7:36"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring listing records the second-quarter 4:31 23-yard touchdown pass from Mensah to Jacobs.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Field Goal 7:52 - 1st 3 BC 0 MIA Luca Lombardo 40 Yd Field Goal 7 plays, 25 yards, 2:40 Touchdown 5:48 - 1st 3 BC 7 MIA Cooper Barkate 33 Yd pass from Darian Mensah (Jake Weinberg Kick) 5 plays, 77 yards, 1:57 2nd Quarter Touchdown 8:11 - 2nd 3 BC 14 MIA Cooper Barkate 5 Yd pass from Darian Mensah (Jake Weinberg Kick) 12 plays, 81 yards, 6:40 Touchdown 4:31 - 2nd 3 BC 21 MIA Vandrevius Jacobs 23 Yd pass from Darian Mensah (Jake Weinberg Kick) 3 plays, 63 yards, 1:23 Touchdown 2:09 - 2nd 3 BC 28 MIA Israel Briggs 10 Yd pass from Darian Mensah (Jake Weinberg Kick) 4 plays, 25 yards, 1:25 3rd Quarter Field Goal 11:56 - 3rd 3 BC 31 MIA Jake Weinberg 41 Yd Field Goal 9 plays, 52 yards, 3:04 Touchdown 6:09 - 3rd 11 BC 31 MIA Bo MacCormack III 16 Yd Run (Johnathan Montague Jr. Run for Two-Point Conversion) 11 plays, 75 yards, 5:47 Touchdown 2:47 - 3rd 11 BC 38 MIA Vandrevius Jacobs 18 Yd pass from Darian Mensah (Jake Weinberg Kick) 5 plays, 80 yards, 3:16 4th Quarter Touchdown 1:55 - 4th 11 BC 45 MIA Javian Mallory 1 Yd Run (Jack Olsen Kick) 12 plays, 42 yards, 7:36"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring listing records MacCormack's third-quarter touchdown run and the two-point conversion by Montague Jr.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Field Goal 7:52 - 1st 3 BC 0 MIA Luca Lombardo 40 Yd Field Goal 7 plays, 25 yards, 2:40 Touchdown 5:48 - 1st 3 BC 7 MIA Cooper Barkate 33 Yd pass from Darian Mensah (Jake Weinberg Kick) 5 plays, 77 yards, 1:57 2nd Quarter Touchdown 8:11 - 2nd 3 BC 14 MIA Cooper Barkate 5 Yd pass from Darian Mensah (Jake Weinberg Kick) 12 plays, 81 yards, 6:40 Touchdown 4:31 - 2nd 3 BC 21 MIA Vandrevius Jacobs 23 Yd pass from Darian Mensah (Jake Weinberg Kick) 3 plays, 63 yards, 1:23 Touchdown 2:09 - 2nd 3 BC 28 MIA Israel Briggs 10 Yd pass from Darian Mensah (Jake Weinberg Kick) 4 plays, 25 yards, 1:25 3rd Quarter Field Goal 11:56 - 3rd 3 BC 31 MIA Jake Weinberg 41 Yd Field Goal 9 plays, 52 yards, 3:04 Touchdown 6:09 - 3rd 11 BC 31 MIA Bo MacCormack III 16 Yd Run (Johnathan Montague Jr. Run for Two-Point Conversion) 11 plays, 75 yards, 5:47 Touchdown 2:47 - 3rd 11 BC 38 MIA Vandrevius Jacobs 18 Yd pass from Darian Mensah (Jake Weinberg Kick) 5 plays, 80 yards, 3:16 4th Quarter Touchdown 1:55 - 4th 11 BC 45 MIA Javian Mallory 1 Yd Run (Jack Olsen Kick) 12 plays, 42 yards, 7:36"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring listing records Mallory's fourth-quarter one-yard rushing touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Field Goal 7:52 - 1st 3 BC 0 MIA Luca Lombardo 40 Yd Field Goal 7 plays, 25 yards, 2:40 Touchdown 5:48 - 1st 3 BC 7 MIA Cooper Barkate 33 Yd pass from Darian Mensah (Jake Weinberg Kick) 5 plays, 77 yards, 1:57 2nd Quarter Touchdown 8:11 - 2nd 3 BC 14 MIA Cooper Barkate 5 Yd pass from Darian Mensah (Jake Weinberg Kick) 12 plays, 81 yards, 6:40 Touchdown 4:31 - 2nd 3 BC 21 MIA Vandrevius Jacobs 23 Yd pass from Darian Mensah (Jake Weinberg Kick) 3 plays, 63 yards, 1:23 Touchdown 2:09 - 2nd 3 BC 28 MIA Israel Briggs 10 Yd pass from Darian Mensah (Jake Weinberg Kick) 4 plays, 25 yards, 1:25 3rd Quarter Field Goal 11:56 - 3rd 3 BC 31 MIA Jake Weinberg 41 Yd Field Goal 9 plays, 52 yards, 3:04 Touchdown 6:09 - 3rd 11 BC 31 MIA Bo MacCormack III 16 Yd Run (Johnathan Montague Jr. Run for Two-Point Conversion) 11 plays, 75 yards, 5:47 Touchdown 2:47 - 3rd 11 BC 38 MIA Vandrevius Jacobs 18 Yd pass from Darian Mensah (Jake Weinberg Kick) 5 plays, 80 yards, 3:16 4th Quarter Touchdown 1:55 - 4th 11 BC 45 MIA Javian Mallory 1 Yd Run (Jack Olsen Kick) 12 plays, 42 yards, 7:36"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "Mensah's game log reports 29 completions on 40 attempts, 431 passing yards, five touchdowns, and no interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/gamelog/_/id/5121169/darian-mensah",
+          "excerpts": [
+            "/_/id/103/boston-college-eagles \"Team - Boston College Eagles\") |[W 45-11](https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami) |29 |40 |431 |72\\.5 |5 |0 |42 |1 |204\\.3 |94\\.9 |2 |\\-4 |\\-2.0 |0 |2 |\n|Total | | |296 |394 |3,748 |75\\.1 |34 |4 |63 |14 |181\\.4 |87\\.2 |48 |164 |3\\.4 |2 |34 |\n\n### Glossary\n\n* ATT: Passing Attempts\n* AVG: Yards Per Rush Attempt"
+          ],
+          "title": "Darian Mensah 2026 Stats per Game - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "Upshaw's game log reports eight receptions for 173 yards and zero receiving touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5164365/daylyn-upshaw",
+          "excerpts": [
+            "|Sat 11/28 |vs BC [BC](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles \"Team - Boston College Eagles\") |[W 45-11](https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami) |8 |173 |21\\.6 |0 |37 |\n\nLatest News"
+          ],
+          "title": "Daylyn Upshaw - Miami Hurricanes Wide Receiver - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "Barkate's game log reports eight receptions, 113 yards, and two touchdowns; the recap names him as one of Miami's three 100-yard receivers.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/4804878/cooper-barkate",
+          "excerpts": [
+            "|Sat 11/28 |vs BC [BC](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles \"Team - Boston College Eagles\") |[W 45-11](https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami) |8 |113 |14\\.1 |2 |42 |\n\nLatest News"
+          ],
+          "title": "Cooper Barkate - Miami Hurricanes Wide Receiver - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50628042/2026-power-rankings-top-25-rivalry-week",
+          "excerpts": [
+            "Saturday's 45-11 home win over [Boston College](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles) . Three wide receivers -- [Cooper Barkate](https://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) , [Daylyn Upshaw](https://www.espn.com/college-football/player/_/id/5164365/daylyn-upshaw) and [Vandrevius Jacobs](https://www.espn.com/college-football/player/_/id/4870842/vandrevius-jacobs) \\-- finished with more than 100 yards; it was the first time Miami had three 100-yard receivers in a game since 2012. Miami has now won 11 games in back-to-back seasons for the first time since 2000 to 2003."
+          ],
+          "title": "College football Power Rankings - Rivalry Week changes top 25 - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The recap names Vandrevius Jacobs, reports 101 receiving yards, and says he caught two scoring passes.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858311",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/college-football/video/_/gameId/401858311)\n\n# Mensah throws for 431 yards and 5 TDs, No. 4 Miami rolls past Boston College 45-11\n\n* * *\n\nBy AP\n\nNov 28, 2026, 03:31 pm\n\nFacebook Facebook Messenger Twitter Email\n\nMIAMI GARDENS, Fla. -- \u2014 [Darian Mensah](http://www.espn.com/college-football/player/_/id/5121169/darian-mensah) tied a career-high with five touchdown passes and threw for 431 yards, [Vandrevius Jacobs](http://www.espn.com/college-football/player/_/id/4870842/vandrevius-jacobs) and [Cooper Barkate](http://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) each caught a pair of scoring throws and No. 4 Miami rolled past Boston College 45-11 on Saturday.\n\nDaylin Upshaw caught eight passes for 173 yards for Miami (11-1, 9-0 Atlantic Coast Conference, No. 7 CFP). Upshaw, Barkate (113) and Jacobs (101) gave the Hurricanes three 100-yard receivers in a game for the first time since 2012."
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The game leaders report McKenzie completed 7 of 19 passes for 67 yards and threw two interceptions; the roster listing identifies him as Mason McKenzie.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "[BC](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles) [MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) Passing Yards [67 M. McKenzie QB 7/19, 2 INT 67](https://www.espn.com/college-football/player/_/id/5307005/mason-mckenzie) Passing Yards [431 D. Mensah QB 29/40, 5 TD 431](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah) Rushing Yards [69 B."
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://espn.com/college-football/boxscore/_/gameId/401858311",
+          "excerpts": [
+            "|[Mason McKenzie](https://espn.com/college-football/player/_/id/5307005/mason-mckenzie) \\#10 |\n|team |\n\n|CAR |YDS |AVG |TD |LONG |\n| --- | --- | --- | --- | --- |\n|10 |28 |2\\.8 |0 |5 |\n|6 |3 |0\\.5 |0 |16 |"
+          ],
+          "title": "Boston College vs. Miami (Nov 28, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_score",
+      "away_team",
+      "game_was_played",
+      "home_record_after",
+      "home_score",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Javian Mallory ran 1 yard for the game's last touchdown! No. 7 Miami beat Boston College 45-11 in Florida. Darian Mensah zipped 5 touchdown passes in the dominant win. Cooper Barkate and Vandrevius Jacobs each caught 2. Bo MacCormack III ran for a Boston College touchdown. Miami finished 11-1 and went 9-0 in ACC play. Next up: Wake Forest in the ACC title game.",
+    "big_words": [
+      {
+        "word": "dominant",
+        "definition": "In control and much stronger than the other side.",
+        "example": "Mateo was dominant at recess, scoring 3 goals in his soccer game."
+      }
+    ],
+    "opener": "Start with how the game ended: the last big moment.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1287,
+        "output": 201
+      }
+    ]
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "run_id": "trun_64eebd575c494505a226479f5082f5a6",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 132.9,
+  "input": {
+    "away_team": "Denver Broncos",
+    "home_team": "Pittsburgh Steelers",
+    "game_date": "2026-11-27",
+    "season": 2026,
+    "week": 12
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Denver Broncos",
+    "key_plays": [
+      "Q1 6:03: T.J. Watt recovered Bo Nix\u2019s fumble in the end zone for a touchdown.",
+      "Q1 1:40: Mason Rudolph threw a 22-yard touchdown pass to DK Metcalf.",
+      "Q2 11:10: Alex Singleton tackled Jaylen Warren in the end zone for a safety.",
+      "Q2 1:44: Jalen Ramsey intercepted Bo Nix and returned it 36 yards for a touchdown.",
+      "Q4 11:19: Chris Boswell made a 33-yard field goal."
+    ],
+    "away_score": 5,
+    "storyline": "Pittsburgh responded to a chaotic week following Aaron Rodgers\u2019 departure with Mason Rudolph at quarterback, ending Denver\u2019s six-game winning streak in a 27\u20135 win. Denver finished 8\u20133 and remained tied with Kansas City atop the AFC West after Kansas City lost on Thanksgiving.",
+    "top_performers": [
+      {
+        "stat_line": "9/15, 142 yards, 1 TD, 0 INT",
+        "team": "Pittsburgh Steelers",
+        "name": "Mason Rudolph"
+      },
+      {
+        "stat_line": "3 receptions, 36 yards, 1 TD",
+        "team": "Pittsburgh Steelers",
+        "name": "DK Metcalf"
+      },
+      {
+        "stat_line": "1 fumble recovery, 1 TD",
+        "team": "Pittsburgh Steelers",
+        "name": "T.J. Watt"
+      },
+      {
+        "stat_line": "1 INT, 36-yard interception-return TD",
+        "team": "Pittsburgh Steelers",
+        "name": "Jalen Ramsey"
+      }
+    ],
+    "home_record_after": "7-4",
+    "tough_day": [
+      {
+        "stat_line": "22/40, 169 yards, 0 TD, 2 INT, 3-37",
+        "team": "Denver Broncos",
+        "name": "Bo Nix"
+      }
+    ],
+    "away_record_after": "8-3",
+    "home_team": "Pittsburgh Steelers",
+    "home_score": 27
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game listing shows the Broncos-Steelers matchup as final on November 27, and the accompanying gamebook records the completed score.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873083",
+          "excerpts": [
+            "* CAR\n  \n  5-5\n* TB\n  \n  3-7\n\nTues\n\n1:15 AM\n\nESPN\n\n[Full Scoreboard \u00bb](https://www.espn.com/nfl/scoreboard)\n\n[](https://www.espn.com/nfl/team/_/name/den/denver-broncos)\n\n[Denver Broncos Broncos DEN](https://www.espn.com/nfl/team/_/name/den/denver-broncos)\n\n8-3 , 3-3 Away\n\n5\n\n8-3 , 3-3 Away\n\nFinal",
+            "|[Broncos](https://www.espn.com/nfl/team/_/name/den/denver-broncos) DEN |0 |5 |0 |0 |5 |\n|[Steelers](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) PIT |14 |10 |0 |3 |27 |\n\n[](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers)",
+            "7-4 , 5-0 Home\n\n# Denver Broncos @ Pittsburgh Steelers\n\n* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873083/broncos-steelers)\n\n* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873083)",
+            "#### 8:00 PM, November 27, 2026\n\n#### Acrisure Stadium\n\nPittsburgh, PA\n\n#### Attendance: 66,902\n\n#### Where to Watch\n\nPrime Video\n\n#### Officiating Crew\n\nDown Judge: Sarah Thomas\n\nReferee: Brad Allen"
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The gamebook identifies Denver as the visitor, establishing it as the away team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795866526/gamecenter/abbf352d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Denver Broncos 0 5 0 0 0 5 HOME: Pittsburgh Steelers 14 10 0 3 0 27"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring summary lists the game\u2019s touchdowns, safety, field goals, quarters, and scoring times; the selected plays are the game\u2019s most consequential scoring events.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795866526/gamecenter/abbf352d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home** Steelers T.Watt fumble recovery in end zone (C.Boswell kick) 0 7 1 6:03 Steelers D.Metcalf 22 yd. pass from M.Rudolph (C.Boswell kick) (4-85, 2:06) 0 14 1 1:40 Broncos J.Warren tackled in end zone by A.Singleton for a Safety 2 14 2 11:10 Broncos W.Lutz 44 yd. Field Goal (11-40, 6:04) 5 14 2 5:06 Steelers C.Boswell 47 yd. Field Goal (9-43, 3:15) 5 17 2 1:51 Steelers J.Ramsey 36 yd. interception return (C.Boswell kick) 5 24 2 1:33 Steelers C.Boswell 33 yd. Field Goal (7-42, 3:39) 5 27 4 11:16"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The gamebook\u2019s visitor score line gives Denver 0, 5, 0, 0 and a total of 5.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795866526/gamecenter/abbf352d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Denver Broncos 0 5 0 0 0 5 HOME: Pittsburgh Steelers 14 10 0 3 0 27 **1 2 3 4 OT Total**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap describes Rodgers\u2019 departure and Rudolph taking over, states that Pittsburgh ended Denver\u2019s six-game winning streak, and notes Denver\u2019s AFC West position after Kansas City\u2019s Thanksgiving loss.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873083",
+          "excerpts": [
+            "At the end of a chaotic week that saw quarterback [](https://apnews.com/article/pittsburgh-steelers-aaron-rodgers-mike-mccarthy-fc3541d64c60a659f06a87653e96c247) [Aaron Rodgers](http://www.espn.com/nfl/player/_/id/8439/aaron-rodgers) ' highly public departure thanks to an apparently long-simmering rift with McCarthy \u2014 a turn of events that former coach Mike Tomlin [called a \u201cdumpster fire\u201d](https://apnews.com/article/tomlin-rodgers-mccarthy-steelers-f5fa350a46c3f40db1d9d72086f9d904) and threatened to turn one of the league's most stable franchises into a punchline \u2014 it felt on some level like \u201cThe Steeler Way\u201d was at stake. Those left to navigate the fallout responded with a dominant 27-5 victory over the [Denver Broncos](http://www.espn.com/nfl/team/_/name/den/denver-broncos) that will turn down the volume, at least for a week. ... It's one reason longtime defensive captain Cam Heyward and star outside linebacker [T.J. Watt](http://www.espn.com/nfl/player/_/id/3045282/tj-watt) urged their teammates to \u201cstay present\u201d on a gloomy, rainy afternoon. ... Watt recovered a fumble by [Bo Nix](http://www.espn.com/nfl/player/_/id/4426338/bo-nix) in the end zone for a touchdown, [Jalen Ramsey](http://www.espn.com/nfl/player/_/id/3045373/jalen-ramsey) intercepted Nix and returned it for a score, and [Mason Rudolph](http://www.espn.com/nfl/player/_/id/3116407/mason-rudolph) played mistake-free football while taking over for Rodgers in yet another of his increasingly long list of starts made under difficult circumstances. Rudolph \u2014 who completed 9 of 15 passes for 142 yards, including a beautiful 22-yard touchdown toss to [DK Metcalf](http://www.espn.com/nfl/player/_/id/4047650/dk-metcalf) \u2014 credited McCarthy for putting in the time to get him up to speed. \u201cProud of the way our team rallied around him and made it known that, like, \u2018Dude, we\u2019re behind you and let\u2019s block out the noise, let\u2019s go win a game,\u2019\u201d Rudolph said. Pittsburgh (7-4) ended Denver's six-game winning streak by harassing Nix into numerous mistakes in a steady rain, playing with the kind of energy that was lacking during losses to Cincinnati and Philadelphia that set the stage for Rodgers' stunning",
+            "Rudolph followed by directing a quick 85-yard drive, connecting with rookie [Germie Bernard](http://www.espn.com/nfl/player/_/id/4685261/germie-bernard) for a 58-yard catch-and-run, then lofted a back-shoulder fade to Metcalf that gave the Steelers their first 14-0 first-quarter lead since 2019. It was more than enough against the Broncos (8-3), who never really threatened to move into sole possession of first place in the AFC West after Kansas City lost at Buffalo on Thanksgiving night."
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The gamebook provides the passing, receiving, and interception statistics, as well as the Steelers\u2019 fumble-recovery touchdown; the selected performances are supported by those recorded stats and scoring plays.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795866526/gamecenter/abbf352d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** B.Nix 169 0 40 22 3/37 2 44.7 M.Rudolph 142 1 15 9 1/12 0 113.8 58 22 15 142 1 9 1/12 0 113.8 22 169 0 40 3/37 2 44.7 Total Total 58 22 **PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** J.Coleman 46 5.8 0 8 10 D.Metcalf 36 12.0 1 3 4 **22** 17 J.Waddle 53 10.6 0 5 8 G.Bernard 58 58.0 0 1 2 58 22 P.Bryant 42 10.5 0 4 7 R.Wilson 37 37.0 0 1 1 37 17 A.Trautman 17 8.5 0 2 2 M.Pittman 7 7.0 0 1 2 7 14 N.Adkins 6 6.0 0 1 2 R.Dowdle 3 3.0 0 1 1 3 6 C.Sutton 4 4.0 0 1 8 P.Freiermuth 1 1.0 0 1 1 1 4 T.Franklin 1 1.0 0 1 1 J.Warren 0 0.0 0 1 2 0 1 E.Engram 0 0.0 0 0 2 0 22 169 7.7 22 0 Total 40 9 142 15.8 58 1 Total 13 **INTERCEPTIONS NO YDS LG TD AVG INTERCEPTIONS NO YDS LG TD AVG** J.Ramsey 36 36.0 1 1 **36** D.Everette 20 20.0 0 1 20 Total 0 0 0 0 0 Total 56 28.0 36 1 2",
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home** Steelers T.Watt fumble recovery in end zone (C.Boswell kick) 0 7 1 6:03"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final game listing gives Pittsburgh\u2019s postgame record as 7-4.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873083",
+          "excerpts": [
+            "* CAR\n  \n  5-5\n* TB\n  \n  3-7\n\nTues\n\n1:15 AM\n\nESPN\n\n[Full Scoreboard \u00bb](https://www.espn.com/nfl/scoreboard)\n\n[](https://www.espn.com/nfl/team/_/name/den/denver-broncos)\n\n[Denver Broncos Broncos DEN](https://www.espn.com/nfl/team/_/name/den/denver-broncos)\n\n8-3 , 3-3 Away\n\n5\n\n8-3 , 3-3 Away\n\nFinal",
+            "|[Broncos](https://www.espn.com/nfl/team/_/name/den/denver-broncos) DEN |0 |5 |0 |0 |5 |\n|[Steelers](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) PIT |14 |10 |0 |3 |27 |\n\n[](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers)",
+            "7-4 , 5-0 Home\n\n# Denver Broncos @ Pittsburgh Steelers\n\n* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873083/broncos-steelers)\n\n* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873083)",
+            "#### 8:00 PM, November 27, 2026\n\n#### Acrisure Stadium\n\nPittsburgh, PA\n\n#### Attendance: 66,902\n\n#### Where to Watch\n\nPrime Video\n\n#### Officiating Crew\n\nDown Judge: Sarah Thomas\n\nReferee: Brad Allen"
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The box score records Bo Nix\u2019s 22 completions on 40 attempts, 169 yards, no touchdowns, two interceptions, and three sacks for 37 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873083",
+          "excerpts": [
+            "| [Bo Nix](https://www.espn.com/nfl/player/_/id/4426338/bo-nix) #10 | | team | | C/ATT | YDS | TD | INT | SACKS | | 22/40 | 169 | 0 | 2 | 3-37 |"
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final game listing gives Denver\u2019s postgame record as 8-3.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873083",
+          "excerpts": [
+            "* CAR\n  \n  5-5\n* TB\n  \n  3-7\n\nTues\n\n1:15 AM\n\nESPN\n\n[Full Scoreboard \u00bb](https://www.espn.com/nfl/scoreboard)\n\n[](https://www.espn.com/nfl/team/_/name/den/denver-broncos)\n\n[Denver Broncos Broncos DEN](https://www.espn.com/nfl/team/_/name/den/denver-broncos)\n\n8-3 , 3-3 Away\n\n5\n\n8-3 , 3-3 Away\n\nFinal",
+            "|[Broncos](https://www.espn.com/nfl/team/_/name/den/denver-broncos) DEN |0 |5 |0 |0 |5 |\n|[Steelers](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) PIT |14 |10 |0 |3 |27 |\n\n[](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers)",
+            "7-4 , 5-0 Home\n\n# Denver Broncos @ Pittsburgh Steelers\n\n* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873083/broncos-steelers)\n\n* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873083)",
+            "#### 8:00 PM, November 27, 2026\n\n#### Acrisure Stadium\n\nPittsburgh, PA\n\n#### Attendance: 66,902\n\n#### Where to Watch\n\nPrime Video\n\n#### Officiating Crew\n\nDown Judge: Sarah Thomas\n\nReferee: Brad Allen"
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The gamebook labels Pittsburgh as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795866526/gamecenter/abbf352d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Denver Broncos 0 5 0 0 0 5 HOME: Pittsburgh Steelers 14 10 0 3 0 27"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The gamebook\u2019s home score line gives Pittsburgh 14, 10, 0, 3 and a total of 27.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795866526/gamecenter/abbf352d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Denver Broncos 0 5 0 0 0 5 HOME: Pittsburgh Steelers 14 10 0 3 0 27 **1 2 3 4 OT Total**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The play-by-play records Watt recovering Nix\u2019s fumble in the end zone for a touchdown; the recap identifies Watt by his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795866526/gamecenter/abbf352d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(6:10) (Shotgun) B.Nix sacked at DEN 6 for -13 yards. FUMBLES, RECOVERED by PIT-T.Watt at DEN -3. TOUCHDOWN.** 3-15-DEN 19"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873083",
+          "excerpts": [
+            "It's one reason longtime defensive captain Cam Heyward and star outside linebacker [T.J. Watt](http://www.espn.com/nfl/player/_/id/3045282/tj-watt) urged their teammates to \u201cstay present\u201d on a gloomy, rainy afternoon. ... Watt recovered a fumble by [Bo Nix](http://www.espn.com/nfl/player/_/id/4426338/bo-nix) in the end zone for a touchdown, [Jalen Ramsey](http://www.espn.com/nfl/player/_/id/3045373/jalen-ramsey) intercepted Nix and returned it for a score, and [Mason Rudolph](http://www.espn.com/nfl/player/_/id/3116407/mason-rudolph) played mistake-free football while taking over for Rodgers in yet another of his increasingly long list of starts made under difficult circumstances."
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records the 22-yard Rudolph-to-Metcalf touchdown, and the recap spells out both players\u2019 names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795866526/gamecenter/abbf352d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Steelers D.Metcalf 22 yd. pass from M.Rudolph (C.Boswell kick) (4-85, 2:06) 0 14"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873083",
+          "excerpts": [
+            "Rudolph \u2014 who completed 9 of 15 passes for 142 yards, including a beautiful 22-yard touchdown toss to [DK Metcalf](http://www.espn.com/nfl/player/_/id/4047650/dk-metcalf) \u2014 credited McCarthy for putting in the time to get him up to speed. \u201cProud of the way our team rallied around him and made it known that, like, \u2018Dude, we\u2019re behind you and let\u2019s block out the noise, let\u2019s go win a game,\u2019\u201d Rudolph said."
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records the safety, and the recap identifies Alex Singleton and Jaylen Warren in its description of the play.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795866526/gamecenter/abbf352d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Broncos J.Warren tackled in end zone by A.Singleton for a Safety 2 14 2 11:10"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873083",
+          "excerpts": [
+            "Save for a second-quarter safety by linebacker [Alex Singleton](http://www.espn.com/nfl/player/_/id/2612151/alex-singleton) when he tackled running back [Jaylen Warren](http://www.espn.com/nfl/player/_/id/4569987/jaylen-warren) in the Pittsburgh end zone, the Broncos mustered little on a day they managed just 205 yards while Nix took three sacks and tossed two picks. \u201cI think early on, we gave them opportunities for momentum and that falls on me,\u201d Denver coach Sean Payton said. \u201cSo, we can only lose the game once, but we got to learn from it and lick our wounds.\u201d That's something the Steelers spent the 48 hours before kickoff doing."
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The play-by-play records the interception and 36-yard return for a touchdown; the recap gives Ramsey\u2019s full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795866526/gamecenter/abbf352d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(1:44) (Shotgun) B.Nix pass short right intended for J.Waddle INTERCEPTED by J.Ramsey at DEN 36. J.Ramsey for 36 yards, TOUCHDOWN.** 1-10-DEN 28"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873083",
+          "excerpts": [
+            "Watt recovered a fumble by [Bo Nix](http://www.espn.com/nfl/player/_/id/4426338/bo-nix) in the end zone for a touchdown, [Jalen Ramsey](http://www.espn.com/nfl/player/_/id/3045373/jalen-ramsey) intercepted Nix and returned it for a score, and [Mason Rudolph](http://www.espn.com/nfl/player/_/id/3116407/mason-rudolph) played mistake-free football while taking over for Rodgers in yet another of his increasingly long list of starts made under difficult circumstances."
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play records a successful 33-yard field goal at 11:19 of the fourth quarter, and the game highlights identify the kicker as Chris Boswell.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795866526/gamecenter/abbf352d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**(11:19) C.Boswell 33 yard field goal is GOOD, Center-C.Kuntz, Holder-C.Johnston.** 4-6-DEN 15 Timeout at 11:16. **DEN 5 PIT 27, 7 plays, 42 yards, 3:39 drive, 3:44 elapsed**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/games/broncos-at-steelers-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Skip to main content\n\nDenver Broncos\n\nDEN\n\nDenver Broncos\n\nBRONCOS\n\nDenver Broncos\n\nDENVER\n\nBRONCOS\n\nHidden Score\n\nPittsburgh Steelers\n\nPIT\n\nPittsburgh Steelers\n\nSTEELERS\n\nPittsburgh Steelers\n\nPITTSBURGH\n\nSTEELERS\n\nHidden Score\n\nFinal\n\nWEEK 12\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n## HIGHLIGHTS\n\n3:29\n\nPLAYER HIGHLIGHT\n\nSteelers' best defensive plays in dominant performance vs. Broncos | Week 12 5:51\n\nGAME HIGHLIGHT\n\nBroncos vs. Steelers highlights | Week 12 0:24\n\nIN GAME HIGHLIGHT\n\nEverette snatches Bo Nix pass for 20-yard return 0:09\n\nIN GAME HIGHLIGHT\n\nCam Heyward sacks Bo Nix for 6-yard loss 0:08\n\nIN GAME HIGHLIGHT\n\nPat Bryant secures 15-yard pass from Bo Nix in Pittsburgh 0:07\n\nIN GAME HIGHLIGHT\n\nSteelers increase their lead with Chris Boswell 33-yard FG 0:40\n\nIN GAME HIGHLIGHT\n\nMason Rudolph heaves 37-yard dart to Roman Wilson for red zone access 0:30\n\nIN GAME HIGHLIGHT"
+          ],
+          "title": "Denver Broncos at Pittsburgh Steelers 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The box score lists Rudolph\u2019s passing line as 9/15, 142 yards, one touchdown, and no interceptions; the recap identifies him as Mason Rudolph.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873083",
+          "excerpts": [
+            "| [Mason Rudolph](https://www.espn.com/nfl/player/_/id/3116407/mason-rudolph) #2 | | team | | C/ATT | YDS | TD | INT | SACKS | | 9/15 | 142 | 1 | 0 | 1-12 |"
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873083",
+          "excerpts": [
+            "Rudolph \u2014 who completed 9 of 15 passes for 142 yards, including a beautiful 22-yard touchdown toss to [DK Metcalf](http://www.espn.com/nfl/player/_/id/4047650/dk-metcalf) \u2014 credited McCarthy for putting in the time to get him up to speed. \u201cProud of the way our team rallied around him and made it known that, like, \u2018Dude, we\u2019re behind you and let\u2019s block out the noise, let\u2019s go win a game,\u2019\u201d Rudolph said."
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The gamebook records Metcalf\u2019s receiving totals and touchdown, and the recap spells out his name and notes the 22-yard scoring catch.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795866526/gamecenter/abbf352d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** J.Coleman 46 5.8 0 8 10 D.Metcalf 36 12.0 1 3 4 **22** 17"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873083",
+          "excerpts": [
+            "Rudolph \u2014 who completed 9 of 15 passes for 142 yards, including a beautiful 22-yard touchdown toss to [DK Metcalf](http://www.espn.com/nfl/player/_/id/4047650/dk-metcalf) \u2014 credited McCarthy for putting in the time to get him up to speed. \u201cProud of the way our team rallied around him and made it known that, like, \u2018Dude, we\u2019re behind you and let\u2019s block out the noise, let\u2019s go win a game,\u2019\u201d Rudolph said."
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The official scoring summary credits Watt with a fumble-recovery touchdown, and the recap identifies him as T.J. Watt.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795866526/gamecenter/abbf352d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home** Steelers T.Watt fumble recovery in end zone (C.Boswell kick) 0 7 1 6:03"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873083",
+          "excerpts": [
+            "It's one reason longtime defensive captain Cam Heyward and star outside linebacker [T.J. Watt](http://www.espn.com/nfl/player/_/id/3045282/tj-watt) urged their teammates to \u201cstay present\u201d on a gloomy, rainy afternoon. ... Watt recovered a fumble by [Bo Nix](http://www.espn.com/nfl/player/_/id/4426338/bo-nix) in the end zone for a touchdown, [Jalen Ramsey](http://www.espn.com/nfl/player/_/id/3045373/jalen-ramsey) intercepted Nix and returned it for a score, and [Mason Rudolph](http://www.espn.com/nfl/player/_/id/3116407/mason-rudolph) played mistake-free football while taking over for Rodgers in yet another of his increasingly long list of starts made under difficult circumstances."
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The play-by-play records Ramsey\u2019s interception and 36-yard touchdown return; the recap supplies his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795866526/gamecenter/abbf352d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(1:44) (Shotgun) B.Nix pass short right intended for J.Waddle INTERCEPTED by J.Ramsey at DEN 36. J.Ramsey for 36 yards, TOUCHDOWN.** 1-10-DEN 28"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873083",
+          "excerpts": [
+            "Watt recovered a fumble by [Bo Nix](http://www.espn.com/nfl/player/_/id/4426338/bo-nix) in the end zone for a touchdown, [Jalen Ramsey](http://www.espn.com/nfl/player/_/id/3045373/jalen-ramsey) intercepted Nix and returned it for a score, and [Mason Rudolph](http://www.espn.com/nfl/player/_/id/3116407/mason-rudolph) played mistake-free football while taking over for Rodgers in yet another of his increasingly long list of starts made under difficult circumstances."
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The box score directly gives Nix\u2019s completion-attempt, yardage, touchdown, interception, and sack totals.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873083",
+          "excerpts": [
+            "| [Bo Nix](https://www.espn.com/nfl/player/_/id/4426338/bo-nix) #10 | | team | | C/ATT | YDS | TD | INT | SACKS | | 22/40 | 169 | 0 | 2 | 3-37 |"
+          ],
+          "title": "Steelers 27-5 Broncos (Nov 27, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Who could stop Denver? The Steelers did it in Pittsburgh, winning 27-5! T.J. Watt grabbed a fumble in the end zone for a touchdown. Mason Rudolph zipped a 22-yard touchdown pass to DK Metcalf. Jalen Ramsey snagged a pass and raced 36 yards for another score. Pittsburgh\u2019s dominant win ended Denver\u2019s run of 6 straight wins. The Broncos stayed tied with Kansas City atop the AFC West.",
+    "big_words": [
+      {
+        "word": "dominant",
+        "definition": "So strong that others have a hard time keeping up.",
+        "example": "Jamal was dominant at cookie baking, filling three trays with treats."
+      }
+    ],
+    "opener": "Start with a short question a fan might ask, then answer it.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1198,
+        "output": 181
+      }
+    ]
+  }
+}

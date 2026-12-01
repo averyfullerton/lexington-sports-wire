@@ -1,0 +1,512 @@
+{
+  "run_id": "trun_64eebd575c494505ae23cc7c7d76fc6d",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 132.2,
+  "input": {
+    "away_team": "Carolina Panthers",
+    "home_team": "Tampa Bay Buccaneers",
+    "game_date": "2026-11-30",
+    "season": 2026,
+    "week": 12
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Carolina Panthers",
+    "key_plays": [
+      "Q2 12:35: Chuba Hubbard 3-yard rushing touchdown",
+      "Q2 1:57: Bryce Young 9-yard touchdown pass to Mitchell Evans",
+      "Q3 14:45: Bucky Irving 69-yard rushing touchdown",
+      "Q3 3:54: Bryce Young 15-yard touchdown pass to Jalen Coker",
+      "Q4 12:38: Chuba Hubbard 1-yard rushing touchdown"
+    ],
+    "away_score": 38,
+    "storyline": "Carolina improved to 6-5 and opened a three-game lead in the NFC South with six games left. Tampa Bay fell to 3-8 and lost its third straight.",
+    "top_performers": [
+      {
+        "stat_line": "25 carries, 198 rushing yards, 3 TD",
+        "team": "Carolina Panthers",
+        "name": "Chuba Hubbard"
+      },
+      {
+        "stat_line": "22 of 29, 304 yards, 2 TD, 0 INT",
+        "team": "Carolina Panthers",
+        "name": "Bryce Young"
+      },
+      {
+        "stat_line": "6 receptions, 162 yards, 1 TD",
+        "team": "Carolina Panthers",
+        "name": "Jalen Coker"
+      },
+      {
+        "stat_line": "15 carries, 144 rushing yards, 2 TD",
+        "team": "Tampa Bay Buccaneers",
+        "name": "Bucky Irving"
+      },
+      {
+        "stat_line": "7 receptions, 74 yards, 1 TD",
+        "team": "Tampa Bay Buccaneers",
+        "name": "Emeka Egbuka"
+      }
+    ],
+    "home_record_after": "3-8",
+    "tough_day": [
+      {
+        "stat_line": "2 interceptions",
+        "team": "Tampa Bay Buccaneers",
+        "name": "Baker Mayfield"
+      }
+    ],
+    "away_record_after": "6-5",
+    "home_team": "Tampa Bay Buccaneers",
+    "home_score": 20
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary gives the date as November 30, 2026, and lists the visitor and home quarter-by-quarter totals, including a completed 38\u201320 score.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Carolina Panthers 3 14 14 7 0 38 HOME: Tampa Bay Buccaneers 0 7 13 0 0 20",
+            "Date: Monday, 11/30/2026"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game summary identifies Carolina Panthers as the visitor.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Carolina Panthers 3 14 14 7 0 38"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring summary records the quarter, time, scoring player, and touchdown details for each listed play. Player-name sources support expanding the initials used in the game summary.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Panthers C.Hubbard 3 yd. run (R.Fitzgerald kick) (6-69, 3:00) 10 0 2 12:35",
+            "Panthers M.Evans 9 yd. pass from B.Young (R.Fitzgerald kick) (8-91, 4:30) 17 0 2 1:57",
+            "Buccaneers B.Irving 69 yd. run (C.McLaughlin kick) (1-69, 0:15) 17 14 3 14:45",
+            "Panthers J.Coker 15 yd. pass from B.Young (R.Fitzgerald kick) (5-48, 2:33) 31 14 3 3:54",
+            "Panthers C.Hubbard 1 yd. run (R.Fitzgerald kick) (5-81, 2:23) 38 20 4 12:38"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official game summary lists Carolina\u2019s total as 38.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Carolina Panthers 3 14 14 7 0 38"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The NFL recap reports Carolina at 6-5, a three-game division advantage with six games remaining, and Tampa Bay at 3-8 after its third consecutive loss.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/panthers-buccaneers-on-monday-night-football-what-we-learned-from-carolina-s-38-20-winpanthers-buccaneers-on-monday-night-football-what-we-learned-from-carolina-s-38-20-win",
+          "excerpts": [
+            "SCORE\n\n38\n\n[Carolina Panthers 6-5](https://www.nfl.com/teams/carolina-panthers)\n\nSCORE\n\n20\n\n[Tampa Bay Buccaneers 3-8](https://www.nfl.com/teams/tampa-bay-buccaneers)",
+            "Chuba Hubbard ran wild, and the Bryce Young-Jalen Coker connection was electric.\n\nThe Panthers triplets highlighted an all-around stellar evening for the Panthers as they thumped the host Buccaneers on Monday night.\n\nWith the win -- which saw Hubbard score three touchdowns and Young throw two -- the Panthers took an overwhelming lead in the NFC South, taking a three-game advantage over the rest of the division with six games to play.\n\nThe Bucs got another stellar outing from Bucky Irving, but Baker Mayfield struggled with two interceptions and Tampa Bay lost its third in a row, while Carolina moved above .500 -- the first team to do so since the Panthers were 3-2."
+          ],
+          "title": "Panthers-Buccaneers on 'Monday Night Football': What We Learned from Carolina's 38-20 winPanthers-Buccaneers on 'Monday Night Football': What We Learned from Carolina's 38-20 win | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official game summary supplies the rushing, passing, and receiving figures. The roster and game-highlight records identify the players by full name; together these support the five listed performances.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "C.Hubbard 198 7.9 3 25 71 B.Irving 144 9.6 2 15 **69**",
+            "B.Young 304 2 29 22 2/5 0 132.0 B.Mayfield 323 1 46 31 6/48 2 76.6 26 60",
+            "J.Coker 162 27.0 1 6 7 E.Egbuka 74 10.6 1 7 9 19 60"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/teams/carolina-panthers/roster",
+          "excerpts": [
+            "|[Chuba Hubbard](https://www.nfl.com/players/chuba-hubbard/) |30 |RB |ACT |73 |210 |6 |Oklahoma State |\n|[Robert Hunt](https://www.nfl.com/players/robert-hunt-2/) |50 |G |ACT |78 |323 |7 |Louisiana-Lafayette |\n|[Lee Hunter](https://www.nfl.com/players/lee-hunter/) |92 |DT |ACT |75 |318 |R |Texas Tech |",
+            "|[Jalen Coker](https://www.nfl.com/players/jalen-coker/) |18 |WR |ACT |75 |213 |3 |Holy Cross |\n|[Keith Cooper Jr.](https://www.nfl.com/players/keith-cooper/) | |DE |TRC |77 |285 |1 |Houston |"
+          ],
+          "title": "Carolina Panthers 2026 Player Roster | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers",
+          "excerpts": [
+            "10\n\nCAR\n\n0\n\nTB\n\nChuba Hubbard 3 Yd Rush (Ryan Fitzgerald Kick)\n\n6 plays, 69 yards, 3:00\n\nTouchdown\n\n1:57 - 2nd\n\n17\n\nCAR\n\n0\n\nTB\n\nMitchell Evans 9 Yd pass from Bryce Young (Ryan Fitzgerald Kick)",
+            "## Chuba Hubbard rushes for three scores as Panthers take down Bucs\n* 0:22\n  \n  ## Baker Mayfield picked off at goal line for 2nd INT\n* 0:35\n  \n  ## Chuba Hubbard crosses the goal line for his 3rd TD\n* 0:22\n  \n  ## Bucky Irving's 2nd rushing TD pulls the Bucs closer\n* 0:33\n  \n  ## Jalen Coker makes an amazing TD grab to pad the Panthers' lead\n\n[## Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs \u2014 Chuba Hubbard, Bryce Young and Jalen Coker had their way against a top defense to give the Carolina Panthers a stranglehold in the NFC South. Dec 1, 2026, 05:37 am - AP](https://www.espn.com/nfl/recap/_/gameId/401873094)"
+          ],
+          "title": "Panthers 38-20 Buccaneers (Nov 30, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/video?gameId=401873094",
+          "excerpts": [
+            "0:22\n\n## Emeka Egbuka hauls in the strike from Baker Mayfield for a Bucs TD\n\n0:19\n\n## Bryce Young fires a dart to Mitchell Evans for a Panthers TD\n\n0:37\n\n## Chuba Hubbard finds pay dirt after a huge gain into the red zone\n\n1:17\n\n## Bryce Young brags on Chuba Hubbard after wild performance on MNF\n\n## Game Information\n\n#### 1:15 AM, December 1, 2026"
+          ],
+          "title": "Panthers 38-20 Buccaneers (Nov 30, 2026) Video Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame score-and-record listing gives Tampa Bay\u2019s record as 3-8.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/panthers-buccaneers-on-monday-night-football-what-we-learned-from-carolina-s-38-20-winpanthers-buccaneers-on-monday-night-football-what-we-learned-from-carolina-s-38-20-win",
+          "excerpts": [
+            "SCORE\n\n38\n\n[Carolina Panthers 6-5](https://www.nfl.com/teams/carolina-panthers)\n\nSCORE\n\n20\n\n[Tampa Bay Buccaneers 3-8](https://www.nfl.com/teams/tampa-bay-buccaneers)"
+          ],
+          "title": "Panthers-Buccaneers on 'Monday Night Football': What We Learned from Carolina's 38-20 winPanthers-Buccaneers on 'Monday Night Football': What We Learned from Carolina's 38-20 win | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The NFL recap specifically says Baker Mayfield struggled with two interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/panthers-buccaneers-on-monday-night-football-what-we-learned-from-carolina-s-38-20-winpanthers-buccaneers-on-monday-night-football-what-we-learned-from-carolina-s-38-20-win",
+          "excerpts": [
+            "Chuba Hubbard ran wild, and the Bryce Young-Jalen Coker connection was electric.\n\nThe Panthers triplets highlighted an all-around stellar evening for the Panthers as they thumped the host Buccaneers on Monday night.\n\nWith the win -- which saw Hubbard score three touchdowns and Young throw two -- the Panthers took an overwhelming lead in the NFC South, taking a three-game advantage over the rest of the division with six games to play.\n\nThe Bucs got another stellar outing from Bucky Irving, but Baker Mayfield struggled with two interceptions and Tampa Bay lost its third in a row, while Carolina moved above .500 -- the first team to do so since the Panthers were 3-2."
+          ],
+          "title": "Panthers-Buccaneers on 'Monday Night Football': What We Learned from Carolina's 38-20 winPanthers-Buccaneers on 'Monday Night Football': What We Learned from Carolina's 38-20 win | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame score-and-record listing gives Carolina\u2019s record as 6-5.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/panthers-buccaneers-on-monday-night-football-what-we-learned-from-carolina-s-38-20-winpanthers-buccaneers-on-monday-night-football-what-we-learned-from-carolina-s-38-20-win",
+          "excerpts": [
+            "SCORE\n\n38\n\n[Carolina Panthers 6-5](https://www.nfl.com/teams/carolina-panthers)\n\nSCORE\n\n20\n\n[Tampa Bay Buccaneers 3-8](https://www.nfl.com/teams/tampa-bay-buccaneers)"
+          ],
+          "title": "Panthers-Buccaneers on 'Monday Night Football': What We Learned from Carolina's 38-20 winPanthers-Buccaneers on 'Monday Night Football': What We Learned from Carolina's 38-20 win | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary identifies Tampa Bay Buccaneers as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Tampa Bay Buccaneers 0 7 13 0 0 20"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official game summary lists Tampa Bay\u2019s total as 20.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Tampa Bay Buccaneers 0 7 13 0 0 20"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The official scoring summary lists Hubbard\u2019s 3-yard touchdown at 12:35 of the second quarter; the Panthers roster gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Panthers C.Hubbard 3 yd. run (R.Fitzgerald kick) (6-69, 3:00) 10 0 2 12:35"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/teams/carolina-panthers/roster",
+          "excerpts": [
+            "|[Chuba Hubbard](https://www.nfl.com/players/chuba-hubbard/) |30 |RB |ACT |73 |210 |6 |Oklahoma State |\n|[Robert Hunt](https://www.nfl.com/players/robert-hunt-2/) |50 |G |ACT |78 |323 |7 |Louisiana-Lafayette |\n|[Lee Hunter](https://www.nfl.com/players/lee-hunter/) |92 |DT |ACT |75 |318 |R |Texas Tech |"
+          ],
+          "title": "Carolina Panthers 2026 Player Roster | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The official summary records the second-quarter touchdown pass from Young to Evans at 1:57; the game listing spells out their names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Panthers M.Evans 9 yd. pass from B.Young (R.Fitzgerald kick) (8-91, 4:30) 17 0 2 1:57"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers",
+          "excerpts": [
+            "10\n\nCAR\n\n0\n\nTB\n\nChuba Hubbard 3 Yd Rush (Ryan Fitzgerald Kick)\n\n6 plays, 69 yards, 3:00\n\nTouchdown\n\n1:57 - 2nd\n\n17\n\nCAR\n\n0\n\nTB\n\nMitchell Evans 9 Yd pass from Bryce Young (Ryan Fitzgerald Kick)"
+          ],
+          "title": "Panthers 38-20 Buccaneers (Nov 30, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The official scoring summary records Irving\u2019s 69-yard touchdown run at 14:45 of the third quarter, and the game highlights give his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Buccaneers B.Irving 69 yd. run (C.McLaughlin kick) (1-69, 0:15) 17 14 3 14:45"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers",
+          "excerpts": [
+            "## Chuba Hubbard rushes for three scores as Panthers take down Bucs\n* 0:22\n  \n  ## Baker Mayfield picked off at goal line for 2nd INT\n* 0:35\n  \n  ## Chuba Hubbard crosses the goal line for his 3rd TD\n* 0:22\n  \n  ## Bucky Irving's 2nd rushing TD pulls the Bucs closer\n* 0:33\n  \n  ## Jalen Coker makes an amazing TD grab to pad the Panthers' lead\n\n[## Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs \u2014 Chuba Hubbard, Bryce Young and Jalen Coker had their way against a top defense to give the Carolina Panthers a stranglehold in the NFC South. Dec 1, 2026, 05:37 am - AP](https://www.espn.com/nfl/recap/_/gameId/401873094)"
+          ],
+          "title": "Panthers 38-20 Buccaneers (Nov 30, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The official scoring summary records Coker\u2019s 15-yard touchdown reception at 3:54 of the third quarter; the Panthers roster gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Panthers J.Coker 15 yd. pass from B.Young (R.Fitzgerald kick) (5-48, 2:33) 31 14 3 3:54"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/teams/carolina-panthers/roster",
+          "excerpts": [
+            "|[Jalen Coker](https://www.nfl.com/players/jalen-coker/) |18 |WR |ACT |75 |213 |3 |Holy Cross |\n|[Keith Cooper Jr.](https://www.nfl.com/players/keith-cooper/) | |DE |TRC |77 |285 |1 |Houston |"
+          ],
+          "title": "Carolina Panthers 2026 Player Roster | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The official summary records Hubbard\u2019s 1-yard touchdown run at 12:38 of the fourth quarter; the Panthers roster gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Panthers C.Hubbard 1 yd. run (R.Fitzgerald kick) (5-81, 2:23) 38 20 4 12:38"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/teams/carolina-panthers/roster",
+          "excerpts": [
+            "|[Chuba Hubbard](https://www.nfl.com/players/chuba-hubbard/) |30 |RB |ACT |73 |210 |6 |Oklahoma State |\n|[Robert Hunt](https://www.nfl.com/players/robert-hunt-2/) |50 |G |ACT |78 |323 |7 |Louisiana-Lafayette |\n|[Lee Hunter](https://www.nfl.com/players/lee-hunter/) |92 |DT |ACT |75 |318 |R |Texas Tech |"
+          ],
+          "title": "Carolina Panthers 2026 Player Roster | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The official rushing table lists Hubbard with 25 carries, 198 yards, and three touchdowns; the roster supplies his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "C.Hubbard 198 7.9 3 25 71 B.Irving 144 9.6 2 15 **69**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/teams/carolina-panthers/roster",
+          "excerpts": [
+            "|[Chuba Hubbard](https://www.nfl.com/players/chuba-hubbard/) |30 |RB |ACT |73 |210 |6 |Oklahoma State |\n|[Robert Hunt](https://www.nfl.com/players/robert-hunt-2/) |50 |G |ACT |78 |323 |7 |Louisiana-Lafayette |\n|[Lee Hunter](https://www.nfl.com/players/lee-hunter/) |92 |DT |ACT |75 |318 |R |Texas Tech |"
+          ],
+          "title": "Carolina Panthers 2026 Player Roster | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The official passing table gives Young\u2019s completion, yardage, touchdown, and interception figures, and the game listing identifies him as Bryce Young.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "B.Young 304 2 29 22 2/5 0 132.0 B.Mayfield 323 1 46 31 6/48 2 76.6 26 60"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers",
+          "excerpts": [
+            "10\n\nCAR\n\n0\n\nTB\n\nChuba Hubbard 3 Yd Rush (Ryan Fitzgerald Kick)\n\n6 plays, 69 yards, 3:00\n\nTouchdown\n\n1:57 - 2nd\n\n17\n\nCAR\n\n0\n\nTB\n\nMitchell Evans 9 Yd pass from Bryce Young (Ryan Fitzgerald Kick)"
+          ],
+          "title": "Panthers 38-20 Buccaneers (Nov 30, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The official receiving table lists Coker with six receptions, 162 yards, and one touchdown; the roster supplies his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "J.Coker 162 27.0 1 6 7 E.Egbuka 74 10.6 1 7 9 19 60"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/teams/carolina-panthers/roster",
+          "excerpts": [
+            "|[Jalen Coker](https://www.nfl.com/players/jalen-coker/) |18 |WR |ACT |75 |213 |3 |Holy Cross |\n|[Keith Cooper Jr.](https://www.nfl.com/players/keith-cooper/) | |DE |TRC |77 |285 |1 |Houston |"
+          ],
+          "title": "Carolina Panthers 2026 Player Roster | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The official rushing table lists Irving with 15 carries, 144 yards, and two touchdowns; the game highlights spell out his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "C.Hubbard 198 7.9 3 25 71 B.Irving 144 9.6 2 15 **69**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers",
+          "excerpts": [
+            "## Chuba Hubbard rushes for three scores as Panthers take down Bucs\n* 0:22\n  \n  ## Baker Mayfield picked off at goal line for 2nd INT\n* 0:35\n  \n  ## Chuba Hubbard crosses the goal line for his 3rd TD\n* 0:22\n  \n  ## Bucky Irving's 2nd rushing TD pulls the Bucs closer\n* 0:33\n  \n  ## Jalen Coker makes an amazing TD grab to pad the Panthers' lead\n\n[## Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs \u2014 Chuba Hubbard, Bryce Young and Jalen Coker had their way against a top defense to give the Carolina Panthers a stranglehold in the NFC South. Dec 1, 2026, 05:37 am - AP](https://www.espn.com/nfl/recap/_/gameId/401873094)"
+          ],
+          "title": "Panthers 38-20 Buccaneers (Nov 30, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The official receiving table lists Egbuka with seven receptions, 74 yards, and one touchdown; the game highlights give his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796098942/gamecenter/abdfe629-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "J.Coker 162 27.0 1 6 7 E.Egbuka 74 10.6 1 7 9 19 60"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/video?gameId=401873094",
+          "excerpts": [
+            "0:22\n\n## Emeka Egbuka hauls in the strike from Baker Mayfield for a Bucs TD\n\n0:19\n\n## Bryce Young fires a dart to Mitchell Evans for a Panthers TD\n\n0:37\n\n## Chuba Hubbard finds pay dirt after a huge gain into the red zone\n\n1:17\n\n## Bryce Young brags on Chuba Hubbard after wild performance on MNF\n\n## Game Information\n\n#### 1:15 AM, December 1, 2026"
+          ],
+          "title": "Panthers 38-20 Buccaneers (Nov 30, 2026) Video Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The NFL recap identifies Baker Mayfield and states that he had two interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/panthers-buccaneers-on-monday-night-football-what-we-learned-from-carolina-s-38-20-winpanthers-buccaneers-on-monday-night-football-what-we-learned-from-carolina-s-38-20-win",
+          "excerpts": [
+            "Chuba Hubbard ran wild, and the Bryce Young-Jalen Coker connection was electric.\n\nThe Panthers triplets highlighted an all-around stellar evening for the Panthers as they thumped the host Buccaneers on Monday night.\n\nWith the win -- which saw Hubbard score three touchdowns and Young throw two -- the Panthers took an overwhelming lead in the NFC South, taking a three-game advantage over the rest of the division with six games to play.\n\nThe Bucs got another stellar outing from Bucky Irving, but Baker Mayfield struggled with two interceptions and Tampa Bay lost its third in a row, while Carolina moved above .500 -- the first team to do so since the Panthers were 3-2."
+          ],
+          "title": "Panthers-Buccaneers on 'Monday Night Football': What We Learned from Carolina's 38-20 winPanthers-Buccaneers on 'Monday Night Football': What We Learned from Carolina's 38-20 win | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Chuba Hubbard rumbled 1 yard for a touchdown in the fourth quarter! Carolina beat Tampa Bay 38-20 in Florida. Hubbard ran for 198 yards and 3 touchdowns. Bryce Young zipped touchdown passes to Mitchell Evans and Jalen Coker. Bucky Irving burst free for a 69-yard Tampa Bay touchdown. Carolina improved to 6-5 and took a 3-game lead in the NFC South!",
+    "big_words": [
+      {
+        "word": "improved",
+        "definition": "Got better.",
+        "example": "Grace improved her score on her spelling test."
+      }
+    ],
+    "opener": "Start with how the game ended: the last big moment.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1198,
+        "output": 124
+      }
+    ]
+  }
+}

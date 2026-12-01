@@ -1,0 +1,412 @@
+{
+  "run_id": "trun_1714e31eeb204d3292c459c84949d64a",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 90.8,
+  "input": {
+    "away_team": "Detroit Lions",
+    "home_team": "Atlanta Falcons",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "away_record": "8-3",
+    "away_team": "Detroit Lions",
+    "storyline": "Detroit enters second in the NFC North at 8-3, while Atlanta is 3-8 and third in the NFC South. Both teams are coming off Week 12 losses.",
+    "matchup_notes": [
+      "Detroit is 8-3 and second in the NFC North.",
+      "Atlanta is 3-8 and third in the NFC South.",
+      "Detroit lost 39-35 to Chicago in Week 12 after beating Tampa Bay 31-21 in Week 11.",
+      "Atlanta lost 28-14 at Minnesota in Week 12.",
+      "Detroit averages 406.1 yards per game, ranked first; Atlanta\u2019s turnover differential is -13, ranked 32nd."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "3,029 passing yards, 21 TD, 5 INT",
+        "team": "Detroit Lions",
+        "name": "Jared Goff"
+      },
+      {
+        "stat_line": "1,303 rushing yards, 16 TD",
+        "team": "Detroit Lions",
+        "name": "Jahmyr Gibbs"
+      },
+      {
+        "stat_line": "1,102 rushing yards, 7 TD",
+        "team": "Atlanta Falcons",
+        "name": "Bijan Robinson"
+      },
+      {
+        "stat_line": "909 receiving yards, 56 receptions, 1 TD",
+        "team": "Atlanta Falcons",
+        "name": "Drake London"
+      }
+    ],
+    "home_record": "3-8",
+    "home_team": "Atlanta Falcons",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The game-center listing gives Detroit\u2019s record as 8-3, or eight wins and three losses.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=preview",
+          "excerpts": [
+            "8-3 8 wins, 3 losses, 0 ties"
+          ],
+          "title": "Detroit Lions at Atlanta Falcons 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game-center listing identifies the visiting team as the Detroit Lions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Detroit Lions"
+          ],
+          "title": "Detroit Lions at Atlanta Falcons 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The team listings place Detroit second in its division at 8-3 and Atlanta third in its division at 3-8. The Week 12 results show losses for both teams.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/detroit-lions/stats",
+          "excerpts": [
+            "# Detroit Lions 2026 Stats | NFL.com\n\nDetroit Lions\n\n2nd NFC North\n\n8 - 3 - 0\n\n[Buy Gear](https://www.nflshop.com/detroit-lions/t-36377931+z-9432566-482725144?_s=bm-nflcom-team-page-buy-gear-052220-Lions)"
+          ],
+          "title": "Detroit Lions 2026 Stats | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/atlanta-falcons",
+          "excerpts": [
+            "# Atlanta Falcons News, Scores, Stats, Schedule | NFL.com\n\nAtlanta Falcons\n\n3rd NFC South\n\n3 - 8 - 0"
+          ],
+          "title": "Atlanta Falcons News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Week 12 Wk 12 vs versus Chicago Bears Logo BEARS L Loss 39-35 39 to 35 points Watch Replay Replay Button"
+          ],
+          "title": "Detroit Lions at Atlanta Falcons 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Minnesota Vikings 28, Atlanta Falcons 14\n* Jacksonville Jaguars 37, Tennessee Titans 20\n\n**Late Window**\n\n* New England Patriots 35, Los Angeles Chargers 10\n* Washington Commanders 27, Arizona Cardinals 17\n* San Francisco 49ers 20, Seattle Seahawks 17\n\n**Sunday Night**\n\n* Las Vegas Raiders 16, Cleveland Browns 13\n\nSCORE\n\n9"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The team pages state each club\u2019s record and division position. The game-center recent-results list and Week 12 recap provide the latest scores; the matchup statistics give Detroit\u2019s yards-per-game rank and Atlanta\u2019s turnover-differential rank.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/detroit-lions/stats",
+          "excerpts": [
+            "# Detroit Lions 2026 Stats | NFL.com\n\nDetroit Lions\n\n2nd NFC North\n\n8 - 3 - 0\n\n[Buy Gear](https://www.nflshop.com/detroit-lions/t-36377931+z-9432566-482725144?_s=bm-nflcom-team-page-buy-gear-052220-Lions)"
+          ],
+          "title": "Detroit Lions 2026 Stats | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/atlanta-falcons",
+          "excerpts": [
+            "# Atlanta Falcons News, Scores, Stats, Schedule | NFL.com\n\nAtlanta Falcons\n\n3rd NFC South\n\n3 - 8 - 0"
+          ],
+          "title": "Atlanta Falcons News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Week 12 Wk 12 vs versus Chicago Bears Logo BEARS L Loss 39-35 39 to 35 points Watch Replay Replay Button",
+            "Detroit Lions, YARDS PER GAME, 406.1, ranked 1st.",
+            "Atlanta Falcons, TOTAL TURNOVER DIFFERENTIAL, -13, ranked 32nd."
+          ],
+          "title": "Detroit Lions at Atlanta Falcons 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Minnesota Vikings 28, Atlanta Falcons 14\n* Jacksonville Jaguars 37, Tennessee Titans 20\n\n**Late Window**\n\n* New England Patriots 35, Los Angeles Chargers 10\n* Washington Commanders 27, Arizona Cardinals 17\n* San Francisco 49ers 20, Seattle Seahawks 17\n\n**Sunday Night**\n\n* Las Vegas Raiders 16, Cleveland Browns 13\n\nSCORE\n\n9"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The matchup page lists the passing, rushing, and receiving leaders with season totals and touchdowns. The team-stat listings provide the players\u2019 full names and corroborate their season yardage.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/stats/_/name/det/detroit-lions",
+          "excerpts": [
+            "Regular Season 2004 Postseason 2004 Regular Season 2026 Preseason 2025 Preseason 2024 Preseason 2023 Preseason 2022 Preseason 2021 Preseason\n\nTeam leaders\n\n[## Passing Yards Jared Goff ### Jared Goff QB 3,029](https://www.espn.com/nfl/player/_/id/3046779/jared-goff) [## Rushing Yards Jahmyr Gibbs ### Jahmyr Gibbs RB 1,303](https://www.espn.com/nfl/player/_/id/4429795/jahmyr-gibbs) [## Receiving Yards Amon-Ra St. Brown ### Amon-Ra St. Brown WR 938](https://www.espn.com/nfl/player/_/id/4374302/amon-ra-st-brown) [## Tackles Chuck Clark ### Chuck Clark S"
+          ],
+          "title": "Detroit Lions 2026 NFL Regular Season Players Stats - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Goff 3029 YDS 67\\.9%CMP 21TD 5INT](https://www.nfl.com/players/jared-goff/stats) PASSING",
+            "J. Gibbs 1303 YDS 243ATT 16TD 5\\.4AVG](https://www.nfl.com/players/jahmyr-gibbs/stats)",
+            "B. Robinson 1102 YDS 212ATT 7TD 5\\.2AVG](https://www.nfl.com/players/bijan-robinson/stats)",
+            "D. London 909 YDS 56REC 1TD 16\\.2AVG](https://www.nfl.com/players/drake-london/stats)"
+          ],
+          "title": "Detroit Lions at Atlanta Falcons 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/stats/_/name/atl/season/2026",
+          "excerpts": [
+            "2004 Regular Season 2026 Preseason 2025 Preseason 2024 Preseason 2023 Preseason 2022 Preseason 2021 Preseason\n\nTeam leaders\n\n[## Passing Yards Michael Penix Jr. ### Michael Penix Jr. QB 1,905](https://www.espn.com/nfl/player/_/id/4360423/michael-penix-jr) [## Rushing Yards Bijan Robinson ### Bijan Robinson RB 1,102](https://www.espn.com/nfl/player/_/id/4430807/bijan-robinson) [## Receiving Yards Drake London ### Drake London WR 909](https://www.espn.com/nfl/player/_/id/4426502/drake-london) [## Tackles Kendal Daniels ### Kendal Daniels LB"
+          ],
+          "title": "Atlanta Falcons 2026 NFL Regular Season Players Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game-center listing gives Atlanta\u2019s record as 3-8, or three wins and eight losses.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=preview",
+          "excerpts": [
+            "3-8 3 wins, 8 losses, 0 ties"
+          ],
+          "title": "Detroit Lions at Atlanta Falcons 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game-center listing identifies the home team as the Atlanta Falcons.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Atlanta Falcons"
+          ],
+          "title": "Detroit Lions at Atlanta Falcons 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists Lions at Falcons for Sunday, December 6. Since the stated current date is December 1, the game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "* [Lions at Falcons, Sunday, December 6th, 1:00 PM, CBS](https://www.nfl.com/games/lions-at-falcons-2026-reg-13)\n  \n  LOCAL\n  \n  Detroit Lions Team Logo LIONS\n  \n  Atlanta Falcons Team Logo FALCONS\n  \n* * *\n  \n  LOCAL"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "Detroit\u2019s team listing gives its 8-3 record and second-place NFC North position.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/detroit-lions/stats",
+          "excerpts": [
+            "# Detroit Lions 2026 Stats | NFL.com\n\nDetroit Lions\n\n2nd NFC North\n\n8 - 3 - 0\n\n[Buy Gear](https://www.nflshop.com/detroit-lions/t-36377931+z-9432566-482725144?_s=bm-nflcom-team-page-buy-gear-052220-Lions)"
+          ],
+          "title": "Detroit Lions 2026 Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "Atlanta\u2019s team listing gives its 3-8 record and third-place NFC South position.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/atlanta-falcons",
+          "excerpts": [
+            "# Atlanta Falcons News, Scores, Stats, Schedule | NFL.com\n\nAtlanta Falcons\n\n3rd NFC South\n\n3 - 8 - 0"
+          ],
+          "title": "Atlanta Falcons News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The recent-results list shows Detroit\u2019s Week 12 loss to Chicago, 39-35, and its Week 11 win over Tampa Bay, 31-21.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Week 12 Wk 12 vs versus Chicago Bears Logo BEARS L Loss 39-35 39 to 35 points Watch Replay Replay Button"
+          ],
+          "title": "Detroit Lions at Atlanta Falcons 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The Week 12 results list records Minnesota\u2019s 28-14 win over Atlanta.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Minnesota Vikings 28, Atlanta Falcons 14\n* Jacksonville Jaguars 37, Tennessee Titans 20\n\n**Late Window**\n\n* New England Patriots 35, Los Angeles Chargers 10\n* Washington Commanders 27, Arizona Cardinals 17\n* San Francisco 49ers 20, Seattle Seahawks 17\n\n**Sunday Night**\n\n* Las Vegas Raiders 16, Cleveland Browns 13\n\nSCORE\n\n9"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.4",
+      "reasoning": "The matchup statistics list Detroit at 406.1 yards per game, ranked first, and Atlanta at -13 in turnover differential, ranked 32nd.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Detroit Lions, YARDS PER GAME, 406.1, ranked 1st.",
+            "Atlanta Falcons, TOTAL TURNOVER DIFFERENTIAL, -13, ranked 32nd."
+          ],
+          "title": "Detroit Lions at Atlanta Falcons 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The team stats identify Jared Goff, and the matchup page lists him at 3,029 passing yards, 21 touchdowns, and five interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/stats/_/name/det/detroit-lions",
+          "excerpts": [
+            "Regular Season 2004 Postseason 2004 Regular Season 2026 Preseason 2025 Preseason 2024 Preseason 2023 Preseason 2022 Preseason 2021 Preseason\n\nTeam leaders\n\n[## Passing Yards Jared Goff ### Jared Goff QB 3,029](https://www.espn.com/nfl/player/_/id/3046779/jared-goff) [## Rushing Yards Jahmyr Gibbs ### Jahmyr Gibbs RB 1,303](https://www.espn.com/nfl/player/_/id/4429795/jahmyr-gibbs) [## Receiving Yards Amon-Ra St. Brown ### Amon-Ra St. Brown WR 938](https://www.espn.com/nfl/player/_/id/4374302/amon-ra-st-brown) [## Tackles Chuck Clark ### Chuck Clark S"
+          ],
+          "title": "Detroit Lions 2026 NFL Regular Season Players Stats - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Goff 3029 YDS 67\\.9%CMP 21TD 5INT](https://www.nfl.com/players/jared-goff/stats) PASSING"
+          ],
+          "title": "Detroit Lions at Atlanta Falcons 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The team stats identify Jahmyr Gibbs, and the matchup page lists 1,303 rushing yards and 16 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/stats/_/name/det/detroit-lions",
+          "excerpts": [
+            "Regular Season 2004 Postseason 2004 Regular Season 2026 Preseason 2025 Preseason 2024 Preseason 2023 Preseason 2022 Preseason 2021 Preseason\n\nTeam leaders\n\n[## Passing Yards Jared Goff ### Jared Goff QB 3,029](https://www.espn.com/nfl/player/_/id/3046779/jared-goff) [## Rushing Yards Jahmyr Gibbs ### Jahmyr Gibbs RB 1,303](https://www.espn.com/nfl/player/_/id/4429795/jahmyr-gibbs) [## Receiving Yards Amon-Ra St. Brown ### Amon-Ra St. Brown WR 938](https://www.espn.com/nfl/player/_/id/4374302/amon-ra-st-brown) [## Tackles Chuck Clark ### Chuck Clark S"
+          ],
+          "title": "Detroit Lions 2026 NFL Regular Season Players Stats - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=preview",
+          "excerpts": [
+            "J. Gibbs 1303 YDS 243ATT 16TD 5\\.4AVG](https://www.nfl.com/players/jahmyr-gibbs/stats)"
+          ],
+          "title": "Detroit Lions at Atlanta Falcons 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "Atlanta\u2019s team statistics name Bijan Robinson, and the matchup page lists 1,102 rushing yards and seven touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/stats/_/name/atl/season/2026",
+          "excerpts": [
+            "2004 Regular Season 2026 Preseason 2025 Preseason 2024 Preseason 2023 Preseason 2022 Preseason 2021 Preseason\n\nTeam leaders\n\n[## Passing Yards Michael Penix Jr. ### Michael Penix Jr. QB 1,905](https://www.espn.com/nfl/player/_/id/4360423/michael-penix-jr) [## Rushing Yards Bijan Robinson ### Bijan Robinson RB 1,102](https://www.espn.com/nfl/player/_/id/4430807/bijan-robinson) [## Receiving Yards Drake London ### Drake London WR 909](https://www.espn.com/nfl/player/_/id/4426502/drake-london) [## Tackles Kendal Daniels ### Kendal Daniels LB"
+          ],
+          "title": "Atlanta Falcons 2026 NFL Regular Season Players Stats - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=preview",
+          "excerpts": [
+            "B. Robinson 1102 YDS 212ATT 7TD 5\\.2AVG](https://www.nfl.com/players/bijan-robinson/stats)"
+          ],
+          "title": "Detroit Lions at Atlanta Falcons 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.3",
+      "reasoning": "Atlanta\u2019s team statistics identify Drake London and his receiving-yard total; the matchup page lists 909 yards, 56 receptions, and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/stats/_/name/atl/season/2026",
+          "excerpts": [
+            "2004 Regular Season 2026 Preseason 2025 Preseason 2024 Preseason 2023 Preseason 2022 Preseason 2021 Preseason\n\nTeam leaders\n\n[## Passing Yards Michael Penix Jr. ### Michael Penix Jr. QB 1,905](https://www.espn.com/nfl/player/_/id/4360423/michael-penix-jr) [## Rushing Yards Bijan Robinson ### Bijan Robinson RB 1,102](https://www.espn.com/nfl/player/_/id/4430807/bijan-robinson) [## Receiving Yards Drake London ### Drake London WR 909](https://www.espn.com/nfl/player/_/id/4426502/drake-london) [## Tackles Kendal Daniels ### Kendal Daniels LB"
+          ],
+          "title": "Atlanta Falcons 2026 NFL Regular Season Players Stats - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=preview",
+          "excerpts": [
+            "D. London 909 YDS 56REC 1TD 16\\.2AVG](https://www.nfl.com/players/drake-london/stats)"
+          ],
+          "title": "Detroit Lions at Atlanta Falcons 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "players_to_watch.2",
+      "players_to_watch.3",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The Lions are second in the NFC North, and the Falcons are third in the NFC South. Detroit is 8-3 and plays 3-8 Atlanta in Atlanta. Lions back Jahmyr Gibbs has 1,303 rushing yards and 16 touchdowns! Falcons back Bijan Robinson has 1,102 rushing yards and 7 touchdowns. Watch for a fierce matchup between these 2 backs.",
+    "big_words": [
+      {
+        "word": "fierce",
+        "definition": "Full of energy and effort.",
+        "example": "Kofi gave the thick cookie dough a fierce stir."
+      }
+    ],
+    "opener": "Start with what is at stake in the standings.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1113,
+        "output": 172
+      }
+    ]
+  }
+}

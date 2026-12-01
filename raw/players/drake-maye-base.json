@@ -1,0 +1,170 @@
+{
+  "run_id": "trun_415f3f698c1f435b92ccbf9043c5eef9",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 40.7,
+  "input": {
+    "player": "Drake Maye",
+    "team": "New England Patriots",
+    "position": "Quarterback",
+    "season": 2026
+  },
+  "content": {
+    "college": "North Carolina",
+    "fun_facts": [
+      "Drake Maye is from Huntersville, North Carolina.",
+      "Drake Maye grew up dreaming of playing for North Carolina, like his father, Mark, who was a Tar Heels quarterback.",
+      "In his first season as UNC\u2019s starter in 2022, Drake Maye set school records for completions (342) and passing yards (4,321).",
+      "Drake Maye was named ACC Player of the Year in 2022.",
+      "Drake Maye led UNC in rushing with 698 yards in 2022 and scored 16 rushing touchdowns over two college seasons."
+    ],
+    "draft": "2024, round 1, pick 3"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The passage identifies Drake Maye as North Carolina\u2019s quarterback when announcing his selection by New England, which supports North Carolina as his college.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/patriots-select-north-carolina-qb-drake-maye-with-no-3-overall-pick-in-2024-nfl-draft",
+          "excerpts": [
+            "The New England Patriots' revamped regime, led by head coach Jerod Mayo and director of scouting Eliot Wolf, put a stamp on its first offseason by selecting a franchise quarterback.\n\nThe Patriots selected North Carolina's [Drake Maye](https://www.nfl.com/prospects/drake-maye/32004d41-5928-9639-2999-10019fb4c292) No. 3 overall in the 2024 NFL Draft on Thursday in Detroit.\n\nThe Pats' last foray into the first-round QB game withered in the final years of the Bill Belichick era."
+          ],
+          "title": "Patriots select North Carolina QB Drake Maye with No. 3 overall pick in 2024 NFL Draft | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited biography gives Maye\u2019s birthplace; the ESPN passages describe his family\u2019s North Carolina ties, his 2022 school records and ACC award, and his rushing achievements. Together, these passages support the listed kid-friendly facts.",
+      "citations": [
+        {
+          "url": "http://insider.espn.com/nfl/player/bio/_/id/4431452/drake-maye",
+          "excerpts": [
+            "Conference Championship Pro Bowl Super Bowl Super Bowl\nGamecast Box Score\n* SEA\n29\n* NE\n13\nFinal\nFull Scoreboard \u00bb\n\nDrake Maye\n\n* Patriots\n* #10\n* QB\nFollow\n* HT/WT\n6' 4\", 225 lbs\n* Birthdate\n8/30/2002 (23)\n* College\nNorth Carolina\n* Draft Info\n2024: Rd 1, Pk 3 (NE)\n* Status\nActive\n\n2025 regular season stats\n\n* YDS\n4,394\n4th\n* TD\n31\n3rd\n* INT\n8\nTied-17th\n* QBR\n77.1\n1st\n* Overview\n* News\n* Stats\n* Bio\n* Splits\n* Game Log\n\nBiography\n\nTeam New England Patriots\nPosition Quarterback\nHT/WT 6' 4\", 225 lbs\nBirthdate 8/30/2002 (23)\nCollege North Carolina\nDraft Info 2024: Rd 1, Pk 3 (NE)\nStatus Active\nExperience 2nd Season\nBirthplace Huntersville, NC\n\nCareer History\n\nNew England Patriots 2024-CURRENT (2 Seasons)\nGAMBLING PROBLEM? CALL 1-800-GAMBLER, (800) 327-5050 or visit gamblinghelplinema.org (MA)."
+          ],
+          "title": "Drake Maye Biography - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/39092468/north-carolina-qb-drake-maye-entering-nfl-draft",
+          "excerpts": [
+            "He grew up dreaming of playing for Carolina, much like his dad, Mark, a former UNC quarterback, and his older brother, Luke, who starred on UNC's basketball team."
+          ],
+          "title": "North Carolina QB Drake Maye entering NFL draft - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/40039753/patriots-qb-drake-maye-leadership-mack-brown-nfl-draft-unc",
+          "excerpts": [
+            "Maye faced an important decision after the 2022 season, his first year as a starter when he set school records for completions (342) and passing yards (4,321) and was named ACC Player of the Year. His offensive coordinator Phil Longo was leaving for a job at the University of Wisconsin, the type of change that can lead players to consider other options as well, especially with increased NIL opportunities."
+          ],
+          "title": "Patriots QB Drake Maye's leadership, intel on draft picks - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/39919882",
+          "excerpts": [
+            "3 QB\n\nMaye has a flamethrower arm, ideal size and very good mobility -- he led UNC in rushing in 2022 (698 yards) and scored 16 rushing TDs over the past two seasons."
+          ],
+          "title": "Drake Maye 2024 NFL draft scouting report, rankings, stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The draft results identify the 2024 meeting, label the section Round 1, and list Drake Maye at pick 3 for New England.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/chargers/qx9oj26d0tvyo7sft7cq",
+          "excerpts": [
+            "### 2024\n\n### NFL Annual Selection Meeting\n\n### **R P O CLUB PLAYER POS COLLEGE**\n\n### **ROUND 1**\n\n1 1 1 CHICAGO from CAROLINA Williams, Caleb QB Southern California\n\n1 2 2 WASHINGTON Daniels, Jayden QB Louisiana State\n\n1 3 3 NEW ENGLAND Maye, Drake QB North Carolina\n\n1 4 4 ARIZONA Harrison, Marvin WR Ohio State\n\n1 5 5 LOS ANGELES CHARGERS Alt, Joe T Notre Dame"
+          ],
+          "title": "2024 NFL Draft Day 2 Reports"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The biography lists Huntersville, North Carolina as Drake Maye\u2019s birthplace.",
+      "citations": [
+        {
+          "url": "http://insider.espn.com/nfl/player/bio/_/id/4431452/drake-maye",
+          "excerpts": [
+            "Conference Championship Pro Bowl Super Bowl Super Bowl\nGamecast Box Score\n* SEA\n29\n* NE\n13\nFinal\nFull Scoreboard \u00bb\n\nDrake Maye\n\n* Patriots\n* #10\n* QB\nFollow\n* HT/WT\n6' 4\", 225 lbs\n* Birthdate\n8/30/2002 (23)\n* College\nNorth Carolina\n* Draft Info\n2024: Rd 1, Pk 3 (NE)\n* Status\nActive\n\n2025 regular season stats\n\n* YDS\n4,394\n4th\n* TD\n31\n3rd\n* INT\n8\nTied-17th\n* QBR\n77.1\n1st\n* Overview\n* News\n* Stats\n* Bio\n* Splits\n* Game Log\n\nBiography\n\nTeam New England Patriots\nPosition Quarterback\nHT/WT 6' 4\", 225 lbs\nBirthdate 8/30/2002 (23)\nCollege North Carolina\nDraft Info 2024: Rd 1, Pk 3 (NE)\nStatus Active\nExperience 2nd Season\nBirthplace Huntersville, NC\n\nCareer History\n\nNew England Patriots 2024-CURRENT (2 Seasons)\nGAMBLING PROBLEM? CALL 1-800-GAMBLER, (800) 327-5050 or visit gamblinghelplinema.org (MA)."
+          ],
+          "title": "Drake Maye Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The passage says Maye grew up dreaming of playing for Carolina and identifies his father Mark as a former UNC quarterback.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/39092468/north-carolina-qb-drake-maye-entering-nfl-draft",
+          "excerpts": [
+            "He grew up dreaming of playing for Carolina, much like his dad, Mark, a former UNC quarterback, and his older brother, Luke, who starred on UNC's basketball team."
+          ],
+          "title": "North Carolina QB Drake Maye entering NFL draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The passage states that in his first year as a starter, Maye set UNC records with 342 completions and 4,321 passing yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/40039753/patriots-qb-drake-maye-leadership-mack-brown-nfl-draft-unc",
+          "excerpts": [
+            "Maye faced an important decision after the 2022 season, his first year as a starter when he set school records for completions (342) and passing yards (4,321) and was named ACC Player of the Year. His offensive coordinator Phil Longo was leaving for a job at the University of Wisconsin, the type of change that can lead players to consider other options as well, especially with increased NIL opportunities."
+          ],
+          "title": "Patriots QB Drake Maye's leadership, intel on draft picks - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The passage explicitly says Maye was named ACC Player of the Year after the 2022 season.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/40039753/patriots-qb-drake-maye-leadership-mack-brown-nfl-draft-unc",
+          "excerpts": [
+            "Maye faced an important decision after the 2022 season, his first year as a starter when he set school records for completions (342) and passing yards (4,321) and was named ACC Player of the Year. His offensive coordinator Phil Longo was leaving for a job at the University of Wisconsin, the type of change that can lead players to consider other options as well, especially with increased NIL opportunities."
+          ],
+          "title": "Patriots QB Drake Maye's leadership, intel on draft picks - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The passage says Maye led UNC in rushing in 2022 with 698 yards and scored 16 rushing touchdowns over the past two seasons.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/39919882",
+          "excerpts": [
+            "3 QB\n\nMaye has a flamethrower arm, ideal size and very good mobility -- he led UNC in rushing in 2022 (698 yards) and scored 16 rushing TDs over the past two seasons."
+          ],
+          "title": "Drake Maye 2024 NFL draft scouting report, rankings, stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "run_id": "trun_acf50aaad34243e09dae0fc28cc0d621",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 205.2,
+  "input": {
+    "away_team": "Texas Longhorns",
+    "home_team": "Georgia Bulldogs",
+    "game_date": "2026-12-05",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "10-2",
+    "away_team": "Texas Longhorns",
+    "storyline": "Texas clinched a place in the SEC Championship Game with a 16-6 win over Texas A&M and will face Georgia on Dec. 5. Texas is seeking its first SEC championship in program history.",
+    "matchup_notes": [
+      "Texas enters at 10-2 (7-2 SEC) after beating Texas A&M 16-6 and clinching a spot in the SEC Championship Game.",
+      "Georgia enters at 11-1 after defeating Georgia Tech 63-0 in its final regular-season game.",
+      "Georgia quarterback Gunner Stockton accounted for five touchdowns against Georgia Tech.",
+      "Texas was listed No. 3 in the CFP rankings, while Georgia was described as top-ranked ahead of the matchup."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "2,628 passing yards, 22 passing TD, 11 INT",
+        "team": "Texas Longhorns",
+        "name": "Arch Manning"
+      },
+      {
+        "stat_line": "2,623 passing yards, 26 passing TD, 4 INT",
+        "team": "Georgia Bulldogs",
+        "name": "Gunner Stockton"
+      }
+    ],
+    "home_record": "11-1",
+    "home_team": "Georgia Bulldogs",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The Texas game record lists the Longhorns at 10-2 before the scheduled Georgia matchup.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856756/texas-texas-am",
+          "excerpts": [
+            "[Texas Longhorns Texas TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n10-2 , 7-2 SEC\n\n16\n\n10-2 , 7-2 SEC\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game record identifies the away team as the Texas Longhorns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856756/texas-texas-am",
+          "excerpts": [
+            "[Texas Longhorns Texas TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n10-2 , 7-2 SEC\n\n16\n\n10-2 , 7-2 SEC\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The game recap says Texas secured its SEC title-game place by beating Texas A&M 16-6 and would meet Georgia on Dec. 5. The championship overview says Texas is seeking its first SEC title in program history.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856756",
+          "excerpts": [
+            "5 Texas beat Texas A&M 16-6 on Friday night and clinch a spot in the Southeastern Conference championship game.",
+            "3 CFP) will meet top-ranked Georgia on Dec. 5 in Atlanta in their second trip to the title game in three seasons as an SEC school after downing their archrival for a fourth straight time. Texas lost to the Bulldogs 22-19 in overtime in the 2024 title game."
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "http://www.ncaa.com/news/football/article/2026-11-29/2026-sec-championship-game-date-time-tv-channel-history",
+          "excerpts": [
+            "It will be the 10th time the SEC Championship Game has been played in Mercedes-Benz Stadium and the 34th time in Atlanta.\n\n## Who is playing in the 2026 SEC Championship?\n\n**Georgia will face Texas** in the 2026 SEC Championship Game on Saturday, Dec. 5, in a rematch of the 2024 conference championship.\n\n[After defeating Texas A&M on Nov. 27](https://www.ncaa.com/game/6604262) , Texas clinched the SEC championship for the second time since joining the conference in 2024. The Longhorns look to gain their first SEC championship in program history.\n\n[With a win over South Carolina in Week 12](https://www.ncaa.com/game/6603931) , Georgia clinched a spot in the 2026 SEC championship."
+          ],
+          "title": "2026 SEC Championship Game: Date, time, TV channel, history | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited passages report Texas\u2019s win and title-game berth, Georgia\u2019s 63-0 result and 11-1 record, Stockton\u2019s five-touchdown performance, and the teams\u2019 CFP rankings.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856756",
+          "excerpts": [
+            "5 Texas beat Texas A&M 16-6 on Friday night and clinch a spot in the Southeastern Conference championship game.",
+            "3 CFP) will meet top-ranked Georgia on Dec. 5 in Atlanta in their second trip to the title game in three seasons as an SEC school after downing their archrival for a fourth straight time. Texas lost to the Bulldogs 22-19 in overtime in the 2024 title game."
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "[Georgia Tech Yellow Jackets Georgia Tech GT](https://www.espn.com/college-football/team/_/id/59/georgia-tech-yellow-jackets)\n\n3-9 , 1-4 Away\n\n0\n\n3-9 , 1-4 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |",
+            "[Georgia Bulldogs Georgia UGA](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n11-1 , 6-1 Home\n\n63\n\n11-1 , 6-1 Home\n\n# Georgia Tech Yellow Jackets @ Georgia Bulldogs\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401856760/georgia-tech-georgia)"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856760",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/college-football/video/_/gameId/401856760)\n\n# Stockton accounts for 5 TDs as No. 1 Georgia bullies Georgia Tech 63-0 in biggest rout in rivalry\n\n1:19\n\n## Georgia Tech Yellow Jackets vs. Georgia Bulldogs: Full Highlights\n\n* * *\n\nBy AP\n\nUpdated: Nov 29, 2026, 01:30 am\n\nFacebook Facebook Messenger Twitter Email\n\nATHENS, Ga."
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The season passing-stat table lists Arch Manning\u2019s and Gunner Stockton\u2019s passing yards, touchdowns, and interceptions.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/stats/football/fbs/current/individual/8",
+          "excerpts": [
+            "_Last updated_ _Sunday, November 29, 2026 9:11 am_ _\\-_ _Through games_ _Saturday, November 28, 2026_\n\n|Rank |Name |Team |Cl |Position |G |Pass Att |Pass Com |Int |Pass Yds |Pass TD |Pass Eff |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|1 |Gunner Stockton |[Georgia](https://www.ncaa.com/schools/georgia) |Sr. |QB |12 |269 |196 |4 |2623 |26 |183\\.69 |",
+            "|42 |Trinidad Chambliss |[Ole Miss](https://www.ncaa.com/schools/ole-miss) |Sr. |QB |12 |413 |263 |9 |3090 |26 |142\\.94 |\n|43 |Arch Manning |[Texas](https://www.ncaa.com/schools/texas) |Sr. |QB |12 |348 |226 |11 |2628 |22 |142\\.92 |"
+          ],
+          "title": "NCAA College Football FBS current individual Stats | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The Georgia game listing gives the Bulldogs an 11-1 record after their final regular-season game and before the scheduled championship.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "[Georgia Bulldogs Georgia UGA](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n11-1 , 6-1 Home\n\n63\n\n11-1 , 6-1 Home\n\n# Georgia Tech Yellow Jackets @ Georgia Bulldogs\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401856760/georgia-tech-georgia)"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game listing identifies Georgia Bulldogs as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "[Georgia Bulldogs Georgia UGA](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n11-1 , 6-1 Home\n\n63\n\n11-1 , 6-1 Home\n\n# Georgia Tech Yellow Jackets @ Georgia Bulldogs\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401856760/georgia-tech-georgia)"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The championship overview schedules Georgia versus Texas for Saturday, Dec. 5; as of the stated current date, Dec. 1, the game is still upcoming.",
+      "citations": [
+        {
+          "url": "http://www.ncaa.com/news/football/article/2026-11-29/2026-sec-championship-game-date-time-tv-channel-history",
+          "excerpts": [
+            "It will be the 10th time the SEC Championship Game has been played in Mercedes-Benz Stadium and the 34th time in Atlanta.\n\n## Who is playing in the 2026 SEC Championship?\n\n**Georgia will face Texas** in the 2026 SEC Championship Game on Saturday, Dec. 5, in a rematch of the 2024 conference championship.\n\n[After defeating Texas A&M on Nov. 27](https://www.ncaa.com/game/6604262) , Texas clinched the SEC championship for the second time since joining the conference in 2024. The Longhorns look to gain their first SEC championship in program history.\n\n[With a win over South Carolina in Week 12](https://www.ncaa.com/game/6603931) , Georgia clinched a spot in the 2026 SEC championship."
+          ],
+          "title": "2026 SEC Championship Game: Date, time, TV channel, history | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The game record shows Texas at 10-2 (7-2 SEC), and the recap says its 16-6 win over Texas A&M clinched a spot in the SEC Championship Game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856756/texas-texas-am",
+          "excerpts": [
+            "[Texas Longhorns Texas TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n10-2 , 7-2 SEC\n\n16\n\n10-2 , 7-2 SEC\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856756",
+          "excerpts": [
+            "5 Texas beat Texas A&M 16-6 on Friday night and clinch a spot in the Southeastern Conference championship game."
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The final listing records Georgia\u2019s 63-0 win over Georgia Tech and shows the Bulldogs at 11-1.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "[Georgia Tech Yellow Jackets Georgia Tech GT](https://www.espn.com/college-football/team/_/id/59/georgia-tech-yellow-jackets)\n\n3-9 , 1-4 Away\n\n0\n\n3-9 , 1-4 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |",
+            "[Georgia Bulldogs Georgia UGA](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n11-1 , 6-1 Home\n\n63\n\n11-1 , 6-1 Home\n\n# Georgia Tech Yellow Jackets @ Georgia Bulldogs\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401856760/georgia-tech-georgia)"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The recap headline says Stockton accounted for five touchdowns in Georgia\u2019s win over Georgia Tech.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856760",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/college-football/video/_/gameId/401856760)\n\n# Stockton accounts for 5 TDs as No. 1 Georgia bullies Georgia Tech 63-0 in biggest rout in rivalry\n\n1:19\n\n## Georgia Tech Yellow Jackets vs. Georgia Bulldogs: Full Highlights\n\n* * *\n\nBy AP\n\nUpdated: Nov 29, 2026, 01:30 am\n\nFacebook Facebook Messenger Twitter Email\n\nATHENS, Ga."
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The recap identifies Texas as No. 3 in the CFP rankings and Georgia as top-ranked before their meeting.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856756",
+          "excerpts": [
+            "3 CFP) will meet top-ranked Georgia on Dec. 5 in Atlanta in their second trip to the title game in three seasons as an SEC school after downing their archrival for a fourth straight time. Texas lost to the Bulldogs 22-19 in overtime in the 2024 title game."
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The Texas row in the NCAA season passing table lists Arch Manning with 2,628 yards, 22 touchdowns, and 11 interceptions.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/stats/football/fbs/current/individual/8",
+          "excerpts": [
+            "|42 |Trinidad Chambliss |[Ole Miss](https://www.ncaa.com/schools/ole-miss) |Sr. |QB |12 |413 |263 |9 |3090 |26 |142\\.94 |\n|43 |Arch Manning |[Texas](https://www.ncaa.com/schools/texas) |Sr. |QB |12 |348 |226 |11 |2628 |22 |142\\.92 |"
+          ],
+          "title": "NCAA College Football FBS current individual Stats | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The Georgia row in the NCAA season passing table lists Gunner Stockton with 2,623 yards, 26 touchdowns, and 4 interceptions.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/stats/football/fbs/current/individual/8",
+          "excerpts": [
+            "_Last updated_ _Sunday, November 29, 2026 9:11 am_ _\\-_ _Through games_ _Saturday, November 28, 2026_\n\n|Rank |Name |Team |Cl |Position |G |Pass Att |Pass Com |Int |Pass Yds |Pass TD |Pass Eff |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|1 |Gunner Stockton |[Georgia](https://www.ncaa.com/schools/georgia) |Sr. |QB |12 |269 |196 |4 |2623 |26 |183\\.69 |"
+          ],
+          "title": "NCAA College Football FBS current individual Stats | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record",
+      "away_team",
+      "game_was_played",
+      "home_record",
+      "home_team",
+      "matchup_notes",
+      "matchup_notes.0",
+      "matchup_notes.1",
+      "matchup_notes.2",
+      "matchup_notes.3",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Who will take the SEC crown? On Saturday in Atlanta, No. 5 Texas (10-2) faces No. 1 Georgia (11-1). Texas is eager to claim its first SEC championship! Watch Arch Manning, who has 22 passing touchdowns this season. Georgia\u2019s Gunner Stockton has 26.",
+    "big_words": [
+      {
+        "word": "eager",
+        "definition": "Excited and ready for something.",
+        "example": "Nia is eager to pour the first cup at her lemonade stand."
+      }
+    ],
+    "opener": "Start with a short question a fan might ask about this game.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1163,
+        "output": 142
+      }
+    ]
+  }
+}

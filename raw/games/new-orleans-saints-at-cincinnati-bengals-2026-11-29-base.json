@@ -1,0 +1,437 @@
+{
+  "run_id": "trun_64eebd575c494505a8801ba477f74600",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 257.3,
+  "input": {
+    "away_team": "New Orleans Saints",
+    "home_team": "Cincinnati Bengals",
+    "game_date": "2026-11-29",
+    "season": 2026,
+    "week": 12
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "New Orleans Saints",
+    "key_plays": [
+      "Q1 9:04: Joe Burrow 5-yard rushing touchdown; the extra point was missed.",
+      "Q2 1:01: Evan McPherson made a 54-yard field goal.",
+      "Q3 7:57: Charlie Smyth made a 22-yard field goal for the Saints.",
+      "Q3 0:31: Evan McPherson made a 31-yard field goal.",
+      "Q4 7:58: Joe Burrow threw a 1-yard touchdown pass to Colbie Young."
+    ],
+    "away_score": 9,
+    "storyline": "Cincinnati won 19-9, improving to 8-3, while New Orleans fell to 3-8 and its third consecutive loss. Joe Burrow threw and rushed for a touchdown, tying Boomer Esiason for third on the Bengals\u2019 career passing-touchdown list with 187.",
+    "top_performers": [
+      {
+        "stat_line": "11 of 19, 141 yards, 1 TD, 0 INT; 8 carries, 35 yards, 1 TD",
+        "team": "Cincinnati Bengals",
+        "name": "Joe Burrow"
+      },
+      {
+        "stat_line": "7 receptions, 129 yards, 0 TD",
+        "team": "New Orleans Saints",
+        "name": "Chris Olave"
+      },
+      {
+        "stat_line": "14 carries, 64 yards, 0 TD",
+        "team": "Cincinnati Bengals",
+        "name": "Samaje Perine"
+      },
+      {
+        "stat_line": "2 sacks",
+        "team": "Cincinnati Bengals",
+        "name": "Boye Mafe"
+      }
+    ],
+    "home_record_after": "8-3",
+    "tough_day": [
+      {
+        "stat_line": "20 of 39, 238 yards, 1 TD, 1 INT",
+        "team": "New Orleans Saints",
+        "name": "Tyler Shough"
+      }
+    ],
+    "away_record_after": "3-8",
+    "home_team": "Cincinnati Bengals",
+    "home_score": 19
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary gives the date, matchup, quarter-by-quarter scoring, and final score, establishing that the game reached a final result.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game summary identifies New Orleans as the visitor in the Saints-Bengals matchup.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring summary lists the selected scoring plays with their quarters, times, players, and results.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official final line lists the Saints with 9 points.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The game recap reports Cincinnati's win, Burrow's two touchdowns, his tie with Boomer Esiason at 187 career passing touchdowns, and the Saints' third straight loss. The postgame team records are shown in the game result evidence.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873087",
+          "excerpts": [
+            "Joe Burrow and Boye Mafe help the Bengals knock off the Saints 19-9 in the rain"
+          ],
+          "title": "Bengals 19-9 Saints (Nov 29, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "2026 NFL season, Week 12: What We Learned from Sunday's games"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official individual-statistics tables provide the performance figures; the recap gives the players' full names and specifically notes Burrow, Olave, Perine, and Mafe's contributions.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873087",
+          "excerpts": [
+            "Joe Burrow and Boye Mafe help the Bengals knock off the Saints 19-9 in the rain"
+          ],
+          "title": "Bengals 19-9 Saints (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final game result lists Cincinnati at 8-3 after the win.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873087/saints-bengals",
+          "excerpts": [
+            "[Cincinnati Bengals Bengals CIN](https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals)\n\n8-3 , 4-1 Home\n\n19\n\n8-3 , 4-1 Home\n\n# New Orleans Saints @ Cincinnati Bengals"
+          ],
+          "title": "Bengals 19-9 Saints (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The official passing statistics give Shough's completions, attempts, yards, touchdown, and interception; the recap identifies the quarterback by his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873087",
+          "excerpts": [
+            "Joe Burrow and Boye Mafe help the Bengals knock off the Saints 19-9 in the rain"
+          ],
+          "title": "Bengals 19-9 Saints (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final game result lists New Orleans at 3-8 after the loss.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873087/saints-bengals",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/no/new-orleans-saints)\n\n[New Orleans Saints Saints NO](https://www.espn.com/nfl/team/_/name/no/new-orleans-saints)\n\n3-8 , 2-3 Away\n\n9\n\n3-8 , 2-3 Away\n\nFinal"
+          ],
+          "title": "Bengals 19-9 Saints (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary identifies Cincinnati as the home team in the matchup.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official final line lists the Bengals with 19 points.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records Burrow's 5-yard rushing touchdown at 9:04 of the first quarter and the missed extra point.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records McPherson's 54-yard field goal at 1:01 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records Smyth's 22-yard field goal at 7:57 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records McPherson's 31-yard field goal at 0:31 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary records Burrow's 1-yard touchdown pass to Young at 7:58 of the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The game statistics list Burrow's passing and rushing production; the recap names him and confirms he scored both a passing and rushing touchdown.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873087",
+          "excerpts": [
+            "Joe Burrow and Boye Mafe help the Bengals knock off the Saints 19-9 in the rain"
+          ],
+          "title": "Bengals 19-9 Saints (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The receiving statistics show Olave with seven catches for 129 yards, and the recap identifies him by his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873087",
+          "excerpts": [
+            "Joe Burrow and Boye Mafe help the Bengals knock off the Saints 19-9 in the rain"
+          ],
+          "title": "Bengals 19-9 Saints (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The rushing statistics show Perine with 14 carries for 64 yards, and the recap identifies him by his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873087",
+          "excerpts": [
+            "Joe Burrow and Boye Mafe help the Bengals knock off the Saints 19-9 in the rain"
+          ],
+          "title": "Bengals 19-9 Saints (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The defensive statistics show Mafe with two sacks, and the recap names him and confirms the two-sack performance.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873087",
+          "excerpts": [
+            "Joe Burrow and Boye Mafe help the Bengals knock off the Saints 19-9 in the rain"
+          ],
+          "title": "Bengals 19-9 Saints (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The official passing statistics show Shough completed 20 of 39 passes for 238 yards, with one touchdown and one interception; the recap identifies him by his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/gamecenter/abbf3917-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New Orleans Saints at Cincinnati Bengals** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873087",
+          "excerpts": [
+            "Joe Burrow and Boye Mafe help the Bengals knock off the Saints 19-9 in the rain"
+          ],
+          "title": "Bengals 19-9 Saints (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The score in Cincinnati read 19-9, with the Bengals on top! Joe Burrow ran 5 yards for the first touchdown. Evan McPherson kicked a 54-yard field goal. Later, Burrow zipped a touchdown pass to Colbie Young! That pass tied Burrow with Boomer Esiason for third in Bengals history. It was a milestone: 187 touchdown passes for Cincinnati. The Bengals climbed to 8-3, while the Saints fell to 3-8.",
+    "big_words": [
+      {
+        "word": "milestone",
+        "definition": "An important moment or achievement.",
+        "example": "Hana reached a milestone at her swimming lesson when she swam across the pool."
+      }
+    ],
+    "opener": "Start with the final score, told in a fresh way (not 'X beat Y').",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1195,
+        "output": 150
+      }
+    ]
+  }
+}

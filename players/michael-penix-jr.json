@@ -1,0 +1,64 @@
+{
+  "name": "Michael Penix Jr.",
+  "espn_id": "4360423",
+  "team": "Atlanta Falcons",
+  "team_abbr": "ATL",
+  "number": "9",
+  "position": "Quarterback",
+  "position_abbr": "QB",
+  "college": "Washington",
+  "experience": 3,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "Michael threw for 430 yards and two touchdowns in the Sugar Bowl.",
+    "Michael was his county\u2019s player of the year in high school.",
+    "Michael is a left-handed quarterback."
+  ],
+  "stats": {
+    "kind": "passing",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Completions",
+      "Attempts",
+      "Yards",
+      "TDs",
+      "INTs"
+    ],
+    "rows": [
+      [
+        "2024",
+        "ATL",
+        "5",
+        "61",
+        "105",
+        "775",
+        "3",
+        "3"
+      ],
+      [
+        "2025",
+        "ATL",
+        "9",
+        "166",
+        "276",
+        "1,982",
+        "9",
+        "3"
+      ],
+      [
+        "2026",
+        "ATL",
+        "9",
+        "161",
+        "263",
+        "1,905",
+        "10",
+        "10"
+      ]
+    ]
+  }
+}

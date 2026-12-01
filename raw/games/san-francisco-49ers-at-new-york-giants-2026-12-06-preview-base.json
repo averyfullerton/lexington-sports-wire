@@ -1,0 +1,277 @@
+{
+  "run_id": "trun_1714e31eeb204d3295d4c71af7ddf834",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 214.4,
+  "input": {
+    "away_team": "San Francisco 49ers",
+    "home_team": "New York Giants",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "away_record": "10-1",
+    "away_team": "San Francisco 49ers",
+    "storyline": "San Francisco enters 10-1 and on a four-game winning streak, while New York leads the NFC East by two games. The Week 13 matchup has implications for both teams\u2019 NFC playoff positioning.",
+    "matchup_notes": [
+      "The 49ers came back from a 14-point deficit to beat Seattle 20-17 in Week 12.",
+      "The Giants overcame a 10-point fourth-quarter deficit to beat Indianapolis 34-30 in Week 12.",
+      "New York holds a two-game lead in the NFC East."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "2,624 passing yards, 23 TD, 5 INT",
+        "team": "San Francisco 49ers",
+        "name": "Brock Purdy"
+      },
+      {
+        "stat_line": "824 receiving yards, 69 receptions, 3 TD",
+        "team": "New York Giants",
+        "name": "Malik Nabers"
+      }
+    ],
+    "home_record": "7-3-1",
+    "home_team": "New York Giants",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The game preview lists San Francisco with 10 wins, 1 loss, and no ties before the matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-giants-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nSan Francisco 49ers\n\nSF\n\nSan Francisco 49ers\n\n49ERS\n\nSan Francisco 49ers\n\nSAN FRANCISCO\n\n49ERS\n\n10-1\n\n10 wins, 1 loss, 0 ties\n\nNew York Giants\n\nNYG\n\nNew York Giants\n\nGIANTS\n\nNew York Giants\n\nNEW YORK\n\nGIANTS\n\n7-3-1\n\n7 wins, 3 losses, 1 tie\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nSan Francisco 49ers\n\nNew York Giants\n\nSan Francisco 49ers, POINTS PER GAME, 30.5, ranked 2nd.\n\n30\\.5\n\n2ND\n\nPOINTS PER GAME\n\nNew York Giants, POINTS PER GAME, 23.6, ranked 13th.\n\n23\\.6\n\n13TH"
+          ],
+          "title": "San Francisco 49ers at New York Giants 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The preview identifies the visiting team as the San Francisco 49ers.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-giants-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nSan Francisco 49ers\n\nSF\n\nSan Francisco 49ers\n\n49ERS\n\nSan Francisco 49ers\n\nSAN FRANCISCO\n\n49ERS\n\n10-1\n\n10 wins, 1 loss, 0 ties\n\nNew York Giants\n\nNYG\n\nNew York Giants\n\nGIANTS\n\nNew York Giants\n\nNEW YORK\n\nGIANTS\n\n7-3-1\n\n7 wins, 3 losses, 1 tie\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nSan Francisco 49ers\n\nNew York Giants\n\nSan Francisco 49ers, POINTS PER GAME, 30.5, ranked 2nd.\n\n30\\.5\n\n2ND\n\nPOINTS PER GAME\n\nNew York Giants, POINTS PER GAME, 23.6, ranked 13th.\n\n23\\.6\n\n13TH"
+          ],
+          "title": "San Francisco 49ers at New York Giants 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The standings show San Francisco at 10-1 with a four-game winning streak; the Giants coverage states New York maintained a two-game NFC East lead. Those standings make the game relevant to both teams\u2019 NFC positioning.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings",
+          "excerpts": [
+            "|NFC WEST |W |L |T |PCT |PF |PA |Net Pts |Home |Road |Div |Pct |Conf |Pct |Non-Conf |Strk |Last 5 |",
+            "|[San Francisco 49ers 49ers](https://www.nfl.com/teams/san-francisco-49ers/) |10 |1 |0 |0\\.909 |336 |223 |113 |7 - 0 - 0 |3 - 1 - 0 |4 - 0 - 0 |1\\.000 |7 - 1 - 0 |0\\.875 |3 - 0 - 0 |4W |4 - 1 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        },
+        {
+          "url": "https://www.nfl.com/news/john-harbaugh-s-giants-are-gritty-not-pretty-as-they-showed-again-in-win-over-colts",
+          "excerpts": [
+            "A reeling Colts team with nothing to lose was getting a jolt from a quarterback change. Add in a slow start by the Giants, and it looked like maybe this could be the first crack in a season that has defied expectations.\n\nBut no. These Giants are different. They proved that again Sunday with a [34-30 victory](https://www.nytimes.com/athletic/7821519/2026/11/29/giants-colts-nfl-week-12-score-result-takeaways/) to maintain their two-game lead in the NFC East over the Washington Commanders.\n\nGritty, not pretty. That's who these Giants are, as they continue to show how much they have transformed in coach John Harbaugh's first season in New York."
+          ],
+          "title": "John Harbaugh's Giants are gritty, not pretty, as they showed again in win over Colts | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The sources report San Francisco\u2019s Week 12 comeback win over Seattle, New York\u2019s fourth-quarter comeback win over Indianapolis, and the Giants\u2019 two-game lead in the NFC East.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "As a team, they posted a pressure-to-sack rate of 60% in their Week 12 win over Seattle.\n\n**NFL Research:** The 49ers came from behind to defeat the Seahawks, 20-17, in Week 12 after trailing ,17-3, with less than a minute remaining in the third quarter, the 49ers\u2019 first 14-point comeback"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50634590/week-12-sunday-games-takeaways-questions-2026",
+          "excerpts": [
+            "The Giants overcame a 10-point deficit in the fourth quarter to defeat the Colts. And the Texans kept their playoff hopes alive with an overtime win over the Ravens."
+          ],
+          "title": "NFL Week 12 takeaways, fantasy spin on Sunday's games - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/john-harbaugh-s-giants-are-gritty-not-pretty-as-they-showed-again-in-win-over-colts",
+          "excerpts": [
+            "A reeling Colts team with nothing to lose was getting a jolt from a quarterback change. Add in a slow start by the Giants, and it looked like maybe this could be the first crack in a season that has defied expectations.\n\nBut no. These Giants are different. They proved that again Sunday with a [34-30 victory](https://www.nytimes.com/athletic/7821519/2026/11/29/giants-colts-nfl-week-12-score-result-takeaways/) to maintain their two-game lead in the NFC East over the Washington Commanders.\n\nGritty, not pretty. That's who these Giants are, as they continue to show how much they have transformed in coach John Harbaugh's first season in New York."
+          ],
+          "title": "John Harbaugh's Giants are gritty, not pretty, as they showed again in win over Colts | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The cited season statistics give Brock Purdy\u2019s passing totals and Malik Nabers\u2019 receiving totals entering the Week 13 matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start?remove_header",
+          "excerpts": [
+            "He leads all QBs in success rate (57.9), yards per attempt (9.0) and passer rating (118.2). Purdy has completed 71% of his passes so far for 2,624 yards, 23 touchdowns and just five interceptions."
+          ],
+          "title": "Brock Purdy (ankle) ruled out for 49ers' game vs. Seahawks; Mac Jones to start at QB | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/49ers-at-giants-2026-reg-13",
+          "excerpts": [
+            "RECEIVING\n\n[G. Kittle 646 YDS 49REC 8TD 13\\.2AVG](https://www.nfl.com/players/george-kittle/stats)\n\nRECEIVING\n\n[M. Nabers 824 YDS 69REC 3TD 11\\.9AVG](https://www.nfl.com/players/malik-nabers/stats)"
+          ],
+          "title": "San Francisco 49ers at New York Giants 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game preview lists the New York Giants with 7 wins, 3 losses, and 1 tie before the matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-giants-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nSan Francisco 49ers\n\nSF\n\nSan Francisco 49ers\n\n49ERS\n\nSan Francisco 49ers\n\nSAN FRANCISCO\n\n49ERS\n\n10-1\n\n10 wins, 1 loss, 0 ties\n\nNew York Giants\n\nNYG\n\nNew York Giants\n\nGIANTS\n\nNew York Giants\n\nNEW YORK\n\nGIANTS\n\n7-3-1\n\n7 wins, 3 losses, 1 tie\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nSan Francisco 49ers\n\nNew York Giants\n\nSan Francisco 49ers, POINTS PER GAME, 30.5, ranked 2nd.\n\n30\\.5\n\n2ND\n\nPOINTS PER GAME\n\nNew York Giants, POINTS PER GAME, 23.6, ranked 13th.\n\n23\\.6\n\n13TH"
+          ],
+          "title": "San Francisco 49ers at New York Giants 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The preview identifies the home team as the New York Giants.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-giants-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nSan Francisco 49ers\n\nSF\n\nSan Francisco 49ers\n\n49ERS\n\nSan Francisco 49ers\n\nSAN FRANCISCO\n\n49ERS\n\n10-1\n\n10 wins, 1 loss, 0 ties\n\nNew York Giants\n\nNYG\n\nNew York Giants\n\nGIANTS\n\nNew York Giants\n\nNEW YORK\n\nGIANTS\n\n7-3-1\n\n7 wins, 3 losses, 1 tie\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nSan Francisco 49ers\n\nNew York Giants\n\nSan Francisco 49ers, POINTS PER GAME, 30.5, ranked 2nd.\n\n30\\.5\n\n2ND\n\nPOINTS PER GAME\n\nNew York Giants, POINTS PER GAME, 23.6, ranked 13th.\n\n23\\.6\n\n13TH"
+          ],
+          "title": "San Francisco 49ers at New York Giants 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists 49ers at Giants for Sunday, December 6; as of December 1, the scheduled game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "Get a personalized view of the NFL schedule based on your location and services so you never miss a game this season.\n  \n  Explore\n* [49ers at Giants, Sunday, December 6th, 1:00 PM, FOX](https://www.nfl.com/games/49ers-at-giants-2026-reg-13)\n  \n  LOCAL\n  \n  San Francisco 49ers Team Logo 49ERS\n  \n  New York Giants Team Logo GIANTS\n  \n* * *\n  \n  LOCAL\n  \n  [Tickets](https://www.ticketmaster.com/event/00006491C2E2E043?wt.mc_id=NFL_LEAGUE_SCHED_PG_NYG_LINK9&utm_source=NFL.com&utm_medium=client"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The source says San Francisco came from behind to beat Seattle 20-17 after trailing by 14 points late in the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "As a team, they posted a pressure-to-sack rate of 60% in their Week 12 win over Seattle.\n\n**NFL Research:** The 49ers came from behind to defeat the Seahawks, 20-17, in Week 12 after trailing ,17-3, with less than a minute remaining in the third quarter, the 49ers\u2019 first 14-point comeback"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The source states that the Giants overcame a 10-point fourth-quarter deficit to defeat the Colts; the Week 12 result was 34-30.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50634590/week-12-sunday-games-takeaways-questions-2026",
+          "excerpts": [
+            "The Giants overcame a 10-point deficit in the fourth quarter to defeat the Colts. And the Texans kept their playoff hopes alive with an overtime win over the Ravens."
+          ],
+          "title": "NFL Week 12 takeaways, fantasy spin on Sunday's games - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The source states that the Giants maintained a two-game lead in the NFC East with their Week 12 victory.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/john-harbaugh-s-giants-are-gritty-not-pretty-as-they-showed-again-in-win-over-colts",
+          "excerpts": [
+            "A reeling Colts team with nothing to lose was getting a jolt from a quarterback change. Add in a slow start by the Giants, and it looked like maybe this could be the first crack in a season that has defied expectations.\n\nBut no. These Giants are different. They proved that again Sunday with a [34-30 victory](https://www.nytimes.com/athletic/7821519/2026/11/29/giants-colts-nfl-week-12-score-result-takeaways/) to maintain their two-game lead in the NFC East over the Washington Commanders.\n\nGritty, not pretty. That's who these Giants are, as they continue to show how much they have transformed in coach John Harbaugh's first season in New York."
+          ],
+          "title": "John Harbaugh's Giants are gritty, not pretty, as they showed again in win over Colts | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The cited 2026 statistics list Purdy\u2019s 2,624 passing yards, 23 touchdowns, and five interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start?remove_header",
+          "excerpts": [
+            "He leads all QBs in success rate (57.9), yards per attempt (9.0) and passer rating (118.2). Purdy has completed 71% of his passes so far for 2,624 yards, 23 touchdowns and just five interceptions."
+          ],
+          "title": "Brock Purdy (ankle) ruled out for 49ers' game vs. Seahawks; Mac Jones to start at QB | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The matchup\u2019s receiving-leaders line lists Nabers with 824 receiving yards, 69 receptions, and three touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-giants-2026-reg-13",
+          "excerpts": [
+            "RECEIVING\n\n[G. Kittle 646 YDS 49REC 8TD 13\\.2AVG](https://www.nfl.com/players/george-kittle/stats)\n\nRECEIVING\n\n[M. Nabers 824 YDS 69REC 3TD 11\\.9AVG](https://www.nfl.com/players/malik-nabers/stats)"
+          ],
+          "title": "San Francisco 49ers at New York Giants 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The 10-1 San Francisco 49ers bring 4 straight wins to New York. They face the 7-3-1 Giants, who lead the NFC East by 2 games. Brock Purdy has 2,624 passing yards and 23 touchdowns this season! Giants receiver Malik Nabers has 824 receiving yards. This exciting game matters for NFC playoff spots. A win would help either team in the NFC playoff standings.",
+    "big_words": [
+      {
+        "word": "exciting",
+        "definition": "Making you feel happy and full of energy.",
+        "example": "Nia had an exciting bike ride past the pond."
+      }
+    ],
+    "opener": "Start with the road team's side of the story.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1020,
+        "output": 227
+      }
+    ]
+  }
+}

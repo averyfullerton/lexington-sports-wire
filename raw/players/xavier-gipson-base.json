@@ -1,0 +1,159 @@
+{
+  "run_id": "trun_415f3f698c1f435ba2c709b7b295ece5",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 167.3,
+  "input": {
+    "player": "Xavier Gipson",
+    "team": "New York Giants",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "college": "Stephen F. Austin State",
+    "fun_facts": [
+      "Xavier Gipson is from Dallas. At Woodrow Wilson High School, he mostly played cornerback and also ran track.",
+      "In his first college season at Stephen F. Austin, Xavier Gipson caught 52 passes for 934 yards and seven touchdowns\u2014and was named a freshman All-American.",
+      "In 2021, Xavier Gipson was an FCS All-American after leading the division with 1,367 receiving yards.",
+      "In 2022, Xavier Gipson was named WAC Offensive Player of the Year and a first-team All-American.",
+      "In 2026, Xavier Gipson scored both a rushing touchdown and a punt-return touchdown in one game\u2014something only 12 players had done since the NFL merger, and not since 2015."
+    ],
+    "draft": "Undrafted"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The NFL player profile lists Stephen F. Austin State as Xavier Gipson's college.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/xavier-gipson",
+          "excerpts": [
+            "# Xavier Gipson Stats, News and Video - WR | NFL.com\n\n# Xavier Gipson\n\nWR\n\n[New York Giants](https://www.nfl.com/teams/new-york-giants/)\n\n### active\n\n* [Info](https://www.nfl.com/players/xavier-gipson/)\n* [Stats](https://www.nfl.com/players/xavier-gipson/stats)\n\nAdvertising\n\n### Player Info\n\n* Height\n  \n  5-9\n* Weight\n  \n  189\n* Arms\n* Hands\n\n* Experience\n  \n  4\n* College\n  \n  Stephen F. Austin State\n* Age\n  \n  25\n* Hometown\n  \n  Dallas, TX\n\n## Related Content - Articles"
+          ],
+          "title": "Xavier Gipson Stats, News and Video - WR | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The NCAA article gives his Dallas high-school background, track participation, college statistics, and honors. NFL coverage reports his rare two-touchdown feat in 2026.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2023-09-12/xavier-gipson-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "Austin, Gipson attended Woodrow Wilson High School in Dallas, about 165 miles northeast from the Lumberjacks' home stadium in Nagadoches, Texas. Woodrow Wilson isn't exactly a football powerhouse in Texas, but they have had their fair share of talent come through their program. It remains the only public high school in America to produce two Heisman trophy winners. Davey O'Brien and Tim Brown both spent their high school days playing for the Wildcats. In high school, Gipson mostly played cornerback and ran track. He was rated a three-star cornerback by 247Sports and committed to SMU the summer before his senior season.",
+            "Gipson provided an instant impact for Stephen F. Austin in his freshman season. He led the team in every major receiving category, with 52 catches for 934 yards and seven touchdowns in his first collegiate season, while also averaging more than 20 yards per kick return. For his strong season, Gipson was named a freshman All-American by HERO Sports.",
+            "In 2021 Gipson was named an FCS All-American after leading the division with 1,367 receiving yards. Gipson also logged 15 total touchdowns, including a 70-yard punt return score against Mississippi Valley State.",
+            "In his final year in Nagadoches, Gipson once again exceeded his lofty expectations, mostly as a returner. He averaged 25 yards per return, and scored twice in this role. Gipson was named WAC offensive player of the year as well as a first-team All-American."
+          ],
+          "title": "Xavier Gipson: College football career, stats, highlights, records | NCAA.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/the-xavier-gipson-game-how-giants-punt-returner-became-a-hero-in-this-third-stint-with-team",
+          "excerpts": [
+            "Gipson broke off a 49-yard touchdown run -- New York's longest run of the year -- on a reverse to give the Giants a 20-10 lead midway through the second quarter.\n\nGipson, 25, became just the 12th player since the merger to record a rushing touchdown and a punt-return touchdown in the same game. He was the first player to do it since Darren Sproles in 2015 and the first Giant to do it since Dave Meggett in 1994."
+          ],
+          "title": "The Xavier Gipson game: How Giants punt returner became a hero in this third stint with team | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL article states that Xavier Gipson was undrafted in 2023.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/jets-release-xavier-gipson-week-1-loss-to-steelers",
+          "excerpts": [
+            "\"Xavier's a really good player, and he's gonna play in this league, but I felt it was time to move on in another direction.\"\n\nUndrafted in 2023, Gipson burst on the scene in New York with [a game-winning punt return](https://www.nfl.com/news/jets-undrafted-rookie-xavier-gipson-on-65-yard-walk-off-punt-return-vs-bills-it-) in Week 1 against the Bills. In 35 games with the Jets, he returned 68 punts for 604 yards and one touchdown, and 44 kick returns for 1,142 yards.\n\nRookie receiver [Arian Smith](https://www.nfl.com/players/arian-smith) took the final kickoff of the game on Sunday and will presumably retain that role, alongside the newly signed Williams, as [Kene Nwangwu](https://www.nfl.com/players/kene-nwangwu) deals with a hamstring injury."
+          ],
+          "title": "Jets release returner Xavier Gipson after critical fumble in Week 1 loss to Steelers | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The NCAA article identifies Gipson's Dallas high school and says he mostly played cornerback and ran track there.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2023-09-12/xavier-gipson-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "Austin, Gipson attended Woodrow Wilson High School in Dallas, about 165 miles northeast from the Lumberjacks' home stadium in Nagadoches, Texas. Woodrow Wilson isn't exactly a football powerhouse in Texas, but they have had their fair share of talent come through their program. It remains the only public high school in America to produce two Heisman trophy winners. Davey O'Brien and Tim Brown both spent their high school days playing for the Wildcats. In high school, Gipson mostly played cornerback and ran track. He was rated a three-star cornerback by 247Sports and committed to SMU the summer before his senior season."
+          ],
+          "title": "Xavier Gipson: College football career, stats, highlights, records | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The article reports his freshman-season receiving totals and freshman All-American recognition.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2023-09-12/xavier-gipson-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "Gipson provided an instant impact for Stephen F. Austin in his freshman season. He led the team in every major receiving category, with 52 catches for 934 yards and seven touchdowns in his first collegiate season, while also averaging more than 20 yards per kick return. For his strong season, Gipson was named a freshman All-American by HERO Sports."
+          ],
+          "title": "Xavier Gipson: College football career, stats, highlights, records | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The article states that he earned FCS All-American recognition and led the division with 1,367 receiving yards in 2021.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2023-09-12/xavier-gipson-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "In 2021 Gipson was named an FCS All-American after leading the division with 1,367 receiving yards. Gipson also logged 15 total touchdowns, including a 70-yard punt return score against Mississippi Valley State."
+          ],
+          "title": "Xavier Gipson: College football career, stats, highlights, records | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The article names his 2022 WAC Offensive Player of the Year and first-team All-American honors.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2023-09-12/xavier-gipson-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "In his final year in Nagadoches, Gipson once again exceeded his lofty expectations, mostly as a returner. He averaged 25 yards per return, and scored twice in this role. Gipson was named WAC offensive player of the year as well as a first-team All-American."
+          ],
+          "title": "Xavier Gipson: College football career, stats, highlights, records | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The NFL report says Gipson scored a rushing touchdown and a punt-return touchdown in the same 2026 game, a feat achieved by only 12 players since the merger and not since 2015.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/the-xavier-gipson-game-how-giants-punt-returner-became-a-hero-in-this-third-stint-with-team",
+          "excerpts": [
+            "Gipson broke off a 49-yard touchdown run -- New York's longest run of the year -- on a reverse to give the Giants a 20-10 lead midway through the second quarter.\n\nGipson, 25, became just the 12th player since the merger to record a rushing touchdown and a punt-return touchdown in the same game. He was the first player to do it since Darren Sproles in 2015 and the first Giant to do it since Dave Meggett in 1994."
+          ],
+          "title": "The Xavier Gipson game: How Giants punt returner became a hero in this third stint with team | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

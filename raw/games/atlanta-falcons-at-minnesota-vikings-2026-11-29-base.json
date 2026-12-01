@@ -1,0 +1,479 @@
+{
+  "run_id": "trun_64eebd575c49450589091f841b9404c9",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 201.5,
+  "input": {
+    "away_team": "Atlanta Falcons",
+    "home_team": "Minnesota Vikings",
+    "game_date": "2026-11-29",
+    "season": 2026,
+    "week": 12
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Atlanta Falcons",
+    "key_plays": [
+      "Q1 14:48: Myles Price returned the opening kickoff 99 yards for a Vikings touchdown.",
+      "Q1 4:47: Kirk Cousins threw a 19-yard touchdown pass to T.J. Hockenson.",
+      "Q3 10:22: Michael Penix Jr. ran 1 yard for a Falcons touchdown to tie the game at 14.",
+      "Q4 10:24: Aaron Jones ran 1 yard for a Vikings touchdown, putting Minnesota ahead 21-14.",
+      "Q4 8:52: Jordan Mason ran 6 yards for a Vikings touchdown to make it 28-14."
+    ],
+    "away_score": 14,
+    "storyline": "Minnesota improved to 8-3 while Atlanta fell to 3-8. The Vikings won 28-14 after forcing three late turnovers, and Kirk Cousins beat his former team.",
+    "top_performers": [
+      {
+        "stat_line": "27 carries, 151 yards, 1 TD",
+        "team": "Atlanta Falcons",
+        "name": "Bijan Robinson"
+      },
+      {
+        "stat_line": "6 receptions, 108 yards, 0 TD",
+        "team": "Atlanta Falcons",
+        "name": "Drake London"
+      },
+      {
+        "stat_line": "5 receptions, 73 yards, 1 TD",
+        "team": "Minnesota Vikings",
+        "name": "T.J. Hockenson"
+      },
+      {
+        "stat_line": "1 kickoff return, 99 yards, 1 TD",
+        "team": "Minnesota Vikings",
+        "name": "Myles Price"
+      }
+    ],
+    "home_record_after": "8-3",
+    "tough_day": [
+      {
+        "stat_line": "14 of 21, 175 yards, 0 TD, 3 INT",
+        "team": "Atlanta Falcons",
+        "name": "Michael Penix Jr."
+      }
+    ],
+    "away_record_after": "3-8",
+    "home_team": "Minnesota Vikings",
+    "home_score": 28
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL game summary identifies the Falcons and Vikings, gives their quarter-by-quarter totals, and explicitly labels the final score. The game was therefore played to completion.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Atlanta Falcons 0 7 7 0 0 14 HOME: Minnesota Vikings 14 0 0 14 0 28 **1 2 3 4 OT Total",
+            "14 28 **FINAL SCORE"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game summary labels Atlanta as the visitor and names the team as the Atlanta Falcons.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Atlanta Falcons 0 7 7 0 0 14"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The NFL scoring summary lists the kickoff-return touchdown, passing touchdown, Falcons rushing touchdown, and the two Vikings fourth-quarter rushing touchdowns in game order. The descriptions use the players\u2019 full names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Vikings M.Price 99 yd. kickoff return (W.Reichard kick) (0-0, 0:12) 0 7 1 14:48 Vikings T.Hockenson 19 yd. pass from K.Cousins (W.Reichard kick) (6-60, 3:44) 0 14 1 4:47 Falcons B.Robinson 3 yd. run (J.Moody kick) (10-73, 6:11) 7 14 2 13:36 Falcons M.Penix 1 yd. run (J.Moody kick) (8-77, 4:38) 14 14 3 10:22 Vikings A.Jones 1 yd. run (W.Reichard kick) (5-32, 2:47) 14 21 4 10:24 Vikings J.Mason 6 yd. run (W.Reichard kick) (3-22, 1:15) 14 28 4 8:52"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The NFL game summary gives Atlanta\u2019s total as 14 and confirms the final score was 14-28.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Atlanta Falcons 0 7 7 0 0 14",
+            "14 28 **FINAL SCORE"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The game listing gives the Falcons\u2019 3-8 record and the Vikings\u2019 8-3 record after the game. The recap headline states that Minnesota won 28-14 after three late turnovers and that Cousins beat his former team.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/recap/_/gameId/401873084",
+          "excerpts": [
+            "[](https://africa.espn.com/nfl/team/_/name/atl/atlanta-falcons)\n\n[Atlanta Falcons Falcons ATL](https://africa.espn.com/nfl/team/_/name/atl/atlanta-falcons)\n\n3-8 , 2-3 Away\n\n14\n\n3-8 , 2-3 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Falcons](https://africa.espn.com/nfl/team/_/name/atl/atlanta-falcons) ATL |0 |7 |7 |0 |14 |",
+            "[Minnesota Vikings Vikings MIN](https://africa.espn.com/nfl/team/_/name/min/minnesota-vikings)\n\n8-3 , 4-1 Home\n\n28\n\n8-3 , 4-1 Home\n\n## Atlanta Falcons @ Minnesota Vikings\n\n* [Gamecast](https://africa.espn.com/nfl/game/_/gameId/401873084/falcons-vikings)"
+          ],
+          "title": "Vikings 28-14 Falcons (29 Nov, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873084",
+          "excerpts": [
+            "Vikings rattle Penix with 3 late turnovers in 28-14 victory vs. Falcons as Cousins beats former team"
+          ],
+          "title": "Vikings 28-14 Falcons (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The NFL game summary provides the rushing, receiving, and kickoff-return statistics used for these four performances. The game highlights identify the full names corresponding to the roster abbreviations.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "B.Robinson 151 5.6 1 27 36 J.Mason 58 4.8 1 12 13",
+            "D.London 108 18.0 0 6 10 J.Jefferson 74 9.3 0 8 13 17 38 K.Pitts 19 6.3 0 3 5 T.Hockenson 73 14.6 1 5 6",
+            "K.Pitts 19 6.3 0 3 5 T.Hockenson 73 14.6 1 5 6",
+            "O.Zaccheaus 100 20.0 0 5 M.Price 99 99.0 1 1 0 0 **99** 28"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/games/falcons-at-vikings-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Skip to main content\n\nAtlanta Falcons\n\nATL\n\nAtlanta Falcons\n\nFALCONS\n\nAtlanta Falcons\n\nATLANTA\n\nFALCONS\n\nHidden Score\n\nMinnesota Vikings\n\nMIN\n\nMinnesota Vikings\n\nVIKINGS\n\nMinnesota Vikings\n\nMINNESOTA\n\nVIKINGS\n\nHidden Score\n\nFinal\n\nWEEK 12\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n## HIGHLIGHTS\n\n1:37\n\nPLAYER HIGHLIGHT\n\nEvery catch from Drake London's 108-yard game vs. Vikings | Week 12 2:25\n\nPLAYER HIGHLIGHT\n\nBijan Robinson's best plays from 182-yard game vs. Vikings | Week 12 6:01\n\nGAME HIGHLIGHT\n\nFalcons vs. Vikings highlights | Week 12 1:08\n\nIN GAME HIGHLIGHT\n\nPenix Jr.'s third INT falls into the hands of James Pierre 0:19\n\nIN GAME HIGHLIGHT\n\nAndrew Van Ginkel boosts sack total to 9.5 with takedown of Penix Jr. 0:26\n\nIN GAME HIGHLIGHT\n\nPenix Jr."
+          ],
+          "title": "Atlanta Falcons at Minnesota Vikings 2026 REG 12 - Game Center"
+        },
+        {
+          "url": "https://africa.espn.com/nfl/recap?gameId=401873084",
+          "excerpts": [
+            "## Myles Price takes the opening kickoff for a 99-yard Vikings TD\n\n* * *\n\nBy AP\n\nUpdated: Nov 29, 2026, 11:33 pm\n\nFacebook Facebook Messenger Twitter Email"
+          ],
+          "title": "Vikings 28-14 Falcons (29 Nov, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The game listing shows Minnesota at 8-3 after the final result.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/recap/_/gameId/401873084",
+          "excerpts": [
+            "[Minnesota Vikings Vikings MIN](https://africa.espn.com/nfl/team/_/name/min/minnesota-vikings)\n\n8-3 , 4-1 Home\n\n28\n\n8-3 , 4-1 Home\n\n## Atlanta Falcons @ Minnesota Vikings\n\n* [Gamecast](https://africa.espn.com/nfl/game/_/gameId/401873084/falcons-vikings)"
+          ],
+          "title": "Vikings 28-14 Falcons (29 Nov, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The NFL game summary records Penix with 175 passing yards, no touchdowns, and three interceptions. The box-score listing identifies the quarterback as Michael Penix Jr.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "M.Penix 175 0 21 14 3/20 3 52.8 K.Cousins 186 1 29 19 1/2 1 80.5 25 38"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873084",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873084)\n\nFalcons Overview Vikings\n\nFalcons\n\nAtlanta Passing\n\n| |\n| --- |\n|[Michael Penix Jr.](https://www.espn.com/nfl/player/_/id/4360423/michael-penix-jr) \\#9 |\n|team |\n\n|C/ATT |YDS |TD |INT |SACKS |\n| --- | --- | --- | --- | --- |\n|14/21 |175 |0 |3 |3-20 |\n|14/21 |155 |0 |3 |3-20 |"
+          ],
+          "title": "Vikings 28-14 Falcons (Nov 29, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The game listing shows Atlanta at 3-8 after the final result.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/recap/_/gameId/401873084",
+          "excerpts": [
+            "[](https://africa.espn.com/nfl/team/_/name/atl/atlanta-falcons)\n\n[Atlanta Falcons Falcons ATL](https://africa.espn.com/nfl/team/_/name/atl/atlanta-falcons)\n\n3-8 , 2-3 Away\n\n14\n\n3-8 , 2-3 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Falcons](https://africa.espn.com/nfl/team/_/name/atl/atlanta-falcons) ATL |0 |7 |7 |0 |14 |"
+          ],
+          "title": "Vikings 28-14 Falcons (29 Nov, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game summary labels Minnesota as the home team and names the Minnesota Vikings.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Minnesota Vikings 14 0 0 14 0 28"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The NFL game summary gives Minnesota\u2019s total as 28 and confirms the final score was 14-28.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Minnesota Vikings 14 0 0 14 0 28",
+            "14 28 **FINAL SCORE"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records a 99-yard Vikings kickoff-return touchdown at 14:48 of the first quarter, and the recap identifies the returner as Myles Price.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Vikings M.Price 99 yd. kickoff return (W.Reichard kick) (0-0, 0:12) 0 7 1 14:48"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://africa.espn.com/nfl/recap?gameId=401873084",
+          "excerpts": [
+            "## Myles Price takes the opening kickoff for a 99-yard Vikings TD\n\n* * *\n\nBy AP\n\nUpdated: Nov 29, 2026, 11:33 pm\n\nFacebook Facebook Messenger Twitter Email"
+          ],
+          "title": "Vikings 28-14 Falcons (29 Nov, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records a 19-yard touchdown pass from Cousins to Hockenson at 4:47 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Vikings T.Hockenson 19 yd. pass from K.Cousins (W.Reichard kick) (6-60, 3:44) 0 14 1 4:47"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873084/falcons-vikings",
+          "excerpts": [
+            "[Minnesota Vikings Vikings MIN](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings)\n\n8-3 , 4-1 Home\n\n28\n\n8-3 , 4-1 Home\n\n# Atlanta Falcons @ Minnesota Vikings"
+          ],
+          "title": "Vikings 28-14 Falcons (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records Penix\u2019s 1-yard rushing touchdown at 10:22 of the third quarter, bringing the score to 14-14.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Falcons M.Penix 1 yd. run (J.Moody kick) (8-77, 4:38) 14 14 3 10:22"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records Jones\u2019s 1-yard rushing touchdown at 10:24 of the fourth quarter, giving Minnesota a 21-14 lead.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Vikings A.Jones 1 yd. run (W.Reichard kick) (5-32, 2:47) 14 21 4 10:24"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary records Mason\u2019s 6-yard rushing touchdown at 8:52 of the fourth quarter, and the highlights identify the scorer as Jordan Mason.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Vikings J.Mason 6 yd. run (W.Reichard kick) (3-22, 1:15) 14 28 4 8:52"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/games/falcons-at-vikings-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Skip to main content\n\nAtlanta Falcons\n\nATL\n\nAtlanta Falcons\n\nFALCONS\n\nAtlanta Falcons\n\nATLANTA\n\nFALCONS\n\nHidden Score\n\nMinnesota Vikings\n\nMIN\n\nMinnesota Vikings\n\nVIKINGS\n\nMinnesota Vikings\n\nMINNESOTA\n\nVIKINGS\n\nHidden Score\n\nFinal\n\nWEEK 12\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n## HIGHLIGHTS\n\n1:37\n\nPLAYER HIGHLIGHT\n\nEvery catch from Drake London's 108-yard game vs. Vikings | Week 12 2:25\n\nPLAYER HIGHLIGHT\n\nBijan Robinson's best plays from 182-yard game vs. Vikings | Week 12 6:01\n\nGAME HIGHLIGHT\n\nFalcons vs. Vikings highlights | Week 12 1:08\n\nIN GAME HIGHLIGHT\n\nPenix Jr.'s third INT falls into the hands of James Pierre 0:19\n\nIN GAME HIGHLIGHT\n\nAndrew Van Ginkel boosts sack total to 9.5 with takedown of Penix Jr. 0:26\n\nIN GAME HIGHLIGHT\n\nPenix Jr."
+          ],
+          "title": "Atlanta Falcons at Minnesota Vikings 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The NFL game summary credits Robinson with 27 carries, 151 rushing yards, and a touchdown; the highlights give his full name as Bijan Robinson.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "B.Robinson 151 5.6 1 27 36 J.Mason 58 4.8 1 12 13"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/games/falcons-at-vikings-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Skip to main content\n\nAtlanta Falcons\n\nATL\n\nAtlanta Falcons\n\nFALCONS\n\nAtlanta Falcons\n\nATLANTA\n\nFALCONS\n\nHidden Score\n\nMinnesota Vikings\n\nMIN\n\nMinnesota Vikings\n\nVIKINGS\n\nMinnesota Vikings\n\nMINNESOTA\n\nVIKINGS\n\nHidden Score\n\nFinal\n\nWEEK 12\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n## HIGHLIGHTS\n\n1:37\n\nPLAYER HIGHLIGHT\n\nEvery catch from Drake London's 108-yard game vs. Vikings | Week 12 2:25\n\nPLAYER HIGHLIGHT\n\nBijan Robinson's best plays from 182-yard game vs. Vikings | Week 12 6:01\n\nGAME HIGHLIGHT\n\nFalcons vs. Vikings highlights | Week 12 1:08\n\nIN GAME HIGHLIGHT\n\nPenix Jr.'s third INT falls into the hands of James Pierre 0:19\n\nIN GAME HIGHLIGHT\n\nAndrew Van Ginkel boosts sack total to 9.5 with takedown of Penix Jr. 0:26\n\nIN GAME HIGHLIGHT\n\nPenix Jr."
+          ],
+          "title": "Atlanta Falcons at Minnesota Vikings 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The game summary credits London with six receptions for 108 yards and no touchdowns; the highlights give his full name as Drake London.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "D.London 108 18.0 0 6 10 J.Jefferson 74 9.3 0 8 13"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/games/falcons-at-vikings-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Skip to main content\n\nAtlanta Falcons\n\nATL\n\nAtlanta Falcons\n\nFALCONS\n\nAtlanta Falcons\n\nATLANTA\n\nFALCONS\n\nHidden Score\n\nMinnesota Vikings\n\nMIN\n\nMinnesota Vikings\n\nVIKINGS\n\nMinnesota Vikings\n\nMINNESOTA\n\nVIKINGS\n\nHidden Score\n\nFinal\n\nWEEK 12\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n## HIGHLIGHTS\n\n1:37\n\nPLAYER HIGHLIGHT\n\nEvery catch from Drake London's 108-yard game vs. Vikings | Week 12 2:25\n\nPLAYER HIGHLIGHT\n\nBijan Robinson's best plays from 182-yard game vs. Vikings | Week 12 6:01\n\nGAME HIGHLIGHT\n\nFalcons vs. Vikings highlights | Week 12 1:08\n\nIN GAME HIGHLIGHT\n\nPenix Jr.'s third INT falls into the hands of James Pierre 0:19\n\nIN GAME HIGHLIGHT\n\nAndrew Van Ginkel boosts sack total to 9.5 with takedown of Penix Jr. 0:26\n\nIN GAME HIGHLIGHT\n\nPenix Jr."
+          ],
+          "title": "Atlanta Falcons at Minnesota Vikings 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The game summary credits Hockenson with five receptions, 73 yards, and one touchdown. The scoring summary identifies him by his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "K.Pitts 19 6.3 0 3 5 T.Hockenson 73 14.6 1 5 6"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873084/falcons-vikings",
+          "excerpts": [
+            "[Minnesota Vikings Vikings MIN](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings)\n\n8-3 , 4-1 Home\n\n28\n\n8-3 , 4-1 Home\n\n# Atlanta Falcons @ Minnesota Vikings"
+          ],
+          "title": "Vikings 28-14 Falcons (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The game summary records one kickoff return for 99 yards and a touchdown; the recap identifies the player as Myles Price.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "O.Zaccheaus 100 20.0 0 5 M.Price 99 99.0 1 1 0 0 **99** 28"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://africa.espn.com/nfl/recap?gameId=401873084",
+          "excerpts": [
+            "## Myles Price takes the opening kickoff for a 99-yard Vikings TD\n\n* * *\n\nBy AP\n\nUpdated: Nov 29, 2026, 11:33 pm\n\nFacebook Facebook Messenger Twitter Email"
+          ],
+          "title": "Vikings 28-14 Falcons (29 Nov, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The game summary records Penix\u2019s line as 14 completions on 21 attempts, 175 yards, no passing touchdowns, and three interceptions. The box score supplies his full name, Michael Penix Jr.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028527/gamecenter/abdfd363-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "M.Penix 175 0 21 14 3/20 3 52.8 K.Cousins 186 1 29 19 1/2 1 80.5 25 38"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873084",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873084)\n\nFalcons Overview Vikings\n\nFalcons\n\nAtlanta Passing\n\n| |\n| --- |\n|[Michael Penix Jr.](https://www.espn.com/nfl/player/_/id/4360423/michael-penix-jr) \\#9 |\n|team |\n\n|C/ATT |YDS |TD |INT |SACKS |\n| --- | --- | --- | --- | --- |\n|14/21 |175 |0 |3 |3-20 |\n|14/21 |155 |0 |3 |3-20 |"
+          ],
+          "title": "Vikings 28-14 Falcons (Nov 29, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "home_record_after",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Myles Price races 99 yards for a Vikings touchdown on the opening kickoff! In Minnesota, Kirk Cousins then zipped a touchdown pass to T.J. Hockenson. Michael Penix Jr. ran for a score, tying the game at 14. Aaron Jones put the Vikings ahead, and Jordan Mason added another touchdown! Minnesota kept the momentum by forcing 3 late turnovers. The Vikings beat the Falcons 28-14 and moved to 8-3. Atlanta fell to 3-8.",
+    "big_words": [
+      {
+        "word": "momentum",
+        "definition": "The push that keeps something moving forward.",
+        "example": "Kofi kept his momentum as he splashed through puddles on a rainy day."
+      }
+    ],
+    "opener": "Start with the single biggest play, told as action, as if it is happening now.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1188,
+        "output": 185
+      }
+    ]
+  }
+}

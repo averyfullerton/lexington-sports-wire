@@ -1,0 +1,64 @@
+{
+  "name": "Drake Maye",
+  "espn_id": "4431452",
+  "team": "New England Patriots",
+  "team_abbr": "NE",
+  "number": "10",
+  "position": "Quarterback",
+  "position_abbr": "QB",
+  "college": "North Carolina",
+  "experience": 3,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "Drake set college school records with 342 completions and 4,321 passing yards.",
+    "Drake scored 16 rushing touchdowns in two college seasons.",
+    "Drake was the ACC Player of the Year in 2022."
+  ],
+  "stats": {
+    "kind": "passing",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Completions",
+      "Attempts",
+      "Yards",
+      "TDs",
+      "INTs"
+    ],
+    "rows": [
+      [
+        "2024",
+        "NE",
+        "13",
+        "225",
+        "338",
+        "2,276",
+        "15",
+        "10"
+      ],
+      [
+        "2025",
+        "NE",
+        "17",
+        "354",
+        "492",
+        "4,394",
+        "31",
+        "8"
+      ],
+      [
+        "2026",
+        "NE",
+        "10",
+        "181",
+        "276",
+        "2,330",
+        "18",
+        "11"
+      ]
+    ]
+  }
+}

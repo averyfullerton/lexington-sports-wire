@@ -1,0 +1,160 @@
+{
+  "run_id": "trun_415f3f698c1f435b994d169b95710c33",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 41.1,
+  "input": {
+    "player": "Mac Jones",
+    "team": "San Francisco 49ers",
+    "position": "Quarterback",
+    "season": 2026
+  },
+  "content": {
+    "college": "Alabama",
+    "fun_facts": [
+      "Mac Jones grew up in Jacksonville, Florida, and studied at The Bolles School there.",
+      "Mac Jones studied Mandarin in high school; he and his older sister Sarah Jane sometimes used Chinese as a \u201csecret code\u201d around their parents.",
+      "Mac Jones was the 2020 Heisman Trophy runner-up and won the Davey O\u2019Brien, Johnny Unitas Golden Arm, and Manning Awards.",
+      "Mac Jones set FBS single-season records in 2020 for passing efficiency (203.1) and completion percentage (77.4%).",
+      "In Alabama\u2019s 2021 national-title win over Ohio State, Mac Jones passed for 464 yards and five touchdowns."
+    ],
+    "draft": "2021, round 1, pick 15"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The Jaguars roster biography identifies Alabama as Mac Jones's college.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/team/players-roster/mac-jones",
+          "excerpts": [
+            "# Mac Jones\n\n### QB\n\n### \\#10\n\n**Experience:** 4 years\n\n**Height:** 6-3\n\n**Age:** 26\n\n**Weight:** 220 lbs\n\n**College:** Alabama\n\n[](https://twitter.com/MacJones_10) [](https://www.instagram.com/macjones_10/?hl=en)\n\n## Biography\n\n* Selected in the first round (15th overall) in the 2021 NFL Draft\n* Acquired via trade by Jacksonville on 3/14/24\n\nREAD MORE\n\n* [Summary](https://www.jaguars.com/team/players-roster/mac-jones/index)"
+          ],
+          "title": "Mac Jones"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages support the Jacksonville and Bolles childhood detail, Mac Jones's Mandarin studies and secret-code custom with his sister, his college awards, his FBS season records, and his performance in Alabama's national championship win.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/30479499/alabama-qb-mac-jones-stakes-claim-most-interesting-man-college-football",
+          "excerpts": [
+            "His back-to-back-to-back 400-yard games through three weeks in October set an Alabama record.)\n\nMcShay's counterpart, Mel Kiper Jr., says it's this very addition to Jones' game -- the deep ball -- that's impressed him most this year.",
+            "_Mac Jones speaks Mandarin!_\n\nFact check: mostly true. He studied the language as a high school student at The Bolles School in Jacksonville, Florida, where he grew up, and he wasn't even the first Jones to do so. He followed in the footsteps of his older sister, Sarah Jane, and the two spoke in Chinese as a \"secret code\" if they wanted to talk about their parents while in front of their parents."
+          ],
+          "title": "Alabama QB Mac Jones stakes his claim as the most interesting man in college football - ESPN"
+        },
+        {
+          "url": "https://www.ncaa.com/news/football/article/2021-09-15/mac-jones-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "2020 Davey O'Brien Award winner 2020 Johnny Unitas Golden Arm Award winner 2020 Manning Award winner 2020 Heisman Trophy runner-up",
+            "1st in FBS history in passing efficiency rating in a season: 203.1 (2020) 1st in FBS history in completion percentage in a season (min. 150 attempts): 77.4 percent (2020)",
+            "Alabama won the College Football Playoff National Championship by running past Ohio State by four touchdowns, completing its undefeated season, as Jones set a few program records in the win. He set program records for completions and completion percentage. Jones was 36-for-45 passing for 464 yards and five touchdowns, while connecting with Heisman Trophy winner DeVonta Smith for three touchdowns in the first half."
+          ],
+          "title": "Mac Jones: College football career, stats, highlights, records | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The Jaguars roster biography states that Mac Jones was selected in the first round, 15th overall, in the 2021 NFL Draft.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/team/players-roster/mac-jones",
+          "excerpts": [
+            "# Mac Jones\n\n### QB\n\n### \\#10\n\n**Experience:** 4 years\n\n**Height:** 6-3\n\n**Age:** 26\n\n**Weight:** 220 lbs\n\n**College:** Alabama\n\n[](https://twitter.com/MacJones_10) [](https://www.instagram.com/macjones_10/?hl=en)\n\n## Biography\n\n* Selected in the first round (15th overall) in the 2021 NFL Draft\n* Acquired via trade by Jacksonville on 3/14/24\n\nREAD MORE\n\n* [Summary](https://www.jaguars.com/team/players-roster/mac-jones/index)"
+          ],
+          "title": "Mac Jones"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The passage says Mac Jones grew up in Jacksonville and studied at The Bolles School there.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/30479499/alabama-qb-mac-jones-stakes-claim-most-interesting-man-college-football",
+          "excerpts": [
+            "His back-to-back-to-back 400-yard games through three weeks in October set an Alabama record.)\n\nMcShay's counterpart, Mel Kiper Jr., says it's this very addition to Jones' game -- the deep ball -- that's impressed him most this year."
+          ],
+          "title": "Alabama QB Mac Jones stakes his claim as the most interesting man in college football - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The passage identifies Mandarin as a language Mac Jones studied in high school and says he and his older sister used Chinese as a secret code.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/30479499/alabama-qb-mac-jones-stakes-claim-most-interesting-man-college-football",
+          "excerpts": [
+            "_Mac Jones speaks Mandarin!_\n\nFact check: mostly true. He studied the language as a high school student at The Bolles School in Jacksonville, Florida, where he grew up, and he wasn't even the first Jones to do so. He followed in the footsteps of his older sister, Sarah Jane, and the two spoke in Chinese as a \"secret code\" if they wanted to talk about their parents while in front of their parents.",
+            "His back-to-back-to-back 400-yard games through three weeks in October set an Alabama record.)\n\nMcShay's counterpart, Mel Kiper Jr., says it's this very addition to Jones' game -- the deep ball -- that's impressed him most this year."
+          ],
+          "title": "Alabama QB Mac Jones stakes his claim as the most interesting man in college football - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The awards list names the Davey O\u2019Brien, Johnny Unitas Golden Arm, and Manning Awards, and identifies Mac Jones as the 2020 Heisman runner-up.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2021-09-15/mac-jones-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "2020 Davey O'Brien Award winner 2020 Johnny Unitas Golden Arm Award winner 2020 Manning Award winner 2020 Heisman Trophy runner-up"
+          ],
+          "title": "Mac Jones: College football career, stats, highlights, records | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The passage lists Mac Jones's 2020 passing-efficiency and completion-percentage marks as FBS single-season records.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2021-09-15/mac-jones-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "1st in FBS history in passing efficiency rating in a season: 203.1 (2020) 1st in FBS history in completion percentage in a season (min. 150 attempts): 77.4 percent (2020)"
+          ],
+          "title": "Mac Jones: College football career, stats, highlights, records | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The passage describes Alabama's national championship win over Ohio State and states that Mac Jones passed for 464 yards and five touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2021-09-15/mac-jones-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "Alabama won the College Football Playoff National Championship by running past Ohio State by four touchdowns, completing its undefeated season, as Jones set a few program records in the win. He set program records for completions and completion percentage. Jones was 36-for-45 passing for 464 yards and five touchdowns, while connecting with Heisman Trophy winner DeVonta Smith for three touchdowns in the first half."
+          ],
+          "title": "Mac Jones: College football career, stats, highlights, records | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

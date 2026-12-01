@@ -1,0 +1,433 @@
+{
+  "run_id": "trun_bd5aff7f279040eab2239ddcf9a1d9d0",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 299.1,
+  "input": {
+    "away_team": "Louisville Cardinals",
+    "home_team": "Kentucky Wildcats",
+    "game_date": "2026-11-28",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Louisville Cardinals",
+    "key_plays": [
+      "Q1 9:02: Willie Rodriguez 6-yard TD reception from Kenny Minchey.",
+      "Q2 0:38: Tre Richardson 16-yard TD reception from Lincoln Kienholz.",
+      "Q3 7:44: Mikkel Skinner 17-yard TD run.",
+      "Q4 6:43: Lincoln Kienholz 6-yard TD run, followed by a two-point conversion pass to Keyjuan Brown to tie the game.",
+      "Q4 0:00: Adam Zouagui 50-yard field goal as time expired to win."
+    ],
+    "away_score": 21,
+    "storyline": "Kentucky reclaimed the Governor\u2019s Cup with Adam Zouagui\u2019s walk-off 50-yard field goal, the fourth time in school history it won on a field goal on the final play. Kentucky finished the regular season 8-4, and first-year coach Will Stein\u2019s eight wins were the most by a UK first-year coach in 117 years.",
+    "top_performers": [
+      {
+        "stat_line": "19 carries, 121 yards, 1 TD",
+        "team": "Kentucky Wildcats",
+        "name": "Mikkel Skinner"
+      },
+      {
+        "stat_line": "23/36, 150 yards, 1 TD, 0 INT; 91 rushing yards, 1 TD",
+        "team": "Louisville Cardinals",
+        "name": "Lincoln Kienholz"
+      },
+      {
+        "stat_line": "10/15, 124 yards, 1 TD, 0 INT",
+        "team": "Kentucky Wildcats",
+        "name": "Kenny Minchey"
+      },
+      {
+        "stat_line": "4 receptions, 72 yards",
+        "team": "Kentucky Wildcats",
+        "name": "Kenny Darby"
+      }
+    ],
+    "home_record_after": "8-4",
+    "tough_day": [
+      {
+        "stat_line": "4 receptions, 72 yards; 1 fumble lost",
+        "team": "Kentucky Wildcats",
+        "name": "Kenny Darby"
+      }
+    ],
+    "away_record_after": "8-4",
+    "home_team": "Kentucky Wildcats",
+    "home_score": 24
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The postgame notes label the result as a final score, establishing that the Louisville\u2013Kentucky game was completed.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/kentucky-louisville-postgame-notes-11",
+          "excerpts": [
+            "LOUISVILLE AT KENTUCKY ** **NOVEMBER 28, 2026 ** **KROGER FIELD AT C.M. NEWTON GROUNDS, LEXINGTON, KY ATTENDANCE: 61,847** **FINAL SCORE:** RV/25 Kentucky 24, 18/18 Louisville 21"
+          ],
+          "title": "Kentucky-Louisville Postgame Notes \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The final scoreboard identifies Louisville Cardinals as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856761",
+          "excerpts": [
+            "[Louisville Cardinals Louisville LOU](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)\n\n8-4 , 3-2 Away\n\n21\n\n8-4 , 3-2 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Louisville](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals) LOU |0 |10 |3 |8 |21 |"
+          ],
+          "title": "Kentucky 24-21 Louisville (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The cited scoring account gives the first-quarter Rodriguez touchdown, Richardson\u2019s late first-half score, Skinner\u2019s third-quarter touchdown, Kienholz\u2019s tying touchdown and conversion, and Zouagui\u2019s game-winning kick.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/last-second-field-goal-lifts-kentucky-past-no-18-louisville",
+          "excerpts": [
+            "Three plays later, Minchey and Rodriguez connected for a six-yard touchdown. Zouagui added the point after and Kentucky led 7-0 with 9:02 left in the first period.",
+            "The Cards covered 68 yards in 10 plays, ending with a 16-yard touchdown pass from Lincoln Kienholz to Tre Richardson. Hilbert added the PAT and Kentucky\u2019s lead was cut to 14-10 with 38 seconds left in the half.",
+            "On the next play, Skinner carried 17 yards for a touchdown to extend the lead. Zouagui added the point after and Kentucky led 21-10 with 7:44 to play in the third period.",
+            "Louisville marched 75 yards in 11 plays, ending with a six-yard touchdown rush from Kienholz. Louisville went for two and Kienholz hit Keyjuan Brown with a shovel pass to convert the try and tie the game 21-21 with 6:43 remaining."
+          ],
+          "title": "Last-Second Field Goal Lifts Kentucky Past No. 18 Louisville \u2013 UK Athletics"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856761",
+          "excerpts": [
+            "11 plays, 81 yards, 6:06\n\nField Goal\n\n0:00 - 4th\n\n21\n\nLOU\n\n24\n\nUK\n\nAdam Zouagui 50 Yd Field Goal\n\n9 plays, 48 yards, 2:03\n\n[Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401856761)"
+          ],
+          "title": "Kentucky 24-21 Louisville (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final-score line lists Louisville with 21 points.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/kentucky-louisville-postgame-notes-11",
+          "excerpts": [
+            "FINAL SCORE:** RV/25 Kentucky 24, 18/18 Louisville 21"
+          ],
+          "title": "Kentucky-Louisville Postgame Notes \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap says Kentucky reclaimed the Governor\u2019s Cup with a field goal as time expired and notes it was the fourth such final-play win in school history. The postgame notes say Kentucky finished 8-4 and that Will Stein\u2019s eight wins were the most by a first-year Kentucky head coach in 117 years.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/last-second-field-goal-lifts-kentucky-past-no-18-louisville",
+          "excerpts": [
+            "Adam Zouagui made a 50-yard field goal as time expired as Kentucky topped No. 18 Louisville 24-21 on Saturday at Kroger Field to reclaim the Governor\u2019s Cup. It was the fourth time in school history that UK has won a game on a field goal on the game\u2019s final play."
+          ],
+          "title": "Last-Second Field Goal Lifts Kentucky Past No. 18 Louisville \u2013 UK Athletics"
+        },
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/kentucky-louisville-postgame-notes-11",
+          "excerpts": [
+            "Kentucky won eight games in the regular season for only the fourth time on-field in the last 49 seasons \u2013 8-3 in 1984, 9-3 in 2018 and 2021 (2021 wins later vacated by the NCAA). Will Stein\u2019s eight victories are the most wins by a UK first-year head coach in 117 years, and third-most in school history, behind only E. R. Sweetland (9-1 in 1909) and F.E. Schact (9-1 in 1904)."
+          ],
+          "title": "Kentucky-Louisville Postgame Notes \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The postgame notes give Skinner\u2019s rushing line, Minchey\u2019s passing line, and Darby\u2019s receiving line. The box score gives Kienholz\u2019s passing figures, while the game recap reports his rushing yards and touchdown.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/kentucky-louisville-postgame-notes-11",
+          "excerpts": [
+            "In the absence of injured running backs **J. Baxter** and **Jason Patterson** , Skinner rushed 19 times for 121 yards and a touchdown. He scored on a 17-yard run in the third quarter, the final play of a 63-yard drive comprised solely by six running plays.",
+            "QB **Kenny Minchey** hit 10 of 15 passes for 124 yards with one touchdown and no interceptions. He finished the regular season completing 238 out of 350 for 2,582 yards, 16 touchdown and four interceptions.",
+            "WR **Kenny Darby** caught four passes for 72 yards. He added to his UK single-season freshman records and now has 61 catches for 783 yards on the season."
+          ],
+          "title": "Kentucky-Louisville Postgame Notes \u2013 UK Athletics"
+        },
+        {
+          "url": "http://insider.espn.com/college-football/boxscore/_/gameId/401856761",
+          "excerpts": [
+            "|[Lincoln Kienholz](http://insider.espn.com/college-football/player/_/id/5078278/lincoln-kienholz) \\#3 |\n|team |\n\n|C/ATT |YDS |AVG |TD |INT | | | |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n|23/36 |150 |4\\.2 |1 |0 | | | |\n|23/36 |150 |4\\.2 |1 |0 | | | |\n\nKentucky\n\nKentucky Passing\n\n| |\n| --- |"
+          ],
+          "title": "Kentucky 24-21 Louisville (Nov 28, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856761",
+          "excerpts": [
+            "I do think we hung in there and found a way to tie it up in the fourth quarter.\u201d\n\nKienholtz threw for 150 yards and a touchdown and rushed for 91 yards and a score.\n\nThe Takeaway\n\nLouisville: Leading rusher [Isaac Brown](http://www.espn.com/college-football/player/_/id/5079349/isaac-brown) injured his leg on the opening kickoff and didn\u2019t return."
+          ],
+          "title": "Kentucky 24-21 Louisville (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame notes state that Kentucky ended the regular season 8-4.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/kentucky-louisville-postgame-notes-11",
+          "excerpts": [
+            "Kentucky ends the regular season 8-4 and Louisville is 8-4."
+          ],
+          "title": "Kentucky-Louisville Postgame Notes \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The recap says Darby fumbled and Louisville recovered. The postgame notes report that he caught four passes for 72 yards.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/last-second-field-goal-lifts-kentucky-past-no-18-louisville",
+          "excerpts": [
+            "Kentucky moved the ball into Louisville territory on its next drive, but after a 34-yard reception, Darby fumbled and Louisville recovered, taking over at its own 19 with 12:49 left in the game."
+          ],
+          "title": "Last-Second Field Goal Lifts Kentucky Past No. 18 Louisville \u2013 UK Athletics"
+        },
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/kentucky-louisville-postgame-notes-11",
+          "excerpts": [
+            "WR **Kenny Darby** caught four passes for 72 yards."
+          ],
+          "title": "Kentucky-Louisville Postgame Notes \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame notes state that Louisville finished the regular season 8-4.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/kentucky-louisville-postgame-notes-11",
+          "excerpts": [
+            "Kentucky ends the regular season 8-4 and Louisville is 8-4."
+          ],
+          "title": "Kentucky-Louisville Postgame Notes \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The final scoreboard identifies Kentucky Wildcats as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856761",
+          "excerpts": [
+            "[Kentucky Wildcats Kentucky UK](https://www.espn.com/college-football/team/_/id/96/kentucky-wildcats)\n\n8-4 , 5-2 Home\n\n24\n\n8-4 , 5-2 Home\n\n## Louisville Cardinals @ Kentucky Wildcats"
+          ],
+          "title": "Kentucky 24-21 Louisville (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final-score line lists Kentucky with 24 points.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/kentucky-louisville-postgame-notes-11",
+          "excerpts": [
+            "FINAL SCORE:** RV/25 Kentucky 24, 18/18 Louisville 21"
+          ],
+          "title": "Kentucky-Louisville Postgame Notes \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The recap identifies Minchey\u2019s six-yard touchdown pass to Rodriguez and says Kentucky led 7-0 with 9:02 left in the first quarter.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/last-second-field-goal-lifts-kentucky-past-no-18-louisville",
+          "excerpts": [
+            "Three plays later, Minchey and Rodriguez connected for a six-yard touchdown. Zouagui added the point after and Kentucky led 7-0 with 9:02 left in the first period."
+          ],
+          "title": "Last-Second Field Goal Lifts Kentucky Past No. 18 Louisville \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The recap identifies Kienholz\u2019s 16-yard touchdown pass to Richardson and places it with 38 seconds left in the half.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/last-second-field-goal-lifts-kentucky-past-no-18-louisville",
+          "excerpts": [
+            "The Cards covered 68 yards in 10 plays, ending with a 16-yard touchdown pass from Lincoln Kienholz to Tre Richardson. Hilbert added the PAT and Kentucky\u2019s lead was cut to 14-10 with 38 seconds left in the half."
+          ],
+          "title": "Last-Second Field Goal Lifts Kentucky Past No. 18 Louisville \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The recap says Skinner scored on a 17-yard run and Kentucky led 21-10 with 7:44 left in the third quarter.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/last-second-field-goal-lifts-kentucky-past-no-18-louisville",
+          "excerpts": [
+            "On the next play, Skinner carried 17 yards for a touchdown to extend the lead. Zouagui added the point after and Kentucky led 21-10 with 7:44 to play in the third period."
+          ],
+          "title": "Last-Second Field Goal Lifts Kentucky Past No. 18 Louisville \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The recap identifies Kienholz\u2019s six-yard touchdown run and his successful two-point pass to Brown, tying the game with 6:43 remaining.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/last-second-field-goal-lifts-kentucky-past-no-18-louisville",
+          "excerpts": [
+            "Louisville marched 75 yards in 11 plays, ending with a six-yard touchdown rush from Kienholz. Louisville went for two and Kienholz hit Keyjuan Brown with a shovel pass to convert the try and tie the game 21-21 with 6:43 remaining."
+          ],
+          "title": "Last-Second Field Goal Lifts Kentucky Past No. 18 Louisville \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary lists Zouagui\u2019s 50-yard field goal at 0:00 in the fourth quarter as the winning score.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856761",
+          "excerpts": [
+            "11 plays, 81 yards, 6:06\n\nField Goal\n\n0:00 - 4th\n\n21\n\nLOU\n\n24\n\nUK\n\nAdam Zouagui 50 Yd Field Goal\n\n9 plays, 48 yards, 2:03\n\n[Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401856761)"
+          ],
+          "title": "Kentucky 24-21 Louisville (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The postgame notes report that Skinner rushed 19 times for 121 yards and a touchdown.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/kentucky-louisville-postgame-notes-11",
+          "excerpts": [
+            "In the absence of injured running backs **J. Baxter** and **Jason Patterson** , Skinner rushed 19 times for 121 yards and a touchdown. He scored on a 17-yard run in the third quarter, the final play of a 63-yard drive comprised solely by six running plays."
+          ],
+          "title": "Kentucky-Louisville Postgame Notes \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The box-score line gives Kienholz\u2019s 23-of-36 passing, 150 yards, one touchdown and no interceptions; the recap reports 91 rushing yards and a touchdown.",
+      "citations": [
+        {
+          "url": "http://insider.espn.com/college-football/boxscore/_/gameId/401856761",
+          "excerpts": [
+            "|[Lincoln Kienholz](http://insider.espn.com/college-football/player/_/id/5078278/lincoln-kienholz) \\#3 |\n|team |\n\n|C/ATT |YDS |AVG |TD |INT | | | |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n|23/36 |150 |4\\.2 |1 |0 | | | |\n|23/36 |150 |4\\.2 |1 |0 | | | |\n\nKentucky\n\nKentucky Passing\n\n| |\n| --- |"
+          ],
+          "title": "Kentucky 24-21 Louisville (Nov 28, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856761",
+          "excerpts": [
+            "I do think we hung in there and found a way to tie it up in the fourth quarter.\u201d\n\nKienholtz threw for 150 yards and a touchdown and rushed for 91 yards and a score.\n\nThe Takeaway\n\nLouisville: Leading rusher [Isaac Brown](http://www.espn.com/college-football/player/_/id/5079349/isaac-brown) injured his leg on the opening kickoff and didn\u2019t return."
+          ],
+          "title": "Kentucky 24-21 Louisville (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The postgame notes report Minchey completed 10 of 15 passes for 124 yards, one touchdown and no interceptions.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/kentucky-louisville-postgame-notes-11",
+          "excerpts": [
+            "QB **Kenny Minchey** hit 10 of 15 passes for 124 yards with one touchdown and no interceptions."
+          ],
+          "title": "Kentucky-Louisville Postgame Notes \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The postgame notes say Darby caught four passes for 72 yards.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/kentucky-louisville-postgame-notes-11",
+          "excerpts": [
+            "WR **Kenny Darby** caught four passes for 72 yards."
+          ],
+          "title": "Kentucky-Louisville Postgame Notes \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The recap records Darby\u2019s fumble and Louisville recovery; the postgame notes give his four catches for 72 yards.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/last-second-field-goal-lifts-kentucky-past-no-18-louisville",
+          "excerpts": [
+            "Kentucky moved the ball into Louisville territory on its next drive, but after a 34-yard reception, Darby fumbled and Louisville recovered, taking over at its own 19 with 12:49 left in the game."
+          ],
+          "title": "Last-Second Field Goal Lifts Kentucky Past No. 18 Louisville \u2013 UK Athletics"
+        },
+        {
+          "url": "https://ukathletics.com/news/2026/11/28/kentucky-louisville-postgame-notes-11",
+          "excerpts": [
+            "WR **Kenny Darby** caught four passes for 72 yards."
+          ],
+          "title": "Kentucky-Louisville Postgame Notes \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "In Kentucky, the Governor\u2019s Cup was up for grabs against No. 19 Louisville. Kenny Minchey zipped a touchdown pass to Willie Rodriguez for Kentucky. Louisville struck back when Lincoln Kienholz found Tre Richardson for a touchdown. Mikkel Skinner then dashed 17 yards for a Kentucky score. Kienholz ran for a touchdown and passed to Keyjuan Brown for 2 points, tying the game! Then Adam Zouagui\u2019s 50-yard field goal won it as time expired! Kentucky claimed the cup with a 24-21 win and finished the regular season 8-4.",
+    "big_words": [
+      {
+        "word": "expired",
+        "definition": "Came to an end.",
+        "example": "Omar kicked to the pool wall before his swimming lesson expired."
+      }
+    ],
+    "opener": "Start by setting the scene with drama: where the game was and what was at stake.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1345,
+        "output": 165
+      }
+    ]
+  }
+}

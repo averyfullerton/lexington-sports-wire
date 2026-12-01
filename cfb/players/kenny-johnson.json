@@ -1,0 +1,64 @@
+{
+  "name": "Kenny Johnson",
+  "espn_id": "4923295",
+  "team": "Texas Tech Red Raiders",
+  "team_abbr": "TTU",
+  "number": "2",
+  "position": "Wide Receiver",
+  "position_abbr": "WR",
+  "college": null,
+  "experience": null,
+  "class_year": "Senior",
+  "hometown": "York, PA",
+  "league": "cfb",
+  "fun_facts": [
+    "Kenny ran a punt back 66 yards for a touchdown against Syracuse in 2025.",
+    "Kenny caught 48 passes and six touchdowns for Texas Tech in 2026.",
+    "Kenny caught seven passes and a touchdown against NC State in 2025."
+  ],
+  "stats": {
+    "kind": "receiving",
+    "columns": [
+      "Season",
+      "Team",
+      "Catches",
+      "Yards",
+      "TDs",
+      "Longest"
+    ],
+    "rows": [
+      [
+        "2023",
+        "PITT",
+        "15",
+        "122",
+        "1",
+        "34"
+      ],
+      [
+        "2024",
+        "PITT",
+        "46",
+        "537",
+        "3",
+        "46"
+      ],
+      [
+        "2025",
+        "PITT",
+        "48",
+        "695",
+        "5",
+        "42"
+      ],
+      [
+        "2026",
+        "TTU",
+        "48",
+        "803",
+        "6",
+        "45"
+      ]
+    ]
+  }
+}

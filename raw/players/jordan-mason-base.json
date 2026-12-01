@@ -1,0 +1,202 @@
+{
+  "run_id": "trun_415f3f698c1f435bac11509ece49ae55",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 58.4,
+  "input": {
+    "player": "Jordan Mason",
+    "team": "Minnesota Vikings",
+    "position": "Running Back",
+    "season": 2026
+  },
+  "content": {
+    "college": "Georgia Tech",
+    "fun_facts": [
+      "Jordan Mason is from Gallatin, Tennessee, and was a three-star running back at Gallatin Senior High.",
+      "At Georgia Tech, he finished with 2,349 rushing yards and 17 rushing touchdowns across 42 games.",
+      "His 2,349 rushing yards rank 11th in Georgia Tech history.",
+      "In one Georgia Tech season, Mason led the Yellow Jackets with 899 rushing yards.",
+      "Against Miami in 2021, he scored on a 71-yard run.",
+      "In a 2024 NFL season opener, Mason had 28 carries for 147 yards; his carries were a 49ers season-opener franchise record, and his rushing total was fourth-most ever by an undrafted player in a season opener."
+    ],
+    "draft": "Undrafted"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The Minnesota Vikings roster identifies Jordan Mason as a running back and lists Georgia Tech in his college column.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/minnesota-vikings/roster",
+          "excerpts": [
+            "|[Tristan Leigh](https://www.nfl.com/players/tristan-leigh/) | |OT |DEV |77 |312 |R |Clemson |\n|[Jordan Mason](https://www.nfl.com/players/jordan-mason/) |27 |RB |ACT |71 |230 |5 |Georgia Tech |"
+          ],
+          "title": "Minnesota Vikings 2026 Player Roster | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited biography gives Mason\u2019s birthplace, and the college and game reports support the high-school, career-stat, ranking, and game-milestone facts listed.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4360569/jordan-mason",
+          "excerpts": [
+            "### Biography\n\nTeam [Minnesota Vikings](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings)\n\nPosition Running Back\n\nHT/WT 5' 11\", 230 lbs\n\nBirthdate 5/24/1999 (27)\n\nCollege [Georgia Tech](https://www.espn.com/college-football/team/_/id/59/georgia-tech-yellow-jackets)\n\nStatus Active\n\nExperience 5th Season\n\nBirthplace Gallatin, TN\n\n### Career History"
+          ],
+          "title": "Jordan Mason Biography - ESPN"
+        },
+        {
+          "url": "https://www.ncaa.com/news/football/article/2024-09-22/jordan-mason-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "Mason was a three-star running back back at Gallatin Senior High School in Gallatin, Tennessee. Mason was ranked the No. 92 overall running back in the country, depending on the recruiting service, and the No. 40 player in Tennessee in the class of 2017.",
+            "Here are some of the notable records and statistical rankings set by Mason in college:\n\n* 11th most rushing yards in Georgia Tech history (2,349)"
+          ],
+          "title": "Jordan Mason: College football career, stats, highlights, records | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/29921937/georgia-tech-missing-top-runner-jordan-mason-defensive-lineman-curtis-ryans",
+          "excerpts": [
+            "14 [Central Florida](https://www.espn.com/college-football/team/_/id/2116/ucf-knights) .\n\nShortly before kickoff, the Yellow Jackets announced that running back [Jordan Mason](https://www.espn.com/college-football/player/_/id/4360569/jordan-mason) and defensive lineman [Curtis Ryans](https://www.espn.com/college-football/player/_/id/4363618/curtis-ryans) were among six players unavailable for the game. The school did not give a reason for their absence.\n\nMason led Georgia Tech with 899 yards rushing last season. He had 55 yards and a touchdown in a season-opening 16-13 victory at Florida State.\n\nRyans had two sacks and two forced fumbles against the Seminoles.\n\n## Editor's Picks"
+          ],
+          "title": "Georgia Tech missing top runner Jordan Mason, defensive lineman Curtis Ryans - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401282681/georgia-tech-miami",
+          "excerpts": [
+            "Mike Harley 8 Yd pass from Tyler Van Dyke (Andres Borregales Kick)\n\n11 plays, 93 yards, 3:39\n\nMiami Hurricanes\n\nTouchdown\n\n7:14 - 1st\n\n0\n\nGT\n\n14\n\nMIA\n\nCharleston Rambo 35 Yd pass from Tyler Van Dyke (Andres Borregales Kick)\n\n4 plays, 58 yards, 0:58\n\nGeorgia Tech Yellow Jackets\n\nTouchdown\n\n4:21 - 1st\n\n7\n\nGT\n\n14\n\nMIA\n\nJordan Mason 71 Yd Run (Brent Cimaglia Kick)\n\n6 plays, 93 yards, 2:53\n\n2nd Quarter\n\nGeorgia Tech Yellow Jackets\n\nTouchdown\n\n13:22 - 2nd\n\n14\n\nGT\n\n14\n\nMIA\n\nJahmyr Gibbs 29 Yd Run (Brent Cimaglia Kick)\n\n7 plays, 86 yards, 2:57\n\nMiami Hurricanes\n\nField Goal\n\n9:48 - 2nd\n\n14\n\nGT\n\n17\n\nMIA\n\nAndres Borregales 28 Yd Field Goal\n\n5 plays, 43 yards, 0:57"
+          ],
+          "title": "Miami 33-30 Georgia Tech (Nov 6, 2021) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/41202267/jordan-mason-stars-san-francisco-49ers-open-mnf-win",
+          "excerpts": [
+            "His 28 carries against the Jets were the most in a regular-season game by a Niner since Shanahan took over in 2017 and the most in a 49ers season opener in franchise history. His 147 yards were the fourth-most rushing yards in a season opener by an undrafted player all time and the second most by an undrafted player on \"Monday Night Football.\""
+          ],
+          "title": "Jordan Mason stars as San Francisco 49ers open with MNF win - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The report describes Mason as an undrafted free agent out of Georgia Tech in 2022, so he has no draft round or pick.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/44269797/vikings-acquiring-rb-jordan-mason-trade-niners",
+          "excerpts": [
+            "Originally an undrafted free agent out of Georgia Tech in 2022, Mason earned a roster spot through special teams but averaged 6 yards per carry and 5.2 yards per attempt in limited opportunities in 2022 and 2023, respectively."
+          ],
+          "title": "Vikings acquiring RB Jordan Mason in trade with Niners - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The biography lists Gallatin, Tennessee, as Mason\u2019s birthplace; the college profile says he played at Gallatin Senior High and was a three-star recruit.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4360569/jordan-mason",
+          "excerpts": [
+            "### Biography\n\nTeam [Minnesota Vikings](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings)\n\nPosition Running Back\n\nHT/WT 5' 11\", 230 lbs\n\nBirthdate 5/24/1999 (27)\n\nCollege [Georgia Tech](https://www.espn.com/college-football/team/_/id/59/georgia-tech-yellow-jackets)\n\nStatus Active\n\nExperience 5th Season\n\nBirthplace Gallatin, TN\n\n### Career History"
+          ],
+          "title": "Jordan Mason Biography - ESPN"
+        },
+        {
+          "url": "https://www.ncaa.com/news/football/article/2024-09-22/jordan-mason-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "Mason was a three-star running back back at Gallatin Senior High School in Gallatin, Tennessee. Mason was ranked the No. 92 overall running back in the country, depending on the recruiting service, and the No. 40 player in Tennessee in the class of 2017."
+          ],
+          "title": "Jordan Mason: College football career, stats, highlights, records | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The college career table gives 42 games, 2,349 rushing yards, and 17 rushing touchdowns for Mason\u2019s career.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2024-09-22/jordan-mason-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "Mason was a three-star running back back at Gallatin Senior High School in Gallatin, Tennessee. Mason was ranked the No. 92 overall running back in the country, depending on the recruiting service, and the No. 40 player in Tennessee in the class of 2017."
+          ],
+          "title": "Jordan Mason: College football career, stats, highlights, records | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The college records section explicitly ranks his 2,349 rushing yards 11th in Georgia Tech history.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2024-09-22/jordan-mason-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "Here are some of the notable records and statistical rankings set by Mason in college:\n\n* 11th most rushing yards in Georgia Tech history (2,349)"
+          ],
+          "title": "Jordan Mason: College football career, stats, highlights, records | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The report says Mason led Georgia Tech with 899 rushing yards the prior season.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/29921937/georgia-tech-missing-top-runner-jordan-mason-defensive-lineman-curtis-ryans",
+          "excerpts": [
+            "14 [Central Florida](https://www.espn.com/college-football/team/_/id/2116/ucf-knights) .\n\nShortly before kickoff, the Yellow Jackets announced that running back [Jordan Mason](https://www.espn.com/college-football/player/_/id/4360569/jordan-mason) and defensive lineman [Curtis Ryans](https://www.espn.com/college-football/player/_/id/4363618/curtis-ryans) were among six players unavailable for the game. The school did not give a reason for their absence.\n\nMason led Georgia Tech with 899 yards rushing last season. He had 55 yards and a touchdown in a season-opening 16-13 victory at Florida State.\n\nRyans had two sacks and two forced fumbles against the Seminoles.\n\n## Editor's Picks"
+          ],
+          "title": "Georgia Tech missing top runner Jordan Mason, defensive lineman Curtis Ryans - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The scoring summary records Mason\u2019s 71-yard touchdown run against Miami in 2021.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401282681/georgia-tech-miami",
+          "excerpts": [
+            "Mike Harley 8 Yd pass from Tyler Van Dyke (Andres Borregales Kick)\n\n11 plays, 93 yards, 3:39\n\nMiami Hurricanes\n\nTouchdown\n\n7:14 - 1st\n\n0\n\nGT\n\n14\n\nMIA\n\nCharleston Rambo 35 Yd pass from Tyler Van Dyke (Andres Borregales Kick)\n\n4 plays, 58 yards, 0:58\n\nGeorgia Tech Yellow Jackets\n\nTouchdown\n\n4:21 - 1st\n\n7\n\nGT\n\n14\n\nMIA\n\nJordan Mason 71 Yd Run (Brent Cimaglia Kick)\n\n6 plays, 93 yards, 2:53\n\n2nd Quarter\n\nGeorgia Tech Yellow Jackets\n\nTouchdown\n\n13:22 - 2nd\n\n14\n\nGT\n\n14\n\nMIA\n\nJahmyr Gibbs 29 Yd Run (Brent Cimaglia Kick)\n\n7 plays, 86 yards, 2:57\n\nMiami Hurricanes\n\nField Goal\n\n9:48 - 2nd\n\n14\n\nGT\n\n17\n\nMIA\n\nAndres Borregales 28 Yd Field Goal\n\n5 plays, 43 yards, 0:57"
+          ],
+          "title": "Miami 33-30 Georgia Tech (Nov 6, 2021) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.5",
+      "reasoning": "The account gives Mason\u2019s 28 carries and 147 rushing yards in the 2024 opener and describes the season-opening milestones for those figures.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/41202267/jordan-mason-stars-san-francisco-49ers-open-mnf-win",
+          "excerpts": [
+            "His 28 carries against the Jets were the most in a regular-season game by a Niner since Shanahan took over in 2017 and the most in a 49ers season opener in franchise history. His 147 yards were the fourth-most rushing yards in a season opener by an undrafted player all time and the second most by an undrafted player on \"Monday Night Football.\""
+          ],
+          "title": "Jordan Mason stars as San Francisco 49ers open with MNF win - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "draft",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "fun_facts.5"
+    ],
+    "off_allowlist_citations": []
+  }
+}

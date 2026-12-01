@@ -1,0 +1,405 @@
+{
+  "run_id": "trun_1714e31eeb204d32b1b637ec99c19f02",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 92.6,
+  "input": {
+    "away_team": "Kansas City Chiefs",
+    "home_team": "Los Angeles Rams",
+    "game_date": "2026-12-03",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "away_record": "8-3",
+    "away_team": "Kansas City Chiefs",
+    "storyline": "Two winning teams currently second in their divisions meet in a cross-conference game. Kansas City is coming off a 10-13 loss to Buffalo, while Los Angeles most recently beat Green Bay 26-13.",
+    "matchup_notes": [
+      "The Chiefs are 8-3 and second in the AFC West; the Rams are 7-4 and second in the NFC West.",
+      "Kansas City lost 10-13 to the Bills in Week 12.",
+      "Los Angeles beat the Packers 26-13 in Week 12.",
+      "Blake Corum rushed for 184 yards in the Rams' Week 12 win over Green Bay."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "2,883 passing yards, 22 TD, 4 INT",
+        "team": "Kansas City Chiefs",
+        "name": "Patrick Mahomes"
+      },
+      {
+        "stat_line": "657 receiving yards, 45 receptions, 4 TD",
+        "team": "Kansas City Chiefs",
+        "name": "Travis Kelce"
+      },
+      {
+        "stat_line": "2,763 passing yards, 19 TD, 11 INT",
+        "team": "Los Angeles Rams",
+        "name": "Matthew Stafford"
+      }
+    ],
+    "home_record": "7-4",
+    "home_team": "Los Angeles Rams",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The Chiefs team page lists an 8-3-0 record, which is the requested win-loss record before this game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/kansas-city-chiefs",
+          "excerpts": [
+            "Kansas City Chiefs 2nd AFC West 8 - 3 - 0"
+          ],
+          "title": "Kansas City Chiefs News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The team page identifies the club as the Kansas City Chiefs.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/kansas-city-chiefs",
+          "excerpts": [
+            "Kansas City Chiefs 2nd AFC West 8 - 3 - 0"
+          ],
+          "title": "Kansas City Chiefs News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The team pages place Kansas City and Los Angeles second in their respective divisions, with winning records. The game center lists Kansas City's Week 12 loss to Buffalo, and the Rams' schedule records their Week 12 win over Green Bay.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/kansas-city-chiefs",
+          "excerpts": [
+            "Kansas City Chiefs 2nd AFC West 8 - 3 - 0"
+          ],
+          "title": "Kansas City Chiefs News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/los-angeles-rams",
+          "excerpts": [
+            "Los Angeles Rams 2nd NFC West 7 - 4 - 0 [Buy Gear](https://www.nflshop.com/los-angeles-rams/t-36049204+z-9366185-3000849326?_s=bm-nflcom-team-page-buy-gear-052220-Rams)"
+          ],
+          "title": "Los Angeles Rams News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Recent Games CHIEFS RAMS [Week 12 Wk 12 @ at Buffalo Bills Logo BILLS L Loss 10-13 10 to 13 points Watch Replay Replay Button"
+          ],
+          "title": "Kansas City Chiefs at Los Angeles Rams 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/los-angeles-rams",
+          "excerpts": [
+            "### Week 12\n\nCURRENT WEEK\n\n* [Packers 13, Rams 26, FINAL, Wednesday, November 25th](https://www.nfl.com/games/packers-at-rams-2026-reg-12)\n  \n  Final\n  \n  Green Bay Packers Team Logo PACKERS 6-5"
+          ],
+          "title": "NFL 2026 Los Angeles Rams Schedule | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The standings and team-page records support the division-position note. The game center gives the Chiefs' Week 12 score, the Rams' schedule gives their Week 12 score, and the Rams team-page headline states Corum had 184 rushing yards in that win.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Standings AFC WEST NFC WEST TEAM W Wins L Losses T Ties PCT Win Percentage",
+            "Recent Games CHIEFS RAMS [Week 12 Wk 12 @ at Buffalo Bills Logo BILLS L Loss 10-13 10 to 13 points Watch Replay Replay Button"
+          ],
+          "title": "Kansas City Chiefs at Los Angeles Rams 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/teams/los-angeles-rams",
+          "excerpts": [
+            "Los Angeles Rams 2nd NFC West 7 - 4 - 0 [Buy Gear](https://www.nflshop.com/los-angeles-rams/t-36049204+z-9366185-3000849326?_s=bm-nflcom-team-page-buy-gear-052220-Rams)",
+            "Corum turns 26, carries Rams to win over Packers with 184 rushing yards"
+          ],
+          "title": "Los Angeles Rams News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/los-angeles-rams",
+          "excerpts": [
+            "### Week 12\n\nCURRENT WEEK\n\n* [Packers 13, Rams 26, FINAL, Wednesday, November 25th](https://www.nfl.com/games/packers-at-rams-2026-reg-12)\n  \n  Final\n  \n  Green Bay Packers Team Logo PACKERS 6-5"
+          ],
+          "title": "NFL 2026 Los Angeles Rams Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NFL game preview lists the season-to-date figures for Mahomes, Kelce, Stafford, and Nacua. The player-stat and roster listings provide their full names, while the preview provides the corresponding yards, touchdowns, receptions, and interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13?tab=preview",
+          "excerpts": [
+            "P. Mahomes 2883 YDS 66\\.1%CMP 22TD 4INT",
+            "RECEIVING [T. Kelce 657 YDS 45REC 4TD 14\\.6AVG](https://www.nfl.com/players/travis-kelce/stats)",
+            "J. Stafford 2763 YDS 66\\.8%CMP 19TD 11INT",
+            "RECEIVING [P. Nacua 715 YDS 70REC 4TD 10\\.2AVG](https://www.nfl.com/players/puka-nacua/stats)"
+          ],
+          "title": "Kansas City Chiefs at Los Angeles Rams 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/stats/_/name/kc/kansas-city-chiefs",
+          "excerpts": [
+            "[## Passing Yards Patrick Mahomes ### Patrick Mahomes QB 2,883](https://www.espn.com/nfl/player/_/id/3139477/patrick-mahomes) [## Rushing Yards Kenneth Walker III ### Kenneth Walker III RB 872](https://www.espn.com/nfl/player/_/id/4567048/kenneth-walker-iii) [## Receiving Yards Travis Kelce ### Travis Kelce TE 657](https://www.espn.com/nfl/player/_/id/15847/travis-kelce) [## Tackles"
+          ],
+          "title": "Kansas City Chiefs 2026 NFL Regular Season Players Stats - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/teams/los-angeles-rams/roster",
+          "excerpts": [
+            "|[Matthew Stafford](https://www.nfl.com/players/matthew-stafford/) |9 |QB |ACT |75 |214 |18 |Georgia |"
+          ],
+          "title": "Los Angeles Rams 2026 Player Roster | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/stats/player-stats/category/receiving/2026/reg/all/receivingreceptions/desc",
+          "excerpts": [
+            "|[Jaxon Smith-Njigba](https://www.nfl.com/players/jaxon-smith-njigba/) |79 |1207 |10 |19 |4 |82 |57 |72\\.2 |0 |419 |109 |\n|[Amon-Ra St. Brown](https://www.nfl.com/players/amon-ra-st-brown/) |77 |938 |8 |13 |2 |56 |45 |58\\.4 |1 |347 |107 |\n|[Puka Nacua](https://www.nfl.com/players/puka-nacua/) |70 |715 |4 |7 |2 |43 |35 |50 |1 |381 |93 |\n|[Ja'Marr Chase](https://www.nfl.com/players/ja-marr-chase/) |69 |909 |7 |13 |4 |53 |42 |60\\.9 |1 |338 |96 |\n|[Chris Olave](https://www.nfl.com/players/chris-olave/) |68 |866 |2 |11 |3 |47 |49 |72\\.1 |0 |193 |102 |"
+          ],
+          "title": "2026 NFL receiving stats - Players | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game center lists the Rams at 7 wins, 4 losses, and 0 ties before the matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Los Angeles Rams LAR Los Angeles Rams RAMS Los Angeles Rams LOS ANGELES RAMS 7-4 7 wins, 4 losses, 0 ties"
+          ],
+          "title": "Kansas City Chiefs at Los Angeles Rams 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game center identifies the home club as the Los Angeles Rams.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Los Angeles Rams LAR Los Angeles Rams RAMS Los Angeles Rams LOS ANGELES RAMS 7-4 7 wins, 4 losses, 0 ties"
+          ],
+          "title": "Kansas City Chiefs at Los Angeles Rams 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The schedule lists Chiefs at Rams for Thursday, December 3. The stated current date is December 1, 2026, so the scheduled game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/los-angeles-rams",
+          "excerpts": [
+            "* [Chiefs at Rams, Thursday, December 3rd, 8:15 PM, PRIME](https://www.nfl.com/games/chiefs-at-rams-2026-reg-13)\n  \n  LOCAL\n  \n  Kansas City Chiefs Team Logo CHIEFS"
+          ],
+          "title": "NFL 2026 Los Angeles Rams Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Chiefs page gives their 8-3 record and second-place AFC West standing; the Rams page gives their 7-4 record and second-place NFC West standing.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/kansas-city-chiefs",
+          "excerpts": [
+            "Kansas City Chiefs 2nd AFC West 8 - 3 - 0"
+          ],
+          "title": "Kansas City Chiefs News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/los-angeles-rams",
+          "excerpts": [
+            "Los Angeles Rams 2nd NFC West 7 - 4 - 0 [Buy Gear](https://www.nflshop.com/los-angeles-rams/t-36049204+z-9366185-3000849326?_s=bm-nflcom-team-page-buy-gear-052220-Rams)"
+          ],
+          "title": "Los Angeles Rams News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The game center's recent-games section lists Kansas City's Week 12 loss to Buffalo, 10-13.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Recent Games CHIEFS RAMS [Week 12 Wk 12 @ at Buffalo Bills Logo BILLS L Loss 10-13 10 to 13 points Watch Replay Replay Button"
+          ],
+          "title": "Kansas City Chiefs at Los Angeles Rams 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Rams schedule lists the Week 12 final as Packers 13, Rams 26.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/los-angeles-rams",
+          "excerpts": [
+            "### Week 12\n\nCURRENT WEEK\n\n* [Packers 13, Rams 26, FINAL, Wednesday, November 25th](https://www.nfl.com/games/packers-at-rams-2026-reg-12)\n  \n  Final\n  \n  Green Bay Packers Team Logo PACKERS 6-5"
+          ],
+          "title": "NFL 2026 Los Angeles Rams Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The Rams team-page headline states that Corum rushed for 184 yards in the win over the Packers.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/los-angeles-rams",
+          "excerpts": [
+            "Corum turns 26, carries Rams to win over Packers with 184 rushing yards"
+          ],
+          "title": "Los Angeles Rams News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The game preview gives Mahomes's 2,883 passing yards, 22 touchdowns, and 4 interceptions; the player-stat listing identifies him as Patrick Mahomes.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13?tab=preview",
+          "excerpts": [
+            "P. Mahomes 2883 YDS 66\\.1%CMP 22TD 4INT"
+          ],
+          "title": "Kansas City Chiefs at Los Angeles Rams 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/stats/_/name/kc/kansas-city-chiefs",
+          "excerpts": [
+            "[## Passing Yards Patrick Mahomes ### Patrick Mahomes QB 2,883](https://www.espn.com/nfl/player/_/id/3139477/patrick-mahomes) [## Rushing Yards Kenneth Walker III ### Kenneth Walker III RB 872](https://www.espn.com/nfl/player/_/id/4567048/kenneth-walker-iii) [## Receiving Yards Travis Kelce ### Travis Kelce TE 657](https://www.espn.com/nfl/player/_/id/15847/travis-kelce) [## Tackles"
+          ],
+          "title": "Kansas City Chiefs 2026 NFL Regular Season Players Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The game preview lists 657 receiving yards, 45 receptions, and 4 touchdowns for Kelce; the player-stat listing spells out his full name as Travis Kelce.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13?tab=preview",
+          "excerpts": [
+            "RECEIVING [T. Kelce 657 YDS 45REC 4TD 14\\.6AVG](https://www.nfl.com/players/travis-kelce/stats)"
+          ],
+          "title": "Kansas City Chiefs at Los Angeles Rams 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/stats/_/name/kc/kansas-city-chiefs",
+          "excerpts": [
+            "[## Passing Yards Patrick Mahomes ### Patrick Mahomes QB 2,883](https://www.espn.com/nfl/player/_/id/3139477/patrick-mahomes) [## Rushing Yards Kenneth Walker III ### Kenneth Walker III RB 872](https://www.espn.com/nfl/player/_/id/4567048/kenneth-walker-iii) [## Receiving Yards Travis Kelce ### Travis Kelce TE 657](https://www.espn.com/nfl/player/_/id/15847/travis-kelce) [## Tackles"
+          ],
+          "title": "Kansas City Chiefs 2026 NFL Regular Season Players Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "The game preview gives Stafford's 2,763 passing yards, 19 touchdowns, and 11 interceptions; the Rams roster identifies him as Matthew Stafford.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13?tab=preview",
+          "excerpts": [
+            "J. Stafford 2763 YDS 66\\.8%CMP 19TD 11INT"
+          ],
+          "title": "Kansas City Chiefs at Los Angeles Rams 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/teams/los-angeles-rams/roster",
+          "excerpts": [
+            "|[Matthew Stafford](https://www.nfl.com/players/matthew-stafford/) |9 |QB |ACT |75 |214 |18 |Georgia |"
+          ],
+          "title": "Los Angeles Rams 2026 Player Roster | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.3",
+      "reasoning": "The game preview lists 715 receiving yards, 70 receptions, and 4 touchdowns for Nacua; the receiving-stat listing gives his full name as Puka Nacua.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13?tab=preview",
+          "excerpts": [
+            "RECEIVING [P. Nacua 715 YDS 70REC 4TD 10\\.2AVG](https://www.nfl.com/players/puka-nacua/stats)"
+          ],
+          "title": "Kansas City Chiefs at Los Angeles Rams 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/stats/player-stats/category/receiving/2026/reg/all/receivingreceptions/desc",
+          "excerpts": [
+            "|[Jaxon Smith-Njigba](https://www.nfl.com/players/jaxon-smith-njigba/) |79 |1207 |10 |19 |4 |82 |57 |72\\.2 |0 |419 |109 |\n|[Amon-Ra St. Brown](https://www.nfl.com/players/amon-ra-st-brown/) |77 |938 |8 |13 |2 |56 |45 |58\\.4 |1 |347 |107 |\n|[Puka Nacua](https://www.nfl.com/players/puka-nacua/) |70 |715 |4 |7 |2 |43 |35 |50 |1 |381 |93 |\n|[Ja'Marr Chase](https://www.nfl.com/players/ja-marr-chase/) |69 |909 |7 |13 |4 |53 |42 |60\\.9 |1 |338 |96 |\n|[Chris Olave](https://www.nfl.com/players/chris-olave/) |68 |866 |2 |11 |3 |47 |49 |72\\.1 |0 |193 |102 |"
+          ],
+          "title": "2026 NFL receiving stats - Players | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "players_to_watch.2",
+      "players_to_watch.3",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "auto_corrections": [
+    {
+      "names": [],
+      "dropped_unavailable": [
+        "Puka Nacua"
+      ]
+    }
+  ],
+  "recap": {
+    "paragraph": "Patrick Mahomes has 2,883 passing yards and 22 TDs this season. His 8-3 Kansas City Chiefs visit the 7-4 Los Angeles Rams on Thursday in Los Angeles. Both teams are eager to climb from second place! Watch the Rams run, too. Blake Corum rushed for 184 yards last week.",
+    "big_words": [
+      {
+        "word": "eager",
+        "definition": "Excited and ready to do something.",
+        "example": "Ava was eager to open her birthday presents."
+      }
+    ],
+    "opener": "Start with the star player to watch and his numbers this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1070,
+        "output": 178
+      }
+    ]
+  }
+}

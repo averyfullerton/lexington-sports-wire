@@ -1,0 +1,527 @@
+{
+  "run_id": "trun_64eebd575c49450589e7ebf9b7ac26ef",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 133.5,
+  "input": {
+    "away_team": "Las Vegas Raiders",
+    "home_team": "Cleveland Browns",
+    "game_date": "2026-11-29",
+    "season": 2026,
+    "week": 12
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Las Vegas Raiders",
+    "key_plays": [
+      "Q2 0:09: Deshaun Watson threw a 4-yard touchdown pass to Jerry Jeudy, giving Cleveland a 10-3 halftime lead.",
+      "Q3 14:53: Isaiah Pola-Mao recovered Malachi Corley\u2019s kickoff fumble at Cleveland\u2019s 27; three plays later, Fernando Mendoza threw a 22-yard touchdown pass to Michael Mayer.",
+      "Q4 14:14: Matt Gay made a 38-yard field goal to tie the game at 13.",
+      "Q4 6:38: Matt Gay made a 43-yard field goal to put Las Vegas ahead 16-13.",
+      "Q4 1:15: After Deshaun Watson left injured, Shedeur Sanders\u2019 fourth-down pass fell incomplete, ending Cleveland\u2019s final drive."
+    ],
+    "away_score": 16,
+    "storyline": "Fernando Mendoza earned his first NFL win as quarterback as Las Vegas snapped a three-game losing streak. Cleveland was held scoreless in the second half, and Deshaun Watson left with a knee injury late in the game.",
+    "top_performers": [
+      {
+        "stat_line": "11 of 15, 174 yards, 1 TD, 0 INT",
+        "team": "Las Vegas Raiders",
+        "name": "Fernando Mendoza"
+      },
+      {
+        "stat_line": "24 of 35, 270 yards, 1 TD, 0 INT",
+        "team": "Cleveland Browns",
+        "name": "Deshaun Watson"
+      },
+      {
+        "stat_line": "5 receptions, 73 yards, 1 TD",
+        "team": "Las Vegas Raiders",
+        "name": "Michael Mayer"
+      },
+      {
+        "stat_line": "5 receptions, 70 yards, 1 TD",
+        "team": "Cleveland Browns",
+        "name": "Jerry Jeudy"
+      },
+      {
+        "stat_line": "3/3 FG, 1/1 XP, 10 points",
+        "team": "Las Vegas Raiders",
+        "name": "Matt Gay"
+      }
+    ],
+    "home_record_after": "6-5",
+    "tough_day": [
+      {
+        "stat_line": "1 kickoff-return fumble lost",
+        "team": "Cleveland Browns",
+        "name": "Malachi Corley"
+      }
+    ],
+    "away_record_after": "5-7",
+    "home_team": "Cleveland Browns",
+    "home_score": 13
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game listing marks Raiders at Browns as final, and the official game summary records the completed game\u2019s score and November 29, 2026 date.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873086/raiders-browns",
+          "excerpts": [
+            "[Las Vegas Raiders Raiders LV](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders)\n\n5-7 , 4-3 Away\n\n16\n\n5-7 , 4-3 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Raiders](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders) LV |0 |3 |7 |6 |16 |",
+            "[Cleveland Browns Browns CLE](https://www.espn.com/nfl/team/_/name/cle/cleveland-browns)\n\n6-5 , 4-1 Home\n\n13\n\n6-5 , 4-1 Home\n\n# Las Vegas Raiders @ Cleveland Browns"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Las Vegas Raiders 0 3 7 6 0 16 HOME: Cleveland Browns 0 10 3 0 0 13 **1 2 3 4 OT Total** Replay Official: England, Tim (0) **Game Day Weather** **Field Goals (made ( ) & missed)** **Scoring Plays** Paid Attendance: 64,675 Time: 2:58 Date: Sunday, 11/29/2026"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game summary labels Las Vegas Raiders as the visitor, identifying them as the away team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Las Vegas Raiders 0 3 7 6 0 16 HOME: Cleveland Browns 0 10 3 0 0 13"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official play-by-play and scoring summary give the touchdown, kickoff fumble recovery, two fourth-quarter field goals, and Cleveland\u2019s failed fourth-down attempt with their game-clock times.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(:09) (Shotgun) D.Watson pass short right to J.Jeudy for 4 yards, TOUCHDOWN. The Replay Official reviewed the pass completion ruling, and the play was Upheld. The ruling on the field stands.** 2-4-LV 4 P12 A.Szmyt extra point is GOOD, Center-R.Sunahara, Holder-C.Bojorquez. **LV 3 CLV 10, 8 plays, 69 yards, 1 penalty, 1:04 drive, 14:56 elapsed",
+            "M.Gay kicks 60 yards from LV 35 to CLV 5. M.Corley to CLV 28 for 23 yards (T.McCollum). FUMBLES (T.McCollum), RECOVERED by LV-I.Pola-Mao at CLV 27. **Las Vegas Raiders at 14:53** (14:53) A.Jeanty right guard to CLV 22 for 5 yards (C.Schwesinger; I.McGuire). 1-10-CLV 27 (14:08) A.Jeanty left tackle to CLV 22 for no gain (M.Graham; E.Mascarenas-Arnold). 2-5-CLV 22 **(13:30) (Shotgun) F.Mendoza pass deep right to M.Mayer for 22 yards, TOUCHDOWN.** 3-5-CLV 22 P7 M.Gay extra point is GOOD, Center-A.Ward, Holder-A.Cole. **LV 10 CLV 10, 3 plays, 27 yards, 1:32 drive, 1:39 elapsed",
+            "Raiders M.Gay 38 yd. Field Goal (8-41, 4:43) 13 13 4 14:14",
+            "Raiders M.Gay 43 yd. Field Goal (9-66, 4:56) 16 13 4 6:38",
+            "CLV-D.Watson was injured during the play. 3-10-LV 47 Timeout #2 by CLV at 01:15. (1:15) (Shotgun) S.Sanders pass incomplete short right to H.Fannin (Q.Walker). 4-6-LV 43"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official game summary lists the Raiders\u2019 final total as 16.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Las Vegas Raiders 0 3 7 6 0 16 HOME: Cleveland Browns 0 10 3 0 0 13"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap identifies Mendoza\u2019s first NFL quarterback win and Watson\u2019s late injury; the Week 12 account says the win broke Las Vegas\u2019s three-game losing streak and that Cleveland scored no points in the final two quarters.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873086",
+          "excerpts": [
+            "Mendoza gets 1st win as NFL quarterback as Raiders edge Browns 16-13, Watson injured late"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Raiders D steals win.** Perhaps fittingly, in a game that was flexed into the Sunday night slot, the Raiders' defense flexed its might to break a three-game losing streak and hold off a Browns comeback. Dead last in points allowed and 30th in total defense coming in, the Raiders clawed and scraped, bending but breaking just once when it came to allowing the Browns into the end zone.",
+            "Leading 10-3 at halftime, Cleveland had nary three points in the final two quarters, with the Raiders forcing three punts and a turnover on downs on the final drive. ... But those hopes were dashed when Watson was carted off and [Shedeur Sanders](https://www.nfl.com/players/shedeur-sanders) \u2019 fourth-down attempt on the ensuing play fell incomplete."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official game summary provides the passing, receiving, and scoring statistics, while the box-score and recap passages identify the players by full name. The cited lines show Mendoza\u2019s 11-of-15 passing line, Watson\u2019s 24-of-35 line, Mayer\u2019s and Jeudy\u2019s touchdown receptions, and Gay\u2019s three field goals and extra point.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** F.Mendoza 174 1 15 11 6/24 0 133.8 D.Watson 270 1 37"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873086",
+          "excerpts": [
+            "Fernando Mendoza](https://www.espn.com/nfl/player/_/id/4837248/fernando-mendoza) #15 | | team | | C/ATT | YDS | TD | INT | SACKS | | 11/15 | 174 | 1 | 0 | 6-24 |",
+            "[Matt Gay](https://www.espn.com/nfl/player/_/id/4249087/matt-gay) #14 | | team | | FG | PCT | LONG | XP | PTS | | 3/3 | 100.0 | 54 | 1/1 | 10 |"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873086",
+          "excerpts": [
+            "Quarterback](https://apnews.com/article/browns-watson-raiders-82ee494ce69d368de7e0031d4b8f3781) [Deshaun Watson](http://www.espn.com/nfl/player/_/id/3122840/deshaun-watson) suffered a knee injury with 1:15 remaining that coach Todd Monken termed significant.",
+            "Raiders cash in kickoff fumble recovery with Michael Mayer TD",
+            "Cleveland\u2019s [Andre Szmyt](http://www.espn.com/nfl/player/_/id/4258620/andre-szmyt) opened the scoring with a 36-yard field goal with 4:50 remaining before Gay\u2019s 54-yard attempt went in off the right upright with 1:08 left."
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final-score listing gives Cleveland\u2019s overall record after the game as 6-5.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873086/raiders-browns",
+          "excerpts": [
+            "[Las Vegas Raiders Raiders LV](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders)\n\n5-7 , 4-3 Away\n\n16\n\n5-7 , 4-3 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Raiders](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders) LV |0 |3 |7 |6 |16 |",
+            "[Cleveland Browns Browns CLE](https://www.espn.com/nfl/team/_/name/cle/cleveland-browns)\n\n6-5 , 4-1 Home\n\n13\n\n6-5 , 4-1 Home\n\n# Las Vegas Raiders @ Cleveland Browns"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The play-by-play records Corley\u2019s kickoff fumble and Las Vegas\u2019s recovery; the recap identifies the returner as Malachi Corley.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "M.Gay kicks 60 yards from LV 35 to CLV 5. M.Corley to CLV 28 for 23 yards (T.McCollum). FUMBLES (T.McCollum), RECOVERED by LV-I.Pola-Mao at CLV 27. **Las Vegas Raiders at 14:53"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873086",
+          "excerpts": [
+            "Three plays after [Isaiah Pola-Mao](http://www.espn.com/nfl/player/_/id/4259632/isaiah-pola-mao) recovered Malachi Corley\u2019s fumbled kickoff return at the Browns 27 to open the second half, Mendoza connected with Mayer after he got separation from Cleveland cornerback [Denzel"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final-score listing gives Las Vegas\u2019s overall record after the game as 5-7.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873086/raiders-browns",
+          "excerpts": [
+            "[Las Vegas Raiders Raiders LV](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders)\n\n5-7 , 4-3 Away\n\n16\n\n5-7 , 4-3 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Raiders](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders) LV |0 |3 |7 |6 |16 |",
+            "[Cleveland Browns Browns CLE](https://www.espn.com/nfl/team/_/name/cle/cleveland-browns)\n\n6-5 , 4-1 Home\n\n13\n\n6-5 , 4-1 Home\n\n# Las Vegas Raiders @ Cleveland Browns"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary labels Cleveland Browns as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Cleveland Browns 0 10 3 0 0 13"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official game summary lists the Browns\u2019 final total as 13.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Las Vegas Raiders 0 3 7 6 0 16 HOME: Cleveland Browns 0 10 3 0 0 13"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The official play-by-play records Watson\u2019s 4-yard touchdown pass to Jeudy with nine seconds left in the second quarter; the game highlight identifies Jeudy by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(:09) (Shotgun) D.Watson pass short right to J.Jeudy for 4 yards, TOUCHDOWN. The Replay Official reviewed the pass completion ruling, and the play was Upheld. The ruling on the field stands.** 2-4-LV 4 P12 A.Szmyt extra point is GOOD, Center-R.Sunahara, Holder-C.Bojorquez. **LV 3 CLV 10, 8 plays, 69 yards, 1 penalty, 1:04 drive, 14:56 elapsed"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873086/raiders-browns",
+          "excerpts": [
+            "* 0:29\n  \n  ## Deshaun Watson finds a sliding Jerry Jeudy for a Browns TD\n* 0:32\n  \n  ## KC Concepcion breaks free for a big-time Browns gain"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The game report records the opening second-half kickoff fumble recovery and the ensuing 22-yard Mendoza-to-Mayer touchdown. The recap and box score supply the players\u2019 full names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "M.Gay kicks 60 yards from LV 35 to CLV 5. M.Corley to CLV 28 for 23 yards (T.McCollum). FUMBLES (T.McCollum), RECOVERED by LV-I.Pola-Mao at CLV 27. **Las Vegas Raiders at 14:53** (14:53) A.Jeanty right guard to CLV 22 for 5 yards (C.Schwesinger; I.McGuire). 1-10-CLV 27 (14:08) A.Jeanty left tackle to CLV 22 for no gain (M.Graham; E.Mascarenas-Arnold). 2-5-CLV 22 **(13:30) (Shotgun) F.Mendoza pass deep right to M.Mayer for 22 yards, TOUCHDOWN.** 3-5-CLV 22 P7 M.Gay extra point is GOOD, Center-A.Ward, Holder-A.Cole. **LV 10 CLV 10, 3 plays, 27 yards, 1:32 drive, 1:39 elapsed"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873086",
+          "excerpts": [
+            "Three plays after [Isaiah Pola-Mao](http://www.espn.com/nfl/player/_/id/4259632/isaiah-pola-mao) recovered Malachi Corley\u2019s fumbled kickoff return at the Browns 27 to open the second half, Mendoza connected with Mayer after he got separation from Cleveland cornerback [Denzel",
+            "Raiders cash in kickoff fumble recovery with Michael Mayer TD"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873086",
+          "excerpts": [
+            "Fernando Mendoza](https://www.espn.com/nfl/player/_/id/4837248/fernando-mendoza) #15 |"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The official scoring summary records Gay\u2019s 38-yard field goal at 14:14 of the fourth quarter, tying the score; the box score gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Raiders M.Gay 38 yd. Field Goal (8-41, 4:43) 13 13 4 14:14"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873086",
+          "excerpts": [
+            "[Matt Gay](https://www.espn.com/nfl/player/_/id/4249087/matt-gay) #14 | | team | | FG | PCT | LONG | XP | PTS | | 3/3 | 100.0 | 54 | 1/1 | 10 |"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records Gay\u2019s 43-yard field goal at 6:38 of the fourth quarter, giving Las Vegas the lead; the box score gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Raiders M.Gay 43 yd. Field Goal (9-66, 4:56) 16 13 4 6:38"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873086",
+          "excerpts": [
+            "[Matt Gay](https://www.espn.com/nfl/player/_/id/4249087/matt-gay) #14 | | team | | FG | PCT | LONG | XP | PTS | | 3/3 | 100.0 | 54 | 1/1 | 10 |"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play records Watson\u2019s injury and Sanders\u2019 incomplete fourth-down pass at 1:15; the recap confirms the attempt ended Cleveland\u2019s comeback chance.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "CLV-D.Watson was injured during the play. 3-10-LV 47 Timeout #2 by CLV at 01:15. (1:15) (Shotgun) S.Sanders pass incomplete short right to H.Fannin (Q.Walker). 4-6-LV 43"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "But those hopes were dashed when Watson was carted off and [Shedeur Sanders](https://www.nfl.com/players/shedeur-sanders) \u2019 fourth-down attempt on the ensuing play fell incomplete."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The box score lists Fernando Mendoza\u2019s 11 completions on 15 attempts, 174 yards, one touchdown, and no interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873086",
+          "excerpts": [
+            "Fernando Mendoza](https://www.espn.com/nfl/player/_/id/4837248/fernando-mendoza) #15 | | team | | C/ATT | YDS | TD | INT | SACKS | | 11/15 | 174 | 1 | 0 | 6-24 |"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The official passing line records Deshaun Watson\u2019s 24 completions on 35 attempts, 270 yards, one touchdown, and no interceptions; the recap identifies him by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** F.Mendoza 174 1 15 11 6/24 0 133.8 D.Watson 270 1 37 24 3/22 0 95.6 35 31"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873086",
+          "excerpts": [
+            "Quarterback](https://apnews.com/article/browns-watson-raiders-82ee494ce69d368de7e0031d4b8f3781) [Deshaun Watson](http://www.espn.com/nfl/player/_/id/3122840/deshaun-watson) suffered a knee injury with 1:15 remaining that coach Todd Monken termed significant."
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The receiving statistics give Mayer five catches for 73 yards and a touchdown; the recap names him Michael Mayer.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** M.Mayer 73 14.6 1 5 5 H.Fannin 52 8.7 0 6 7 14 23 A.Jeanty 66 22.0 0 3 3 J.Jeudy 70 14.0 1 5 8 22 31"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873086",
+          "excerpts": [
+            "Raiders cash in kickoff fumble recovery with Michael Mayer TD"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The official receiving statistics record Jeudy\u2019s five catches, 70 yards, and touchdown; the highlight title identifies him as Jerry Jeudy.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "A.Jeanty 66 22.0 0 3 3 J.Jeudy 70 14.0 1 5 8 22 31 T.Tucker 24 24.0 0 1 2 K.Concepcion 62 12.4 0 5 8 35 24 C.Heyward 8 8.0 0 1 2 T.Wallace 42 14.0 0 3 6 24 8 J.Bech 3 3.0 0 1 1 D.Sampson 20 6.7 0 3 5 12 3 M.Washington 0 0.0 0 0 1 Q.Judkins 24 12.0 0 2 2 13 0 B.Whiteheart 0 0.0 0 0 1 0 11 174 15.8 31 1 Total 14 24 270 11.3 35 1 Total 37"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873086/raiders-browns",
+          "excerpts": [
+            "* 0:29\n  \n  ## Deshaun Watson finds a sliding Jerry Jeudy for a Browns TD\n* 0:32\n  \n  ## KC Concepcion breaks free for a big-time Browns gain"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The box score lists Matt Gay\u2019s 3-for-3 field goals, 1-for-1 extra point, and 10 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873086",
+          "excerpts": [
+            "[Matt Gay](https://www.espn.com/nfl/player/_/id/4249087/matt-gay) #14 | | team | | FG | PCT | LONG | XP | PTS | | 3/3 | 100.0 | 54 | 1/1 | 10 |"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The game report records a Browns kickoff-return fumble recovered by Las Vegas, and the recap identifies Malachi Corley as the returner.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796028535/gamecenter/abbf3c97-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "M.Gay kicks 60 yards from LV 35 to CLV 5. M.Corley to CLV 28 for 23 yards (T.McCollum). FUMBLES (T.McCollum), RECOVERED by LV-I.Pola-Mao at CLV 27. **Las Vegas Raiders at 14:53"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873086",
+          "excerpts": [
+            "Three plays after [Isaiah Pola-Mao](http://www.espn.com/nfl/player/_/id/4259632/isaiah-pola-mao) recovered Malachi Corley\u2019s fumbled kickoff return at the Browns 27 to open the second half, Mendoza connected with Mayer after he got separation from Cleveland cornerback [Denzel"
+          ],
+          "title": "Raiders 16-13 Browns (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "storyline",
+      "top_performers",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The Browns led 10-3 at halftime in Cleveland, but the Raiders came back! Isaiah Pola-Mao grabbed a fumble to start the second half. Soon, Fernando Mendoza zipped a touchdown pass to Michael Mayer. Matt Gay tied the game, then kicked Las Vegas ahead 16-13. Cleveland's last drive ended on an incomplete fourth-down pass. The Raiders kept the Browns scoreless in the second half. Mendoza earned his first NFL win as a quarterback, ending a 3-game losing streak!",
+    "big_words": [
+      {
+        "word": "scoreless",
+        "definition": "Without scoring any points.",
+        "example": "Omar stayed scoreless in a zoo animal guessing game."
+      }
+    ],
+    "opener": "Start with the losing team's side of the story, then turn to the winners.",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1290,
+        "output": 181
+      },
+      {
+        "input": 1485,
+        "output": 147
+      }
+    ]
+  }
+}

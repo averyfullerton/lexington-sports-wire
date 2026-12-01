@@ -1,0 +1,464 @@
+{
+  "run_id": "trun_64eebd575c4945058f326cb3cf2dfd88",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 335.4,
+  "input": {
+    "away_team": "Green Bay Packers",
+    "home_team": "Los Angeles Rams",
+    "game_date": "2026-11-25",
+    "season": 2026,
+    "week": 12
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Green Bay Packers",
+    "key_plays": [
+      "Q2 11:29: Kyren Williams 7-yard rushing touchdown, putting the Rams ahead 13-3.",
+      "Q2 8:06: Jordan Love 6-yard touchdown pass to Christian Watson; the Packers closed the gap to 13-10.",
+      "Q3 6:58: Blake Corum 1-yard rushing touchdown, giving the Rams a 20-13 lead.",
+      "Q4 6:13: Brandon McManus 40-yard field goal extended the Rams' lead to 23-13.",
+      "Q4 0:27: Brandon McManus 30-yard field goal made it 26-13."
+    ],
+    "away_score": 13,
+    "storyline": "The Rams earned their fifth straight win to reach 7-4 and stay in the NFC playoff race. Blake Corum ran for a career-high 184 yards and a touchdown on his 26th birthday, scoring in his seventh consecutive game.",
+    "top_performers": [
+      {
+        "stat_line": "32 CAR, 184 YDS, 1 TD",
+        "team": "Los Angeles Rams",
+        "name": "Blake Corum"
+      },
+      {
+        "stat_line": "12 CAR, 46 YDS, 1 TD",
+        "team": "Los Angeles Rams",
+        "name": "Kyren Williams"
+      },
+      {
+        "stat_line": "4 REC, 65 YDS, 1 TD",
+        "team": "Green Bay Packers",
+        "name": "Christian Watson"
+      },
+      {
+        "stat_line": "4 REC, 69 YDS",
+        "team": "Los Angeles Rams",
+        "name": "Konata Mumpfield"
+      }
+    ],
+    "home_record_after": "7-4",
+    "tough_day": [
+      {
+        "stat_line": "17/29, 198 YDS, 1 TD, 2 INT",
+        "team": "Green Bay Packers",
+        "name": "Jordan Love"
+      },
+      {
+        "stat_line": "14 CAR, 55 YDS, 0 TD",
+        "team": "Green Bay Packers",
+        "name": "Packers rushing offense"
+      }
+    ],
+    "away_record_after": "6-5",
+    "home_team": "Los Angeles Rams",
+    "home_score": 26
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary identifies the Packers as the visitors and the Rams as the home team, gives the date, and records a final score for both teams.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Green Bay Packers 3 10 0 0 0 13 HOME: Los Angeles Rams 6 7 7 6 0 26 **1 2 3 4 OT Total** Replay Official: Wollan, Joe (0) **Game Day Weather** **Field Goals (made ( ) & missed)** **Scoring Plays** Date: Wednesday, 11/25/2026"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game summary labels Green Bay as the visitor, establishing the away team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Green Bay Packers 3 10 0 0 0 13"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring-plays table lists the Rams and Packers scoring events with their quarters, times, scorers, and play descriptions; the selected plays are listed chronologically.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home** Rams B.McManus 43 yd. Field Goal (7-57, 4:04) 0 3 1 9:55 Rams B.McManus 41 yd. Field Goal (8-34, 3:54) 0 6 1 3:12 Packers T.Smack 54 yd. Field Goal (6-33, 1:44) 3 6 1 1:28 Rams K.Williams 7 yd. run (B.McManus kick) (9-79, 4:59) 3 13 2 11:29 Packers C.Watson 6 yd. pass from J.Love (T.Smack kick) (7-80, 3:23) 10 13 2 8:06 Packers T.Smack 48 yd. Field Goal (9-47, 4:08) 13 13 2 1:50 Rams B.Corum 1 yd. run (B.McManus kick) (14-64, 8:02) 13 20 3 6:58 Rams B.McManus 40 yd. Field Goal (8-51, 4:48) 13 23 4 6:13 Rams B.McManus 30 yd. Field Goal (9-61, 3:12) 13 26 4 0:27"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official game summary gives Green Bay's final line as 3, 10, 0, 0, for a total of 13.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Green Bay Packers 3 10 0 0 0 13"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap says the Rams won their fifth consecutive game, reached 7-4, and remained in the NFC playoff race; it also reports Corum's career-high 184 rushing yards, touchdown, 26th birthday, and seventh consecutive game scoring.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873079",
+          "excerpts": [
+            "-- \u2014 [Blake Corum](http://www.espn.com/nfl/player/_/id/4429096/blake-corum) rushed for a career-high 184 yards and a touchdown, [Kyren Williams](http://www.espn.com/nfl/player/_/id/4430737/kyren-williams) ran for another score and the [](https://apnews.com/hub/los-angeles-rams) [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) used a relentless ground game to pound out their fifth consecutive victory, 26-13 over the [Green Bay Packers](http://www.espn.com/nfl/team/_/name/gb/green-bay-packers) on Wednesday night. Corum extended his breakout season with another impressive outing on his 26th birthday, scoring a TD in his seventh consecutive game while the Rams (7-4) got stellar efforts from their rushing attack and a stout defense to stay firmly in the NFC playoff race. Los Angeles controlled the ball for 23:45 in the second half, squeezing the life from [the Packers](https://apnews.com/hub/green-bay-packers) inside a lively SoFi Stadium for this Thanksgiving Eve matchup."
+          ],
+          "title": "Rams 26-13 Packers (Nov 25, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official game statistics give the selected rushing, receiving, and touchdown totals. The recap and player profile supply the players' full names where the official statistical table abbreviates them.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** S.Williams 18 9.0 0 2 13 B.Corum 184 5.8 1 32 35 K.Johnson 13 1.6 0 8 6 K.Williams 46 3.8 1 12 10 M.Lloyd 10 10.0 0 1 10 X.Smith 11 5.5 0 2 6 J.Love 7 7.0 0 1 7 M.Stafford 0 0.0 0 1 0 C.Brooks 4 4.0 0 1 4 B.Melton 3 3.0 0 1 3 14 55 3.9 13 0 Total 47 241 5.1 35 2 Total **PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Love 198 1 29 17 1/9 2 62.1 M.Stafford 140 0 23 16 1/8 1 67.3 24 39 23 140 0 16 1/8 1 67.3 17 198 1 29 1/9 2 62.1 Total Total 24 39 **PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** C.Watson 65 16.3 1 4 4 K.Mumpfield 69 17.3 0 4 5 24 32 C.Brooks 22 5.5 0 4 5 K.Williams 19 4.8 0 4 5 9 11 T.Kraft 24 8.0 0 3 5 B.Corum 21 10.5 0 2 3 14 10 B.Melton 20 10.0 0 2 3 D.Allen 14 7.0 0 2 2 8 12 M.Golden 39 39.0 0 1 5 C.Parkinson -1 -0.5 0 2 2 1 39 K.Johnson 19 19.0 0 1 2 T.Higbee 14 14.0 0 1 3 14 19 M.Lloyd 6 6.0 0 1 1 X.Smith 4 4.0 0 1 1 4 6 S.Williams 3 3.0 0 1 3 3 J.Sturdivant 0 0.0 0 0 1 0 17 198 11.6 39 1 Total 29 16 140 8.8 24 0 Total 21"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873079",
+          "excerpts": [
+            "-- \u2014 [Blake Corum](http://www.espn.com/nfl/player/_/id/4429096/blake-corum) rushed for a career-high 184 yards and a touchdown, [Kyren Williams](http://www.espn.com/nfl/player/_/id/4430737/kyren-williams) ran for another score and the [](https://apnews.com/hub/los-angeles-rams) [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) used a relentless ground game to pound out their fifth consecutive victory, 26-13 over the [Green Bay Packers](http://www.espn.com/nfl/team/_/name/gb/green-bay-packers) on Wednesday night. Corum extended his breakout season with another impressive outing on his 26th birthday, scoring a TD in his seventh consecutive game while the Rams (7-4) got stellar efforts from their rushing attack and a stout defense to stay firmly in the NFC playoff race. Los Angeles controlled the ball for 23:45 in the second half, squeezing the life from [the Packers](https://apnews.com/hub/green-bay-packers) inside a lively SoFi Stadium for this Thanksgiving Eve matchup. The Rams did it behind Corum, whose 32 carries were the most in the NFL this season and the most by any Rams running back in coach Sean McVay's 10-year career. Corum had 25 carries for 161 yards in the second half alone while Los Angeles stayed in control. [Jordan Love](http://www.espn.com/nfl/player/_/id/4036378/jordan-love) passed for 198 yards with two interceptions for the Packers (6-5), who have lost two straight for the first time since losing their final five games last season. ... [Christian Watson](http://www.espn.com/nfl/player/_/id/4248528/christian-watson) had four catches for 65 yards and an early touchdown, but the star receiver was"
+          ],
+          "title": "Rams 26-13 Packers (Nov 25, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4710855/konata-mumpfield",
+          "excerpts": [
+            "[Full Scoreboard \u00bb](https://www.espn.com/nfl/scoreboard)\n\n# Konata Mumpfield\n\nLos Angeles Rams\n\n* [Los Angeles Rams Rams](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)\n* \\#4\n* Wide Receiver WR\n\n* HT/WT\n  \n  6' 1\", 188 lbs\n* Birthdate\n  \n  10/24/2002 (24)\n* College\n  \n  [Pitt](https://www.espn.com/college-football/team/_/id/221/pittsburgh-panthers)\n\n* HT/WT\n  \n  6' 1\", 188 lbs\n* Birthdate\n  \n  10/24/2002 (24)\n* College\n  \n  [Pitt](https://www.espn.com/college-football/team/_/id/221/pittsburgh-panthers)\n* Draft Info\n  \n  2025: Rd 7, Pk 242 (LAR)\n* Status"
+          ],
+          "title": "Konata Mumpfield Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The NFL schedule lists the Rams at 7-4 after the final Week 12 game against Green Bay.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/los-angeles-rams",
+          "excerpts": [
+            "### Week 12\n\nCURRENT WEEK\n\n* [Packers 13, Rams 26, FINAL, Wednesday, November 25th](https://www.nfl.com/games/packers-at-rams-2026-reg-12)\n  \n  Final\n  \n  Green Bay Packers Team Logo PACKERS 6-5\n  \n  Hidden Score\n  \n  Los Angeles Rams Team Logo RAMS 7-4\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/packers-at-rams-2026-reg-12)\n\n### Week 13"
+          ],
+          "title": "NFL 2026 Los Angeles Rams Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The game statistics show Love's passing line and Green Bay's total rushing output. The recap also explicitly notes Love threw two interceptions.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Love 198 1 29 17 1/9 2 62.1 M.Stafford 140 0 23 16 1/8 1 67.3 24 39",
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** S.Williams 18 9.0 0 2 13 B.Corum 184 5.8 1 32 35 K.Johnson 13 1.6 0 8 6 K.Williams 46 3.8 1 12 10 M.Lloyd 10 10.0 0 1 10 X.Smith 11 5.5 0 2 6 J.Love 7 7.0 0 1 7 M.Stafford 0 0.0 0 1 0 C.Brooks 4 4.0 0 1 4 B.Melton 3 3.0 0 1 3 14 55 3.9 13 0 Total 47 241 5.1 35 2 Total"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873079",
+          "excerpts": [
+            "[Jordan Love](http://www.espn.com/nfl/player/_/id/4036378/jordan-love) passed for 198 yards with two interceptions for the Packers (6-5), who have lost two straight for the first time since losing their final five games last season."
+          ],
+          "title": "Rams 26-13 Packers (Nov 25, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The NFL schedule lists the Packers at 6-5 after the final Week 12 game against Los Angeles.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/los-angeles-rams",
+          "excerpts": [
+            "### Week 12\n\nCURRENT WEEK\n\n* [Packers 13, Rams 26, FINAL, Wednesday, November 25th](https://www.nfl.com/games/packers-at-rams-2026-reg-12)\n  \n  Final\n  \n  Green Bay Packers Team Logo PACKERS 6-5\n  \n  Hidden Score\n  \n  Los Angeles Rams Team Logo RAMS 7-4\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/packers-at-rams-2026-reg-12)\n\n### Week 13"
+          ],
+          "title": "NFL 2026 Los Angeles Rams Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary labels Los Angeles as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Los Angeles Rams 6 7 7 6 0 26"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official game summary gives the Rams' final line as 6, 7, 7, 6, for a total of 26.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Los Angeles Rams 6 7 7 6 0 26"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The official scoring table records Kyren Williams's 7-yard rushing touchdown in the second quarter at 11:29.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Rams K.Williams 7 yd. run (B.McManus kick) (9-79, 4:59) 3 13 2 11:29"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The official scoring table records Christian Watson's 6-yard touchdown reception from Jordan Love in the second quarter at 8:06.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Packers C.Watson 6 yd. pass from J.Love (T.Smack kick) (7-80, 3:23) 10 13 2 8:06"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The official scoring table records Blake Corum's 1-yard rushing touchdown in the third quarter at 6:58.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Rams B.Corum 1 yd. run (B.McManus kick) (14-64, 8:02) 13 20 3 6:58"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The official scoring table records Brandon McManus's 40-yard field goal in the fourth quarter at 6:13.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Rams B.McManus 40 yd. Field Goal (8-51, 4:48) 13 23 4 6:13"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The official scoring table records Brandon McManus's 30-yard field goal in the fourth quarter at 0:27.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Rams B.McManus 30 yd. Field Goal (9-61, 3:12) 13 26 4 0:27"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The official rushing statistics show Corum with 32 carries, 184 yards, and one touchdown; the recap identifies him by his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "S.Williams 18 9.0 0 2 13 B.Corum 184 5.8 1 32 35"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873079",
+          "excerpts": [
+            "-- \u2014 [Blake Corum](http://www.espn.com/nfl/player/_/id/4429096/blake-corum) rushed for a career-high 184 yards and a touchdown, [Kyren Williams](http://www.espn.com/nfl/player/_/id/4430737/kyren-williams) ran for another score and the [](https://apnews.com/hub/los-angeles-rams) [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) used a relentless ground game to pound out their fifth consecutive victory, 26-13 over the [Green Bay Packers](http://www.espn.com/nfl/team/_/name/gb/green-bay-packers) on Wednesday night."
+          ],
+          "title": "Rams 26-13 Packers (Nov 25, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The official rushing statistics show Williams with 12 carries, 46 yards, and one touchdown; the recap identifies him as Kyren Williams.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "K.Johnson 13 1.6 0 8 6 K.Williams 46 3.8 1 12 10"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873079",
+          "excerpts": [
+            "-- \u2014 [Blake Corum](http://www.espn.com/nfl/player/_/id/4429096/blake-corum) rushed for a career-high 184 yards and a touchdown, [Kyren Williams](http://www.espn.com/nfl/player/_/id/4430737/kyren-williams) ran for another score and the [](https://apnews.com/hub/los-angeles-rams) [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) used a relentless ground game to pound out their fifth consecutive victory, 26-13 over the [Green Bay Packers](http://www.espn.com/nfl/team/_/name/gb/green-bay-packers) on Wednesday night."
+          ],
+          "title": "Rams 26-13 Packers (Nov 25, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The official receiving statistics give Watson four catches for 65 yards and a touchdown, and the recap provides his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** C.Watson 65 16.3 1 4 4 K.Mumpfield 69 17.3 0 4 5"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873079",
+          "excerpts": [
+            "[Christian Watson](http://www.espn.com/nfl/player/_/id/4248528/christian-watson) had four catches for 65 yards and an early touchdown, but the star receiver was"
+          ],
+          "title": "Rams 26-13 Packers (Nov 25, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The official receiving statistics show four catches for 69 yards; the player profile identifies the Rams receiver as Konata Mumpfield.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** C.Watson 65 16.3 1 4 4 K.Mumpfield 69 17.3 0 4 5"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4710855/konata-mumpfield",
+          "excerpts": [
+            "[Full Scoreboard \u00bb](https://www.espn.com/nfl/scoreboard)\n\n# Konata Mumpfield\n\nLos Angeles Rams\n\n* [Los Angeles Rams Rams](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)\n* \\#4\n* Wide Receiver WR\n\n* HT/WT\n  \n  6' 1\", 188 lbs\n* Birthdate\n  \n  10/24/2002 (24)\n* College\n  \n  [Pitt](https://www.espn.com/college-football/team/_/id/221/pittsburgh-panthers)\n\n* HT/WT\n  \n  6' 1\", 188 lbs\n* Birthdate\n  \n  10/24/2002 (24)\n* College\n  \n  [Pitt](https://www.espn.com/college-football/team/_/id/221/pittsburgh-panthers)\n* Draft Info\n  \n  2025: Rd 7, Pk 242 (LAR)\n* Status"
+          ],
+          "title": "Konata Mumpfield Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The official passing statistics record Love's completions, yards, touchdown, and interceptions; the recap identifies him by his full name and notes the two interceptions.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Love 198 1 29 17 1/9 2 62.1 M.Stafford 140 0 23 16 1/8 1 67.3 24 39"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873079",
+          "excerpts": [
+            "[Jordan Love](http://www.espn.com/nfl/player/_/id/4036378/jordan-love) passed for 198 yards with two interceptions for the Packers (6-5), who have lost two straight for the first time since losing their final five games last season."
+          ],
+          "title": "Rams 26-13 Packers (Nov 25, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The official rushing statistics give Green Bay's team total as 14 carries, 55 yards, and no rushing touchdowns.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795693726/gamecenter/abbf28ed-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** S.Williams 18 9.0 0 2 13 B.Corum 184 5.8 1 32 35 K.Johnson 13 1.6 0 8 6 K.Williams 46 3.8 1 12 10 M.Lloyd 10 10.0 0 1 10 X.Smith 11 5.5 0 2 6 J.Love 7 7.0 0 1 7 M.Stafford 0 0.0 0 1 0 C.Brooks 4 4.0 0 1 4 B.Melton 3 3.0 0 1 3 14 55 3.9 13 0 Total 47 241 5.1 35 2 Total"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Blake Corum rumbles 1 yard for a touchdown, putting the Rams up 20-13! Earlier, Kyren Williams ran for a score in Los Angeles. Jordan Love zipped a touchdown pass to Christian Watson for the Packers. Corum ran for 184 yards on his 26th birthday. The Rams beat the Packers 26-13 for their fifth straight win. That streak kept the 7-4 Rams in the NFC playoff race.",
+    "big_words": [
+      {
+        "word": "streak",
+        "definition": "A string of wins or other things in a row.",
+        "example": "Leo's dog caught the ball 3 times in a row, starting a streak."
+      }
+    ],
+    "opener": "Start with the single biggest play, told as action, as if it is happening now.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1230,
+        "output": 185
+      }
+    ]
+  }
+}

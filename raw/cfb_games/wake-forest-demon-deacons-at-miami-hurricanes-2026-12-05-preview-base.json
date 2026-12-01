@@ -1,0 +1,310 @@
+{
+  "run_id": "trun_acf50aaad34243e09e296cf2cc7abe07",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 90.2,
+  "input": {
+    "away_team": "Wake Forest Demon Deacons",
+    "home_team": "Miami Hurricanes",
+    "game_date": "2026-12-05",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "11-1",
+    "away_team": "Wake Forest Demon Deacons",
+    "storyline": "Wake Forest and Miami meet for the ACC title in Charlotte. Miami won their earlier regular-season matchup 33-20.",
+    "matchup_notes": [
+      "Both teams entered the championship at 11-1 overall; Miami was 9-0 in ACC play and Wake Forest was 8-1.",
+      "Miami closed the regular season with a 45-11 win over Boston College on Nov. 28.",
+      "Wake Forest carried a nine-game winning streak into the championship after its Nov. 28 game with Duke.",
+      "Miami won the teams\u2019 earlier 2026 matchup 33-20."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "3,748 passing yards, 34 passing TD",
+        "team": "Miami Hurricanes",
+        "name": "Darian Mensah"
+      },
+      {
+        "stat_line": "2,917 passing yards, 23 passing TD",
+        "team": "Wake Forest Demon Deacons",
+        "name": "Gio Lopez"
+      }
+    ],
+    "home_record": "11-1",
+    "home_team": "Miami Hurricanes",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "Wake Forest\u2019s Nov. 28 game recap lists the team at 11-1 overall before the Dec. 5 championship.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "[Wake Forest Demon Deacons Wake Forest WAKE](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons)\n\n11-1 , 8-1 ACC\n\n31\n\n11-1 , 8-1 ACC\n\n## Duke Blue Devils @ Wake Forest Demon Deacons"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The ACC Championship schedule listing names Wake Forest as one of the two teams in the matchup; the supplied matchup designates Wake Forest as the away team.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/college-football-tv-schedule-game-times-preview",
+          "excerpts": [
+            "[Louisiana Tech at Georgia Southern (Sun Belt Championship) | 7 p.m. | ESPN](https://www.ncaa.com/game/6679610)  \nTexas Tech vs. Utah (Big 12 Championship in Arlington, Texas) | 8 p.m. | CBS  \n[San Diego State at Boise State (Pac-12 Championship) | 8 p.m. | CBS](https://www.ncaa.com/game/6679553)  \nMountain West Championship | 9 p.m. | FOX\n\n**Saturday, Dec. 5**\n\n[Wake Forest vs. Miami (Fla.) (ACC Championship in Charlotte, N.C.) | 12 p.m. | ABC](https://www.ncaa.com/game/6679555)  \nToledo vs. Buffalo (MAC Championship in Detroit) | 12 p.m. | ESPN  \nTexas vs. Georgia (SEC Championship in Atlanta) | 4 p.m. | ABC  \nAmerican Championship | 8 p.m. | ABC  \nBig Ten Championship (Indianapolis) | 8 p.m. | FOX\n\n* * *\n\n### Week 0 scores, results\n\n**Thursday, Aug."
+          ],
+          "title": "College football TV schedule and times | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The schedule identifies the Dec.  5 matchup as the ACC Championship in Charlotte. The earlier game record shows Miami defeating Wake Forest 33-20.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/college-football-tv-schedule-game-times-preview",
+          "excerpts": [
+            "[Louisiana Tech at Georgia Southern (Sun Belt Championship) | 7 p.m. | ESPN](https://www.ncaa.com/game/6679610)  \nTexas Tech vs. Utah (Big 12 Championship in Arlington, Texas) | 8 p.m. | CBS  \n[San Diego State at Boise State (Pac-12 Championship) | 8 p.m. | CBS](https://www.ncaa.com/game/6679553)  \nMountain West Championship | 9 p.m. | FOX\n\n**Saturday, Dec. 5**\n\n[Wake Forest vs. Miami (Fla.) (ACC Championship in Charlotte, N.C.) | 12 p.m. | ABC](https://www.ncaa.com/game/6679555)  \nToledo vs. Buffalo (MAC Championship in Detroit) | 12 p.m. | ESPN  \nTexas vs. Georgia (SEC Championship in Atlanta) | 4 p.m. | ABC  \nAmerican Championship | 8 p.m. | ABC  \nBig Ten Championship (Indianapolis) | 8 p.m. | FOX\n\n* * *\n\n### Week 0 scores, results\n\n**Thursday, Aug."
+          ],
+          "title": "College football TV schedule and times | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858226/miami-wake-forest",
+          "excerpts": [
+            "[Miami Hurricanes Miami MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes)\n\n3-0 , 2-0 ACC\n\n33\n\n3-0 , 2-0 ACC\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) MIA |7 |17 |7 |2 |33 |\n|[Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) WAKE |7 |0 |6 |7 |20 |\n\n[](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons)",
+            "Sep 19, 2026, 12:33 am - AP](https://www.espn.com/college-football/recap/_/gameId/401858226)\n\nPlay-By-Play"
+          ],
+          "title": "Miami 33-20 Wake Forest (Sep 18, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The standings give both teams\u2019 overall and conference records. The Miami recap records its Nov. 28 win over Boston College, while Wake Forest\u2019s recap describes its nine-game winning streak entering the title game. The earlier matchup record shows Miami\u2019s 33-20 win.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "|[Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) |9-0 |11-1 |\n|[Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) |8-1 |11-1 |"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858311",
+          "excerpts": [
+            "Nov 28, 2026, 03:31 pm Facebook Facebook Messenger Twitter Email MIAMI GARDENS, Fla. -- \u2014 [Darian Mensah](http://www.espn.com/college-football/player/_/id/5121169/darian-mensah) tied a career-high with five touchdown passes and threw for 431 yards, [Vandrevius Jacobs](http://www.espn.com/college-football/player/_/id/4870842/vandrevius-jacobs) and [Cooper Barkate](http://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) each caught a pair of scoring throws and No. 4 Miami rolled past Boston College 45-11 on Saturday. Daylin Upshaw caught eight passes for 173 yards for Miami (11-1, 9-0 Atlantic Coast Conference, No."
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "[Wake Forest Demon Deacons Wake Forest WAKE](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons)\n\n11-1 , 8-1 ACC\n\n31\n\n11-1 , 8-1 ACC\n\n## Duke Blue Devils @ Wake Forest Demon Deacons",
+            "They tied a program record for wins and will carry a nine-game winning streak into next week\u2019s rematch with No. 4 Miami in the ACC championship game in Charlotte, a pairing determined last week.",
+            "## Game Information\n\n#### 8:30 PM, November 28, 2026\n\n#### Allegacy Federal Credit Union Stadium\n\nWinston-Salem, NC\n\n#### Attendance: 34,952\n\n#### Where to Watch\n\nESPN Disney+\n\n## 2026 Standings\n\nFBS\n\n|Atlantic"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858226/miami-wake-forest",
+          "excerpts": [
+            "[Miami Hurricanes Miami MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes)\n\n3-0 , 2-0 ACC\n\n33\n\n3-0 , 2-0 ACC\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) MIA |7 |17 |7 |2 |33 |\n|[Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) WAKE |7 |0 |6 |7 |20 |\n\n[](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons)",
+            "Sep 19, 2026, 12:33 am - AP](https://www.espn.com/college-football/recap/_/gameId/401858226)\n\nPlay-By-Play"
+          ],
+          "title": "Miami 33-20 Wake Forest (Sep 18, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NCAA individual statistics list Darian Mensah at 3,748 passing yards and 34 touchdowns and Gio Lopez at 2,917 passing yards and 23 touchdowns through games played Nov. 28.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/stats/football/fbs/current/individual/8",
+          "excerpts": [
+            "_Last updated_ _Sunday, November 29, 2026 9:11 am_ _\\-_ _Through games_ _Saturday, November 28, 2026_\n\n|Rank |Name |Team |Cl |Position |G |Pass Att |Pass Com |Int |Pass Yds |Pass TD |Pass Eff |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|1 |Gunner Stockton |[Georgia](https://www.ncaa.com/schools/georgia) |Sr. |QB |12 |269 |196 |4 |2623 |26 |183\\.69 |\n|2 |Darian Mensah |[Miami (FL)](https://www.ncaa.com/schools/miami-fl) |Jr. |QB |12 |394 |296 |4 |3748 |34 |181\\.48 |\n|3 |Blake Baker |[Louisiana Tech](https://www.ncaa.com/schools/louisiana-tech) |Jr. |QB |11 |232 |169 |2 |2154 |21 |178\\.98 |\n|4 |Gio Lopez |[Wake Forest](https://www.ncaa.com/schools/wake-forest) |Jr. |QB |11 |297 |197 |1 |2917 |23 |173\\.71 |\n|5 |Marcus Stokes |[Memphis](https://www.ncaa.com/schools/memphis) |Jr."
+          ],
+          "title": "NCAA College Football FBS current individual Stats | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The standings list Miami at 11-1 overall before the championship.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "|[Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) |9-0 |11-1 |\n|[Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) |8-1 |11-1 |"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The schedule names Miami as a participant in the ACC Championship matchup, and the supplied matchup designates Miami as the home team; the event is listed in Charlotte.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/college-football-tv-schedule-game-times-preview",
+          "excerpts": [
+            "[Louisiana Tech at Georgia Southern (Sun Belt Championship) | 7 p.m. | ESPN](https://www.ncaa.com/game/6679610)  \nTexas Tech vs. Utah (Big 12 Championship in Arlington, Texas) | 8 p.m. | CBS  \n[San Diego State at Boise State (Pac-12 Championship) | 8 p.m. | CBS](https://www.ncaa.com/game/6679553)  \nMountain West Championship | 9 p.m. | FOX\n\n**Saturday, Dec. 5**\n\n[Wake Forest vs. Miami (Fla.) (ACC Championship in Charlotte, N.C.) | 12 p.m. | ABC](https://www.ncaa.com/game/6679555)  \nToledo vs. Buffalo (MAC Championship in Detroit) | 12 p.m. | ESPN  \nTexas vs. Georgia (SEC Championship in Atlanta) | 4 p.m. | ABC  \nAmerican Championship | 8 p.m. | ABC  \nBig Ten Championship (Indianapolis) | 8 p.m. | FOX\n\n* * *\n\n### Week 0 scores, results\n\n**Thursday, Aug."
+          ],
+          "title": "College football TV schedule and times | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "|[Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) MIA |7 |21 |10 |7 |45 |\n\n[](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes)\n\n7\n\n[Miami Hurricanes Miami MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes)\n\n11-1 , 9-0 ACC\n\n45\n\n11-1 , 9-0 ACC\n\n# Boston College Eagles @ Miami Hurricanes"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The schedule lists the ACC Championship for Dec. 5, which is after the stated current date of Dec. 1, so the game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/college-football-tv-schedule-game-times-preview",
+          "excerpts": [
+            "[Louisiana Tech at Georgia Southern (Sun Belt Championship) | 7 p.m. | ESPN](https://www.ncaa.com/game/6679610)  \nTexas Tech vs. Utah (Big 12 Championship in Arlington, Texas) | 8 p.m. | CBS  \n[San Diego State at Boise State (Pac-12 Championship) | 8 p.m. | CBS](https://www.ncaa.com/game/6679553)  \nMountain West Championship | 9 p.m. | FOX\n\n**Saturday, Dec. 5**\n\n[Wake Forest vs. Miami (Fla.) (ACC Championship in Charlotte, N.C.) | 12 p.m. | ABC](https://www.ncaa.com/game/6679555)  \nToledo vs. Buffalo (MAC Championship in Detroit) | 12 p.m. | ESPN  \nTexas vs. Georgia (SEC Championship in Atlanta) | 4 p.m. | ABC  \nAmerican Championship | 8 p.m. | ABC  \nBig Ten Championship (Indianapolis) | 8 p.m. | FOX\n\n* * *\n\n### Week 0 scores, results\n\n**Thursday, Aug."
+          ],
+          "title": "College football TV schedule and times | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The standings show Miami at 9-0 in conference play and both Miami and Wake Forest at 11-1 overall.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858311/boston-college-miami",
+          "excerpts": [
+            "|[Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) |9-0 |11-1 |\n|[Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) |8-1 |11-1 |"
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The recap identifies the Nov. 28 game and reports Miami\u2019s 45-11 win over Boston College.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858311",
+          "excerpts": [
+            "Nov 28, 2026, 03:31 pm Facebook Facebook Messenger Twitter Email MIAMI GARDENS, Fla. -- \u2014 [Darian Mensah](http://www.espn.com/college-football/player/_/id/5121169/darian-mensah) tied a career-high with five touchdown passes and threw for 431 yards, [Vandrevius Jacobs](http://www.espn.com/college-football/player/_/id/4870842/vandrevius-jacobs) and [Cooper Barkate](http://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) each caught a pair of scoring throws and No. 4 Miami rolled past Boston College 45-11 on Saturday. Daylin Upshaw caught eight passes for 173 yards for Miami (11-1, 9-0 Atlantic Coast Conference, No."
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "Wake Forest\u2019s recap says it would carry a nine-game winning streak into the championship and gives the Nov. 28 game information.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858312",
+          "excerpts": [
+            "[Wake Forest Demon Deacons Wake Forest WAKE](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons)\n\n11-1 , 8-1 ACC\n\n31\n\n11-1 , 8-1 ACC\n\n## Duke Blue Devils @ Wake Forest Demon Deacons",
+            "They tied a program record for wins and will carry a nine-game winning streak into next week\u2019s rematch with No. 4 Miami in the ACC championship game in Charlotte, a pairing determined last week.",
+            "## Game Information\n\n#### 8:30 PM, November 28, 2026\n\n#### Allegacy Federal Credit Union Stadium\n\nWinston-Salem, NC\n\n#### Attendance: 34,952\n\n#### Where to Watch\n\nESPN Disney+\n\n## 2026 Standings\n\nFBS\n\n|Atlantic"
+          ],
+          "title": "Wake Forest 31-7 Duke (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The earlier game record shows Miami defeating Wake Forest 33-20.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858226/miami-wake-forest",
+          "excerpts": [
+            "[Miami Hurricanes Miami MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes)\n\n3-0 , 2-0 ACC\n\n33\n\n3-0 , 2-0 ACC\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) MIA |7 |17 |7 |2 |33 |\n|[Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) WAKE |7 |0 |6 |7 |20 |\n\n[](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons)",
+            "Sep 19, 2026, 12:33 am - AP](https://www.espn.com/college-football/recap/_/gameId/401858226)\n\nPlay-By-Play"
+          ],
+          "title": "Miami 33-20 Wake Forest (Sep 18, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The NCAA passing table lists Darian Mensah\u2019s 3,748 yards and 34 touchdowns through Nov. 28.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/stats/football/fbs/current/individual/8",
+          "excerpts": [
+            "_Last updated_ _Sunday, November 29, 2026 9:11 am_ _\\-_ _Through games_ _Saturday, November 28, 2026_\n\n|Rank |Name |Team |Cl |Position |G |Pass Att |Pass Com |Int |Pass Yds |Pass TD |Pass Eff |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|1 |Gunner Stockton |[Georgia](https://www.ncaa.com/schools/georgia) |Sr. |QB |12 |269 |196 |4 |2623 |26 |183\\.69 |\n|2 |Darian Mensah |[Miami (FL)](https://www.ncaa.com/schools/miami-fl) |Jr. |QB |12 |394 |296 |4 |3748 |34 |181\\.48 |\n|3 |Blake Baker |[Louisiana Tech](https://www.ncaa.com/schools/louisiana-tech) |Jr. |QB |11 |232 |169 |2 |2154 |21 |178\\.98 |\n|4 |Gio Lopez |[Wake Forest](https://www.ncaa.com/schools/wake-forest) |Jr. |QB |11 |297 |197 |1 |2917 |23 |173\\.71 |\n|5 |Marcus Stokes |[Memphis](https://www.ncaa.com/schools/memphis) |Jr."
+          ],
+          "title": "NCAA College Football FBS current individual Stats | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The NCAA passing table lists Gio Lopez\u2019s 2,917 yards and 23 touchdowns through Nov. 28.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/stats/football/fbs/current/individual/8",
+          "excerpts": [
+            "_Last updated_ _Sunday, November 29, 2026 9:11 am_ _\\-_ _Through games_ _Saturday, November 28, 2026_\n\n|Rank |Name |Team |Cl |Position |G |Pass Att |Pass Com |Int |Pass Yds |Pass TD |Pass Eff |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|1 |Gunner Stockton |[Georgia](https://www.ncaa.com/schools/georgia) |Sr. |QB |12 |269 |196 |4 |2623 |26 |183\\.69 |\n|2 |Darian Mensah |[Miami (FL)](https://www.ncaa.com/schools/miami-fl) |Jr. |QB |12 |394 |296 |4 |3748 |34 |181\\.48 |\n|3 |Blake Baker |[Louisiana Tech](https://www.ncaa.com/schools/louisiana-tech) |Jr. |QB |11 |232 |169 |2 |2154 |21 |178\\.98 |\n|4 |Gio Lopez |[Wake Forest](https://www.ncaa.com/schools/wake-forest) |Jr. |QB |11 |297 |197 |1 |2917 |23 |173\\.71 |\n|5 |Marcus Stokes |[Memphis](https://www.ncaa.com/schools/memphis) |Jr."
+          ],
+          "title": "NCAA College Football FBS current individual Stats | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The ACC title is up for grabs in Charlotte! On Saturday, No. 7 Wake Forest plays No. 4 Miami, and both teams are 11-1. Miami\u2019s Darian Mensah has 3,748 passing yards and 34 passing TDs this season. Wake Forest\u2019s Gio Lopez has 2,917 passing yards and 23 passing TDs! A win would put the winner atop the ACC.",
+    "big_words": [
+      {
+        "word": "atop",
+        "definition": "On top of something.",
+        "example": "Ethan spots a ladybug atop a tall flower in the garden."
+      }
+    ],
+    "opener": "Start with what is at stake in the standings.",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1126,
+        "output": 128
+      },
+      {
+        "input": 1269,
+        "output": 178
+      }
+    ]
+  }
+}

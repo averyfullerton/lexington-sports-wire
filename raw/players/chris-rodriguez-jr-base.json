@@ -1,0 +1,150 @@
+{
+  "run_id": "trun_415f3f698c1f435b9400fba817143b61",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 52.8,
+  "input": {
+    "player": "Chris Rodriguez Jr.",
+    "team": "Jacksonville Jaguars",
+    "position": "Running Back",
+    "season": 2026
+  },
+  "content": {
+    "college": "Kentucky",
+    "fun_facts": [
+      "Chris Rodriguez Jr. is from McDonough, Georgia, and attended Ola High School.",
+      "He finished his Kentucky career with 3,644 rushing yards and 32 rushing touchdowns.",
+      "He set a Kentucky school record with 20 career games of at least 100 rushing yards.",
+      "In 2021, he rushed for 1,379 yards, fifth-most in a season in Kentucky history; his nine 100-yard games that year also set a school single-season record.",
+      "He was elected a team captain twice at Kentucky."
+    ],
+    "draft": "2023, round 6, pick 193"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The Jaguars player profile identifies Kentucky as Chris Rodriguez Jr.\u2019s college.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/_/id/4362619/chris-rodriguez-jr",
+          "excerpts": [
+            "* [Jacksonville Jaguars Jaguars](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars)\n* \\#24\n* Running Back RB\n\n* HT/WT\n  \n  5' 11\", 224 lbs\n* Birthdate\n  \n  9/26/1999 (27)\n* College\n  \n  [Kentucky](https://www.espn.com/college-football/team/_/id/96/kentucky-wildcats)\n\nFollow\n\n* HT/WT\n  \n  5' 11\", 224 lbs\n* Birthdate\n  \n  9/26/1999 (27)\n* College\n  \n  [Kentucky](https://www.espn.com/college-football/team/_/id/96/kentucky-wildcats)\n* Draft Info\n  \n  2023: Rd 6, Pk 193 (WSH)\n* Status\n  \n  Active\n\n## 2026 regular season stats\n\n* CAR\n  \n  63"
+          ],
+          "title": "Chris Rodriguez Jr. - Jacksonville Jaguars Running Back - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "Kentucky Athletics lists his hometown and high school, career rushing totals, school record for 100-yard games, his 2021 season records, and his two team-captain elections.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/sports/football/roster/player/chris-rodriguez-jr",
+          "excerpts": [
+            "# Chris Rodriguez Jr.\n\n* position Running Back\n* height 5-11\n* Weight 224\n* class Senior\n* Hometown McDonough, Ga.\n* High school Ola\n\nBIO Related Stats\n\n**Career  \n** \u2022 Elected a two-time team captain  \n\u2022 A four-year letterwinner who ended his Wildcat career as one of the most prolific running backs in school history, totaling 3,644 rushing yards in his career, third-most in program history  \n\u2022 Ranked fifth on the FBS active career rushing yards list  \n\u2022 Had 32 rushing touchdowns, second on the Cats\u2019 all-time list  \n\u2022 Had 35 total touchdowns, fourth on the Cats\u2019 all-time list  \n\u2022 Recorded a school-record 20 100-yard games  \n\u2022 Graduated in May of 2022 with a degree community and leadership development\n\n**2022 \u2013 Senior**  \n\u2022 Third-Team All-SEC (Phil Steele)"
+          ],
+          "title": "Chris Rodriguez Jr. \u2013 UK Athletics"
+        },
+        {
+          "url": "https://ukathletics.com/news/2023/04/29/chris-rodriguez-jr-selected-by-washington-in-6th-round-of-nfl-draft",
+          "excerpts": [
+            "Selected by Washington in 6th Round of NFL Draft\n\nShare\n\n* Facebook\n* Twitter\n* Email\n\nKentucky senior running back Chris Rodriguez Jr. was chosen by the Washington Commanders in the sixth round of the 2023 National Football League Draft (193 rd overall pick) on Saturday in Kansas City, Missouri.\n\nRodriguez, a 5-foot-11, 204-pound native of McDonough, Georgia, finished his stellar collegiate career ranked third on UK\u2019s all-time rushing list with 3,644 yards and became just the fourth player in program history to eclipse the 3,000-yard rushing mark. He also had 32 career rushing touchdowns, the second-most in school history, and his 35 career total touchdowns were the third-most in school history. He also averaged 6.2 career yards per carry, which ranks third in program history, and charted a school-best 20 100-yard games.",
+            "His nine 100-yard games as a junior also set a single-season record."
+          ],
+          "title": "Chris Rodriguez Jr. Selected by Washington in 6th Round of NFL Draft \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "Kentucky Athletics states that Washington selected Chris Rodriguez Jr. in the sixth round of the 2023 draft, with the 193rd overall pick.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2023/04/29/chris-rodriguez-jr-selected-by-washington-in-6th-round-of-nfl-draft",
+          "excerpts": [
+            "Selected by Washington in 6th Round of NFL Draft\n\n* [Football](https://ukathletics.com/sports/football/)\n* April 29, 2023 - 04:53 PM\n\n# Chris Rodriguez Jr. Selected by Washington in 6th Round of NFL Draft\n\nShare\n\n* Facebook\n* Twitter\n* Email\n\nKentucky senior running back Chris Rodriguez Jr. was chosen by the Washington Commanders in the sixth round of the 2023 National Football League Draft (193 rd overall pick) on Saturday in Kansas City, Missouri.\n\nRodriguez, a 5-foot-11, 204-pound native of McDonough, Georgia, finished his stellar collegiate career ranked third on UK\u2019s all-time rushing list with 3,644 yards and became just the fourth player in program history to eclipse the 3,000-yard rushing mark. He also had 32 career rushing touchdowns, the second-most in school history, and his 35 career"
+          ],
+          "title": "Chris Rodriguez Jr. Selected by Washington in 6th Round of NFL Draft \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The Kentucky roster identifies McDonough, Georgia, as his hometown and Ola as his high school.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/sports/football/roster/player/chris-rodriguez-jr",
+          "excerpts": [
+            "# Chris Rodriguez Jr.\n\n* position Running Back\n* height 5-11\n* Weight 224\n* class Senior\n* Hometown McDonough, Ga.\n* High school Ola\n\nBIO Related Stats\n\n**Career  \n** \u2022 Elected a two-time team captain  \n\u2022 A four-year letterwinner who ended his Wildcat career as one of the most prolific running backs in school history, totaling 3,644 rushing yards in his career, third-most in program history  \n\u2022 Ranked fifth on the FBS active career rushing yards list  \n\u2022 Had 32 rushing touchdowns, second on the Cats\u2019 all-time list  \n\u2022 Had 35 total touchdowns, fourth on the Cats\u2019 all-time list  \n\u2022 Recorded a school-record 20 100-yard games  \n\u2022 Graduated in May of 2022 with a degree community and leadership development\n\n**2022 \u2013 Senior**  \n\u2022 Third-Team All-SEC (Phil Steele)"
+          ],
+          "title": "Chris Rodriguez Jr. \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The Kentucky Athletics account gives his career total of 3,644 rushing yards and 32 rushing touchdowns.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2023/04/29/chris-rodriguez-jr-selected-by-washington-in-6th-round-of-nfl-draft",
+          "excerpts": [
+            "Selected by Washington in 6th Round of NFL Draft\n\nShare\n\n* Facebook\n* Twitter\n* Email\n\nKentucky senior running back Chris Rodriguez Jr. was chosen by the Washington Commanders in the sixth round of the 2023 National Football League Draft (193 rd overall pick) on Saturday in Kansas City, Missouri.\n\nRodriguez, a 5-foot-11, 204-pound native of McDonough, Georgia, finished his stellar collegiate career ranked third on UK\u2019s all-time rushing list with 3,644 yards and became just the fourth player in program history to eclipse the 3,000-yard rushing mark. He also had 32 career rushing touchdowns, the second-most in school history, and his 35 career total touchdowns were the third-most in school history. He also averaged 6.2 career yards per carry, which ranks third in program history, and charted a school-best 20 100-yard games."
+          ],
+          "title": "Chris Rodriguez Jr. Selected by Washington in 6th Round of NFL Draft \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "Kentucky Athletics says he recorded a school-best 20 100-yard games.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2023/04/29/chris-rodriguez-jr-selected-by-washington-in-6th-round-of-nfl-draft",
+          "excerpts": [
+            "Selected by Washington in 6th Round of NFL Draft\n\nShare\n\n* Facebook\n* Twitter\n* Email\n\nKentucky senior running back Chris Rodriguez Jr. was chosen by the Washington Commanders in the sixth round of the 2023 National Football League Draft (193 rd overall pick) on Saturday in Kansas City, Missouri.\n\nRodriguez, a 5-foot-11, 204-pound native of McDonough, Georgia, finished his stellar collegiate career ranked third on UK\u2019s all-time rushing list with 3,644 yards and became just the fourth player in program history to eclipse the 3,000-yard rushing mark. He also had 32 career rushing touchdowns, the second-most in school history, and his 35 career total touchdowns were the third-most in school history. He also averaged 6.2 career yards per carry, which ranks third in program history, and charted a school-best 20 100-yard games."
+          ],
+          "title": "Chris Rodriguez Jr. Selected by Washington in 6th Round of NFL Draft \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The source states that his 1,379 rushing yards ranked fifth on Kentucky\u2019s single-season list and that his nine 100-yard games as a junior set a single-season record.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2023/04/29/chris-rodriguez-jr-selected-by-washington-in-6th-round-of-nfl-draft",
+          "excerpts": [
+            "His nine 100-yard games as a junior also set a single-season record."
+          ],
+          "title": "Chris Rodriguez Jr. Selected by Washington in 6th Round of NFL Draft \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The Kentucky roster says he was elected a two-time team captain.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/sports/football/roster/player/chris-rodriguez-jr",
+          "excerpts": [
+            "# Chris Rodriguez Jr.\n\n* position Running Back\n* height 5-11\n* Weight 224\n* class Senior\n* Hometown McDonough, Ga.\n* High school Ola\n\nBIO Related Stats\n\n**Career  \n** \u2022 Elected a two-time team captain  \n\u2022 A four-year letterwinner who ended his Wildcat career as one of the most prolific running backs in school history, totaling 3,644 rushing yards in his career, third-most in program history  \n\u2022 Ranked fifth on the FBS active career rushing yards list  \n\u2022 Had 32 rushing touchdowns, second on the Cats\u2019 all-time list  \n\u2022 Had 35 total touchdowns, fourth on the Cats\u2019 all-time list  \n\u2022 Recorded a school-record 20 100-yard games  \n\u2022 Graduated in May of 2022 with a degree community and leadership development\n\n**2022 \u2013 Senior**  \n\u2022 Third-Team All-SEC (Phil Steele)"
+          ],
+          "title": "Chris Rodriguez Jr. \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [],
+    "off_allowlist_citations": []
+  }
+}

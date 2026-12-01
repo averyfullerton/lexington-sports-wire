@@ -1,0 +1,167 @@
+{
+  "run_id": "trun_1d63cf7e4268416e837d85fe8829cdc9",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 142.3,
+  "input": {
+    "player": "Patrick Durkin",
+    "team": "Florida Gators",
+    "position": "Place Kicker",
+    "season": 2026
+  },
+  "content": {
+    "fun_facts": [
+      "Patrick Durkin is from Chicago, Illinois.",
+      "At Tulane in 2025, Patrick Durkin was named American Special Teams Player of the Year\u2014the first player in program history to earn the honor.",
+      "In 2025, Patrick Durkin made 25 of 28 field goals at Tulane, including two from 52 yards.",
+      "Also in 2025, Patrick Durkin made four of six field goals from 50-plus yards, tying for third in the FBS in makes from that distance.",
+      "In his Florida debut, Patrick Durkin kicked a career-high 53-yard field goal and made all eight of his extra-point attempts.",
+      "During Florida\u2019s 2026 season, Patrick Durkin made all 38 of his extra-point attempts, a total tied for 38th-most in the FBS."
+    ],
+    "high_school": "Joliet Catholic Academy",
+    "hometown": "Chicago, Illinois"
+  },
+  "basis": [
+    {
+      "field": "fun_facts",
+      "reasoning": "The roster identifies Chicago as Durkin\u2019s hometown. Florida\u2019s official notes state he was the first in Tulane program history to earn the American Special Teams Player of the Year honor. His bio gives his 2025 field-goal totals and long-distance results, describes his 53-yard field goal and eight extra points in his Florida debut, and reports his 38-for-38 extra-point record for 2026.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/roster/patrick-durkin/18325",
+          "excerpts": [
+            "Hometown: Chicago, Ill.",
+            "**2025 at Tulane:** Made 25 of 28 field goal attempts (89.29%), making a pair of 52-yard field goals while kicking off 80 times for 5,110 yards (63.9 avg) and 69 touchbacks\u2026 Went 4-of-6 from 50-plus yards, tying for third in the FBS in 50-plus-yard attempts made\u2026 Finished 41-of-42 on extra-point attempts.",
+            "vs. FAU:** Served as the Gators starting kicker and went one for one in attempts with a career-high 53 yard field goal. Also made eight extra points on eight attempts in Gator debut.",
+            "Is currently perfect from extra points being 38 for 38, which is tied for the 38th most in the FBS."
+          ],
+          "title": "Patrick Durkin - Football - Florida Gators"
+        },
+        {
+          "url": "https://floridagators.com/documents/download/2026/9/14/WEEK_3_NOTES_-_MASTER_-_AUBURN_-_PUBLIC.pdf",
+          "excerpts": [
+            "Tulane placed a league-leading 13 on the 2025 American All-Conference Teams led by Special Teams Player of the Year, kicker Patrick Durkin, who was the first in program history to earn the honor."
+          ],
+          "title": "Game 3"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "Florida\u2019s official roster lists Joliet Catholic Academy as Patrick Durkin\u2019s high school.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/roster/patrick-durkin/18325",
+          "excerpts": [
+            "High School: Joliet Catholic Academy"
+          ],
+          "title": "Patrick Durkin - Football - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "hometown",
+      "reasoning": "Florida\u2019s official roster identifies Chicago, Illinois, as Patrick Durkin\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/roster/patrick-durkin/18325",
+          "excerpts": [
+            "Hometown: Chicago, Ill."
+          ],
+          "title": "Patrick Durkin - Football - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The roster explicitly gives Chicago, Illinois, as Durkin\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/roster/patrick-durkin/18325",
+          "excerpts": [
+            "Hometown: Chicago, Ill."
+          ],
+          "title": "Patrick Durkin - Football - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "Florida\u2019s official notes identify Durkin as the 2025 American Special Teams Player of the Year and say he was the first in Tulane program history to earn the honor.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/documents/download/2026/9/14/WEEK_3_NOTES_-_MASTER_-_AUBURN_-_PUBLIC.pdf",
+          "excerpts": [
+            "Tulane placed a league-leading 13 on the 2025 American All-Conference Teams led by Special Teams Player of the Year, kicker Patrick Durkin, who was the first in program history to earn the honor."
+          ],
+          "title": "Game 3"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "Durkin\u2019s bio reports that he made 25 of 28 field-goal attempts at Tulane in 2025, including a pair of 52-yard field goals.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/roster/patrick-durkin/18325",
+          "excerpts": [
+            "**2025 at Tulane:** Made 25 of 28 field goal attempts (89.29%), making a pair of 52-yard field goals while kicking off 80 times for 5,110 yards (63.9 avg) and 69 touchbacks\u2026 Went 4-of-6 from 50-plus yards, tying for third in the FBS in 50-plus-yard attempts made\u2026 Finished 41-of-42 on extra-point attempts."
+          ],
+          "title": "Patrick Durkin - Football - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The same season bio says Durkin made four of six attempts from 50-plus yards, tying for third in the FBS in 50-plus-yard attempts made.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/roster/patrick-durkin/18325",
+          "excerpts": [
+            "**2025 at Tulane:** Made 25 of 28 field goal attempts (89.29%), making a pair of 52-yard field goals while kicking off 80 times for 5,110 yards (63.9 avg) and 69 touchbacks\u2026 Went 4-of-6 from 50-plus yards, tying for third in the FBS in 50-plus-yard attempts made\u2026 Finished 41-of-42 on extra-point attempts."
+          ],
+          "title": "Patrick Durkin - Football - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The bio says Durkin\u2019s Florida debut against FAU included a career-high 53-yard field goal and eight made extra points on eight attempts.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/roster/patrick-durkin/18325",
+          "excerpts": [
+            "vs. FAU:** Served as the Gators starting kicker and went one for one in attempts with a career-high 53 yard field goal. Also made eight extra points on eight attempts in Gator debut."
+          ],
+          "title": "Patrick Durkin - Football - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.5",
+      "reasoning": "Florida\u2019s bio reports that Durkin was perfect on extra points at 38-for-38 and that the total was tied for 38th-most in the FBS.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/roster/patrick-durkin/18325",
+          "excerpts": [
+            "Is currently perfect from extra points being 38 for 38, which is tied for the 38th most in the FBS."
+          ],
+          "title": "Patrick Durkin - Football - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [],
+    "off_allowlist_citations": []
+  }
+}

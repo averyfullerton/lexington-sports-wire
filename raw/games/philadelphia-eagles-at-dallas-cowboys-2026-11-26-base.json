@@ -1,0 +1,448 @@
+{
+  "run_id": "trun_64eebd575c494505ae9f9ec3c4195598",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 317.6,
+  "input": {
+    "away_team": "Philadelphia Eagles",
+    "home_team": "Dallas Cowboys",
+    "game_date": "2026-11-26",
+    "season": 2026,
+    "week": 12
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Philadelphia Eagles",
+    "key_plays": [
+      "Q4 13:46: Kenny Moore II returned a blocked punt 3 yards for a touchdown.",
+      "Q4 10:11: Dak Prescott ran 14 yards for a touchdown.",
+      "Q4 9:09: Joe Milton ran 15 yards for a touchdown; the two-point attempt failed.",
+      "Q4 2:10: Joe Milton threw a 24-yard touchdown pass to Makai Lemon; the two-point attempt failed.",
+      "Q4 0:02: Jake Elliott made a 59-yard field goal for the win."
+    ],
+    "away_score": 39,
+    "storyline": "Dallas led by 21 in the third quarter\u2014the biggest blown lead in Thanksgiving history\u2014and Philadelphia completed the comeback on Jake Elliott\u2019s 59-yard field goal with two seconds remaining. The win left Philadelphia 4\u20137 and Dallas 5\u20137.",
+    "top_performers": [
+      {
+        "stat_line": "21 of 31, 331 yards, 3 TD, 1 INT",
+        "team": "Philadelphia Eagles",
+        "name": "Joe Milton III"
+      },
+      {
+        "stat_line": "11 receptions, 200 yards, 2 TD",
+        "team": "Philadelphia Eagles",
+        "name": "DeVonta Smith"
+      },
+      {
+        "stat_line": "29 carries, 101 yards, 2 rushing TD; 3 receptions, 22 yards, 1 receiving TD",
+        "team": "Dallas Cowboys",
+        "name": "Javonte Williams"
+      },
+      {
+        "stat_line": "19 of 28, 291 yards, 2 passing TD, 1 INT; 2 carries, 19 yards, 1 rushing TD",
+        "team": "Dallas Cowboys",
+        "name": "Dak Prescott"
+      }
+    ],
+    "home_record_after": "5-7",
+    "tough_day": [
+      {
+        "stat_line": "1 of 2 field goals; missed a 40-yard attempt",
+        "team": "Dallas Cowboys",
+        "name": "Brandon Aubrey"
+      },
+      {
+        "stat_line": "One blocked punt returned 3 yards for a touchdown",
+        "team": "Dallas Cowboys",
+        "name": "Dallas Cowboys punt team"
+      }
+    ],
+    "away_record_after": "4-7",
+    "home_team": "Dallas Cowboys",
+    "home_score": 38
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL game summary identifies the Eagles visiting Dallas on November 26, 2026, and reports the completed scoring totals for both teams.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Philadelphia Eagles 0 10 7 22 0 39 HOME: Dallas Cowboys 14 14 3 7 0 38 **1 2 3 4 OT Total** Replay Official: Hubbell, Bob (0) **Game Day Weather** **Field Goals (made ( ) & missed)** **Scoring Plays** Date: Thursday, 11/26/2026"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game summary labels Philadelphia as the visitor, establishing the Eagles as the away team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Philadelphia Eagles 0 10 7 22 0 39"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring sequence records the Eagles\u2019 blocked-punt return, Dallas\u2019s rushing score, Philadelphia\u2019s two fourth-quarter rushing and passing touchdowns, and Elliott\u2019s winning field goal.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Eagles K.Moore 3 yd. return of blocked punt (J.Elliott kick) 24 31 4 13:46 **National Football League Game Summary** **National Football League Game Summary** Paid Attendance: 93,417 Time: 3:47 Cowboys D.Prescott 14 yd. run (B.Aubrey kick) (7-65, 3:35) 24 38 4 10:11 Eagles J.Milton 15 yd. run (pass failed) (3-42, 1:02) 30 38 4 9:09 Eagles M.Lemon 24 yd. pass from J.Milton (pass failed) (4-70, 1:13) 36 38 4 2:10 Eagles J.Elliott 59 yd. Field Goal (6-11, 0:48) 39 38 4 0:02"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The NFL summary lists the visitor\u2019s total as 39.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Philadelphia Eagles 0 10 7 22 0 39"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states that Philadelphia won on Elliott\u2019s 59-yard field goal with two seconds left, that Dallas had led by 21 in the third quarter, and that the blown lead was the largest in Thanksgiving history. It also gives the teams\u2019 postgame records.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873080",
+          "excerpts": [
+            "Schottenheimer defends 4th-down call before Eagles' 59-yard FG in 39-38 stunner over Cowboys [Jake Elliott](http://www.espn.com/nfl/player/_/id/3050478/jake-elliott) kicked a 59-yard field with 2 seconds remaining, and the [Philadelphia Eagles](http://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles) stunned the Cowboys by rallying for a 39-38 Thanksgiving victory on Thursday. The Eagles (4-7) got a chance for the win when Schottenheimer decided to go for it with a two-point lead on fourth-and-1 from the Philadelphia 39-yard line with 55 seconds remaining. [Dak Prescott](http://www.espn.com/nfl/player/_/id/2577417/dak-prescott) was sacked at the 48 of the Eagles, who needed just 11 yards to give Elliott a shot at the long field goal with 7 seconds to go. A punt could have run off about 10 seconds and pinned the Eagles deep in their end of the field with no timeouts. The shocking loss is sure to turn up the pressure on Schottenheimer after the Cowboys (5-7) again failed to win consecutive games and made any path to the playoffs difficult at best.",
+            "The Cowboys led by 21 points in the third quarter \u2014 the biggest blown lead in Thanksgiving history \u2014 and were still up 14 in the fourth before the Eagles started their improbable comeback by blocking a punt and returning it for a touchdown."
+          ],
+          "title": "Eagles 39-38 Cowboys (Nov 26, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box-score table gives Milton\u2019s passing line, Smith\u2019s receiving totals, and the Cowboys players\u2019 passing, rushing, and receiving statistics.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873080",
+          "excerpts": [
+            "[Joe Milton](https://www.espn.com/nfl/player/_/id/4360698/joe-milton) #14 | | team | | C/ATT | YDS | TD | INT | SACKS | | 21/31 | 331 | 3 | 1 | 5-30 |"
+          ],
+          "title": "Eagles 39-38 Cowboys (Nov 26, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame standings row for Dallas lists five wins and seven losses.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873080",
+          "excerpts": [
+            "| [Dallas](https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys) | 5 | 7 | 0 | .417 | 375 | 351 |"
+          ],
+          "title": "Eagles 39-38 Cowboys (Nov 26, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The box score lists Aubrey at one made field goal on two attempts, and the game summary records his missed 40-yard attempt. The scoring summary also records a Dallas punt being blocked and returned for an Eagles touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873080",
+          "excerpts": [
+            "[Brandon Aubrey](https://www.espn.com/nfl/player/_/id/3953687/brandon-aubrey) #17 | | team | | FG | PCT | LONG | XP | PTS | | 1/2 | 50.0 | 59 | 5/5 | 8 |"
+          ],
+          "title": "Eagles 39-38 Cowboys (Nov 26, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(3:27) B.Aubrey 40 yard field goal is No Good, Wide Left, Center-T.Sieg, Holder-B.Anger.",
+            "Eagles K.Moore 3 yd. return of blocked punt (J.Elliott kick) 24 31 4 13:46"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame standings row for Philadelphia lists four wins and seven losses.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873080",
+          "excerpts": [
+            "| [Philadelphia](https://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles) | 4 | 7 | 0 | .364 | 206 | 275 |"
+          ],
+          "title": "Eagles 39-38 Cowboys (Nov 26, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The NFL game summary labels Dallas as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Dallas Cowboys 14 14 3 7 0 38"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The NFL summary lists the home team\u2019s total as 38.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Dallas Cowboys 14 14 3 7 0 38"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring entry records K. Moore\u2019s 3-yard blocked-punt return touchdown at 13:46 of the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Eagles K.Moore 3 yd. return of blocked punt (J.Elliott kick) 24 31 4 13:46"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring entry records Prescott\u2019s 14-yard rushing touchdown at 10:11 of the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Cowboys D.Prescott 14 yd. run (B.Aubrey kick) (7-65, 3:35) 24 38 4 10:11"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring entry records Milton\u2019s 15-yard rushing touchdown and failed two-point pass at 9:09 of the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Eagles J.Milton 15 yd. run (pass failed) (3-42, 1:02) 30 38 4 9:09"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring entry records Lemon\u2019s 24-yard touchdown catch from Milton at 2:10 of the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Eagles M.Lemon 24 yd. pass from J.Milton (pass failed) (4-70, 1:13) 36 38 4 2:10"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring entry records Elliott\u2019s 59-yard field goal with two seconds remaining, giving Philadelphia the 39\u201338 lead.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Eagles J.Elliott 59 yd. Field Goal (6-11, 0:48) 39 38 4 0:02"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The box score gives Milton 21 completions on 31 attempts, 331 yards, three touchdowns, and one interception; the NFL recap identifies him as Joe Milton III.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873080",
+          "excerpts": [
+            "[Joe Milton](https://www.espn.com/nfl/player/_/id/4360698/joe-milton) #14 | | team | | C/ATT | YDS | TD | INT | SACKS | | 21/31 | 331 | 3 | 1 | 5-30 |"
+          ],
+          "title": "Eagles 39-38 Cowboys (Nov 26, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/thanksgiving-tripleheader-what-we-learned-from-bears-lions-eagles-cowboys-chiefs-bills",
+          "excerpts": [
+            "[FULL BOX SCORE](https://www.nfl.com/games/eagles-at-cowboys-2026-reg-12)\n\n_Kevin Patra's takeaways:_\n\n1. **Bazooka [Joe Milton III](https://www.nfl.com/players/joe-milton-iii) leads stunning Eagles comeback vs. Cowboys.** The Eagles looked dead in the water, missing starters all over the field, playing with a backup QB, and were down 31-10",
+            "With [Saquon Barkley](https://www.nfl.com/players/saquon-barkley) out early with an injury, Milton diced up the Dallas defense, completing 21 of 31 passes for 331 yards, three TDs and an INT. Several of his heaves to [DeVonta Smith](https://www.nfl.com/players/devonta-smith) (11 catches, 200 receiving yards, two TDs) were perfectly dropped in the bucket."
+          ],
+          "title": "Thanksgiving tripleheader: What We Learned from Bears-Lions, Eagles-Cowboys, Chiefs-Bills | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The receiving table lists Smith with 11 receptions, 200 yards, and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873080",
+          "excerpts": [
+            "[DeVonta Smith](https://www.espn.com/nfl/player/_/id/4241478/devonta-smith) #6 | | [Elijah Moore](https://www.espn.com/nfl/player/_/id/4372414/elijah-moore) #19 | | [Makai Lemon](https://www.espn.com/nfl/player/_/id/4870795/makai-lemon) #9 | ... |  | | [DeVonta Smith](https://www.espn.com/nfl/player/_/id/4241478/devonta-smith) #6 | | [Elijah Moore](https://www.espn.com/nfl/player/_/id/4372414/elijah-moore) #19 | | [Dallas Goedert](https://www.espn.com/nfl/player/_/id/3121023/dallas-goedert) #88 | ... | REC | YDS | TD | LONG | TGTS | | 11 | 200 | 2 | 50 | 14 |"
+          ],
+          "title": "Eagles 39-38 Cowboys (Nov 26, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The box-score entries give Williams 29 carries for 101 yards and two rushing touchdowns, plus three receptions for 22 yards and a receiving touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873080",
+          "excerpts": [
+            "[Javonte Williams](https://www.espn.com/nfl/player/_/id/4361579/javonte-williams) #33 | | [Jashaun Corbin](https://www.espn.com/nfl/player/_/id/4372519/jashaun-corbin) #36 | | [Dak Prescott](https://www.espn.com/nfl/player/_/id/2577417/dak-prescott) #4 | | [KaVontae Turpin](https://www.espn.com/nfl/player/_/id/3676833/kavontae-turpin) #9 | | team | | CAR | YDS | TD | LONG | | 29 | 101 | 2 | 12 | | 5 | 21 | 0 | 8 | | 2 | 19 | 1 | 14 |"
+          ],
+          "title": "Eagles 39-38 Cowboys (Nov 26, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "W.Shipley 46 4.6 0 10 6 J.Williams 101 3.5 2 29 **12** J.Milton 15 5.0 1 3 **15** J.Corbin 21 4.2 0 5 8 S.Barkley 7 1.4 0 5 4 D.Prescott 19 9.5 1 2 **14** K.Turpin 10 10.0 0 1 10 18 68 3.8 15 1 Total 37 151 4.1 14 3 Total **PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Milton 331 3 31 21 5/30 1 121.8 D.Prescott 291 2 28 19 3/26 1 110.9 39 **50** 28 291 2 19 3/26 1 110.9 21 331 3 31 5/30 1 121.8 Total Total 39 50 **PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** D.Smith 200 18.2 2 11 14 C.Lamb 134 19.1 0 7 10 39 **50** M.Lemon 51 10.2 1 5 6 G.Pickens 67 13.4 0 5 9 36 **24** E.Moore 57 19.0 0 3 5 J.Williams 22 7.3 1 3 3 **12** 25"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The box score lists Prescott\u2019s passing line as 19 of 28 for 291 yards, two touchdowns, and one interception; his rushing row adds 19 yards and a touchdown on two carries.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873080",
+          "excerpts": [
+            "| [Dak Prescott](https://www.espn.com/nfl/player/_/id/2577417/dak-prescott) #4 | | team | | C/ATT | YDS | TD | INT | SACKS | | 19/28 | 291 | 2 | 1 | 3-26 | | 19/28 | 265 | 2 | 1 | 3-26 |",
+            "[Javonte Williams](https://www.espn.com/nfl/player/_/id/4361579/javonte-williams) #33 | | [Jashaun Corbin](https://www.espn.com/nfl/player/_/id/4372519/jashaun-corbin) #36 | | [Dak Prescott](https://www.espn.com/nfl/player/_/id/2577417/dak-prescott) #4 | | [KaVontae Turpin](https://www.espn.com/nfl/player/_/id/3676833/kavontae-turpin) #9 | | team | | CAR | YDS | TD | LONG | | 29 | 101 | 2 | 12 | | 5 | 21 | 0 | 8 | | 2 | 19 | 1 | 14 |"
+          ],
+          "title": "Eagles 39-38 Cowboys (Nov 26, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The box score shows Aubrey made one of two field-goal attempts, and the play-by-play identifies the missed attempt as a 40-yarder.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873080",
+          "excerpts": [
+            "[Brandon Aubrey](https://www.espn.com/nfl/player/_/id/3953687/brandon-aubrey) #17 | | team | | FG | PCT | LONG | XP | PTS | | 1/2 | 50.0 | 59 | 5/5 | 8 |"
+          ],
+          "title": "Eagles 39-38 Cowboys (Nov 26, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(3:27) B.Aubrey 40 yard field goal is No Good, Wide Left, Center-T.Sieg, Holder-B.Anger."
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The play-by-play records the Cowboys punt being blocked and recovered by Philadelphia for a three-yard touchdown return.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795780126/gamecenter/abbf2f12-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(13:53) B.Anger punt is BLOCKED by T.Robinson, Center-T.Sieg, RECOVERED by PHI-K.Moore at DAL 3. K.Moore for 3 yards, TOUCHDOWN.** 4-6-DAL 30 **Philadelphia Eagles at 13:46** J.Elliott extra point is GOOD, Center-R.Underwood, Holder-B.Mann. \\*\\* Injury Update: DAL-Q.Williams has returned to the game. **PHI 24 DAL 31, 0 plays, 3 yards, 0:00 drive , 1:14 elapsed**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "home_record_after",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "auto_corrections": [
+    {
+      "from": "K. Moore",
+      "to": "Kenny Moore II",
+      "source": "ESPN box score"
+    }
+  ],
+  "recap": {
+    "paragraph": "59 yards stood between Jake Elliott and a win in Dallas. With 2 seconds left, he kicked the field goal! The Eagles beat the Cowboys 39-38 after a huge rally. Dallas had led by 21 points in the third quarter. Joe Milton ran for a touchdown, then zipped another to Makai Lemon. DeVonta Smith snagged 11 passes for 200 yards and 2 touchdowns. The win put Philadelphia at 4-7 and Dallas at 5-7.",
+    "big_words": [
+      {
+        "word": "rally",
+        "definition": "A strong push to catch up.",
+        "example": "Marcus led a rally to pull all the weeds from the garden."
+      }
+    ],
+    "opener": "Start with a striking number from the facts (yards, points, a streak, a record).",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1249,
+        "output": 146
+      }
+    ]
+  }
+}

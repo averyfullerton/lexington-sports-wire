@@ -1,0 +1,51 @@
+{
+  "name": "George MacIntyre",
+  "espn_id": "5141571",
+  "team": "Tennessee Volunteers",
+  "team_abbr": "TENN",
+  "number": "12",
+  "position": "Quarterback",
+  "position_abbr": "QB",
+  "college": null,
+  "experience": null,
+  "class_year": "Freshman",
+  "hometown": "Franklin, TN",
+  "league": "cfb",
+  "fun_facts": [
+    "George threw for 3,229 yards and 25 touchdowns in high school.",
+    "George is 6 feet 6 inches tall.",
+    "He threw two touchdowns in Tennessee\u2019s 2026 win over Vanderbilt."
+  ],
+  "stats": {
+    "kind": "passing",
+    "columns": [
+      "Season",
+      "Team",
+      "Completions",
+      "Attempts",
+      "Yards",
+      "TDs",
+      "INTs"
+    ],
+    "rows": [
+      [
+        "2025",
+        "TENN",
+        "7",
+        "9",
+        "69",
+        "0",
+        "0"
+      ],
+      [
+        "2026",
+        "TENN",
+        "122",
+        "184",
+        "1,206",
+        "5",
+        "4"
+      ]
+    ]
+  }
+}

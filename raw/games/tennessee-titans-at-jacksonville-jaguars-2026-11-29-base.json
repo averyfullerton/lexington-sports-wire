@@ -1,0 +1,475 @@
+{
+  "run_id": "trun_64eebd575c494505b9a47aa1e9f522c7",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 131.1,
+  "input": {
+    "away_team": "Tennessee Titans",
+    "home_team": "Jacksonville Jaguars",
+    "game_date": "2026-11-29",
+    "season": 2026,
+    "week": 12
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Tennessee Titans",
+    "key_plays": [
+      "Q1 1:37: The Jaguars stopped Cam Ward on fourth-and-1 at the Titans\u2019 45, forcing a turnover on downs.",
+      "Q2 13:52: Chris Rodriguez Jr. scored on a 1-yard run to put Jacksonville ahead 14-7.",
+      "Q2 1:56: Trevor Lawrence ran for a 2-yard touchdown, extending the Jaguars\u2019 lead to 28-10.",
+      "Q4 10:08: Josh Hines-Allen broke up Cam Ward\u2019s fourth-and-1 pass, setting up a Jaguars field goal.",
+      "Q4 5:35: Josh Hines-Allen sacked Ward on fourth-and-3, forcing another turnover on downs."
+    ],
+    "away_score": 20,
+    "storyline": "The Jaguars improved to 8-3 and extended their winning streak against the Titans to six games, the longest by either team in the series. Tennessee fell to 1-10.",
+    "top_performers": [
+      {
+        "stat_line": "12 carries, 38 yards, 3 TD",
+        "team": "Jacksonville Jaguars",
+        "name": "Chris Rodriguez Jr."
+      },
+      {
+        "stat_line": "8 receptions, 141 yards, 0 TD",
+        "team": "Tennessee Titans",
+        "name": "Carnell Tate"
+      },
+      {
+        "stat_line": "25 of 31, 258 yards, 0 TD, 0 INT",
+        "team": "Jacksonville Jaguars",
+        "name": "Trevor Lawrence"
+      },
+      {
+        "stat_line": "253 passing yards, 1 TD; 43 rushing yards, 1 TD",
+        "team": "Tennessee Titans",
+        "name": "Cam Ward"
+      },
+      {
+        "stat_line": "3 of 3 field goals (55, 37, 31 yards)",
+        "team": "Jacksonville Jaguars",
+        "name": "Cam Little"
+      }
+    ],
+    "home_record_after": "8-3",
+    "tough_day": [
+      {
+        "stat_line": "Allowed four rushing touchdowns on four first-half red-zone possessions",
+        "team": "Tennessee Titans",
+        "name": "Tennessee Titans defense"
+      }
+    ],
+    "away_record_after": "1-10",
+    "home_team": "Jacksonville Jaguars",
+    "home_score": 37
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary records a final score, confirming that the matchup was completed.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795986827/gamecenter/abdfd663-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "20 37 **FINAL SCORE"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game summary identifies Tennessee as the visitor in the Titans-Jaguars matchup.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795986827/gamecenter/abdfd663-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Tennessee Titans at Jacksonville Jaguars** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The cited play descriptions establish the fourth-down stop, the Jaguars\u2019 second-quarter touchdowns, and Hines-Allen\u2019s late defensive plays in game order.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/five-key-plays-that-defined-jaguars-37-20-win-over-titans",
+          "excerpts": [
+            "After the Jaguars and Titans each scored touchdowns on their first drives to make it a 7-7 game, the Titans faced fourth-and-1 from their 45. Ward snuck up the middle, but the Jaguars reset the line of scrimmage with linebacker [Ventrell Miller](https://www.jaguars.com/team/players-roster/ventrell-miller/ \"Ventrell Miller\") standing him up for no gain. The Jaguars drove immediately for a 1-yard touchdown run by Rodriguez Jr. for a 14-7 lead they never relinquished.",
+            "With the Jaguars up 31-20 with 10:08 remaining in the fourth quarter, the Titans went for it on fourth-and-1 from their 20. As quarterback Cam Ward rolled to his left, Hines-Allen deflected the pass and forced a turnover on downs that led to a 37-yard field goal by kicker Cam Little that pushed the lead to 34-20."
+          ],
+          "title": "Five Key Plays From Jaguars' Week 12 Victory Over Titans"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795986827/gamecenter/abdfd663-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Jaguars C.Rodriguez 1 yd. run (C.Little kick) (8-63, 3:45) 7 21 2 7:52",
+            "Jaguars T.Lawrence 2 yd. run (C.Little kick) (10-65, 3:54) 10 28 2 1:56",
+            "(5:35) (No Huddle, Shotgun) C.Ward sacked at TEN 31 for -6 yards (J.Hines-Allen). 4-3-TEN 37"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official final-score line lists Tennessee\u2019s score as 20.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795986827/gamecenter/abdfd663-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "20 37 **FINAL SCORE"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The game report gives Jacksonville\u2019s 8-3 record, Tennessee\u2019s 1-10 record, and states that the Jaguars\u2019 six-game winning streak is the longest in the series.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-12-jaguars-37-titans-20",
+          "excerpts": [
+            "The Jaguars (8-3) won for a fourth time in five games, and have won six consecutive games against the Titans (1-10). That's the longest winning streak by either team in the series."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 37, Tennessee Titans 20"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The cited game statistics and reports support the listed performances: Rodriguez\u2019s three scores, Tate\u2019s receiving yardage, Lawrence\u2019s passing line, Ward\u2019s passing and rushing production, and Little\u2019s three made field goals.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/top-storylines-from-jaguars-week-12-victory-over-titans-next-men-up",
+          "excerpts": [
+            "Rodriguez, starting for injured starting running back Bhayshul Tuten, rushed for 38 yards and three touchdowns on 12 carries."
+          ],
+          "title": "Top Storylines from Jaguars' Week 12 vs. Titans"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795986827/gamecenter/abdfd663-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "C.Tate 141 17.6 0 8 9 J.Meyers 60 10.0 0 6 8 22 49"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/o-zone-late-night-2026-week-12-jaguars-37-titans-20",
+          "excerpts": [
+            "Jaguars quarterback Trevor Lawrence completed 25 of 31 passes for 258 yards and no touchdowns with no interceptions Sunday."
+          ],
+          "title": "Late Night Questions with Jaguars O-Zone"
+        },
+        {
+          "url": "https://amp.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "[Cam Ward](https://amp.nfl.com/players/cam-ward/ \"Cam Ward\") fought resiliently, throwing for 253 yards, rushing for 43 and accounting for two touchdowns."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games"
+        },
+        {
+          "url": "https://www.jaguars.com/news/five-key-plays-that-defined-jaguars-37-20-win-over-titans",
+          "excerpts": [
+            "**3\\.Little stays hot.** Jaguars kicker [Cam Little](https://www.jaguars.com/team/players-roster/cam-little/ \"Cam Little\") converted three-of-three field goals Sunday, all in the second half, and how has made 21 consecutive field goals. Little, who last season kicked the two longest field goals in NFL history \u2013 68 and 66 yards \u2013 on Sunday converted from 55, 37 and 31 yards."
+          ],
+          "title": "Five Key Plays From Jaguars' Week 12 Victory Over Titans"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The report states that the Jaguars were 8-3 after the victory.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-12-jaguars-37-titans-20",
+          "excerpts": [
+            "The Jaguars (8-3) won for a fourth time in five games, and have won six consecutive games against the Titans (1-10)."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 37, Tennessee Titans 20"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The game report says Jacksonville scored four rushing touchdowns on four first-half red-zone possessions, a documented outcome for the Tennessee defense.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/five-key-plays-that-defined-jaguars-37-20-win-over-titans",
+          "excerpts": [
+            "**1\\.Red-zone domination.** The Jaguars, after scoring one touchdown on six possessions inside the 20 in a loss to the New York Giants last Sunday, scored four touchdowns on six such possessions Sunday \u2013 including four rushing touchdowns on four first-half red-zone possessions. \"It always helps when you're able to run the football a little better in the red zone,\" [Jaguars Head Coach Liam Coen](https://www.jaguars.com/team/coaches-roster/liam-coen) said. Running back [Chris Rodriguez Jr.](https://www.jaguars.com/team/players-roster/chris-rodriguez-jr/ \"Chris Rodriguez Jr.\") capped the Jaguars' first three drives with 1-yard touchdown runs and quarterback [Trevor Lawrence](https://www.jaguars.com/team/players-roster/trevor-lawrence/ \"Trevor Lawrence\") scored his first rushing touchdown of the season on fourth-and-goal from the 2 on the Jaguars' fourth possession late in the first half."
+          ],
+          "title": "Five Key Plays From Jaguars' Week 12 Victory Over Titans"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The report gives Tennessee\u2019s record after the loss as 1-10.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-12-jaguars-37-titans-20",
+          "excerpts": [
+            "The Jaguars (8-3) won for a fourth time in five games, and have won six consecutive games against the Titans (1-10)."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 37, Tennessee Titans 20"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game summary identifies Jacksonville as the home team in the matchup at EverBank Stadium.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795986827/gamecenter/abdfd663-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Tennessee Titans at Jacksonville Jaguars** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official final-score line lists Jacksonville\u2019s score as 37.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795986827/gamecenter/abdfd663-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "20 37 **FINAL SCORE"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The report states that Ward was stopped on fourth-and-1 at the Titans\u2019 45, setting up Jacksonville\u2019s next scoring drive.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/five-key-plays-that-defined-jaguars-37-20-win-over-titans",
+          "excerpts": [
+            "After the Jaguars and Titans each scored touchdowns on their first drives to make it a 7-7 game, the Titans faced fourth-and-1 from their 45. Ward snuck up the middle, but the Jaguars reset the line of scrimmage with linebacker [Ventrell Miller](https://www.jaguars.com/team/players-roster/ventrell-miller/ \"Ventrell Miller\") standing him up for no gain. The Jaguars drove immediately for a 1-yard touchdown run by Rodriguez Jr. for a 14-7 lead they never relinquished."
+          ],
+          "title": "Five Key Plays From Jaguars' Week 12 Victory Over Titans"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records Rodriguez\u2019s 1-yard touchdown at 13:52 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795986827/gamecenter/abdfd663-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Jaguars C.Rodriguez 1 yd. run (C.Little kick) (8-63, 3:45) 7 21 2 7:52"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records Lawrence\u2019s 2-yard rushing touchdown at 1:56 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795986827/gamecenter/abdfd663-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Jaguars T.Lawrence 2 yd. run (C.Little kick) (10-65, 3:54) 10 28 2 1:56"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The report identifies Hines-Allen\u2019s fourth-down pass breakup with 10:08 remaining in the fourth quarter and notes it led to a field goal.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/five-key-plays-that-defined-jaguars-37-20-win-over-titans",
+          "excerpts": [
+            "With the Jaguars up 31-20 with 10:08 remaining in the fourth quarter, the Titans went for it on fourth-and-1 from their 20. As quarterback Cam Ward rolled to his left, Hines-Allen deflected the pass and forced a turnover on downs that led to a 37-yard field goal by kicker Cam Little that pushed the lead to 34-20."
+          ],
+          "title": "Five Key Plays From Jaguars' Week 12 Victory Over Titans"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The gamebook places the sack at 5:35 in the fourth quarter, and the report identifies the play as Hines-Allen\u2019s fourth-and-3 sack of Ward.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795986827/gamecenter/abdfd663-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(5:35) (No Huddle, Shotgun) C.Ward sacked at TEN 31 for -6 yards (J.Hines-Allen). 4-3-TEN 37"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/five-key-plays-that-defined-jaguars-37-20-win-over-titans",
+          "excerpts": [
+            "Hines-Allen sacked Ward on fourth-and-3 from the Titans 37 on the ensuing drive, giving the Jaguars the ball with a turnover on downs for the second consecutive drive."
+          ],
+          "title": "Five Key Plays From Jaguars' Week 12 Victory Over Titans"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The reports identify Chris Rodriguez Jr. and credit him with 38 rushing yards and three touchdowns on 12 carries.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/top-storylines-from-jaguars-week-12-victory-over-titans-next-men-up",
+          "excerpts": [
+            "Rodriguez, starting for injured starting running back Bhayshul Tuten, rushed for 38 yards and three touchdowns on 12 carries."
+          ],
+          "title": "Top Storylines from Jaguars' Week 12 vs. Titans"
+        },
+        {
+          "url": "https://www.jaguars.com/news/five-key-plays-that-defined-jaguars-37-20-win-over-titans",
+          "excerpts": [
+            "Running back [Chris Rodriguez Jr.](https://www.jaguars.com/team/players-roster/chris-rodriguez-jr/ \"Chris Rodriguez Jr.\") capped the Jaguars' first three drives with 1-yard touchdown runs and quarterback [Trevor Lawrence](https://www.jaguars.com/team/players-roster/trevor-lawrence/ \"Trevor Lawrence\") scored his first rushing touchdown of the season on fourth-and-goal from the 2 on the Jaguars' fourth possession late in the first half."
+          ],
+          "title": "Five Key Plays From Jaguars' Week 12 Victory Over Titans"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The game statistics show Tate with eight catches for 141 yards and no touchdowns; the player listing identifies him as Carnell Tate.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795986827/gamecenter/abdfd663-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "C.Tate 141 17.6 0 8 9 J.Meyers 60 10.0 0 6 8 22 49"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://amp.nfl.com/players/carnell-tate/stats/logs",
+          "excerpts": [
+            "# Carnell Tate Logs Stats | NFL.com\n\n# Carnell Tate\n\nWR \u2022 \\#14\n\n[Tennessee Titans](https://amp.nfl.com/teams/tennessee-titans/)\n\n### active\n\n* [Info](https://amp.nfl.com/players/carnell-tate/)"
+          ],
+          "title": "Carnell Tate Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The game report credits Trevor Lawrence with 25 completions on 31 attempts for 258 yards, without a touchdown or interception.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/o-zone-late-night-2026-week-12-jaguars-37-titans-20",
+          "excerpts": [
+            "Jaguars quarterback Trevor Lawrence completed 25 of 31 passes for 258 yards and no touchdowns with no interceptions Sunday."
+          ],
+          "title": "Late Night Questions with Jaguars O-Zone"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The recap gives Ward 253 passing yards and two total touchdowns; the scoring and rushing summaries show a passing touchdown and 43 rushing yards with a rushing touchdown.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "[Cam Ward](https://amp.nfl.com/players/cam-ward/ \"Cam Ward\") fought resiliently, throwing for 253 yards, rushing for 43 and accounting for two touchdowns."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1795986827/gamecenter/abdfd663-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Titans E.Ayomanor 1 yd. pass from C.Ward (J.Slye kick) (8-72, 4:14) 17 31 3 7:56",
+            "C.Ward 43 6.1 1 7 15"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The report says Cam Little made all three of his field-goal attempts, from 55, 37, and 31 yards.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/five-key-plays-that-defined-jaguars-37-20-win-over-titans",
+          "excerpts": [
+            "**3\\.Little stays hot.** Jaguars kicker [Cam Little](https://www.jaguars.com/team/players-roster/cam-little/ \"Cam Little\") converted three-of-three field goals Sunday, all in the second half, and how has made 21 consecutive field goals. Little, who last season kicked the two longest field goals in NFL history \u2013 68 and 66 yards \u2013 on Sunday converted from 55, 37 and 31 yards."
+          ],
+          "title": "Five Key Plays From Jaguars' Week 12 Victory Over Titans"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The report records four Jaguars rushing touchdowns on four first-half red-zone possessions, indicating the Titans defense allowed those scores.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/five-key-plays-that-defined-jaguars-37-20-win-over-titans",
+          "excerpts": [
+            "**1\\.Red-zone domination.** The Jaguars, after scoring one touchdown on six possessions inside the 20 in a loss to the New York Giants last Sunday, scored four touchdowns on six such possessions Sunday \u2013 including four rushing touchdowns on four first-half red-zone possessions. \"It always helps when you're able to run the football a little better in the red zone,\" [Jaguars Head Coach Liam Coen](https://www.jaguars.com/team/coaches-roster/liam-coen) said. Running back [Chris Rodriguez Jr.](https://www.jaguars.com/team/players-roster/chris-rodriguez-jr/ \"Chris Rodriguez Jr.\") capped the Jaguars' first three drives with 1-yard touchdown runs and quarterback [Trevor Lawrence](https://www.jaguars.com/team/players-roster/trevor-lawrence/ \"Trevor Lawrence\") scored his first rushing touchdown of the season on fourth-and-goal from the 2 on the Jaguars' fourth possession late in the first half."
+          ],
+          "title": "Five Key Plays From Jaguars' Week 12 Victory Over Titans"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "key_plays.0",
+      "key_plays.3",
+      "key_plays.4",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Chris Rodriguez Jr. ran for 3 touchdowns as the Jaguars beat the Titans 37-20! His 1-yard score put Jacksonville ahead 14-7. Trevor Lawrence ran in another touchdown before halftime. In the fourth quarter, Josh Hines-Allen broke up a fourth-down pass. He later sacked Cam Ward on fourth down! It was a determined win in Jacksonville. The Jaguars rose to 8-3 and beat Tennessee for the sixth straight time.",
+    "big_words": [
+      {
+        "word": "determined",
+        "definition": "Trying hard and refusing to give up.",
+        "example": "Lily was determined to sell every cup at her lemonade stand."
+      }
+    ],
+    "opener": "Start with the star player's name and what he did.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1252,
+        "output": 141
+      }
+    ]
+  }
+}

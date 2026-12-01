@@ -1,0 +1,393 @@
+{
+  "run_id": "trun_bd5aff7f279040eaac7b91b73d38f08a",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 172.7,
+  "input": {
+    "away_team": "Georgia Tech Yellow Jackets",
+    "home_team": "Georgia Bulldogs",
+    "game_date": "2026-11-28",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Georgia Tech Yellow Jackets",
+    "key_plays": [
+      "Q1 6:58: Lawson Luckie 2-yard TD pass from Gunner Stockton",
+      "Q1 0:45: Gunner Stockton 22-yard rushing TD",
+      "Q2 9:58: Craig Dandridge 10-yard rushing TD",
+      "Q2 0:05: Craig Dandridge 22-yard TD pass from Gunner Stockton",
+      "Q3 12:25: Talyn Taylor 28-yard TD pass from Gunner Stockton"
+    ],
+    "away_score": 0,
+    "storyline": "Georgia\u2019s 63-0 win was the largest margin in the history of the Georgia\u2013Georgia Tech rivalry and its ninth consecutive win in the series. Georgia finished 11-1 and was set to face No. 5 Texas in the SEC championship game.",
+    "top_performers": [
+      {
+        "stat_line": "20 of 26, 233 yards, 4 TD, 0 INT; 2 carries, 16 yards, 1 TD",
+        "team": "Georgia Bulldogs",
+        "name": "Gunner Stockton"
+      },
+      {
+        "stat_line": "4 receptions, 66 yards, 1 TD",
+        "team": "Georgia Bulldogs",
+        "name": "Talyn Taylor"
+      },
+      {
+        "stat_line": "12 carries, 76 yards, 1 TD",
+        "team": "Georgia Bulldogs",
+        "name": "Bo Walker"
+      }
+    ],
+    "home_record_after": "11-1",
+    "tough_day": [
+      {
+        "stat_line": "3 of 12, 23 yards",
+        "team": "Georgia Tech Yellow Jackets",
+        "name": "Graham Knowles"
+      }
+    ],
+    "away_record_after": "3-9",
+    "home_team": "Georgia Bulldogs",
+    "home_score": 63
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The final scoreboard labels the game Final and lists Georgia Tech and Georgia\u2019s quarter-by-quarter scores and totals.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856760",
+          "excerpts": [
+            "[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard) [](https://www.espn.com/college-football/team/_/id/59/georgia-tech-yellow-jackets) [Georgia Tech Yellow Jackets Georgia Tech GT](https://www.espn.com/college-football/team/_/id/59/georgia-tech-yellow-jackets) 3-9 , 1-4 Away 0 3-9 , 1-4 Away Final |  | 1 | 2 | 3 | 4 | T | | [Georgia Tech](https://www.espn.com/college-football/team/_/id/59/georgia-tech-yellow-jackets) GT | 0 | 0 | 0 | 0 | 0 | | [Georgia](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs) UGA | 14 | 21 | 14 | 14 | 63 |"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game listing names Georgia Tech Yellow Jackets as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "[Georgia Tech Yellow Jackets Georgia Tech GT](https://www.espn.com/college-football/team/_/id/59/georgia-tech-yellow-jackets)\n\n3-9 , 1-4 Away\n\n0\n\n3-9 , 1-4 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The scoring summary gives the quarter, time, scorer, play description, and score for each listed touchdown; the selected five plays are presented in game order.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 6:58 - 1st 0 GT 7 UGA Lawson Luckie 2 Yd pass from Gunner Stockton (Peyton Woodring Kick) 10 plays, 81 yards, 5:00 Touchdown 0:45 - 1st 0 GT 14 UGA Gunner Stockton 22 Yd Run (Peyton Woodring Kick) 9 plays, 59 yards, 4:07 2nd Quarter Touchdown 9:58 - 2nd 0 GT 21 UGA Craig Dandridge 10 Yd Run (Peyton Woodring Kick) 8 plays, 77 yards, 4:40 Touchdown 5:32 - 2nd 0 GT 28 UGA London Humphreys 9 Yd pass from Gunner Stockton (Peyton Woodring Kick) 5 plays, 29 yards, 2:51 Touchdown 0:05 - 2nd 0 GT 35 UGA Craig Dandridge 22 Yd pass from Gunner Stockton (Peyton Woodring Kick) 2 plays, 46 yards, 0:09 3rd Quarter Touchdown 12:25 - 3rd 0 GT 42 UGA Talyn Taylor 28 Yd pass from Gunner Stockton (Peyton Woodring Kick) 5 plays, 75 yards, 2:35 Touchdown 2:44 - 3rd 0 GT 49 UGA Nick Peal 16 Yd pass from Ryan Puglisi (Peyton Woodring Kick) 9 plays, 76 yards, 4:47 4th Quarter Touchdown 11:36 - 4th 0 GT 56 UGA Bo Walker 18 Yd Run (Peyton Woodring Kick) 10 plays, 67 yards, 5:02 Touchdown 1:09 - 4th 0 GT 63 UGA Jae Lamar 4 Yd Run (Harran Zureikat Kick) 13 plays, 87 yards, 7:54 [Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401856760)"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final score table shows Georgia Tech with zero points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856760",
+          "excerpts": [
+            "| [Georgia Tech](https://www.espn.com/college-football/team/_/id/59/georgia-tech-yellow-jackets) GT | 0 |"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap identifies the result as the rivalry\u2019s most lopsided, says Georgia improved to 11-1 before the SEC championship against No. 5 Texas, and records Georgia\u2019s ninth consecutive win over Georgia Tech.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856760",
+          "excerpts": [
+            "1 Georgia scored touchdowns on its first four possessions to overwhelm Georgia Tech 63-0 on Saturday in the most lopsided win in the history of the state rivalry. Georgia (11-1, No. 1 CFP) beat four straight Top 25 teams by a combined margin of 151-42 before manhandling Georgia Tech (3-9) to generate even more momentum for next week's Southeastern Conference championship game against No. 5 Texas.",
+            "The Bulldogs claimed their ninth consecutive win over Georgia Tech, the longest streak by either team in the rivalry."
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The game-specific statistics list Stockton\u2019s passing and rushing totals, Taylor\u2019s receiving yards and touchdown, and Walker\u2019s carries, rushing yards, and touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/gamelog/_/id/4685578/gunner-stockton",
+          "excerpts": [
+            "|Sat 11/28 |vs GT [GT](https://www.espn.com/college-football/team/_/id/59/georgia-tech-yellow-jackets \"Team - Georgia Tech Yellow Jackets\") |[W 63-0](https://www.espn.com/college-football/game/_/gameId/401856760/georgia-tech-georgia) |20 |26 |233 |76\\.9 |4 |0 |28 |1 |203\\.0 |95\\.7 |2 |16 |8\\.0 |1 |22 |\n|Total | | |196 |269 |2,623 |72\\.9 |26 |4 |70 |13 |184\\.1 |85\\.2 |63 |256 |4\\.1 |4 |62 |\n\n### Glossary\n\n* ATT: Passing Attempts\n* AVG: Yards Per Rush Attempt\n* CAR: Rushing Attempts"
+          ],
+          "title": "Gunner Stockton 2026 Stats per Game - NCAAF - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "Knowles QB 3/12 23](https://www.espn.com/college-football/player/_/id/5146575/graham-knowles)\n\nPassing Yards\n\n[233 G."
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5172095/bo-walker",
+          "excerpts": [
+            "63-0](https://www.espn.com/college-football/game/_/gameId/401856760/georgia-tech-georgia) |12 |76 |6\\.3 |1 |18 |\n\nLatest News"
+          ],
+          "title": "Bo Walker - Georgia Bulldogs Running Back - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final game listing gives Georgia\u2019s record as 11-1.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856760",
+          "excerpts": [
+            "[Georgia Bulldogs Georgia UGA](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n11-1 , 6-1 Home\n\n63\n\n11-1 , 6-1 Home\n\n## Georgia Tech Yellow Jackets @ Georgia Bulldogs"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The game statistics identify Graham Knowles and list 3 completions on 12 attempts for 23 passing yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "Knowles QB 3/12 23](https://www.espn.com/college-football/player/_/id/5146575/graham-knowles)\n\nPassing Yards\n\n[233 G."
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final game listing gives Georgia Tech\u2019s record as 3-9.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "[Georgia Tech Yellow Jackets Georgia Tech GT](https://www.espn.com/college-football/team/_/id/59/georgia-tech-yellow-jackets)\n\n3-9 , 1-4 Away\n\n0\n\n3-9 , 1-4 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game listing names Georgia Bulldogs as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856760",
+          "excerpts": [
+            "[Georgia Bulldogs Georgia UGA](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n11-1 , 6-1 Home\n\n63\n\n11-1 , 6-1 Home\n\n## Georgia Tech Yellow Jackets @ Georgia Bulldogs"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final score table shows Georgia with 63 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856760",
+          "excerpts": [
+            "| [Georgia](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs) UGA | 14 | 21 | 14 | 14 | 63 |"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary lists Lawson Luckie\u2019s 2-yard touchdown reception at 6:58 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 6:58 - 1st 0 GT 7 UGA Lawson Luckie 2 Yd pass from Gunner Stockton (Peyton Woodring Kick) 10 plays, 81 yards, 5:00 Touchdown 0:45 - 1st 0 GT 14 UGA Gunner Stockton 22 Yd Run (Peyton Woodring Kick) 9 plays, 59 yards, 4:07 2nd Quarter Touchdown 9:58 - 2nd 0 GT 21 UGA Craig Dandridge 10 Yd Run (Peyton Woodring Kick) 8 plays, 77 yards, 4:40 Touchdown 5:32 - 2nd 0 GT 28 UGA London Humphreys 9 Yd pass from Gunner Stockton (Peyton Woodring Kick) 5 plays, 29 yards, 2:51 Touchdown 0:05 - 2nd 0 GT 35 UGA Craig Dandridge 22 Yd pass from Gunner Stockton (Peyton Woodring Kick) 2 plays, 46 yards, 0:09 3rd Quarter Touchdown 12:25 - 3rd 0 GT 42 UGA Talyn Taylor 28 Yd pass from Gunner Stockton (Peyton Woodring Kick) 5 plays, 75 yards, 2:35 Touchdown 2:44 - 3rd 0 GT 49 UGA Nick Peal 16 Yd pass from Ryan Puglisi (Peyton Woodring Kick) 9 plays, 76 yards, 4:47 4th Quarter Touchdown 11:36 - 4th 0 GT 56 UGA Bo Walker 18 Yd Run (Peyton Woodring Kick) 10 plays, 67 yards, 5:02 Touchdown 1:09 - 4th 0 GT 63 UGA Jae Lamar 4 Yd Run (Harran Zureikat Kick) 13 plays, 87 yards, 7:54 [Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401856760)"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary lists Gunner Stockton\u2019s 22-yard rushing touchdown at 0:45 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 6:58 - 1st 0 GT 7 UGA Lawson Luckie 2 Yd pass from Gunner Stockton (Peyton Woodring Kick) 10 plays, 81 yards, 5:00 Touchdown 0:45 - 1st 0 GT 14 UGA Gunner Stockton 22 Yd Run (Peyton Woodring Kick) 9 plays, 59 yards, 4:07 2nd Quarter Touchdown 9:58 - 2nd 0 GT 21 UGA Craig Dandridge 10 Yd Run (Peyton Woodring Kick) 8 plays, 77 yards, 4:40 Touchdown 5:32 - 2nd 0 GT 28 UGA London Humphreys 9 Yd pass from Gunner Stockton (Peyton Woodring Kick) 5 plays, 29 yards, 2:51 Touchdown 0:05 - 2nd 0 GT 35 UGA Craig Dandridge 22 Yd pass from Gunner Stockton (Peyton Woodring Kick) 2 plays, 46 yards, 0:09 3rd Quarter Touchdown 12:25 - 3rd 0 GT 42 UGA Talyn Taylor 28 Yd pass from Gunner Stockton (Peyton Woodring Kick) 5 plays, 75 yards, 2:35 Touchdown 2:44 - 3rd 0 GT 49 UGA Nick Peal 16 Yd pass from Ryan Puglisi (Peyton Woodring Kick) 9 plays, 76 yards, 4:47 4th Quarter Touchdown 11:36 - 4th 0 GT 56 UGA Bo Walker 18 Yd Run (Peyton Woodring Kick) 10 plays, 67 yards, 5:02 Touchdown 1:09 - 4th 0 GT 63 UGA Jae Lamar 4 Yd Run (Harran Zureikat Kick) 13 plays, 87 yards, 7:54 [Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401856760)"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary lists Craig Dandridge\u2019s 10-yard rushing touchdown at 9:58 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 6:58 - 1st 0 GT 7 UGA Lawson Luckie 2 Yd pass from Gunner Stockton (Peyton Woodring Kick) 10 plays, 81 yards, 5:00 Touchdown 0:45 - 1st 0 GT 14 UGA Gunner Stockton 22 Yd Run (Peyton Woodring Kick) 9 plays, 59 yards, 4:07 2nd Quarter Touchdown 9:58 - 2nd 0 GT 21 UGA Craig Dandridge 10 Yd Run (Peyton Woodring Kick) 8 plays, 77 yards, 4:40 Touchdown 5:32 - 2nd 0 GT 28 UGA London Humphreys 9 Yd pass from Gunner Stockton (Peyton Woodring Kick) 5 plays, 29 yards, 2:51 Touchdown 0:05 - 2nd 0 GT 35 UGA Craig Dandridge 22 Yd pass from Gunner Stockton (Peyton Woodring Kick) 2 plays, 46 yards, 0:09 3rd Quarter Touchdown 12:25 - 3rd 0 GT 42 UGA Talyn Taylor 28 Yd pass from Gunner Stockton (Peyton Woodring Kick) 5 plays, 75 yards, 2:35 Touchdown 2:44 - 3rd 0 GT 49 UGA Nick Peal 16 Yd pass from Ryan Puglisi (Peyton Woodring Kick) 9 plays, 76 yards, 4:47 4th Quarter Touchdown 11:36 - 4th 0 GT 56 UGA Bo Walker 18 Yd Run (Peyton Woodring Kick) 10 plays, 67 yards, 5:02 Touchdown 1:09 - 4th 0 GT 63 UGA Jae Lamar 4 Yd Run (Harran Zureikat Kick) 13 plays, 87 yards, 7:54 [Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401856760)"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary lists Craig Dandridge\u2019s 22-yard touchdown reception from Gunner Stockton at 0:05 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 6:58 - 1st 0 GT 7 UGA Lawson Luckie 2 Yd pass from Gunner Stockton (Peyton Woodring Kick) 10 plays, 81 yards, 5:00 Touchdown 0:45 - 1st 0 GT 14 UGA Gunner Stockton 22 Yd Run (Peyton Woodring Kick) 9 plays, 59 yards, 4:07 2nd Quarter Touchdown 9:58 - 2nd 0 GT 21 UGA Craig Dandridge 10 Yd Run (Peyton Woodring Kick) 8 plays, 77 yards, 4:40 Touchdown 5:32 - 2nd 0 GT 28 UGA London Humphreys 9 Yd pass from Gunner Stockton (Peyton Woodring Kick) 5 plays, 29 yards, 2:51 Touchdown 0:05 - 2nd 0 GT 35 UGA Craig Dandridge 22 Yd pass from Gunner Stockton (Peyton Woodring Kick) 2 plays, 46 yards, 0:09 3rd Quarter Touchdown 12:25 - 3rd 0 GT 42 UGA Talyn Taylor 28 Yd pass from Gunner Stockton (Peyton Woodring Kick) 5 plays, 75 yards, 2:35 Touchdown 2:44 - 3rd 0 GT 49 UGA Nick Peal 16 Yd pass from Ryan Puglisi (Peyton Woodring Kick) 9 plays, 76 yards, 4:47 4th Quarter Touchdown 11:36 - 4th 0 GT 56 UGA Bo Walker 18 Yd Run (Peyton Woodring Kick) 10 plays, 67 yards, 5:02 Touchdown 1:09 - 4th 0 GT 63 UGA Jae Lamar 4 Yd Run (Harran Zureikat Kick) 13 plays, 87 yards, 7:54 [Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401856760)"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary lists Talyn Taylor\u2019s 28-yard touchdown reception from Gunner Stockton at 12:25 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 6:58 - 1st 0 GT 7 UGA Lawson Luckie 2 Yd pass from Gunner Stockton (Peyton Woodring Kick) 10 plays, 81 yards, 5:00 Touchdown 0:45 - 1st 0 GT 14 UGA Gunner Stockton 22 Yd Run (Peyton Woodring Kick) 9 plays, 59 yards, 4:07 2nd Quarter Touchdown 9:58 - 2nd 0 GT 21 UGA Craig Dandridge 10 Yd Run (Peyton Woodring Kick) 8 plays, 77 yards, 4:40 Touchdown 5:32 - 2nd 0 GT 28 UGA London Humphreys 9 Yd pass from Gunner Stockton (Peyton Woodring Kick) 5 plays, 29 yards, 2:51 Touchdown 0:05 - 2nd 0 GT 35 UGA Craig Dandridge 22 Yd pass from Gunner Stockton (Peyton Woodring Kick) 2 plays, 46 yards, 0:09 3rd Quarter Touchdown 12:25 - 3rd 0 GT 42 UGA Talyn Taylor 28 Yd pass from Gunner Stockton (Peyton Woodring Kick) 5 plays, 75 yards, 2:35 Touchdown 2:44 - 3rd 0 GT 49 UGA Nick Peal 16 Yd pass from Ryan Puglisi (Peyton Woodring Kick) 9 plays, 76 yards, 4:47 4th Quarter Touchdown 11:36 - 4th 0 GT 56 UGA Bo Walker 18 Yd Run (Peyton Woodring Kick) 10 plays, 67 yards, 5:02 Touchdown 1:09 - 4th 0 GT 63 UGA Jae Lamar 4 Yd Run (Harran Zureikat Kick) 13 plays, 87 yards, 7:54 [Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401856760)"
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "Stockton\u2019s game row lists 20 completions on 26 attempts, 233 passing yards, four passing touchdowns, no interceptions, and a rushing touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/gamelog/_/id/4685578/gunner-stockton",
+          "excerpts": [
+            "|Sat 11/28 |vs GT [GT](https://www.espn.com/college-football/team/_/id/59/georgia-tech-yellow-jackets \"Team - Georgia Tech Yellow Jackets\") |[W 63-0](https://www.espn.com/college-football/game/_/gameId/401856760/georgia-tech-georgia) |20 |26 |233 |76\\.9 |4 |0 |28 |1 |203\\.0 |95\\.7 |2 |16 |8\\.0 |1 |22 |\n|Total | | |196 |269 |2,623 |72\\.9 |26 |4 |70 |13 |184\\.1 |85\\.2 |63 |256 |4\\.1 |4 |62 |\n\n### Glossary\n\n* ATT: Passing Attempts\n* AVG: Yards Per Rush Attempt\n* CAR: Rushing Attempts"
+          ],
+          "title": "Gunner Stockton 2026 Stats per Game - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The game listing identifies Taylor with four receptions, 66 receiving yards, and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "Knowles QB 3/12 23](https://www.espn.com/college-football/player/_/id/5146575/graham-knowles)\n\nPassing Yards\n\n[233 G."
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "Walker\u2019s game row lists 12 carries for 76 yards and one rushing touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5172095/bo-walker",
+          "excerpts": [
+            "63-0](https://www.espn.com/college-football/game/_/gameId/401856760/georgia-tech-georgia) |12 |76 |6\\.3 |1 |18 |\n\nLatest News"
+          ],
+          "title": "Bo Walker - Georgia Bulldogs Running Back - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The game listing records Knowles completing 3 of 12 passes for 23 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856760",
+          "excerpts": [
+            "Knowles QB 3/12 23](https://www.espn.com/college-football/player/_/id/5146575/graham-knowles)\n\nPassing Yards\n\n[233 G."
+          ],
+          "title": "Georgia 63-0 Georgia Tech (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_team",
+      "home_record_after",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "In Georgia, No. 1 Georgia faced Georgia Tech in a rivalry game. Gunner Stockton tossed a touchdown to Lawson Luckie, then ran for one himself. Craig Dandridge ran for a score and caught another from Stockton. Talyn Taylor snagged a 28-yard touchdown pass, too! Georgia won 63-0, the biggest gap ever in the rivalry. It was Georgia's 9th win in a row against Georgia Tech. Georgia finished 11-1 and will face No. 5 Texas for the SEC title.",
+    "big_words": [
+      {
+        "word": "rivalry",
+        "definition": "A long contest between teams or people who both want to win.",
+        "example": "Diego's birthday party had a fun rivalry between the two puzzle teams."
+      }
+    ],
+    "opener": "Start by setting the scene with drama: where the game was and what was at stake.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1240,
+        "output": 258
+      }
+    ]
+  }
+}

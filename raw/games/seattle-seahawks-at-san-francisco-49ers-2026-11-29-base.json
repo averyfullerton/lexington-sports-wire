@@ -1,0 +1,525 @@
+{
+  "run_id": "trun_64eebd575c494505801387147e81d969",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 146.8,
+  "input": {
+    "away_team": "Seattle Seahawks",
+    "home_team": "San Francisco 49ers",
+    "game_date": "2026-11-29",
+    "season": 2026,
+    "week": 12
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Seattle Seahawks",
+    "key_plays": [
+      "Q2 4:22: Sam Darnold 56-yard TD pass to Jaxon Smith-Njigba.",
+      "Q3 0:54: Mac Jones 18-yard TD pass to George Kittle.",
+      "Q4 11:59: Mac Jones 9-yard TD pass to Christian McCaffrey tied the game at 17.",
+      "Q4 3:04: Eddy Pineiro made a 22-yard field goal to put the 49ers ahead, 20-17.",
+      "Q4 0:15: Ji'Ayir Brown intercepted Sam Darnold to seal the win."
+    ],
+    "away_score": 17,
+    "storyline": "The 49ers rallied from a 17-3 halftime deficit to beat Seattle. San Francisco\u2019s nine sacks were its most in a game since 1989, and the win gave the 49ers a three-game lead over the Rams in the NFC West.",
+    "top_performers": [
+      {
+        "stat_line": "18/35, 225 yards, 2 TD, 1 INT",
+        "team": "San Francisco 49ers",
+        "name": "Mac Jones"
+      },
+      {
+        "stat_line": "7 receptions, 138 yards, 1 TD",
+        "team": "Seattle Seahawks",
+        "name": "Jaxon Smith-Njigba"
+      },
+      {
+        "stat_line": "13 carries, 55 yards; 5 receptions, 26 yards, 1 TD",
+        "team": "San Francisco 49ers",
+        "name": "Christian McCaffrey"
+      },
+      {
+        "stat_line": "5 carries, 22 yards; 6 receptions, 87 yards",
+        "team": "San Francisco 49ers",
+        "name": "Deebo Samuel Sr."
+      }
+    ],
+    "home_record_after": "10-1",
+    "tough_day": [
+      {
+        "stat_line": "19/27, 211 yards, 2 TD, 2 INT; sacked 9 times for 66 yards",
+        "team": "Seattle Seahawks",
+        "name": "Sam Darnold"
+      }
+    ],
+    "away_record_after": "6-5",
+    "home_team": "San Francisco 49ers",
+    "home_score": 20
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The final game summary gives both teams\u2019 completed quarter-by-quarter lines and totals, confirming the game reached a final score.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Seattle Seahawks 0 17 0 0 0 17 HOME: San Francisco 49ers 3 0 7 10 0 20 **1 2 3 4 OT Total"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game summary identifies Seattle Seahawks as the visiting team in the Seattle-at-San Francisco matchup.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Seattle Seahawks at San Francisco 49ers** Start Time: 1:25 PM PST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The gamebook lists the scoring plays with their quarter and time, and records Darnold\u2019s final interception. The recap identifies the touchdown and interception players by full name; the NFL highlight text also identifies the Smith-Njigba play.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Seahawks J.Smith-Njigba 56 yd. pass from S.Darnold (J.Myers kick) (3-52, 1:28) 14 3 2 4:22 Seahawks J.Myers 43 yd. Field Goal (10-46, 3:20) 17 3 2 0:00 49ers G.Kittle 18 yd. pass from M.Jones (E.Pineiro kick) (8-80, 3:42) 17 10 3 0:54 49ers C.McCaffrey 9 yd. pass from M.Jones (E.Pineiro kick) (5-23, 2:28) 17 17 4 11:59 49ers E.Pineiro 22 yd. Field Goal (14-77, 7:05) 17 20 4 3:04",
+            "(:15) (Shotgun) S.Darnold pass deep left intended for A.Barner INTERCEPTED by J.Brown at SF 48. J.Brown to SF 48 for no gain."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873091",
+          "excerpts": [
+            "Darnold finished with 211 yards passing, including seven completions for 138 yards and a TD to [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) . But he took a sack on third-and-6 on the first play after the two-minute warning, leading to a punt. The Seahawks got the ball back with 1:01 left but Darnold was sacked again and then threw a game-sealing interception to [Ji'Ayir Brown](http://www.espn.com/nfl/player/_/id/4693644/ji'ayir-brown) as he tried to get into field goal range."
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-49ers-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "1:12 PLAYER HIGHLIGHT Jaxon Smith-Njigba's best catches from 138-yard game vs. 49ers | Week 12 1:57 PLAYER HIGHLIGHT 49ers' best defensive plays from 9-sack game vs. Seahawks | Week 12 1:58 PLAYER HIGHLIGHT Deebo Samuel's best plays from 109-yard game vs. Seahawks | Week 12 4:05 GAME HIGHLIGHT Seahawks vs. 49ers highlights | Week 12 0:18 IN GAME HIGHLIGHT Sam Darnold's 25-yard scramble CONVERTS on third and 25 0:10 IN GAME HIGHLIGHT Niners\u2019 NINTH sack of Sam Darnold forces Seahawks to use their final timeout 0:24 IN GAME HIGHLIGHT Can\u2019t-Miss Play: Game-sealing INT! Brown snags Darnold\u2019s pass to secure 49ers\u2019 10th win of 2026 0:13 IN GAME HIGHLIGHT DeForest Buckner devours Darnold to deliver 49ers\u2019 EIGHTH sack of the day"
+          ],
+          "title": "Seattle Seahawks at San Francisco 49ers 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The visitor\u2019s final line in the game summary is 17 points.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Seattle Seahawks 0 17 0 0 0 17 HOME: San Francisco 49ers 3 0 7 10 0 20 **1 2 3 4 OT Total"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap describes Seattle\u2019s 17-3 lead, San Francisco\u2019s three-game division lead after the win, and the 49ers\u2019 nine sacks as their most in a game since 1989.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873091",
+          "excerpts": [
+            "The defending Super Bowl champion Seahawks (6-5) looked to be in good shape when they built a 17-3 lead and appeared to have Jones flustered after he was forced into a starting role with [Brock Purdy](http://www.espn.com/nfl/player/_/id/4361741/brock-purdy) out with an ankle injury. ... The win gives San Francisco a stranglehold in the division race with a three-game lead over the Rams and puts Seattle's playoff hopes in peril after it won the Super Bowl on this same field in February.",
+            "Darnold threw two touchdown passes in the first half but struggled in the second half against a pass rush that generated nine sacks \u2014 the most in a game for the 49ers since 1989. Seattle had only 62 yards after halftime and failed to score."
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official gamebook supplies the passing, rushing, and receiving totals, while the game leaders and recap provide full player-name forms and identify the leading performances.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Z.Charbonnet 58 3.9 0 15 9 C.McCaffrey 55 4.2 0 13 16 J.Price 27 3.4 0 8 10 D.Samuel 22 4.4 0 5 8 S.Darnold 26 13.0 0 2 25 M.Jones 18 3.0 0 6 13 K.Black 6 2.0 0 3 9 25 111 4.4 25 0 Total 27 101 3.7 16 0 Total **PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** S.Darnold 211 2 27 19 9/66 2 87.1 M.Jones 225 2 35"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers",
+          "excerpts": [
+            "[SEA](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) [SF](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) Passing Yards [211 S. Darnold QB 19/27, 2 TD, 2 INT 211](https://www.espn.com/nfl/player/_/id/3912547/sam-darnold) Passing Yards [225 M. Jones QB 18/35, 2 TD, 1 INT 225](https://www.espn.com/nfl/player/_/id/4241464/mac-jones) Rushing Yards [58 Z. Charbonnet RB 15 CAR 58](https://www.espn.com/nfl/player/_/id/4426385/zach-charbonnet) Rushing Yards [55 C. McCaffrey RB 13 CAR 55](https://www.espn.com/nfl/player/_/id/3117251/christian-mccaffrey) Receiving Yards [138 J. Smith-Njigba WR 7 REC, 1 TD 138](https://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) Receiving Yards [87 D. Samuel Sr. WR 6 REC 87](https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr) Sacks [1 D."
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873091",
+          "excerpts": [
+            "Darnold finished with 211 yards passing, including seven completions for 138 yards and a TD to [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) ."
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-49ers-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "1:12 PLAYER HIGHLIGHT Jaxon Smith-Njigba's best catches from 138-yard game vs. 49ers | Week 12 1:57 PLAYER HIGHLIGHT 49ers' best defensive plays from 9-sack game vs. Seahawks | Week"
+          ],
+          "title": "Seattle Seahawks at San Francisco 49ers 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame NFC West standings list San Francisco at 10 wins and 1 loss.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-49ers-2026-reg-12?tab=recap",
+          "excerpts": [
+            "NFC WEST TEAM W Wins L Losses T Ties PCT Win Percentage [49ERS SF 49ERS 49ERS 10 10 wins 1 1 losses 0 0 ties 0.909 0.909 win percentage](https://www.nfl.com/teams/san-francisco-49ers) [RAMS LAR RAMS RAMS 7 7 wins 4 4 losses 0 0 ties 0.636 0.636 win percentage](https://www.nfl.com/teams/los-angeles-rams) [SEAHAWKS SEA SEAHAWKS SEAHAWKS 6 6 wins 5 5 losses 0 0 ties 0.545 0.545 win percentage](https://www.nfl.com/teams/seattle-seahawks) [CARDINALS AZ CARDINALS CARDINALS 3 3 wins 9 9 losses 0 0 ties 0.25 0.25 win percentage](https://www.nfl.com/teams/arizona-cardinals) [See All"
+          ],
+          "title": "Seattle Seahawks at San Francisco 49ers 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The gamebook records Darnold\u2019s passing line and nine sacks for 66 yards; the recap confirms the interception that ended Seattle\u2019s last drive.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** S.Darnold 211 2 27 19 9/66 2 87.1 M.Jones 225 2 35 18 1/8 1 78.9 37 **56**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873091",
+          "excerpts": [
+            "Darnold threw two touchdown passes in the first half but struggled in the second half against a pass rush that generated nine sacks \u2014 the most in a game for the 49ers since 1989. Seattle had only 62 yards after halftime and failed to score. Darnold finished with 211 yards passing, including seven completions for 138 yards and a TD to [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) . But he took a sack on third-and-6 on the first play after the two-minute warning, leading to a punt. The Seahawks got the ball back with 1:01 left but Darnold was sacked again and then threw a game-sealing interception to [Ji'Ayir Brown](http://www.espn.com/nfl/player/_/id/4693644/ji'ayir-brown) as he tried to get into field goal range."
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame NFC West standings list Seattle at 6 wins and 5 losses.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-49ers-2026-reg-12?tab=recap",
+          "excerpts": [
+            "NFC WEST TEAM W Wins L Losses T Ties PCT Win Percentage [49ERS SF 49ERS 49ERS 10 10 wins 1 1 losses 0 0 ties 0.909 0.909 win percentage](https://www.nfl.com/teams/san-francisco-49ers) [RAMS LAR RAMS RAMS 7 7 wins 4 4 losses 0 0 ties 0.636 0.636 win percentage](https://www.nfl.com/teams/los-angeles-rams) [SEAHAWKS SEA SEAHAWKS SEAHAWKS 6 6 wins 5 5 losses 0 0 ties 0.545 0.545 win percentage](https://www.nfl.com/teams/seattle-seahawks) [CARDINALS AZ CARDINALS CARDINALS 3 3 wins 9 9 losses 0 0 ties 0.25 0.25 win percentage](https://www.nfl.com/teams/arizona-cardinals) [See All"
+          ],
+          "title": "Seattle Seahawks at San Francisco 49ers 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game summary names San Francisco 49ers as the home team in the Seattle-at-San Francisco matchup.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Seattle Seahawks at San Francisco 49ers** Start Time: 1:25 PM PST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The home team\u2019s final line in the game summary is 20 points.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Seattle Seahawks 0 17 0 0 0 17 HOME: San Francisco 49ers 3 0 7 10 0 20 **1 2 3 4 OT Total"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The gamebook records the 56-yard touchdown pass at 4:22 of the second quarter; the NFL highlight identifies the receiver as Jaxon Smith-Njigba.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Seahawks J.Smith-Njigba 56 yd. pass from S.Darnold (J.Myers kick) (3-52, 1:28) 14 3 2 4:22"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-49ers-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "1:12 PLAYER HIGHLIGHT Jaxon Smith-Njigba's best catches from 138-yard game vs."
+          ],
+          "title": "Seattle Seahawks at San Francisco 49ers 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The gamebook records an 18-yard touchdown pass at 0:54 of the third quarter, and the scoring summary identifies George Kittle as the receiver.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "49ers G.Kittle 18 yd. pass from M.Jones (E.Pineiro kick) (8-80, 3:42) 17 10 3 0:54"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873091",
+          "excerpts": [
+            "Darnold finished with 211 yards passing, including seven completions for 138 yards and a TD to [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) ."
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The gamebook records the fourth-quarter touchdown pass that made the score 17-17; the scoring summary identifies Christian McCaffrey as the receiver.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "49ers C.McCaffrey 9 yd. pass from M.Jones (E.Pineiro kick) (5-23, 2:28) 17 17 4 11:59"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873091",
+          "excerpts": [
+            "Darnold finished with 211 yards passing, including seven completions for 138 yards and a TD to [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) ."
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The gamebook records Pineiro\u2019s 22-yard field goal at 3:04 of the fourth quarter, making the score 20-17.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "49ers E.Pineiro 22 yd. Field Goal (14-77, 7:05) 17 20 4 3:04"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play records the interception with 15 seconds remaining; the recap names Ji'Ayir Brown as the interceptor and describes it as the game-sealing pick.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(:15) (Shotgun) S.Darnold pass deep left intended for A.Barner INTERCEPTED by J.Brown at SF 48. J.Brown to SF 48 for no gain."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873091",
+          "excerpts": [
+            "The Seahawks got the ball back with 1:01 left but Darnold was sacked again and then threw a game-sealing interception to [Ji'Ayir Brown](http://www.espn.com/nfl/player/_/id/4693644/ji'ayir-brown) as he tried to get into field goal range."
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The gamebook gives the 49ers quarterback\u2019s final line as 18 completions on 35 attempts for 225 yards, two touchdowns, and one interception; the recap and game leaders identify him as Mac Jones.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** S.Darnold 211 2 27 19 9/66 2 87.1 M.Jones 225 2 35 18 1/8 1 78.9 37 **56**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873091",
+          "excerpts": [
+            "-- \u2014 [Mac Jones](http://www.espn.com/nfl/player/_/id/4241464/mac-jones) threw two touchdown passes in the second half in his first start of the season, and the [San Francisco 49ers](http://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) rallied from 14 points down at halftime"
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers",
+          "excerpts": [
+            "[SEA](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) [SF](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) Passing Yards [211 S. Darnold QB 19/27, 2 TD, 2 INT 211](https://www.espn.com/nfl/player/_/id/3912547/sam-darnold) Passing Yards [225 M. Jones QB 18/35, 2 TD, 1 INT 225](https://www.espn.com/nfl/player/_/id/4241464/mac-jones) Rushing Yards [58 Z."
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The game leaders list 138 receiving yards, seven catches, and a touchdown; the NFL highlight identifies Jaxon Smith-Njigba by full name.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers",
+          "excerpts": [
+            "Receiving Yards [138 J. Smith-Njigba WR 7 REC, 1 TD 138]"
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-49ers-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "1:12 PLAYER HIGHLIGHT Jaxon Smith-Njigba's best catches from 138-yard game vs."
+          ],
+          "title": "Seattle Seahawks at San Francisco 49ers 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The gamebook records McCaffrey\u2019s 55 rushing yards, 26 receiving yards, and receiving touchdown; the game leaders and scoring summary identify him as Christian McCaffrey.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Z.Charbonnet 58 3.9 0 15 9 C.McCaffrey 55 4.2 0 13 16 J.Price 27 3.4 0 8 10 D.Samuel 22 4.4 0 5 8 S.Darnold 26 13.0 0 2 25 M.Jones 18 3.0 0 6 13 K.Black 6 2.0 0 3 9 25 111 4.4 25 0 Total 27 101 3.7 16 0 Total **PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** S.Darnold 211 2 27 19 9/66 2 87.1 M.Jones 225 2 35 18 1/8 1 78.9 37 **56** J.Smith-Njigba 0 0 1 0 0/0 0 39.6 0 35 225 2 18 1/8 1 78.9 19 211 2 28 9/66 2 84.1 Total Total 37 56 **PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** J.Smith-Njigba 138 19.7 1 7 8 D.Samuel 87 14.5 0 6 8 29 **56** C.Kupp 38 9.5 1 4 5 C.McCaffrey 26 5.2 1 5 6 **9** 12 A.Barner 16 4.0 0 4 6 G.Kittle 55 27.5 1 2 8 37 7"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers",
+          "excerpts": [
+            "Rushing Yards [55 C. McCaffrey RB 13 CAR 55]"
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873091",
+          "excerpts": [
+            "Darnold finished with 211 yards passing, including seven completions for 138 yards and a TD to [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) ."
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The gamebook lists Samuel\u2019s rushing and receiving totals; the ESPN box-score identifies him as Deebo Samuel Sr., and the NFL highlight reports his 109-yard game.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "J.Price 27 3.4 0 8 10 D.Samuel 22 4.4 0 5 8 S.Darnold 26 13.0 0 2 25 M.Jones 18 3.0 0 6 13 K.Black 6 2.0 0 3 9 25 111 4.4 25 0 Total 27 101 3.7 16 0 Total **PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** S.Darnold 211 2 27 19 9/66 2 87.1 M.Jones 225 2 35 18 1/8 1 78.9 37 **56** J.Smith-Njigba 0 0 1 0 0/0 0 39.6 0 35 225 2 18 1/8 1 78.9 19 211 2 28 9/66 2 84.1 Total Total 37 56 **PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** J.Smith-Njigba 138 19.7 1 7 8 D.Samuel 87 14.5 0 6 8 29 **56** C.Kupp 38 9.5 1 4 5 C.McCaffrey 26 5.2 1 5 6 **9** 12"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873091/seahawks-49ers",
+          "excerpts": [
+            "Receiving Yards [87 D. Samuel Sr. WR 6 REC 87](https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr) Sacks"
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-49ers-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Seahawks | Week 12 1:58 PLAYER HIGHLIGHT Deebo Samuel's best plays from 109-yard game vs. Seahawks | Week 12 4:05 GAME HIGHLIGHT Seahawks vs."
+          ],
+          "title": "Seattle Seahawks at San Francisco 49ers 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The final box-score and recap record Darnold\u2019s 19-for-27 passing line, 211 yards, two touchdowns, two interceptions, and nine sacks for 66 yards.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039332/gamecenter/abdfdd00-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** S.Darnold 211 2 27 19 9/66 2 87.1 M.Jones 225 2 35 18 1/8 1 78.9 37 **56**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873091",
+          "excerpts": [
+            "Darnold threw two touchdown passes in the first half but struggled in the second half against a pass rush that generated nine sacks \u2014 the most in a game for the 49ers since 1989. Seattle had only 62 yards after halftime and failed to score. Darnold finished with 211 yards passing, including seven completions for 138 yards and a TD to [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) . But he took a sack on third-and-6 on the first play after the two-minute warning, leading to a punt. The Seahawks got the ball back with 1:01 left but Darnold was sacked again and then threw a game-sealing interception to [Ji'Ayir Brown](http://www.espn.com/nfl/player/_/id/4693644/ji'ayir-brown) as he tried to get into field goal range."
+          ],
+          "title": "49ers 20-17 Seahawks (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The scoreboard in San Francisco showed 49ers 20, Seahawks 17. Sam Darnold zipped a 56-yard touchdown to Jaxon Smith-Njigba as Seattle built a 17-3 halftime lead. Mac Jones threw touchdowns to George Kittle and Christian McCaffrey to tie it! Eddy Pineiro kicked a field goal to put the 49ers ahead. Ji'Ayir Brown snagged a pass from Darnold to seal the win! The 49ers made 9 sacks, their most since 1989. Their win gave them a 3-game advantage over the Rams in the NFC West.",
+    "big_words": [
+      {
+        "word": "advantage",
+        "definition": "A lead that puts you in a better spot.",
+        "example": "Nia had an advantage in the birthday race after a quick start."
+      }
+    ],
+    "opener": "Start with the final score, told in a fresh way (not 'X beat Y').",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1250,
+        "output": 175
+      },
+      {
+        "input": 1446,
+        "output": 179
+      }
+    ]
+  }
+}

@@ -1,0 +1,451 @@
+{
+  "run_id": "trun_bd5aff7f279040eaa3be094bc176d770",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 136.5,
+  "input": {
+    "away_team": "Tennessee Volunteers",
+    "home_team": "Vanderbilt Commodores",
+    "game_date": "2026-11-28",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Tennessee Volunteers",
+    "key_plays": [
+      "Q2 12:25: Cooper Ranvier 48-yard field goal.",
+      "Q2 6:15: George MacIntyre 15-yard TD pass to Radarious Jackson.",
+      "Q2 1:09: George MacIntyre 25-yard TD pass to Braylon Staley.",
+      "Q2 0:00: Cooper Ranvier 50-yard field goal.",
+      "Q4 9:14: Carson Lawrence 21-yard interception-return TD; two-point conversion failed."
+    ],
+    "away_score": 26,
+    "storyline": "The win positioned Tennessee to host its first College Football Playoff game at Neyland Stadium and completed the program\u2019s third 10-win regular season under Josh Heupel.",
+    "top_performers": [
+      {
+        "stat_line": "19 of 29, 165 yards, 2 TD, 1 INT",
+        "team": "Tennessee Volunteers",
+        "name": "George MacIntyre"
+      },
+      {
+        "stat_line": "31 carries, 129 yards",
+        "team": "Tennessee Volunteers",
+        "name": "Javin Gordon"
+      },
+      {
+        "stat_line": "9 receptions, 77 yards, 1 TD",
+        "team": "Tennessee Volunteers",
+        "name": "Braylon Staley"
+      },
+      {
+        "stat_line": "4 field goals, longest 50 yards",
+        "team": "Tennessee Volunteers",
+        "name": "Cooper Ranvier"
+      }
+    ],
+    "home_record_after": "4-8",
+    "tough_day": [
+      {
+        "stat_line": "17 of 36, 171 passing yards, 0 TD, 0 INT; 4 sacks, -39 rushing yards",
+        "team": "Vanderbilt Commodores",
+        "name": "Jared Curtis"
+      }
+    ],
+    "away_record_after": "10-2",
+    "home_team": "Vanderbilt Commodores",
+    "home_score": 12
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NCAA game summary identifies Tennessee and Vanderbilt, gives a final score, and dates the game November 28, 2026, establishing that this matchup reached a final result.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604032",
+          "excerpts": [
+            "View All Scores\n\n  \n  ### Sports\n  \n  #### Fall\n  \n  #### Winter\n  \n  #### Spring\n  \n  #### Trending Sports"
+          ],
+          "title": "Tennessee vs Vanderbilt Football Game Summary - November 28, 2026 | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The NCAA game summary names Tennessee as one of the two teams in the completed matchup; the score table identifies it as the away side in the requested matchup.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604032",
+          "excerpts": [
+            "View All Scores\n\n  \n  ### Sports\n  \n  #### Fall\n  \n  #### Winter\n  \n  #### Spring\n  \n  #### Trending Sports"
+          ],
+          "title": "Tennessee vs Vanderbilt Football Game Summary - November 28, 2026 | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The scoring summary gives the quarter, time, scoring player, play description, and result for the Tennessee second-quarter scores and Vanderbilt\u2019s fourth-quarter interception return. These passages support the listed events in game order.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856765/tennessee-vanderbilt",
+          "excerpts": [
+            "Scoring Plays All Plays Key Plays\n\n2nd Quarter\n\nField Goal\n\n12:25 - 2nd\n\n3\n\nTENN\n\n0\n\nVAN\n\nCooper Ranvier 48 Yd Field Goal\n\n10 plays, 31 yards, 3:47\n\nTouchdown\n\n6:15 - 2nd\n\n10\n\nTENN\n\n0\n\nVAN\n\nRadarious Jackson 15 Yd pass from George MacIntyre (Cooper Ranvier Kick)\n\n8 plays, 55 yards, 3:22\n\nTouchdown\n\n1:09 - 2nd\n\n17\n\nTENN\n\n0\n\nVAN\n\nBraylon Staley 25 Yd pass from George MacIntyre (Cooper Ranvier Kick)\n\n10 plays, 85 yards, 3:37\n\nField Goal",
+            "0:00 - 2nd\n\n20\n\nTENN\n\n0\n\nVAN\n\nCooper Ranvier 50 Yd Field Goal\n\n8 plays, 42 yards, 0:39\n\n3rd Quarter\n\nField Goal\n\n11:59 - 3rd\n\n20\n\nTENN\n\n3\n\nVAN\n\nBrock Taylor 36 Yd Field Goal\n\n8 plays, 57 yards, 3:01",
+            "8 plays, 33 yards, 4:02\n\n4th Quarter\n\nField Goal\n\n13:35 - 4th\n\n26\n\nTENN\n\n3\n\nVAN\n\nCooper Ranvier 24 Yd Field Goal\n\n13 plays, 83 yards, 7:09\n\nTouchdown\n\n9:14 - 4th\n\n26\n\nTENN\n\n9\n\nVAN\n\nCarson Lawrence 21 Yd Interception Return (Two-Point Pass Conversion Failed)\n\n4 plays, -1 yard, 3:02\n\nField Goal\n\n3:52 - 4th\n\n26\n\nTENN\n\n12\n\nVAN\n\nBrock Taylor 33 Yd Field Goal\n\n5 plays, 35 yards, 1:02"
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The NCAA final score table lists Tennessee with 26 points and Vanderbilt with 12.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604032",
+          "excerpts": [
+            "View All Scores\n\n  \n  ### Sports\n  \n  #### Fall\n  \n  #### Winter\n  \n  #### Spring\n  \n  #### Trending Sports"
+          ],
+          "title": "Tennessee vs Vanderbilt Football Game Summary - November 28, 2026 | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states that Tennessee was positioned to open its second CFP berth in three seasons at Neyland Stadium and that the season marked the program\u2019s third 10-win regular season under Josh Heupel.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856765",
+          "excerpts": [
+            "The Volunteers (10-2, 7-2 Southeastern Conference) positioned themselves to open their second CFP berth in three seasons at Neyland Stadium. They were ranked fifth in this week's rankings.\n\nTennessee posted its third 10-win regular season with coach Josh Heupel."
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The cited player and game summaries provide MacIntyre\u2019s passing line, Gordon\u2019s 129 yards on 31 carries, Staley\u2019s receiving totals and touchdown, and Ranvier\u2019s four made field goals with a 50-yard long.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856765",
+          "excerpts": [
+            "[George MacIntyre](http://www.espn.com/college-football/player/_/id/5141571/george-macintyre) threw for 165 yards and two touchdowns as [Tennessee](https://apnews.com/hub/tennessee-volunteers-football) took a big step toward hosting a [College Football",
+            "Yet Heupel keeps having different players step up. Gordon ran for a career-high 129 yards on 31 carries, and [Justin Baker](http://www.espn.com/college-football/player/_/id/5141361/justin-baker) also ran for 84 more.",
+            "[Cooper Ranvier](http://www.espn.com/college-football/player/_/id/5192420/cooper-ranvier) kicked four field goals, including a long of 50, with his fourth putting Tennessee up 26-3 early in the fourth quarter."
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5141571/george-macintyre",
+          "excerpts": [
+            "|This Game |19 |29 |65\\.5 |165 |5\\.7 |2 |1 |25 |0 |129\\.2 |1 |5 |5\\.0 |0 |5 |\n|Nov |53 |81 |65\\.4 |478 |5\\.9 |3 |1 |36 |4 |124\\.8 |9 |\\-25 |\\-2.8 |0 |8 |"
+          ],
+          "title": "George MacIntyre - Tennessee Volunteers Quarterback - ESPN"
+        },
+        {
+          "url": "https://espn.com/college-football/game/_/gameId/401856765",
+          "excerpts": [
+            "Win %: Tennessee Volunteers 90\\.4\n\nLast Play\n\n(08:15) No Huddle-Shotgun #6 J.Gordon rush middle for 14 yards gain to the VU32 ( R.Jones; #21 D.Chandler)\n\n* [Javin Gordon](https://www.espn.com/college-football/player/_/id/5294293/javin-gordon)\n  \n  TENN, RB\n  \n  8 CAR, 26 YDS, 0 TD\n  \n  Tennessee, RB, #6\n  \n  CAR\n  \n  8\n  \n  YDS\n  \n  26\n  \n  TD\n  \n  0\n\n1st & 15 at VAN 46\n\n### Game Highlights\n\n[All Highlights](https://espn.com/college-football/video/_/gameId/401856765)\n\nPlay-By-Play"
+          ],
+          "title": "Tennessee vs. Vanderbilt (Nov 28, 2026) Live Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856765/tennessee-vanderbilt",
+          "excerpts": [
+            "Scoring Plays All Plays Key Plays\n\n2nd Quarter\n\nField Goal\n\n12:25 - 2nd\n\n3\n\nTENN\n\n0\n\nVAN\n\nCooper Ranvier 48 Yd Field Goal\n\n10 plays, 31 yards, 3:47\n\nTouchdown\n\n6:15 - 2nd\n\n10\n\nTENN\n\n0\n\nVAN\n\nRadarious Jackson 15 Yd pass from George MacIntyre (Cooper Ranvier Kick)\n\n8 plays, 55 yards, 3:22\n\nTouchdown\n\n1:09 - 2nd\n\n17\n\nTENN\n\n0\n\nVAN\n\nBraylon Staley 25 Yd pass from George MacIntyre (Cooper Ranvier Kick)\n\n10 plays, 85 yards, 3:37\n\nField Goal",
+            "Staley WR 9 REC, 1 TD 77](https://www.espn.com/college-football/player/_/id/5132629/braylon-staley)\n\nReceiving Yards\n\n[93 J."
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "Vanderbilt\u2019s schedule row for the Tennessee game lists the loss and its resulting 4-8 record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/238/season/2026",
+          "excerpts": [
+            "|Sun, Nov 29 |vs [Tennessee](https://www.espn.com/college-football/team/_/id/2633/tennessee-volunteers) 5 [Tennessee](https://www.espn.com/college-football/team/_/id/2633/tennessee-volunteers) |L [26-12](https://www.espn.com/college-football/game/_/gameId/401856765/tennessee-vanderbilt) |4-8 (1-8) |[Curtis](https://www.espn.com/college-football/player/_/id/5158948/jared-curtis) 171"
+          ],
+          "title": "Vanderbilt Commodores 2026 Regular Season NCAAF Schedule - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "Curtis\u2019s game line shows 17 completions on 36 attempts, 171 passing yards, no passing touchdowns or interceptions, four sacks, and minus-39 rushing yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5158948/jared-curtis",
+          "excerpts": [
+            "[logo 5 Tennessee 10-2 26 Final logo Vanderbilt 4-8 12](https://www.espn.com/college-football/game/_/gameId/401856765/tennessee-vanderbilt \"Game Summary\")\n\n## RTG\n\n* 87\\.1\n\n## CMP%\n\n* 47\\.2\n\n## Pass Yards\n\n* 171\n\n## Touchdowns\n\n* 0\n\n|Splits |CMP |ATT |CMP% |YDS |AVG |TD |INT |LNG |SACK |RTG |CAR |YDS |AVG |TD |LNG |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|This Game |17 |36 |47\\.2 |171 |4\\.8 |0 |0 |40 |4 |87\\.1 |7 |\\-39 |\\-5.6 |0 |5 |\n|Nov |71 |128 |55\\.5 |762 |6\\.0 |2 |0 |75 |14 |111\\.1 |41 |\\-30 |\\-0.7 |0 |22 |"
+          ],
+          "title": "Jared Curtis - Vanderbilt Commodores Quarterback - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856765",
+          "excerpts": [
+            "The Commodores went for the 2-point conversion, but [Jared Curtis](http://www.espn.com/college-football/player/_/id/5158948/jared-curtis) ' pass fell incomplete. Curtis finished with 171 yards passing.\n\n[Brock Taylor](http://www.espn.com/college-football/player/_/id/5087247/brock-taylor) , Vanderbilt's all-time leading scorer, added two more field goals."
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "Tennessee\u2019s schedule row for the Vanderbilt win lists the postgame record as 10-2.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/2633",
+          "excerpts": [
+            "|Sun, Nov 29 |@ [Vanderbilt](https://www.espn.com/college-football/team/_/id/238/vanderbilt-commodores) [Vanderbilt](https://www.espn.com/college-football/team/_/id/238/vanderbilt-commodores) |W [26-12](https://www.espn.com/college-football/game/_/gameId/401856765/tennessee-vanderbilt) |10-2 (7-2) |[MacIntyre](https://www.espn.com/college-football/player/_/id/5141571/george-macintyre) 165"
+          ],
+          "title": "Tennessee Volunteers 2026 Regular Season NCAAF Schedule - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The NCAA game summary names Vanderbilt as the home side in the requested matchup at FirstBank Stadium.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604032",
+          "excerpts": [
+            "View All Scores\n\n  \n  ### Sports\n  \n  #### Fall\n  \n  #### Winter\n  \n  #### Spring\n  \n  #### Trending Sports"
+          ],
+          "title": "Tennessee vs Vanderbilt Football Game Summary - November 28, 2026 | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The NCAA final score table lists Vanderbilt with 12 points and Tennessee with 26.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604032",
+          "excerpts": [
+            "View All Scores\n\n  \n  ### Sports\n  \n  #### Fall\n  \n  #### Winter\n  \n  #### Spring\n  \n  #### Trending Sports"
+          ],
+          "title": "Tennessee vs Vanderbilt Football Game Summary - November 28, 2026 | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary lists Cooper Ranvier\u2019s 48-yard field goal at 12:25 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856765/tennessee-vanderbilt",
+          "excerpts": [
+            "Scoring Plays All Plays Key Plays\n\n2nd Quarter\n\nField Goal\n\n12:25 - 2nd\n\n3\n\nTENN\n\n0\n\nVAN\n\nCooper Ranvier 48 Yd Field Goal\n\n10 plays, 31 yards, 3:47\n\nTouchdown\n\n6:15 - 2nd\n\n10\n\nTENN\n\n0\n\nVAN\n\nRadarious Jackson 15 Yd pass from George MacIntyre (Cooper Ranvier Kick)\n\n8 plays, 55 yards, 3:22\n\nTouchdown\n\n1:09 - 2nd\n\n17\n\nTENN\n\n0\n\nVAN\n\nBraylon Staley 25 Yd pass from George MacIntyre (Cooper Ranvier Kick)\n\n10 plays, 85 yards, 3:37\n\nField Goal"
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary identifies George MacIntyre\u2019s 15-yard touchdown pass to Radarious Jackson at 6:15 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856765/tennessee-vanderbilt",
+          "excerpts": [
+            "Scoring Plays All Plays Key Plays\n\n2nd Quarter\n\nField Goal\n\n12:25 - 2nd\n\n3\n\nTENN\n\n0\n\nVAN\n\nCooper Ranvier 48 Yd Field Goal\n\n10 plays, 31 yards, 3:47\n\nTouchdown\n\n6:15 - 2nd\n\n10\n\nTENN\n\n0\n\nVAN\n\nRadarious Jackson 15 Yd pass from George MacIntyre (Cooper Ranvier Kick)\n\n8 plays, 55 yards, 3:22\n\nTouchdown\n\n1:09 - 2nd\n\n17\n\nTENN\n\n0\n\nVAN\n\nBraylon Staley 25 Yd pass from George MacIntyre (Cooper Ranvier Kick)\n\n10 plays, 85 yards, 3:37\n\nField Goal"
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary identifies George MacIntyre\u2019s 25-yard touchdown pass to Braylon Staley at 1:09 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856765/tennessee-vanderbilt",
+          "excerpts": [
+            "Scoring Plays All Plays Key Plays\n\n2nd Quarter\n\nField Goal\n\n12:25 - 2nd\n\n3\n\nTENN\n\n0\n\nVAN\n\nCooper Ranvier 48 Yd Field Goal\n\n10 plays, 31 yards, 3:47\n\nTouchdown\n\n6:15 - 2nd\n\n10\n\nTENN\n\n0\n\nVAN\n\nRadarious Jackson 15 Yd pass from George MacIntyre (Cooper Ranvier Kick)\n\n8 plays, 55 yards, 3:22\n\nTouchdown\n\n1:09 - 2nd\n\n17\n\nTENN\n\n0\n\nVAN\n\nBraylon Staley 25 Yd pass from George MacIntyre (Cooper Ranvier Kick)\n\n10 plays, 85 yards, 3:37\n\nField Goal"
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary lists Ranvier\u2019s 50-yard field goal at the end of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856765/tennessee-vanderbilt",
+          "excerpts": [
+            "0:00 - 2nd\n\n20\n\nTENN\n\n0\n\nVAN\n\nCooper Ranvier 50 Yd Field Goal\n\n8 plays, 42 yards, 0:39\n\n3rd Quarter\n\nField Goal\n\n11:59 - 3rd\n\n20\n\nTENN\n\n3\n\nVAN\n\nBrock Taylor 36 Yd Field Goal\n\n8 plays, 57 yards, 3:01"
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The fourth-quarter scoring entry credits Carson Lawrence with a 21-yard interception-return touchdown at 9:14 and records the failed two-point pass.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856765/tennessee-vanderbilt",
+          "excerpts": [
+            "8 plays, 33 yards, 4:02\n\n4th Quarter\n\nField Goal\n\n13:35 - 4th\n\n26\n\nTENN\n\n3\n\nVAN\n\nCooper Ranvier 24 Yd Field Goal\n\n13 plays, 83 yards, 7:09\n\nTouchdown\n\n9:14 - 4th\n\n26\n\nTENN\n\n9\n\nVAN\n\nCarson Lawrence 21 Yd Interception Return (Two-Point Pass Conversion Failed)\n\n4 plays, -1 yard, 3:02\n\nField Goal\n\n3:52 - 4th\n\n26\n\nTENN\n\n12\n\nVAN\n\nBrock Taylor 33 Yd Field Goal\n\n5 plays, 35 yards, 1:02"
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "MacIntyre\u2019s game row lists 19 completions on 29 attempts, 165 passing yards, two touchdowns, and one interception; the recap identifies him by full name and confirms 165 yards and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856765",
+          "excerpts": [
+            "[George MacIntyre](http://www.espn.com/college-football/player/_/id/5141571/george-macintyre) threw for 165 yards and two touchdowns as [Tennessee](https://apnews.com/hub/tennessee-volunteers-football) took a big step toward hosting a [College Football"
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5141571/george-macintyre",
+          "excerpts": [
+            "|This Game |19 |29 |65\\.5 |165 |5\\.7 |2 |1 |25 |0 |129\\.2 |1 |5 |5\\.0 |0 |5 |\n|Nov |53 |81 |65\\.4 |478 |5\\.9 |3 |1 |36 |4 |124\\.8 |9 |\\-25 |\\-2.8 |0 |8 |"
+          ],
+          "title": "George MacIntyre - Tennessee Volunteers Quarterback - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The recap says Gordon ran for 129 yards on 31 carries; the player listing supplies his full name, Javin Gordon.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856765",
+          "excerpts": [
+            "Yet Heupel keeps having different players step up. Gordon ran for a career-high 129 yards on 31 carries, and [Justin Baker](http://www.espn.com/college-football/player/_/id/5141361/justin-baker) also ran for 84 more."
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://espn.com/college-football/game/_/gameId/401856765",
+          "excerpts": [
+            "Win %: Tennessee Volunteers 90\\.4\n\nLast Play\n\n(08:15) No Huddle-Shotgun #6 J.Gordon rush middle for 14 yards gain to the VU32 ( R.Jones; #21 D.Chandler)\n\n* [Javin Gordon](https://www.espn.com/college-football/player/_/id/5294293/javin-gordon)\n  \n  TENN, RB\n  \n  8 CAR, 26 YDS, 0 TD\n  \n  Tennessee, RB, #6\n  \n  CAR\n  \n  8\n  \n  YDS\n  \n  26\n  \n  TD\n  \n  0\n\n1st & 15 at VAN 46\n\n### Game Highlights\n\n[All Highlights](https://espn.com/college-football/video/_/gameId/401856765)\n\nPlay-By-Play"
+          ],
+          "title": "Tennessee vs. Vanderbilt (Nov 28, 2026) Live Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The scoring summary names Staley as the receiver of a touchdown pass, and the game leaders list nine receptions, 77 yards, and one touchdown for Staley.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856765/tennessee-vanderbilt",
+          "excerpts": [
+            "Scoring Plays All Plays Key Plays\n\n2nd Quarter\n\nField Goal\n\n12:25 - 2nd\n\n3\n\nTENN\n\n0\n\nVAN\n\nCooper Ranvier 48 Yd Field Goal\n\n10 plays, 31 yards, 3:47\n\nTouchdown\n\n6:15 - 2nd\n\n10\n\nTENN\n\n0\n\nVAN\n\nRadarious Jackson 15 Yd pass from George MacIntyre (Cooper Ranvier Kick)\n\n8 plays, 55 yards, 3:22\n\nTouchdown\n\n1:09 - 2nd\n\n17\n\nTENN\n\n0\n\nVAN\n\nBraylon Staley 25 Yd pass from George MacIntyre (Cooper Ranvier Kick)\n\n10 plays, 85 yards, 3:37\n\nField Goal",
+            "Staley WR 9 REC, 1 TD 77](https://www.espn.com/college-football/player/_/id/5132629/braylon-staley)\n\nReceiving Yards\n\n[93 J."
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The recap credits Ranvier with four field goals and gives his longest as 50 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856765",
+          "excerpts": [
+            "[Cooper Ranvier](http://www.espn.com/college-football/player/_/id/5192420/cooper-ranvier) kicked four field goals, including a long of 50, with his fourth putting Tennessee up 26-3 early in the fourth quarter."
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "Curtis\u2019s game statistics show 17-of-36 passing for 171 yards, no touchdowns or interceptions, four sacks, and minus-39 rushing yards; the recap identifies him by full name.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5158948/jared-curtis",
+          "excerpts": [
+            "[logo 5 Tennessee 10-2 26 Final logo Vanderbilt 4-8 12](https://www.espn.com/college-football/game/_/gameId/401856765/tennessee-vanderbilt \"Game Summary\")\n\n## RTG\n\n* 87\\.1\n\n## CMP%\n\n* 47\\.2\n\n## Pass Yards\n\n* 171\n\n## Touchdowns\n\n* 0\n\n|Splits |CMP |ATT |CMP% |YDS |AVG |TD |INT |LNG |SACK |RTG |CAR |YDS |AVG |TD |LNG |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|This Game |17 |36 |47\\.2 |171 |4\\.8 |0 |0 |40 |4 |87\\.1 |7 |\\-39 |\\-5.6 |0 |5 |\n|Nov |71 |128 |55\\.5 |762 |6\\.0 |2 |0 |75 |14 |111\\.1 |41 |\\-30 |\\-0.7 |0 |22 |"
+          ],
+          "title": "Jared Curtis - Vanderbilt Commodores Quarterback - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856765",
+          "excerpts": [
+            "The Commodores went for the 2-point conversion, but [Jared Curtis](http://www.espn.com/college-football/player/_/id/5158948/jared-curtis) ' pass fell incomplete. Curtis finished with 171 yards passing.\n\n[Brock Taylor](http://www.espn.com/college-football/player/_/id/5087247/brock-taylor) , Vanderbilt's all-time leading scorer, added two more field goals."
+          ],
+          "title": "Tennessee 26-12 Vanderbilt (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "home_record_after",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The final score in Tennessee read No. 5 Tennessee 26, Vanderbilt 12. George MacIntyre tossed a 15-yard touchdown to Radarious Jackson. Then he found Braylon Staley for another score! Cooper Ranvier made 4 field goals, including a clutch 50-yarder. Javin Gordon rumbled for 129 yards. Carson Lawrence returned an interception 21 yards for a touchdown! The win put Tennessee in position to host its first College Football Playoff game.",
+    "big_words": [
+      {
+        "word": "clutch",
+        "definition": "Done at an important moment.",
+        "example": "Kofi spelled the last word right for a clutch finish on his test."
+      }
+    ],
+    "opener": "Start with the final score, told in a fresh way (not 'X beat Y').",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1277,
+        "output": 268
+      }
+    ]
+  }
+}

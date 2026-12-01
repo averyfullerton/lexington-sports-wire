@@ -1,0 +1,422 @@
+{
+  "run_id": "trun_bd5aff7f279040eaad1c84ec03a00150",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 278.9,
+  "input": {
+    "away_team": "Auburn Tigers",
+    "home_team": "Alabama Crimson Tide",
+    "game_date": "2026-11-28",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Auburn Tigers",
+    "key_plays": [
+      "Q1 12:28: Jeremiah Cobb 1-yard touchdown run.",
+      "Q1 4:53: Byrum Brown 1-yard touchdown run.",
+      "Q2 1:51: Daniel Hill 54-yard touchdown run.",
+      "Q4 13:02: Alex McPherson 31-yard field goal put Auburn ahead 24-23.",
+      "Q4 9:26: Byrum Brown 4-yard touchdown pass to Arlis Boardingham for a 30-23 lead."
+    ],
+    "away_score": 30,
+    "storyline": "Auburn ended its six-game losing streak against Alabama and won in Tuscaloosa for the first time since 2010. No. 6 Alabama was already out of the SEC championship game, and the loss put its College Football Playoff hopes in serious jeopardy.",
+    "top_performers": [
+      {
+        "stat_line": "8/11, 134 passing yards, 1 TD, 1 INT; 27 carries, 127 rushing yards, 2 TD",
+        "team": "Auburn Tigers",
+        "name": "Byrum Brown"
+      },
+      {
+        "stat_line": "14 carries, 141 rushing yards, 1 TD",
+        "team": "Alabama Crimson Tide",
+        "name": "Daniel Hill"
+      },
+      {
+        "stat_line": "19/31, 216 passing yards, 1 TD, 1 INT",
+        "team": "Alabama Crimson Tide",
+        "name": "Keelon Russell"
+      }
+    ],
+    "home_record_after": "9-3",
+    "tough_day": [
+      {
+        "stat_line": "1 fumble lost",
+        "team": "Alabama Crimson Tide",
+        "name": "Daniel Hill"
+      },
+      {
+        "stat_line": "1 INT, 1 fumble lost, 4 sacks",
+        "team": "Alabama Crimson Tide",
+        "name": "Keelon Russell"
+      }
+    ],
+    "away_record_after": "8-4",
+    "home_team": "Alabama Crimson Tide",
+    "home_score": 23
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game listing marks the contest Final and shows the completed quarter-by-quarter score for Auburn and Alabama.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856757",
+          "excerpts": [
+            "[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard) [](https://www.espn.com/college-football/team/_/id/2/auburn-tigers) [Auburn Tigers Auburn AUB](https://www.espn.com/college-football/team/_/id/2/auburn-tigers) 8-4 , 5-4 SEC 30 8-4 , 5-4 SEC Final |  | 1 | 2 | 3 | 4 | T | | [Auburn](https://www.espn.com/college-football/team/_/id/2/auburn-tigers) AUB | 14 | 7 | 0 | 9 | 30 | | [Alabama](https://www.espn.com/college-football/team/_/id/333/alabama-crimson-tide) ALA | 0 | 20 | 3 | 0 | 23 | [](https://www.espn.com/college-football/team/_/id/333/alabama-crimson-tide) 6 [Alabama Crimson Tide Alabama ALA](https://www.espn.com/college-football/team/_/id/333/alabama-crimson-tide) 9-3 , 6-3 SEC"
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The matchup is identified as Auburn Tigers at Alabama Crimson Tide, establishing Auburn as the away team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856757",
+          "excerpts": [
+            "Auburn Tigers @ Alabama Crimson Tide"
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The scoring summary lists the touchdown and field-goal plays with their quarters, times, players, and outcomes.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama",
+          "excerpts": [
+            "Nov 29, 2026, 05:27 am - AP](https://www.espn.com/college-football/recap/_/gameId/401856757) Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 12:28 - 1st 7 AUB 0 ALA Jeremiah Cobb 1 Yd Run (Alex McPherson Kick) 7 plays, 75 yards, 2:32 Touchdown 4:53 - 1st 14 AUB 0 ALA Byrum Brown 1 Yd Run (Alex McPherson Kick) 6 plays, 48 yards, 2:05 2nd Quarter Field Goal 14:01 - 2nd 14 AUB 3 ALA Conor Talty 36 Yd Field Goal 10 plays, 57 yards, 5:52 Touchdown 6:29 - 2nd 14 AUB 10 ALA Jay Lindsey 1 Yd pass from Keelon Russell (Conor Talty Kick) 13 plays, 71 yards, 6:13 Touchdown 4:19 - 2nd 21 AUB 10 ALA Byrum Brown 1 Yd Run (Alex McPherson Kick) 5 plays, 75 yards, 2:10 Touchdown 1:51 - 2nd 21 AUB 17 ALA Daniel Hill 54 Yd Run (Conor Talty Kick) 5 plays, 75 yards, 2:16 Field Goal 0:00 - 2nd 21 AUB 20 ALA Conor Talty 25 Yd Field Goal 6 plays, 50 yards, 0:40 3rd Quarter Field Goal 9:43 - 3rd 21 AUB 23 ALA Conor Talty 29 Yd Field Goal 11 plays, 82 yards, 5:13 4th Quarter Field Goal 13:02 - 4th 24 AUB 23 ALA Alex McPherson 31 Yd Field Goal 4 plays, 2 yards, 1:51 Touchdown 9:26 - 4th 30 AUB 23 ALA Arlis Boardingham 4 Yd pass from Byrum Brown (Alex McPherson PAT failed) 5 plays, 14 yards, 1:45 [Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401856757)"
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final score table gives Auburn 30 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856757",
+          "excerpts": [
+            "| [Auburn](https://www.espn.com/college-football/team/_/id/2/auburn-tigers) AUB | 14 | 7 | 0 | 9 | 30 |"
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states Alabama's CFP prospects were threatened, Auburn ended a six-game skid against Alabama, won in Tuscaloosa for the first time since 2010, and finished with four consecutive wins.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856757",
+          "excerpts": [
+            "[Byrum Brown](http://www.espn.com/college-football/player/_/id/4880272/byrum-brown) ran for 127 yards and two touchdowns, threw for another score and the Tigers turned three turnovers into 17 points to win in Tuscaloosa for the first time since 2010. Auburn was a 14 1/2-point underdog at kickoff. The Tigers (8-4, 5-4 SEC) closed the regular season with four consecutive victories and ended a six-game skid against Alabama, which likely needed a victory to stay in contention in the CFP. In the first season on the Plains for Auburn coach Alex Golesh, the Tigers became the first team since Tennessee in 1969 to beat Georgia and Alabama on the road, according to Sportradar."
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The game statistics identify Brown's passing and rushing production, and the player game log gives Russell's passing line. The recap and player statistics also report Hill's 141 rushing yards and touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama",
+          "excerpts": [
+            "Brown QB 8/11, 1 TD, 1 INT 134](https://www.espn.com/college-football/player/_/id/4880272/byrum-brown)\n\nPassing Yards\n\n[216 K. Russell QB 19/31, 1 TD, 1 INT 216](https://www.espn.com/college-football/player/_/id/5141629/keelon-russell)\n\nRushing Yards\n\n[127 B. Brown QB 27 CAR, 2 TD 127](https://www.espn.com/college-football/player/_/id/4880272/byrum-brown)\n\nRushing Yards\n\n[141 D. Hill RB 14 CAR, 1 TD 141](https://www.espn.com/college-football/player/_/id/5079506/daniel-hill)\n\nReceiving Yards\n\n[83 K."
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "http://insider.espn.com/college-football/player/_/id/5141629/keelon-russell",
+          "excerpts": [
+            "|Sat 11/28 |vs AUB [AUB](http://insider.espn.com/college-football/team/_/id/2/auburn-tigers \"Team - Auburn Tigers\") |[L 30-23](https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama) |19 |31 |216 |61\\.3 |7\\.0 |1 |1 |29 |4 |124\\.0 |59\\.1 |\n\nLatest News"
+          ],
+          "title": "Keelon Russell - Alabama Crimson Tide Quarterback - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "Alabama's postgame listing shows an overall record of 9-3.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856757",
+          "excerpts": [
+            "[](https://www.espn.com/college-football/team/_/id/333/alabama-crimson-tide) 6 [Alabama Crimson Tide Alabama ALA](https://www.espn.com/college-football/team/_/id/333/alabama-crimson-tide) 9-3 , 6-3 SEC"
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The recap describes Hill losing the ball and Russell losing a fumble; Russell's game statistics also show an interception and four sacks.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856757",
+          "excerpts": [
+            "Hill lost a direct snap on third-and-1, and [Kaleb Harris](http://www.espn.com/college-football/player/_/id/5089326/kaleb-harris) recovered and returned it to Alabama\u2019s 14."
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "http://insider.espn.com/college-football/player/_/id/5141629/keelon-russell",
+          "excerpts": [
+            "|Sat 11/28 |vs AUB [AUB](http://insider.espn.com/college-football/team/_/id/2/auburn-tigers \"Team - Auburn Tigers\") |[L 30-23](https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama) |19 |31 |216 |61\\.3 |7\\.0 |1 |1 |29 |4 |124\\.0 |59\\.1 |\n\nLatest News"
+          ],
+          "title": "Keelon Russell - Alabama Crimson Tide Quarterback - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "Auburn's postgame listing gives its overall record as 8-4.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856757",
+          "excerpts": [
+            "[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard) [](https://www.espn.com/college-football/team/_/id/2/auburn-tigers) [Auburn Tigers Auburn AUB](https://www.espn.com/college-football/team/_/id/2/auburn-tigers) 8-4 , 5-4 SEC 30 8-4 , 5-4 SEC Final"
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The matchup is identified as Auburn Tigers at Alabama Crimson Tide, establishing Alabama as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856757",
+          "excerpts": [
+            "Auburn Tigers @ Alabama Crimson Tide"
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final score table gives Alabama 23 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856757",
+          "excerpts": [
+            "| [Alabama](https://www.espn.com/college-football/team/_/id/333/alabama-crimson-tide) ALA | 0 | 20 | 3 | 0 | 23 |"
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records Jeremiah Cobb's 1-yard touchdown run at 12:28 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama",
+          "excerpts": [
+            "Nov 29, 2026, 05:27 am - AP](https://www.espn.com/college-football/recap/_/gameId/401856757) Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 12:28 - 1st 7 AUB 0 ALA Jeremiah Cobb 1 Yd Run (Alex McPherson Kick) 7 plays, 75 yards, 2:32 Touchdown 4:53 - 1st 14 AUB 0 ALA Byrum Brown 1 Yd Run (Alex McPherson Kick) 6 plays, 48 yards, 2:05 2nd Quarter Field Goal 14:01 - 2nd 14 AUB 3 ALA Conor Talty 36 Yd Field Goal 10 plays, 57 yards, 5:52 Touchdown 6:29 - 2nd 14 AUB 10 ALA Jay Lindsey 1 Yd pass from Keelon Russell (Conor Talty Kick) 13 plays, 71 yards, 6:13 Touchdown 4:19 - 2nd 21 AUB 10 ALA Byrum Brown 1 Yd Run (Alex McPherson Kick) 5 plays, 75 yards, 2:10 Touchdown 1:51 - 2nd 21 AUB 17 ALA Daniel Hill 54 Yd Run (Conor Talty Kick) 5 plays, 75 yards, 2:16 Field Goal 0:00 - 2nd 21 AUB 20 ALA Conor Talty 25 Yd Field Goal 6 plays, 50 yards, 0:40 3rd Quarter Field Goal 9:43 - 3rd 21 AUB 23 ALA Conor Talty 29 Yd Field Goal 11 plays, 82 yards, 5:13 4th Quarter Field Goal 13:02 - 4th 24 AUB 23 ALA Alex McPherson 31 Yd Field Goal 4 plays, 2 yards, 1:51 Touchdown 9:26 - 4th 30 AUB 23 ALA Arlis Boardingham 4 Yd pass from Byrum Brown (Alex McPherson PAT failed) 5 plays, 14 yards, 1:45 [Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401856757)"
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records Byrum Brown's 1-yard touchdown run at 4:53 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama",
+          "excerpts": [
+            "Nov 29, 2026, 05:27 am - AP](https://www.espn.com/college-football/recap/_/gameId/401856757) Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 12:28 - 1st 7 AUB 0 ALA Jeremiah Cobb 1 Yd Run (Alex McPherson Kick) 7 plays, 75 yards, 2:32 Touchdown 4:53 - 1st 14 AUB 0 ALA Byrum Brown 1 Yd Run (Alex McPherson Kick) 6 plays, 48 yards, 2:05 2nd Quarter Field Goal 14:01 - 2nd 14 AUB 3 ALA Conor Talty 36 Yd Field Goal 10 plays, 57 yards, 5:52 Touchdown 6:29 - 2nd 14 AUB 10 ALA Jay Lindsey 1 Yd pass from Keelon Russell (Conor Talty Kick) 13 plays, 71 yards, 6:13 Touchdown 4:19 - 2nd 21 AUB 10 ALA Byrum Brown 1 Yd Run (Alex McPherson Kick) 5 plays, 75 yards, 2:10 Touchdown 1:51 - 2nd 21 AUB 17 ALA Daniel Hill 54 Yd Run (Conor Talty Kick) 5 plays, 75 yards, 2:16 Field Goal 0:00 - 2nd 21 AUB 20 ALA Conor Talty 25 Yd Field Goal 6 plays, 50 yards, 0:40 3rd Quarter Field Goal 9:43 - 3rd 21 AUB 23 ALA Conor Talty 29 Yd Field Goal 11 plays, 82 yards, 5:13 4th Quarter Field Goal 13:02 - 4th 24 AUB 23 ALA Alex McPherson 31 Yd Field Goal 4 plays, 2 yards, 1:51 Touchdown 9:26 - 4th 30 AUB 23 ALA Arlis Boardingham 4 Yd pass from Byrum Brown (Alex McPherson PAT failed) 5 plays, 14 yards, 1:45 [Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401856757)"
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records Daniel Hill's 54-yard touchdown run at 1:51 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama",
+          "excerpts": [
+            "Nov 29, 2026, 05:27 am - AP](https://www.espn.com/college-football/recap/_/gameId/401856757) Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 12:28 - 1st 7 AUB 0 ALA Jeremiah Cobb 1 Yd Run (Alex McPherson Kick) 7 plays, 75 yards, 2:32 Touchdown 4:53 - 1st 14 AUB 0 ALA Byrum Brown 1 Yd Run (Alex McPherson Kick) 6 plays, 48 yards, 2:05 2nd Quarter Field Goal 14:01 - 2nd 14 AUB 3 ALA Conor Talty 36 Yd Field Goal 10 plays, 57 yards, 5:52 Touchdown 6:29 - 2nd 14 AUB 10 ALA Jay Lindsey 1 Yd pass from Keelon Russell (Conor Talty Kick) 13 plays, 71 yards, 6:13 Touchdown 4:19 - 2nd 21 AUB 10 ALA Byrum Brown 1 Yd Run (Alex McPherson Kick) 5 plays, 75 yards, 2:10 Touchdown 1:51 - 2nd 21 AUB 17 ALA Daniel Hill 54 Yd Run (Conor Talty Kick) 5 plays, 75 yards, 2:16 Field Goal 0:00 - 2nd 21 AUB 20 ALA Conor Talty 25 Yd Field Goal 6 plays, 50 yards, 0:40 3rd Quarter Field Goal 9:43 - 3rd 21 AUB 23 ALA Conor Talty 29 Yd Field Goal 11 plays, 82 yards, 5:13 4th Quarter Field Goal 13:02 - 4th 24 AUB 23 ALA Alex McPherson 31 Yd Field Goal 4 plays, 2 yards, 1:51 Touchdown 9:26 - 4th 30 AUB 23 ALA Arlis Boardingham 4 Yd pass from Byrum Brown (Alex McPherson PAT failed) 5 plays, 14 yards, 1:45 [Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401856757)"
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records Alex McPherson's 31-yard field goal at 13:02 of the fourth quarter, giving Auburn the lead.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama",
+          "excerpts": [
+            "Nov 29, 2026, 05:27 am - AP](https://www.espn.com/college-football/recap/_/gameId/401856757) Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 12:28 - 1st 7 AUB 0 ALA Jeremiah Cobb 1 Yd Run (Alex McPherson Kick) 7 plays, 75 yards, 2:32 Touchdown 4:53 - 1st 14 AUB 0 ALA Byrum Brown 1 Yd Run (Alex McPherson Kick) 6 plays, 48 yards, 2:05 2nd Quarter Field Goal 14:01 - 2nd 14 AUB 3 ALA Conor Talty 36 Yd Field Goal 10 plays, 57 yards, 5:52 Touchdown 6:29 - 2nd 14 AUB 10 ALA Jay Lindsey 1 Yd pass from Keelon Russell (Conor Talty Kick) 13 plays, 71 yards, 6:13 Touchdown 4:19 - 2nd 21 AUB 10 ALA Byrum Brown 1 Yd Run (Alex McPherson Kick) 5 plays, 75 yards, 2:10 Touchdown 1:51 - 2nd 21 AUB 17 ALA Daniel Hill 54 Yd Run (Conor Talty Kick) 5 plays, 75 yards, 2:16 Field Goal 0:00 - 2nd 21 AUB 20 ALA Conor Talty 25 Yd Field Goal 6 plays, 50 yards, 0:40 3rd Quarter Field Goal 9:43 - 3rd 21 AUB 23 ALA Conor Talty 29 Yd Field Goal 11 plays, 82 yards, 5:13 4th Quarter Field Goal 13:02 - 4th 24 AUB 23 ALA Alex McPherson 31 Yd Field Goal 4 plays, 2 yards, 1:51 Touchdown 9:26 - 4th 30 AUB 23 ALA Arlis Boardingham 4 Yd pass from Byrum Brown (Alex McPherson PAT failed) 5 plays, 14 yards, 1:45 [Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401856757)"
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary records Byrum Brown's 4-yard touchdown pass to Arlis Boardingham at 9:26 of the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama",
+          "excerpts": [
+            "Nov 29, 2026, 05:27 am - AP](https://www.espn.com/college-football/recap/_/gameId/401856757) Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 12:28 - 1st 7 AUB 0 ALA Jeremiah Cobb 1 Yd Run (Alex McPherson Kick) 7 plays, 75 yards, 2:32 Touchdown 4:53 - 1st 14 AUB 0 ALA Byrum Brown 1 Yd Run (Alex McPherson Kick) 6 plays, 48 yards, 2:05 2nd Quarter Field Goal 14:01 - 2nd 14 AUB 3 ALA Conor Talty 36 Yd Field Goal 10 plays, 57 yards, 5:52 Touchdown 6:29 - 2nd 14 AUB 10 ALA Jay Lindsey 1 Yd pass from Keelon Russell (Conor Talty Kick) 13 plays, 71 yards, 6:13 Touchdown 4:19 - 2nd 21 AUB 10 ALA Byrum Brown 1 Yd Run (Alex McPherson Kick) 5 plays, 75 yards, 2:10 Touchdown 1:51 - 2nd 21 AUB 17 ALA Daniel Hill 54 Yd Run (Conor Talty Kick) 5 plays, 75 yards, 2:16 Field Goal 0:00 - 2nd 21 AUB 20 ALA Conor Talty 25 Yd Field Goal 6 plays, 50 yards, 0:40 3rd Quarter Field Goal 9:43 - 3rd 21 AUB 23 ALA Conor Talty 29 Yd Field Goal 11 plays, 82 yards, 5:13 4th Quarter Field Goal 13:02 - 4th 24 AUB 23 ALA Alex McPherson 31 Yd Field Goal 4 plays, 2 yards, 1:51 Touchdown 9:26 - 4th 30 AUB 23 ALA Arlis Boardingham 4 Yd pass from Byrum Brown (Alex McPherson PAT failed) 5 plays, 14 yards, 1:45 [Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401856757)"
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The game leaders list Brown's 8-of-11 passing line with 134 yards, a touchdown, and an interception, plus 127 rushing yards and two rushing touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama",
+          "excerpts": [
+            "Brown QB 8/11, 1 TD, 1 INT 134](https://www.espn.com/college-football/player/_/id/4880272/byrum-brown)\n\nPassing Yards\n\n[216 K. Russell QB 19/31, 1 TD, 1 INT 216](https://www.espn.com/college-football/player/_/id/5141629/keelon-russell)\n\nRushing Yards\n\n[127 B. Brown QB 27 CAR, 2 TD 127](https://www.espn.com/college-football/player/_/id/4880272/byrum-brown)\n\nRushing Yards\n\n[141 D. Hill RB 14 CAR, 1 TD 141](https://www.espn.com/college-football/player/_/id/5079506/daniel-hill)\n\nReceiving Yards\n\n[83 K."
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The game leaders identify Daniel Hill with 14 carries, 141 rushing yards, and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama",
+          "excerpts": [
+            "Brown QB 8/11, 1 TD, 1 INT 134](https://www.espn.com/college-football/player/_/id/4880272/byrum-brown)\n\nPassing Yards\n\n[216 K. Russell QB 19/31, 1 TD, 1 INT 216](https://www.espn.com/college-football/player/_/id/5141629/keelon-russell)\n\nRushing Yards\n\n[127 B. Brown QB 27 CAR, 2 TD 127](https://www.espn.com/college-football/player/_/id/4880272/byrum-brown)\n\nRushing Yards\n\n[141 D. Hill RB 14 CAR, 1 TD 141](https://www.espn.com/college-football/player/_/id/5079506/daniel-hill)\n\nReceiving Yards\n\n[83 K."
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "Russell's game log gives his 19-of-31 passing line, 216 yards, one touchdown, and one interception.",
+      "citations": [
+        {
+          "url": "http://insider.espn.com/college-football/player/_/id/5141629/keelon-russell",
+          "excerpts": [
+            "|Sat 11/28 |vs AUB [AUB](http://insider.espn.com/college-football/team/_/id/2/auburn-tigers \"Team - Auburn Tigers\") |[L 30-23](https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama) |19 |31 |216 |61\\.3 |7\\.0 |1 |1 |29 |4 |124\\.0 |59\\.1 |\n\nLatest News"
+          ],
+          "title": "Keelon Russell - Alabama Crimson Tide Quarterback - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The recap says Hill lost a direct snap and Auburn recovered it, supporting the fumble-lost entry.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856757",
+          "excerpts": [
+            "Hill lost a direct snap on third-and-1, and [Kaleb Harris](http://www.espn.com/college-football/player/_/id/5089326/kaleb-harris) recovered and returned it to Alabama\u2019s 14."
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The recap says a sack of Russell forced a fumble, and his game log reports an interception and four sacks.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856757",
+          "excerpts": [
+            "Alex McPherson\u2019s 31-yard field goal put Auburn ahead 24-23. [Cody Sigler](http://www.espn.com/college-football/player/_/id/5294521/cody-sigler) then sacked Russell and forced another fumble, which [Champ Anthony](http://www.espn.com/college-football/player/_/id/5150284/champ-anthony) recovered at the Crimson Tide\u2019s 14."
+          ],
+          "title": "Auburn 30-23 Alabama (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "http://insider.espn.com/college-football/player/_/id/5141629/keelon-russell",
+          "excerpts": [
+            "|Sat 11/28 |vs AUB [AUB](http://insider.espn.com/college-football/team/_/id/2/auburn-tigers \"Team - Auburn Tigers\") |[L 30-23](https://www.espn.com/college-football/game/_/gameId/401856757/auburn-alabama) |19 |31 |216 |61\\.3 |7\\.0 |1 |1 |29 |4 |124\\.0 |59\\.1 |\n\nLatest News"
+          ],
+          "title": "Keelon Russell - Alabama Crimson Tide Quarterback - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_score",
+      "away_team",
+      "game_was_played",
+      "home_record_after",
+      "home_score",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "tough_day",
+      "tough_day.0",
+      "tough_day.1"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "No. 6 Alabama saw its hopes fade in Tuscaloosa as Auburn won 30-23. Daniel Hill had given Alabama a boost with a 54-yard touchdown run. But Auburn had a rally in store! Alex McPherson kicked a field goal to put Auburn ahead. Then Byrum Brown zipped a touchdown pass to Arlis Boardingham! Auburn beat Alabama for the first time in 7 games. The loss put Alabama's College Football Playoff hopes in doubt.",
+    "big_words": [
+      {
+        "word": "rally",
+        "definition": "A push to do better after falling behind.",
+        "example": "Lily led a rally to find her dog's missing ball."
+      }
+    ],
+    "opener": "Start with the losing team's side of the story, then turn to the winners.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1299,
+        "output": 248
+      }
+    ]
+  }
+}

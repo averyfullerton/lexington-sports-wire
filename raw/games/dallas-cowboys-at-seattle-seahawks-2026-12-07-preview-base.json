@@ -1,0 +1,332 @@
+{
+  "run_id": "trun_1714e31eeb204d329a2169ce6c3af7aa",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 214.1,
+  "input": {
+    "away_team": "Dallas Cowboys",
+    "home_team": "Seattle Seahawks",
+    "game_date": "2026-12-07",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "away_record": "5-7",
+    "away_team": "Dallas Cowboys",
+    "storyline": "Dallas enters at 5-7 after a 39-38 Week 12 loss to Philadelphia, while Seattle is 6-5 after a 20-17 loss to San Francisco. Seattle is third in the NFC West behind San Francisco (10-1) and Los Angeles (7-4), making this a consequential game for both teams\u2019 NFC positioning.",
+    "matchup_notes": [
+      "Dallas lost 39-38 to Philadelphia in Week 12.",
+      "Seattle lost 20-17 at San Francisco in Week 12.",
+      "Seattle is third in the NFC West at 6-5, behind the 10-1 49ers and 7-4 Rams.",
+      "Dallas averages 31.2 points and 381.6 yards per game; Seattle averages 21.8 points and 326.2 yards per game."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "3,340 passing yards, 27 TD, 7 INT",
+        "team": "Dallas Cowboys",
+        "name": "Dak Prescott"
+      },
+      {
+        "stat_line": "1,345 receiving yards, 86 receptions, 11 TD",
+        "team": "Seattle Seahawks",
+        "name": "Jaxon Smith-Njigba"
+      }
+    ],
+    "home_record": "6-5",
+    "home_team": "Seattle Seahawks",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The game-center listing gives Dallas a record of 5-7 before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content Dallas Cowboys DAL Dallas Cowboys COWBOYS Dallas Cowboys DALLAS COWBOYS 5-7 5 wins, 7 losses, 0 ties Seattle Seahawks SEA Seattle Seahawks SEAHAWKS Seattle Seahawks SEATTLE SEAHAWKS 6-5 6 wins, 5 losses, 0 ties ESPN network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Dallas Cowboys at Seattle Seahawks 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game-center listing identifies the away team as the Dallas Cowboys.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content Dallas Cowboys DAL Dallas Cowboys COWBOYS Dallas Cowboys DALLAS COWBOYS 5-7 5 wins, 7 losses, 0 ties Seattle Seahawks SEA Seattle Seahawks SEAHAWKS Seattle Seahawks SEATTLE SEAHAWKS 6-5 6 wins, 5 losses, 0 ties ESPN network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Dallas Cowboys at Seattle Seahawks 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "Dallas\u2019s schedule shows its 39-38 Week 12 loss to Philadelphia, and the Week 12 results list Seattle\u2019s 20-17 loss to San Francisco. The NFC West standings place Seattle third, behind San Francisco at 10-1 and Los Angeles at 7-4.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/dallas-cowboys",
+          "excerpts": [
+            "### Week 12\n\nCURRENT WEEK\n\n* [Eagles 39, Cowboys 38, FINAL, Thursday, November 26th](https://www.nfl.com/games/eagles-at-cowboys-2026-reg-12)\n  \n  Final\n  \n  Philadelphia Eagles Team Logo EAGLES 4-7"
+          ],
+          "title": "NFL 2026 Dallas Cowboys Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Minnesota Vikings 28, Atlanta Falcons 14\n* Jacksonville Jaguars 37, Tennessee Titans 20\n\n**Late Window**\n\n* New England Patriots 35, Los Angeles Chargers 10\n* Washington Commanders 27, Arizona Cardinals 17\n* San Francisco 49ers 20, Seattle Seahawks 17\n\n**Sunday Night**\n\n* Las Vegas Raiders 16, Cleveland Browns 13\n\nSCORE\n\n9"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-49ers-2026-reg-12",
+          "excerpts": [
+            "NFC WEST TEAM W Wins L Losses T Ties PCT Win Percentage [49ERS SF 49ERS 49ERS 10 10 wins 1 1 losses 0 0 ties 0.909 0.909 win percentage](https://www.nfl.com/teams/san-francisco-49ers) [RAMS LAR RAMS RAMS 7 7 wins 4 4 losses 0 0 ties 0.636 0.636 win percentage](https://www.nfl.com/teams/los-angeles-rams) [SEAHAWKS SEA SEAHAWKS SEAHAWKS 6 6 wins 5 5 losses 0 0 ties 0.545 0.545 win percentage](https://www.nfl.com/teams/seattle-seahawks) [CARDINALS AZ CARDINALS CARDINALS 3 3 wins 9 9 losses 0 0 ties 0.25 0.25 win percentage](https://www.nfl.com/teams/arizona-cardinals)"
+          ],
+          "title": "Seattle Seahawks at San Francisco 49ers 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited Week 12 results establish both teams\u2019 recent losses. The NFC West standings show Seattle behind San Francisco and Los Angeles, and the game preview lists the teams\u2019 current scoring and yardage averages.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/dallas-cowboys",
+          "excerpts": [
+            "### Week 12\n\nCURRENT WEEK\n\n* [Eagles 39, Cowboys 38, FINAL, Thursday, November 26th](https://www.nfl.com/games/eagles-at-cowboys-2026-reg-12)\n  \n  Final\n  \n  Philadelphia Eagles Team Logo EAGLES 4-7"
+          ],
+          "title": "NFL 2026 Dallas Cowboys Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Minnesota Vikings 28, Atlanta Falcons 14\n* Jacksonville Jaguars 37, Tennessee Titans 20\n\n**Late Window**\n\n* New England Patriots 35, Los Angeles Chargers 10\n* Washington Commanders 27, Arizona Cardinals 17\n* San Francisco 49ers 20, Seattle Seahawks 17\n\n**Sunday Night**\n\n* Las Vegas Raiders 16, Cleveland Browns 13\n\nSCORE\n\n9"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-49ers-2026-reg-12",
+          "excerpts": [
+            "NFC WEST TEAM W Wins L Losses T Ties PCT Win Percentage [49ERS SF 49ERS 49ERS 10 10 wins 1 1 losses 0 0 ties 0.909 0.909 win percentage](https://www.nfl.com/teams/san-francisco-49ers) [RAMS LAR RAMS RAMS 7 7 wins 4 4 losses 0 0 ties 0.636 0.636 win percentage](https://www.nfl.com/teams/los-angeles-rams) [SEAHAWKS SEA SEAHAWKS SEAHAWKS 6 6 wins 5 5 losses 0 0 ties 0.545 0.545 win percentage](https://www.nfl.com/teams/seattle-seahawks) [CARDINALS AZ CARDINALS CARDINALS 3 3 wins 9 9 losses 0 0 ties 0.25 0.25 win percentage](https://www.nfl.com/teams/arizona-cardinals)"
+          ],
+          "title": "Seattle Seahawks at San Francisco 49ers 2026 REG 12 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Dallas Cowboys Seattle Seahawks Dallas Cowboys, POINTS PER GAME, 31.2, ranked 1st. 31.2 1ST POINTS PER GAME Seattle Seahawks, POINTS PER GAME, 21.8, ranked 20th. 21.8 20TH Dallas Cowboys, YARDS PER GAME, 381.6, ranked 6th. 381.6 6TH YARDS PER GAME Seattle Seahawks, YARDS PER GAME, 326.2, ranked 18th"
+          ],
+          "title": "Dallas Cowboys at Seattle Seahawks 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The sources identify Dak Prescott and provide his passing-yard total; the game preview supplies his touchdown and interception totals. The Seahawks highlight names Jaxon Smith-Njigba, and the game preview provides his receiving yards, receptions, and touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.pro-football-reference.com/years/2026/playoffs.htm",
+          "excerpts": [
+            "# 2026 NFL Playoff Standings as of Week 12\n\n[Previous Season](https://www.pro-football-reference.com/years/2025/playoffs.htm)\n\n**Passing Leader** : [Dak Prescott](https://www.pro-football-reference.com/players/P/PresDa01.htm) , 3340 Yds"
+          ],
+          "title": "2026 NFL Playoff Standings as of Week 12\n | Pro-Football-Reference.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Prescott 3340 YDS 65.9%CMP 27TD 7INT](https://www.nfl.com/players/dak-prescott/stats) PASSING [S.",
+            "Smith-Njigba 1345 YDS 86REC 11TD 15.6AVG](https://www.nfl.com/players/jaxon-smith-njigba/stats)"
+          ],
+          "title": "Dallas Cowboys at Seattle Seahawks 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-49ers-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Skip to main content\n\nSeattle Seahawks\n\nSEA\n\nSeattle Seahawks\n\nSEAHAWKS\n\nSeattle Seahawks\n\nSEATTLE\n\nSEAHAWKS\n\nHidden Score\n\nSan Francisco 49ers\n\nSF\n\nSan Francisco 49ers\n\n49ERS\n\nSan Francisco 49ers\n\nSAN FRANCISCO\n\n49ERS\n\nHidden Score\n\nFinal\n\nWEEK 12\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n## HIGHLIGHTS\n\n1:12\n\nPLAYER HIGHLIGHT\n\nJaxon Smith-Njigba's best catches from 138-yard game vs. 49ers | Week 12 1:57\n\nPLAYER HIGHLIGHT\n\n49ers' best defensive plays from 9-sack game vs. Seahawks | Week 12 1:58\n\nPLAYER HIGHLIGHT\n\nDeebo Samuel's best plays from 109-yard game vs. Seahawks | Week 12 4:05\n\nGAME HIGHLIGHT\n\nSeahawks vs. 49ers highlights | Week 12 0:18\n\nIN GAME HIGHLIGHT\n\nSam Darnold's 25-yard scramble CONVERTS on third and 25 0:10\n\nIN GAME HIGHLIGHT"
+          ],
+          "title": "Seattle Seahawks at San Francisco 49ers 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game-center listing gives Seattle a record of 6-5 before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content Dallas Cowboys DAL Dallas Cowboys COWBOYS Dallas Cowboys DALLAS COWBOYS 5-7 5 wins, 7 losses, 0 ties Seattle Seahawks SEA Seattle Seahawks SEAHAWKS Seattle Seahawks SEATTLE SEAHAWKS 6-5 6 wins, 5 losses, 0 ties ESPN network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Dallas Cowboys at Seattle Seahawks 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game-center listing identifies the home team as the Seattle Seahawks.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content Dallas Cowboys DAL Dallas Cowboys COWBOYS Dallas Cowboys DALLAS COWBOYS 5-7 5 wins, 7 losses, 0 ties Seattle Seahawks SEA Seattle Seahawks SEAHAWKS Seattle Seahawks SEATTLE SEAHAWKS 6-5 6 wins, 5 losses, 0 ties ESPN network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Dallas Cowboys at Seattle Seahawks 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The schedule marks Week 12 as the current week and lists Dallas at Seattle for Week 13 on December 7, so the game had not yet been played as of December 1.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/dallas-cowboys",
+          "excerpts": [
+            "### Week 12\n\nCURRENT WEEK\n\n* [Eagles 39, Cowboys 38, FINAL, Thursday, November 26th](https://www.nfl.com/games/eagles-at-cowboys-2026-reg-12)\n  \n  Final\n  \n  Philadelphia Eagles Team Logo EAGLES 4-7",
+            "### Week 13\n\n* [Cowboys at Seahawks, Monday, December 7th, 8:15 PM, ESPN](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13)\n  \n  LOCAL"
+          ],
+          "title": "NFL 2026 Dallas Cowboys Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Week 12 schedule entry records Philadelphia beating Dallas 39-38.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/dallas-cowboys",
+          "excerpts": [
+            "### Week 12\n\nCURRENT WEEK\n\n* [Eagles 39, Cowboys 38, FINAL, Thursday, November 26th](https://www.nfl.com/games/eagles-at-cowboys-2026-reg-12)\n  \n  Final\n  \n  Philadelphia Eagles Team Logo EAGLES 4-7"
+          ],
+          "title": "NFL 2026 Dallas Cowboys Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The listed Week 12 result is San Francisco 20, Seattle 17.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Minnesota Vikings 28, Atlanta Falcons 14\n* Jacksonville Jaguars 37, Tennessee Titans 20\n\n**Late Window**\n\n* New England Patriots 35, Los Angeles Chargers 10\n* Washington Commanders 27, Arizona Cardinals 17\n* San Francisco 49ers 20, Seattle Seahawks 17\n\n**Sunday Night**\n\n* Las Vegas Raiders 16, Cleveland Browns 13\n\nSCORE\n\n9"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The NFC West standings list San Francisco at 10-1, Los Angeles at 7-4, and Seattle at 6-5, placing Seattle third.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-49ers-2026-reg-12",
+          "excerpts": [
+            "NFC WEST TEAM W Wins L Losses T Ties PCT Win Percentage [49ERS SF 49ERS 49ERS 10 10 wins 1 1 losses 0 0 ties 0.909 0.909 win percentage](https://www.nfl.com/teams/san-francisco-49ers) [RAMS LAR RAMS RAMS 7 7 wins 4 4 losses 0 0 ties 0.636 0.636 win percentage](https://www.nfl.com/teams/los-angeles-rams) [SEAHAWKS SEA SEAHAWKS SEAHAWKS 6 6 wins 5 5 losses 0 0 ties 0.545 0.545 win percentage](https://www.nfl.com/teams/seattle-seahawks) [CARDINALS AZ CARDINALS CARDINALS 3 3 wins 9 9 losses 0 0 ties 0.25 0.25 win percentage](https://www.nfl.com/teams/arizona-cardinals)"
+          ],
+          "title": "Seattle Seahawks at San Francisco 49ers 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The game preview states Dallas averages 31.2 points and 381.6 yards per game, while Seattle averages 21.8 points and 326.2 yards per game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Dallas Cowboys Seattle Seahawks Dallas Cowboys, POINTS PER GAME, 31.2, ranked 1st. 31.2 1ST POINTS PER GAME Seattle Seahawks, POINTS PER GAME, 21.8, ranked 20th. 21.8 20TH Dallas Cowboys, YARDS PER GAME, 381.6, ranked 6th. 381.6 6TH YARDS PER GAME Seattle Seahawks, YARDS PER GAME, 326.2, ranked 18th"
+          ],
+          "title": "Dallas Cowboys at Seattle Seahawks 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The sources identify Dak Prescott and support the listed passing-yard, touchdown, and interception totals.",
+      "citations": [
+        {
+          "url": "https://www.pro-football-reference.com/years/2026/playoffs.htm",
+          "excerpts": [
+            "# 2026 NFL Playoff Standings as of Week 12\n\n[Previous Season](https://www.pro-football-reference.com/years/2025/playoffs.htm)\n\n**Passing Leader** : [Dak Prescott](https://www.pro-football-reference.com/players/P/PresDa01.htm) , 3340 Yds"
+          ],
+          "title": "2026 NFL Playoff Standings as of Week 12\n | Pro-Football-Reference.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Prescott 3340 YDS 65.9%CMP 27TD 7INT](https://www.nfl.com/players/dak-prescott/stats) PASSING [S."
+          ],
+          "title": "Dallas Cowboys at Seattle Seahawks 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The highlight identifies Jaxon Smith-Njigba, and the game preview lists his season receiving yards, receptions, and touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-49ers-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Skip to main content\n\nSeattle Seahawks\n\nSEA\n\nSeattle Seahawks\n\nSEAHAWKS\n\nSeattle Seahawks\n\nSEATTLE\n\nSEAHAWKS\n\nHidden Score\n\nSan Francisco 49ers\n\nSF\n\nSan Francisco 49ers\n\n49ERS\n\nSan Francisco 49ers\n\nSAN FRANCISCO\n\n49ERS\n\nHidden Score\n\nFinal\n\nWEEK 12\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n## HIGHLIGHTS\n\n1:12\n\nPLAYER HIGHLIGHT\n\nJaxon Smith-Njigba's best catches from 138-yard game vs. 49ers | Week 12 1:57\n\nPLAYER HIGHLIGHT\n\n49ers' best defensive plays from 9-sack game vs. Seahawks | Week 12 1:58\n\nPLAYER HIGHLIGHT\n\nDeebo Samuel's best plays from 109-yard game vs. Seahawks | Week 12 4:05\n\nGAME HIGHLIGHT\n\nSeahawks vs. 49ers highlights | Week 12 0:18\n\nIN GAME HIGHLIGHT\n\nSam Darnold's 25-yard scramble CONVERTS on third and 25 0:10\n\nIN GAME HIGHLIGHT"
+          ],
+          "title": "Seattle Seahawks at San Francisco 49ers 2026 REG 12 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Smith-Njigba 1345 YDS 86REC 11TD 15.6AVG](https://www.nfl.com/players/jaxon-smith-njigba/stats)"
+          ],
+          "title": "Dallas Cowboys at Seattle Seahawks 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The 5-7 Dallas Cowboys head to Seattle after a close loss to Philadelphia. On Monday, they face the 6-5 Seahawks in Seattle. Dallas QB Dak Prescott has 3,340 passing yards and 27 TDs! Seattle's Jaxon Smith-Njigba has 1,345 receiving yards and 11 TDs. A win would boost either team in the NFC standings.",
+    "big_words": [
+      {
+        "word": "boost",
+        "definition": "To lift or help something move up.",
+        "example": "Jamal got a boost onto the couch to watch the rainy day."
+      }
+    ],
+    "opener": "Start with the road team's side of the story.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1091,
+        "output": 128
+      }
+    ]
+  }
+}

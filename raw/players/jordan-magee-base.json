@@ -1,0 +1,168 @@
+{
+  "run_id": "trun_415f3f698c1f435b89c836743f493a30",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 51.1,
+  "input": {
+    "player": "Jordan Magee",
+    "team": "Washington Commanders",
+    "position": "Linebacker",
+    "season": 2026
+  },
+  "content": {
+    "college": "Temple",
+    "fun_facts": [
+      "Jordan Magee first put on football pads when he was 7 years old.",
+      "In high school, Jordan Magee played both quarterback and safety. As a senior, he led Dover to a 9\u20132 record and a state-championship appearance.",
+      "Jordan Magee chose to play defense at Temple, even though Indiana offered him a scholarship to play quarterback.",
+      "At Temple, Jordan Magee led the team in tackles in his final two seasons, with 86 in 2022 and 80 in 2023; he earned Second Team All-AAC recognition.",
+      "Jordan Magee received Temple\u2019s special single-digit jersey honor twice, an award for players who lead by example.",
+      "In the 2024 draft class, Jordan Magee tied for third among linebackers in Relative Athletic Score and ran the 40-yard dash in 4.55 seconds."
+    ],
+    "draft": "2024, round 5, pick 139"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The Commanders identify Jordan Magee as a Temple linebacker and describe him as a Temple starter, supporting Temple as his college.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/commanders-select-lb-jordan-magee-with-139th-pick",
+          "excerpts": [
+            "The Washington Commanders have selected Temple linebacker Jordan Magee with the 139th pick in the 2024 NFL Draft. Yet another college team captain joins the Burgundy & Gold's ranks. Magee (6-foot-1, 228 pounds) got a lot of good experience while at Temple, rising as a starter in 2021."
+          ],
+          "title": "Commanders select LB Jordan Magee with 139th pick"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The Commanders\u2019 player features describe Magee\u2019s early football start, his two-way high-school role and decision to play defense, his Temple tackle totals and honors, and his athletic testing results.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/five-things-to-know-about-jordan-magee",
+          "excerpts": [
+            "Like most NFL players, Magee was exposed to football at a young age. He first put on pads when he was 7 years old, showing exceptional athletic ability.",
+            "When he got to high school, Dover head coach Rudy Simonetti wanted to use his skill set in whatever way possible. So, in addition to his duties at safety, Magee also played quarterback. \"Jordan has always been the type to be mature from the moment I met him as a sophomore,\" [\\*\\*Simonetti said via Temple News.\\*\\*](https://temple-news.com/jordan-magee-fulfills-lifelong-dream-of-making-the-nfl/#:~:text=He%20became%20a%20leader%20for,NFL%20draft%20on%20April%2027.) \"That's why we made Jordan a quarterback in high school. He had an arm, and we didn't have a quarterback at the time.\" Magee had some exciting moments under center for Dover. He led his team to a 9-2 record as a senior, earning Second Team all-state and First Team all-conference on top of taking Dover to a state championship appearance.",
+            "Magee had a choice when his high school career was done; he could take a scholarship from Indiana to play quarterback or stick to defense. He decided to go with the latter.",
+            "The lessons Magee learned from Russell and Bradley paid off in time. He was one of the most productive players on the Owls' defense, leading the team in tackles in 2022 (86) and 2023 (80). He was named a Midseason Honorable Mention All-AAC selection by College Football Network and ended the year as a Second Team All-AAC selection.",
+            "He was one of the most athletic linebacker prospects in the draft.** The Commanders made a habit of drafting some of this year's most athletic prospects. They led the league in average Relative Athletic Score (RAS) with a 9.427, beating out teams like the Eagles (9.312) and Steelers (9.150). When it comes to having the athletic traits to succeed in the NFL, Magee fits the bill. Magee was one of the most athletic linebackers in this year's draft class, tying with Kentucky's Trevin Wallace (9.31) for the third highest RAS in the position. Although he has below average height (6-foot-1) and weight (228 pounds), Magee made up for that with a 4.55 40-yard dash, a 35.5-inch vertical and a 10-foot-4 broad jump. His 40 and vertical were fifth among linebackers, while his broad jump was fourth."
+          ],
+          "title": "Five things to know about Jordan Magee"
+        },
+        {
+          "url": "https://www.commanders.com/news/jordan-magee-brings-rare-leadership-to-commanders",
+          "excerpts": [
+            "It was for those reasons, and more, that Magee was gifted with the highest honor a Temple player can receive. Single-digit jersey numbers are not a trifle thing at Temple. They are reserved for players who lead by example, both on and off the field, and represent the program's core values. Magee earned the honor twice, proving that he was a key piece to the Owls' success."
+          ],
+          "title": "Jordan Magee brings rare leadership to Commanders"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL draft account states that Washington selected Jordan Magee in Round 5 of the 2024 draft at No. 139 overall.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/videos/commanders-select-jordan-magee-with-no-139-pick-in-2024-draft",
+          "excerpts": [
+            "Advertising\n\n## Draft\n\n# Commanders select Jordan Magee with No. 139 pick in 2024 draft\n\nThe Washington Commanders select Temple Owls linebacker Jordan Magee in Round 5 of the 2024 NFL Draft with the No. 139 overall pick.\n\n[NOW PLAYING video ### 2026 Draft Letters First round prospects from the 2026 NFL Draft watch video letters from their loved ones after being"
+          ],
+          "title": "Washington Commanders select linebacker Jordan Magee with No. 139 pick in 2024 draft"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The Commanders\u2019 feature says Jordan Magee first put on pads when he was 7 years old.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/five-things-to-know-about-jordan-magee",
+          "excerpts": [
+            "Like most NFL players, Magee was exposed to football at a young age. He first put on pads when he was 7 years old, showing exceptional athletic ability."
+          ],
+          "title": "Five things to know about Jordan Magee"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The article says Magee played quarterback as well as safety in high school and led Dover to a 9\u20132 senior season and a state-championship appearance.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/five-things-to-know-about-jordan-magee",
+          "excerpts": [
+            "When he got to high school, Dover head coach Rudy Simonetti wanted to use his skill set in whatever way possible. So, in addition to his duties at safety, Magee also played quarterback. \"Jordan has always been the type to be mature from the moment I met him as a sophomore,\" [\\*\\*Simonetti said via Temple News.\\*\\*](https://temple-news.com/jordan-magee-fulfills-lifelong-dream-of-making-the-nfl/#:~:text=He%20became%20a%20leader%20for,NFL%20draft%20on%20April%2027.) \"That's why we made Jordan a quarterback in high school. He had an arm, and we didn't have a quarterback at the time.\" Magee had some exciting moments under center for Dover. He led his team to a 9-2 record as a senior, earning Second Team all-state and First Team all-conference on top of taking Dover to a state championship appearance."
+          ],
+          "title": "Five things to know about Jordan Magee"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The article says Indiana offered Magee a scholarship to play quarterback and that he chose defense instead.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/five-things-to-know-about-jordan-magee",
+          "excerpts": [
+            "Magee had a choice when his high school career was done; he could take a scholarship from Indiana to play quarterback or stick to defense. He decided to go with the latter."
+          ],
+          "title": "Five things to know about Jordan Magee"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The article records Magee\u2019s team-leading tackle totals of 86 in 2022 and 80 in 2023, and his Second Team All-AAC selection.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/five-things-to-know-about-jordan-magee",
+          "excerpts": [
+            "The lessons Magee learned from Russell and Bradley paid off in time. He was one of the most productive players on the Owls' defense, leading the team in tackles in 2022 (86) and 2023 (80). He was named a Midseason Honorable Mention All-AAC selection by College Football Network and ended the year as a Second Team All-AAC selection."
+          ],
+          "title": "Five things to know about Jordan Magee"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The Commanders report that Temple awarded Magee its leadership-related single-digit jersey honor twice.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/jordan-magee-brings-rare-leadership-to-commanders",
+          "excerpts": [
+            "It was for those reasons, and more, that Magee was gifted with the highest honor a Temple player can receive. Single-digit jersey numbers are not a trifle thing at Temple. They are reserved for players who lead by example, both on and off the field, and represent the program's core values. Magee earned the honor twice, proving that he was a key piece to the Owls' success."
+          ],
+          "title": "Jordan Magee brings rare leadership to Commanders"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.5",
+      "reasoning": "The article says Magee tied for third among linebackers in Relative Athletic Score and recorded a 4.55-second 40-yard dash.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/five-things-to-know-about-jordan-magee",
+          "excerpts": [
+            "He was one of the most athletic linebacker prospects in the draft.** The Commanders made a habit of drafting some of this year's most athletic prospects. They led the league in average Relative Athletic Score (RAS) with a 9.427, beating out teams like the Eagles (9.312) and Steelers (9.150). When it comes to having the athletic traits to succeed in the NFL, Magee fits the bill. Magee was one of the most athletic linebackers in this year's draft class, tying with Kentucky's Trevin Wallace (9.31) for the third highest RAS in the position. Although he has below average height (6-foot-1) and weight (228 pounds), Magee made up for that with a 4.55 40-yard dash, a 35.5-inch vertical and a 10-foot-4 broad jump. His 40 and vertical were fifth among linebackers, while his broad jump was fourth."
+          ],
+          "title": "Five things to know about Jordan Magee"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [],
+    "off_allowlist_citations": []
+  }
+}

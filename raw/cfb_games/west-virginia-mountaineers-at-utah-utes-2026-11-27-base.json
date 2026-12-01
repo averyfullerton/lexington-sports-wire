@@ -1,0 +1,474 @@
+{
+  "run_id": "trun_bd5aff7f279040ea9dde15842d95d54f",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 235.2,
+  "input": {
+    "away_team": "West Virginia Mountaineers",
+    "home_team": "Utah Utes",
+    "game_date": "2026-11-27",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "West Virginia Mountaineers",
+    "key_plays": [
+      "Q1 10:59: Devon Dampier 12-yard TD pass to Wayshawn Parker",
+      "Q2 13:08: Creed Whittemore 92-yard punt-return TD",
+      "Q2 8:20: Devon Dampier 45-yard TD pass to Kyri Shoels",
+      "Q2 2:34: Daniel Bray 14-yard TD run",
+      "Q3 14:50: Devon Dampier 75-yard TD pass to Braden Pegan"
+    ],
+    "away_score": 28,
+    "storyline": "No. 2 Utah finished the regular season 12-0, its first undefeated regular season since 2008 and seventh in school history. The win extended Utah\u2019s nation-leading winning streak to 18 games.",
+    "top_performers": [
+      {
+        "stat_line": "17/21, 393 yards, 5 TD, 0 INT",
+        "team": "Utah Utes",
+        "name": "Devon Dampier"
+      },
+      {
+        "stat_line": "5 REC, 134 YDS, 2 TD",
+        "team": "Utah Utes",
+        "name": "Braden Pegan"
+      },
+      {
+        "stat_line": "15/28, 253 yards, 2 TD, 0 INT",
+        "team": "West Virginia Mountaineers",
+        "name": "Scotty Fox Jr."
+      }
+    ],
+    "home_record_after": "12-0",
+    "tough_day": [
+      {
+        "stat_line": "420 passing yards and 5 passing TD allowed",
+        "team": "West Virginia Mountaineers",
+        "name": "West Virginia defense"
+      }
+    ],
+    "away_record_after": "5-7",
+    "home_team": "Utah Utes",
+    "home_score": 52
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game record shows West Virginia and Utah\u2019s final scores and lists the game as final, confirming it was played to completion.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup?gameId=401856880",
+          "excerpts": [
+            "[West Virginia Mountaineers West Virginia WVU](https://www.espn.com/college-football/team/_/id/277/west-virginia-mountaineers)\n\n5-7 , 2-7 Big 12\n\n28\n\n5-7 , 2-7 Big 12\n\nFinal\n\n| |1 |2 |3 |4 |T |",
+            "[Utah Utes Utah UTAH](https://www.espn.com/college-football/team/_/id/254/utah-utes)\n\n12-0 , 9-0 Big 12\n\n52\n\n12-0 , 9-0 Big 12\n\n# West Virginia Mountaineers @ Utah Utes"
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The matchup identifies West Virginia Mountaineers as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup?gameId=401856880",
+          "excerpts": [
+            "[West Virginia Mountaineers West Virginia WVU](https://www.espn.com/college-football/team/_/id/277/west-virginia-mountaineers)\n\n5-7 , 2-7 Big 12\n\n28\n\n5-7 , 2-7 Big 12\n\nFinal\n\n| |1 |2 |3 |4 |T |"
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The scoring-play sequence gives the quarter, time, scoring player, and play details for the listed touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856880?source-check=20261128-0453",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays 1st Quarter Touchdown 10:59 - 1st 0 WVU 7 UTAH D."
+          ],
+          "title": "West Virginia vs. Utah (Nov 27, 2026) Live Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final score listing gives West Virginia 28 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup?gameId=401856880",
+          "excerpts": [
+            "[West Virginia Mountaineers West Virginia WVU](https://www.espn.com/college-football/team/_/id/277/west-virginia-mountaineers)\n\n5-7 , 2-7 Big 12\n\n28\n\n5-7 , 2-7 Big 12\n\nFinal\n\n| |1 |2 |3 |4 |T |"
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states Utah finished 12-0, extended its winning streak to 18 games, and had its first undefeated regular season since 2008, the seventh in school history.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856880",
+          "excerpts": [
+            "The Utes (12-0, 9-0 Big 12, No. 2 CFP) scored on all seven drives (six TDs) while Dampier was in the game and Utah extended its nation-leading winning streak to 18 games.",
+            "Utah finished undefeated in the regular season for the first time since 2008 and the seventh time in school history."
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The game sources give Dampier\u2019s passing line, Pegan\u2019s receiving totals, and Fox\u2019s completions, passing yards, touchdowns, and interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856880/west-virginia-utah",
+          "excerpts": [
+            "TD\n  \n  1\n* [Devon Dampier](https://www.espn.com/college-football/player/_/id/5105849/devon-dampier)\n  \n  UTAH, QB\n  \n  17/21, 393 YDS, 5 TD\n  \n  Utah, QB, #4\n  \n  Follow\n  \n  C/ATT\n  \n  17/21\n  \n  YDS\n  \n  393\n  \n  TD\n  \n  5\n  \n  INT\n  \n  0\n\n2nd & Goal at WVU 8\n\nPlay-By-Play\n\nScoring Plays All Plays\n\n1st Quarter\n\nTouchdown\n\n10:59 - 1st\n\n0\n\nWVU\n\n7\n\nUTAH\n\nD. Dampier pass to W. Parker for 12 yds, for a TD (D. Curtis KICK)\n\n6 plays, 40 yards, 2:53\n\nField Goal\n\n4:48 - 1st\n\n0\n\nWVU\n\n10\n\nUTAH\n\nD. Curtis 45 yd FG GOOD\n\n9 plays, 59 yards, 4:13\n\n2nd Quarter\n\nTouchdown\n\n14:50 - 2nd"
+          ],
+          "title": "West Virginia vs. Utah (Nov 27, 2026) Live Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856880",
+          "excerpts": [
+            "Pegan caught five passes for 134 yards and two touchdowns and Simmons had three receptions for 74 yards."
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/weekly",
+          "excerpts": [
+            "|7 |[Scotty Fox Jr.](https://www.espn.com/college-football/player/_/id/5164314/scotty-fox-jr.) , QB |WVU |L [28-52](https://www.espn.com/ncf/boxscore?gameId=401856880) at UTAH |15 |27 |253 |2 |0 |158\\.7 |",
+            "|4 |[Braden Pegan](https://www.espn.com/college-football/player/_/id/4869422/braden-pegan) , WR |UTAH |W [52-28](https://www.espn.com/ncf/boxscore?gameId=401856880) vs. WVU |5 |134 |26\\.8 |2 |\n|5 |[Wayne Harris](https://www.espn.com/college-football/player/_/id/5147053/wayne-harris) , WR |KENT |L"
+          ],
+          "title": "College Football Weekly Stats Leaders - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final game record lists Utah at 12-0 after the win.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup?gameId=401856880",
+          "excerpts": [
+            "[Utah Utes Utah UTAH](https://www.espn.com/college-football/team/_/id/254/utah-utes)\n\n12-0 , 9-0 Big 12\n\n52\n\n12-0 , 9-0 Big 12\n\n# West Virginia Mountaineers @ Utah Utes"
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "Utah\u2019s game stats show 420 passing yards, and the recap states Devon Dampier threw five touchdown passes, the production allowed by West Virginia\u2019s defense.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup?gameId=401856880",
+          "excerpts": [
+            "| --- | --- | --- |\n|1st Downs |23 |24 |\n|3rd down efficiency |7-16 |7-13 |\n|4th down efficiency |0-0 |0-1 |\n|Total Yards |444 |531 |\n|Passing |253 |420 |\n|Comp/Att |15/28 |20/31 |\n|Yards per pass |9\\.0 |13\\.5 |\n|Interceptions thrown |0 |1 |\n|Rushing |191 |111 |\n|Rushing Attempts |50 |38 |\n|Yards per rush |3\\.8 |2\\.9 |\n|Penalties |3-30 |6-50 |\n|Turnovers |0 |1 |\n|Fumbles lost |0 |0 |\n|Interceptions thrown |0 |1 |\n|Possession |28:41 |31:19 |\n\n## Game Information\n\n#### 2:00 AM, November 28, 2026\n\n#### Rice-Eccles Stadium\n\nSalt Lake City, UT"
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Stats - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856880",
+          "excerpts": [
+            "By AP Nov 28, 2026, 05:49 am Facebook Facebook Messenger Twitter Email SALT LAKE CITY -- \u2014 [Devon Dampier](http://www.espn.com/college-football/player/_/id/5105849/devon-dampier) threw for five touchdowns and a career-high 393 yards and No."
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final game record lists West Virginia at 5-7 after the loss.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup?gameId=401856880",
+          "excerpts": [
+            "[West Virginia Mountaineers West Virginia WVU](https://www.espn.com/college-football/team/_/id/277/west-virginia-mountaineers)\n\n5-7 , 2-7 Big 12\n\n28\n\n5-7 , 2-7 Big 12\n\nFinal\n\n| |1 |2 |3 |4 |T |"
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game listing identifies Utah Utes as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup?gameId=401856880",
+          "excerpts": [
+            "[Utah Utes Utah UTAH](https://www.espn.com/college-football/team/_/id/254/utah-utes)\n\n12-0 , 9-0 Big 12\n\n52\n\n12-0 , 9-0 Big 12\n\n# West Virginia Mountaineers @ Utah Utes"
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final score listing gives Utah 52 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup?gameId=401856880",
+          "excerpts": [
+            "[Utah Utes Utah UTAH](https://www.espn.com/college-football/team/_/id/254/utah-utes)\n\n12-0 , 9-0 Big 12\n\n52\n\n12-0 , 9-0 Big 12\n\n# West Virginia Mountaineers @ Utah Utes"
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring sequence gives the 10:59 first-quarter, 12-yard touchdown pass; the recap identifies the passer and receiver as Devon Dampier and Wayshawn Parker.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856880?source-check=20261128-0453",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays 1st Quarter Touchdown 10:59 - 1st 0 WVU 7 UTAH D."
+          ],
+          "title": "West Virginia vs. Utah (Nov 27, 2026) Live Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856880",
+          "excerpts": [
+            "Dampier threw three touchdowns in the first half \u2014 to Pegan, [Kyri Shoels](http://www.espn.com/college-football/player/_/id/5220596/kyri-shoels) and [Wayshawn Parker](http://www.espn.com/college-football/player/_/id/5173431/wayshawn-parker) \u2014 and [Daniel Bray](http://www.espn.com/college-football/player/_/id/5203476/daniel-bray) scored on a 14-yard run. [Creed Whittemore](http://www.espn.com/college-football/player/_/id/4871040/creed-whittemore) also returned a punt 92 yards for a touchdown, the third-longest in Utah history and the longest this season in the FBS."
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring sequence records the 13:08 second-quarter, 92-yard punt-return touchdown, and the recap names Creed Whittemore as the returner.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856880?source-check=20261128-0453",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays 1st Quarter Touchdown 10:59 - 1st 0 WVU 7 UTAH D."
+          ],
+          "title": "West Virginia vs. Utah (Nov 27, 2026) Live Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856880",
+          "excerpts": [
+            "Dampier threw three touchdowns in the first half \u2014 to Pegan, [Kyri Shoels](http://www.espn.com/college-football/player/_/id/5220596/kyri-shoels) and [Wayshawn Parker](http://www.espn.com/college-football/player/_/id/5173431/wayshawn-parker) \u2014 and [Daniel Bray](http://www.espn.com/college-football/player/_/id/5203476/daniel-bray) scored on a 14-yard run. [Creed Whittemore](http://www.espn.com/college-football/player/_/id/4871040/creed-whittemore) also returned a punt 92 yards for a touchdown, the third-longest in Utah history and the longest this season in the FBS."
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring sequence gives the 8:20 second-quarter, 45-yard touchdown pass; the recap names Kyri Shoels as the receiver.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856880?source-check=20261128-0453",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays 1st Quarter Touchdown 10:59 - 1st 0 WVU 7 UTAH D."
+          ],
+          "title": "West Virginia vs. Utah (Nov 27, 2026) Live Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856880",
+          "excerpts": [
+            "Dampier threw three touchdowns in the first half \u2014 to Pegan, [Kyri Shoels](http://www.espn.com/college-football/player/_/id/5220596/kyri-shoels) and [Wayshawn Parker](http://www.espn.com/college-football/player/_/id/5173431/wayshawn-parker) \u2014 and [Daniel Bray](http://www.espn.com/college-football/player/_/id/5203476/daniel-bray) scored on a 14-yard run. [Creed Whittemore](http://www.espn.com/college-football/player/_/id/4871040/creed-whittemore) also returned a punt 92 yards for a touchdown, the third-longest in Utah history and the longest this season in the FBS."
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring sequence records Daniel Bray\u2019s 14-yard touchdown run at 2:34 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856880?source-check=20261128-0453",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays 1st Quarter Touchdown 10:59 - 1st 0 WVU 7 UTAH D."
+          ],
+          "title": "West Virginia vs. Utah (Nov 27, 2026) Live Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856880",
+          "excerpts": [
+            "Dampier threw three touchdowns in the first half \u2014 to Pegan, [Kyri Shoels](http://www.espn.com/college-football/player/_/id/5220596/kyri-shoels) and [Wayshawn Parker](http://www.espn.com/college-football/player/_/id/5173431/wayshawn-parker) \u2014 and [Daniel Bray](http://www.espn.com/college-football/player/_/id/5203476/daniel-bray) scored on a 14-yard run. [Creed Whittemore](http://www.espn.com/college-football/player/_/id/4871040/creed-whittemore) also returned a punt 92 yards for a touchdown, the third-longest in Utah history and the longest this season in the FBS."
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring sequence gives the 14:50 third-quarter, 75-yard touchdown pass; the recap names Braden Pegan as the receiver.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856880?source-check=20261128-0453",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays 1st Quarter Touchdown 10:59 - 1st 0 WVU 7 UTAH D."
+          ],
+          "title": "West Virginia vs. Utah (Nov 27, 2026) Live Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856880",
+          "excerpts": [
+            "After throwing a 75-yard touchdown pass to [Braden Pegan](http://www.espn.com/college-football/player/_/id/4869422/braden-pegan) on the first play from scrimmage in the second half, Dampier pumped his fists and shouted to the sky as the sold-out crowd chanted,"
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The game listing reports Dampier\u2019s 17 completions on 21 attempts, 393 passing yards, five touchdowns, and no interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856880/west-virginia-utah",
+          "excerpts": [
+            "TD\n  \n  1\n* [Devon Dampier](https://www.espn.com/college-football/player/_/id/5105849/devon-dampier)\n  \n  UTAH, QB\n  \n  17/21, 393 YDS, 5 TD\n  \n  Utah, QB, #4\n  \n  Follow\n  \n  C/ATT\n  \n  17/21\n  \n  YDS\n  \n  393\n  \n  TD\n  \n  5\n  \n  INT\n  \n  0\n\n2nd & Goal at WVU 8\n\nPlay-By-Play\n\nScoring Plays All Plays\n\n1st Quarter\n\nTouchdown\n\n10:59 - 1st\n\n0\n\nWVU\n\n7\n\nUTAH\n\nD. Dampier pass to W. Parker for 12 yds, for a TD (D. Curtis KICK)\n\n6 plays, 40 yards, 2:53\n\nField Goal\n\n4:48 - 1st\n\n0\n\nWVU\n\n10\n\nUTAH\n\nD. Curtis 45 yd FG GOOD\n\n9 plays, 59 yards, 4:13\n\n2nd Quarter\n\nTouchdown\n\n14:50 - 2nd"
+          ],
+          "title": "West Virginia vs. Utah (Nov 27, 2026) Live Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856880",
+          "excerpts": [
+            "By AP Nov 28, 2026, 05:49 am Facebook Facebook Messenger Twitter Email SALT LAKE CITY -- \u2014 [Devon Dampier](http://www.espn.com/college-football/player/_/id/5105849/devon-dampier) threw for five touchdowns and a career-high 393 yards and No."
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The recap and game statistics list Pegan with five catches, 134 yards, and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856880",
+          "excerpts": [
+            "Pegan caught five passes for 134 yards and two touchdowns and Simmons had three receptions for 74 yards."
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/weekly",
+          "excerpts": [
+            "|4 |[Braden Pegan](https://www.espn.com/college-football/player/_/id/4869422/braden-pegan) , WR |UTAH |W [52-28](https://www.espn.com/ncf/boxscore?gameId=401856880) vs. WVU |5 |134 |26\\.8 |2 |\n|5 |[Wayne Harris](https://www.espn.com/college-football/player/_/id/5147053/wayne-harris) , WR |KENT |L"
+          ],
+          "title": "College Football Weekly Stats Leaders - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The matchup statistics show West Virginia completed 15 of 28 passes for 253 yards and threw no interceptions; the recap attributes 253 passing yards and two touchdowns to Scotty Fox Jr.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup?gameId=401856880",
+          "excerpts": [
+            "* [Team Stats](https://www.espn.com/college-football/matchup/_/gameId/401856880)\n\n* [Videos](https://www.espn.com/college-football/video/_/gameId/401856880)\n\n## Team Stats\n\n|Statistics |West Virginia Mountaineers |Utah Utes |\n| --- | --- | --- |\n|1st Downs |23 |24 |\n|3rd down efficiency |7-16 |7-13 |\n|4th down efficiency |0-0 |0-1 |\n|Total Yards |444 |531 |\n|Passing |253 |420 |\n|Comp/Att |15/28 |20/31 |",
+            "|Fumbles lost |0 |0 |\n|Interceptions thrown |0 |1 |\n|Possession |28:41 |31:19 |\n\n## Game Information\n\n#### 2:00 AM, November 28, 2026\n\n#### Rice-Eccles Stadium\n\nSalt Lake City, UT"
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Stats - ESPN"
+        },
+        {
+          "url": "https://africa.espn.com/college-football/recap?gameId=401856880",
+          "excerpts": [
+            "[Scotty Fox Jr](http://www.espn.com/college-football/player/_/id/5164314/scotty-fox-jr) . threw for 253 yards and two touchdowns for the Mountaineers (5-7, 2-7).\n\nWest Virginia quarterback Mike Hawkins Jr."
+          ],
+          "title": "Utah 52-28 West Virginia (28 Nov, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The team statistics show Utah passed for 420 yards, while the recap reports five touchdown passes by Dampier, reflecting the West Virginia defense\u2019s passing production allowed.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup?gameId=401856880",
+          "excerpts": [
+            "| --- | --- | --- |\n|1st Downs |23 |24 |\n|3rd down efficiency |7-16 |7-13 |\n|4th down efficiency |0-0 |0-1 |\n|Total Yards |444 |531 |\n|Passing |253 |420 |\n|Comp/Att |15/28 |20/31 |\n|Yards per pass |9\\.0 |13\\.5 |\n|Interceptions thrown |0 |1 |\n|Rushing |191 |111 |\n|Rushing Attempts |50 |38 |\n|Yards per rush |3\\.8 |2\\.9 |\n|Penalties |3-30 |6-50 |\n|Turnovers |0 |1 |\n|Fumbles lost |0 |0 |\n|Interceptions thrown |0 |1 |\n|Possession |28:41 |31:19 |\n\n## Game Information\n\n#### 2:00 AM, November 28, 2026\n\n#### Rice-Eccles Stadium\n\nSalt Lake City, UT"
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Stats - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856880",
+          "excerpts": [
+            "By AP Nov 28, 2026, 05:49 am Facebook Facebook Messenger Twitter Email SALT LAKE CITY -- \u2014 [Devon Dampier](http://www.espn.com/college-football/player/_/id/5105849/devon-dampier) threw for five touchdowns and a career-high 393 yards and No."
+          ],
+          "title": "Utah 52-28 West Virginia (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_score",
+      "away_team",
+      "game_was_played",
+      "home_record_after",
+      "home_score",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Creed Whittemore races 92 yards on a punt return for a touchdown! No. 2 Utah beat West Virginia 52-28 in Utah. Devon Dampier zipped a 75-yard touchdown pass to Braden Pegan. Dampier threw 5 touchdown passes in the win! Utah finished its first undefeated regular season since 2008. The win pushed Utah\u2019s streak to 18 games, the longest in the nation.",
+    "big_words": [
+      {
+        "word": "undefeated",
+        "definition": "Having won every game.",
+        "example": "Sofia\u2019s undefeated robot won every race at the science fair."
+      },
+      {
+        "word": "streak",
+        "definition": "A run of things happening one after another.",
+        "example": "Sofia kept her streak of science projects going with a bubbling volcano."
+      }
+    ],
+    "opener": "Start with the single biggest play, told as action, as if it is happening now.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1236,
+        "output": 223
+      }
+    ]
+  }
+}

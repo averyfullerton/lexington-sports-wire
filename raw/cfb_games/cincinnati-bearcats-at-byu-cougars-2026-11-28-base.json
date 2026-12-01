@@ -1,0 +1,443 @@
+{
+  "run_id": "trun_bd5aff7f279040eab9f36f7772b9f75a",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 113.1,
+  "input": {
+    "away_team": "Cincinnati Bearcats",
+    "home_team": "BYU Cougars",
+    "game_date": "2026-11-28",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Cincinnati Bearcats",
+    "key_plays": [
+      "Q1 14:43: Bear Bachmeier 77-yard touchdown pass to Legend Glasker.",
+      "Q2 11:34: Bear Bachmeier 29-yard touchdown pass to Walker Lyons.",
+      "Q3 5:54: LJ Martin 4-yard touchdown run.",
+      "Q3 2:12: Bear Bachmeier 22-yard touchdown run.",
+      "Q4 10:17: Tommy Prassas 42-yard interception return for a touchdown."
+    ],
+    "away_score": 10,
+    "storyline": "BYU finished 10-2 (7-2 Big 12), ranked No. 10 in the CFP standings, and the win kept the Cougars in contention for a playoff bid. It was their third straight win to end the season.",
+    "top_performers": [
+      {
+        "stat_line": "21/28, 332 passing yards, 3 passing TD; 1 rushing TD",
+        "team": "BYU Cougars",
+        "name": "Bear Bachmeier"
+      },
+      {
+        "stat_line": "8 receptions, 161 yards, 2 TD",
+        "team": "BYU Cougars",
+        "name": "Legend Glasker"
+      },
+      {
+        "stat_line": "17 carries, 116 yards, 1 TD",
+        "team": "BYU Cougars",
+        "name": "LJ Martin"
+      }
+    ],
+    "home_record_after": "10-2",
+    "tough_day": [
+      {
+        "stat_line": "11/23, 100 yards, 1 TD, 1 INT",
+        "team": "Cincinnati Bearcats",
+        "name": "JC French IV"
+      }
+    ],
+    "away_record_after": "6-6",
+    "home_team": "BYU Cougars",
+    "home_score": 42
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The scoreboard identifies Cincinnati at BYU and displays a final score with all four quarters completed, establishing that the game was played to a final.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856876",
+          "excerpts": [
+            "[Cincinnati Bearcats Cincinnati CIN](https://www.espn.com/college-football/team/_/id/2132/cincinnati-bearcats)\n\n6-6 , 3-6 Big 12\n\n10\n\n6-6 , 3-6 Big 12\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Cincinnati](https://www.espn.com/college-football/team/_/id/2132/cincinnati-bearcats) CIN |3 |7 |0 |0 |10 |\n|[BYU](https://www.espn.com/college-football/team/_/id/252/byu-cougars) BYU |7 |7 |14 |14 |42 |\n\n[](https://www.espn.com/college-football/team/_/id/252/byu-cougars)\n\n10\n\n[BYU Cougars BYU BYU](https://www.espn.com/college-football/team/_/id/252/byu-cougars)\n\n10-2 , 7-2 Big 12\n\n42\n\n10-2 , 7-2 Big 12\n\n# Cincinnati Bearcats @ BYU Cougars\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401856876/cincinnati-byu)"
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The matchup is labeled Cincinnati Bearcats at BYU Cougars, identifying Cincinnati as the away team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856876",
+          "excerpts": [
+            "[Cincinnati Bearcats Cincinnati CIN](https://www.espn.com/college-football/team/_/id/2132/cincinnati-bearcats)\n\n6-6 , 3-6 Big 12\n\n10\n\n6-6 , 3-6 Big 12\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Cincinnati](https://www.espn.com/college-football/team/_/id/2132/cincinnati-bearcats) CIN |3 |7 |0 |0 |10 |\n|[BYU](https://www.espn.com/college-football/team/_/id/252/byu-cougars) BYU |7 |7 |14 |14 |42 |\n\n[](https://www.espn.com/college-football/team/_/id/252/byu-cougars)\n\n10\n\n[BYU Cougars BYU BYU](https://www.espn.com/college-football/team/_/id/252/byu-cougars)\n\n10-2 , 7-2 Big 12\n\n42\n\n10-2 , 7-2 Big 12\n\n# Cincinnati Bearcats @ BYU Cougars\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401856876/cincinnati-byu)"
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The scoring summary gives the quarter, time, scorer and play for the two touchdown passes, Martin's touchdown run and Bachmeier's touchdown run. The game summary also reports Prassas's 42-yard interception return with 10:17 left in the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856876",
+          "excerpts": [
+            "[## Bachmeier throws for 3 TDs, runs for another score to lead No. 12 BYU past Cincinnati \u2014 Bear Bachmeier threw for a season-high 332 yards, had three touchdown passes and ran for another score to lead No. 12 BYU to a 42-10 victory over Cincinnati on Saturday. Nov 29, 2026, 12:03 am - AP](https://www.espn.com/college-football/recap/_/gameId/401856876)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nTouchdown\n\n14:43 - 1st\n\n0\n\nCIN\n\n7\n\nBYU\n\nB. Bachmeier pass to L. Glasker for 77 yds, for a TD (M. Dunn KICK)\n\n1 play, 77 yards, 0:11\n\nField Goal\n\n7:21 - 1st\n\n3\n\nCIN\n\n7\n\nBYU\n\nS. Rusnak 35 yd FG GOOD\n\n13 plays, 58 yards, 7:22\n\n2nd Quarter\n\nTouchdown\n\n11:34 - 2nd\n\n3\n\nCIN\n\n14",
+            "Rusnak KICK)\n\n5 plays, 96 yards, 1:15\n\n3rd Quarter\n\nTouchdown\n\n5:54 - 3rd\n\n10\n\nCIN\n\n21\n\nBYU\n\nLJ Martin run for 4 yds, for a TD (M. Dunn KICK)\n\n4 plays, 75 yards, 2:13\n\nTouchdown\n\n2:12 - 3rd\n\n10\n\nCIN"
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856876/cincinnati-byu",
+          "excerpts": [
+            "CIN\n\n7\n\nBYU\n\nStephen Rusnak 35 Yd Field Goal\n\n13 plays, 58 yards, 7:22\n\n2nd Quarter\n\nTouchdown\n\n11:34 - 2nd\n\n3\n\nCIN\n\n14\n\nBYU\n\nWalker Lyons 29 Yd pass from Bear Bachmeier (Matthias Dunn Kick)\n\n8 plays, 76 yards, 4:26\n\nTouchdown\n\n0:32 - 2nd\n\n10\n\nCIN\n\n14\n\nBYU\n\nGavin Grover 16 Yd pass from JC French IV (Stephen Rusnak Kick)\n\n5 plays, 96 yards, 1:15\n\n3rd Quarter\n\nTouchdown\n\n5:54 - 3rd\n\n10\n\nCIN",
+            "4 plays, 75 yards, 2:13\n\nTouchdown\n\n2:12 - 3rd\n\n10\n\nCIN\n\n28\n\nBYU\n\nBear Bachmeier 22 Yd Run (Matthias Dunn Kick)\n\n4 plays, 61 yards, 2:17\n\n4th Quarter\n\nTouchdown\n\n11:42 - 4th\n\n10\n\nCIN\n\n35\n\nBYU\n\nLegend Glasker 22 Yd pass from Bear Bachmeier (Matthias Dunn Kick)\n\n8 plays, 71 yards, 3:36\n\nTouchdown\n\n10:17 - 4th\n\n10\n\nCIN\n\n42\n\nBYU\n\nTommy Prassas 42 Yd Interception Return (Matthias Dunn Kick)"
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final scoreboard shows Cincinnati with 10 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856876",
+          "excerpts": [
+            "[Cincinnati Bearcats Cincinnati CIN](https://www.espn.com/college-football/team/_/id/2132/cincinnati-bearcats)\n\n6-6 , 3-6 Big 12\n\n10\n\n6-6 , 3-6 Big 12\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Cincinnati](https://www.espn.com/college-football/team/_/id/2132/cincinnati-bearcats) CIN |3 |7 |0 |0 |10 |\n|[BYU](https://www.espn.com/college-football/team/_/id/252/byu-cougars) BYU |7 |7 |14 |14 |42 |\n\n[](https://www.espn.com/college-football/team/_/id/252/byu-cougars)\n\n10\n\n[BYU Cougars BYU BYU](https://www.espn.com/college-football/team/_/id/252/byu-cougars)\n\n10-2 , 7-2 Big 12\n\n42\n\n10-2 , 7-2 Big 12\n\n# Cincinnati Bearcats @ BYU Cougars\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401856876/cincinnati-byu)"
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap identifies BYU as 10-2 and 7-2 in the Big 12, ranked No. 10 in the CFP standings and still in contention for a bid. The season summary says the win was BYU's third straight to end the season.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856876",
+          "excerpts": [
+            "12 BYU to a 42-10 victory over Cincinnati on Saturday.\n\n[Legend Glasker](http://www.espn.com/college-football/player/_/id/5279329/legend-glasker) had a career-high 161 yards and two TDs on eight catches to help the Cougars (10-2, 7-2 Big 12, No. 10 CFP) stay in contention for a CFP bid."
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/story/_/id/50624214",
+          "excerpts": [
+            "The Cougars took care of business on Saturday, beating Cincinnati with a 42-10 rout for their third straight win to end the season. BYU will also likely get a promotion by default following UCLA's loss to USC.\n\n**Why they could be higher:** BYU's best wins (vs. No. 4 Notre Dame and No."
+          ],
+          "title": "College Football Playoff top 12 projection after Week 13 - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The game statistics list Bachmeier's 21 completions on 28 attempts, 332 passing yards and three passing touchdowns. Glasker's game line is eight catches for 161 yards and two touchdowns. Martin's game entry lists 17 carries, 116 yards and one touchdown; the recap identifies him by name and confirms his rushing touchdown.",
+      "citations": [
+        {
+          "url": "https://espn.com/college-football/matchup/_/gameId/401856876",
+          "excerpts": [
+            "Passing Yards\n\n[100 J. French IV QB 11/23, 1 TD, 1 INT 100](https://espn.com/college-football/player/_/id/4685345/jc-french-iv)\n\nPassing Yards\n\n[332 B. Bachmeier QB 21/28, 3 TD 332](https://espn.com/college-football/player/_/id/5141367/bear-bachmeier)\n\nRushing Yards\n\n[128 C."
+          ],
+          "title": "Cincinnati vs. BYU (Nov 28, 2026) Game Stats - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5279329/legend-glasker",
+          "excerpts": [
+            "[logo Cincinnati 6-6 10 Final logo 10 BYU 10-2 42](https://www.espn.com/college-football/game/_/gameId/401856876/cincinnati-byu \"Game Summary\")\n\n## YDS/R\n\n* 20\\.1\n\n## Rec. Yards\n\n* 161\n\n## Receptions\n\n* 8\n\n## Receiving Touchdowns\n\n* 2\n\n|Splits |REC |YDS |AVG |TD |LNG |CAR |YDS |AVG |TD |LNG |FUM |LST |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|This Game |8 |161 |20\\.1 |2 |77 |0 |0 |0\\.0 |0 |0 |0 |0 |\n|Nov |15 |150 |10\\.0 |1 |75 |6 |7 |1\\.2 |0 |4 |1 |1 |\n|Home |23 |394 |17\\.1 |3 |75 |12 |61 |5\\.1 |1 |15 |0 |0 |\n\nSplits are updated nightly"
+          ],
+          "title": "Legend Glasker - BYU Cougars Wide Receiver - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/4918126/lj-martin",
+          "excerpts": [
+            "|Sat 11/28 |vs CIN [CIN](https://www.espn.com/college-football/team/_/id/2132/cincinnati-bearcats \"Team - Cincinnati Bearcats\") |[W 42-10](https://www.espn.com/college-football/game/_/gameId/401856876/cincinnati-byu) |17 |116 |6\\.8 |1 |54 |\n\nLatest News"
+          ],
+          "title": "LJ Martin - BYU Cougars Running Back - ESPN"
+        },
+        {
+          "url": "https://africa.espn.com/college-football/recap/_/gameId/401856876",
+          "excerpts": [
+            "10 CFP) stay in contention for a CFP bid. [LJ Martin](http://www.espn.com/college-football/player/_/id/4918126/lj-martin) added 116 yards and a touchdown on the ground."
+          ],
+          "title": "BYU 42-10 Cincinnati (28 Nov, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame scoreboard lists BYU at 10-2 overall after the final.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856876",
+          "excerpts": [
+            "|[BYU](https://www.espn.com/college-football/team/_/id/252/byu-cougars) BYU |7 |7 |14 |14 |42 |\n\n[](https://www.espn.com/college-football/team/_/id/252/byu-cougars)\n\n10\n\n[BYU Cougars BYU BYU](https://www.espn.com/college-football/team/_/id/252/byu-cougars)\n\n10-2 , 7-2 Big 12\n\n42\n\n10-2 , 7-2 Big 12\n\n## Cincinnati Bearcats @ BYU Cougars"
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The game statistics show French IV completing 11 of 23 passes for 100 yards, one touchdown and one interception. The player listing gives his roster name as JC French IV.",
+      "citations": [
+        {
+          "url": "https://espn.com/college-football/matchup/_/gameId/401856876",
+          "excerpts": [
+            "Passing Yards\n\n[100 J. French IV QB 11/23, 1 TD, 1 INT 100](https://espn.com/college-football/player/_/id/4685345/jc-french-iv)\n\nPassing Yards\n\n[332 B. Bachmeier QB 21/28, 3 TD 332](https://espn.com/college-football/player/_/id/5141367/bear-bachmeier)\n\nRushing Yards\n\n[128 C."
+          ],
+          "title": "Cincinnati vs. BYU (Nov 28, 2026) Game Stats - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/team/_/id/2132",
+          "excerpts": [
+            "### 2026 Team Leaders\n\n[## Passing Yards JC French IV ### JC French IV QB #4 2,295 TD 18 QBR 64\\.2](https://www.espn.com/college-football/player/_/id/4685345/jc-french-iv)"
+          ],
+          "title": "Cincinnati Bearcats Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame scoreboard lists Cincinnati at 6-6 overall after the final.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856876",
+          "excerpts": [
+            "[Cincinnati Bearcats Cincinnati CIN](https://www.espn.com/college-football/team/_/id/2132/cincinnati-bearcats)\n\n6-6 , 3-6 Big 12\n\n10\n\n6-6 , 3-6 Big 12\n\nFinal\n\n| |1 |2 |3 |4 |T |"
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The matchup and scoreboard identify BYU Cougars as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856876",
+          "excerpts": [
+            "[Cincinnati Bearcats Cincinnati CIN](https://www.espn.com/college-football/team/_/id/2132/cincinnati-bearcats)\n\n6-6 , 3-6 Big 12\n\n10\n\n6-6 , 3-6 Big 12\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Cincinnati](https://www.espn.com/college-football/team/_/id/2132/cincinnati-bearcats) CIN |3 |7 |0 |0 |10 |\n|[BYU](https://www.espn.com/college-football/team/_/id/252/byu-cougars) BYU |7 |7 |14 |14 |42 |\n\n[](https://www.espn.com/college-football/team/_/id/252/byu-cougars)\n\n10\n\n[BYU Cougars BYU BYU](https://www.espn.com/college-football/team/_/id/252/byu-cougars)\n\n10-2 , 7-2 Big 12\n\n42\n\n10-2 , 7-2 Big 12\n\n# Cincinnati Bearcats @ BYU Cougars\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401856876/cincinnati-byu)"
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final scoreboard shows BYU with 42 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856876",
+          "excerpts": [
+            "[Cincinnati Bearcats Cincinnati CIN](https://www.espn.com/college-football/team/_/id/2132/cincinnati-bearcats)\n\n6-6 , 3-6 Big 12\n\n10\n\n6-6 , 3-6 Big 12\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Cincinnati](https://www.espn.com/college-football/team/_/id/2132/cincinnati-bearcats) CIN |3 |7 |0 |0 |10 |\n|[BYU](https://www.espn.com/college-football/team/_/id/252/byu-cougars) BYU |7 |7 |14 |14 |42 |\n\n[](https://www.espn.com/college-football/team/_/id/252/byu-cougars)\n\n10\n\n[BYU Cougars BYU BYU](https://www.espn.com/college-football/team/_/id/252/byu-cougars)\n\n10-2 , 7-2 Big 12\n\n42\n\n10-2 , 7-2 Big 12\n\n# Cincinnati Bearcats @ BYU Cougars\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401856876/cincinnati-byu)"
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary lists Bachmeier's 77-yard touchdown pass to Glasker at 14:43 in the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856876",
+          "excerpts": [
+            "[## Bachmeier throws for 3 TDs, runs for another score to lead No. 12 BYU past Cincinnati \u2014 Bear Bachmeier threw for a season-high 332 yards, had three touchdown passes and ran for another score to lead No. 12 BYU to a 42-10 victory over Cincinnati on Saturday. Nov 29, 2026, 12:03 am - AP](https://www.espn.com/college-football/recap/_/gameId/401856876)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nTouchdown\n\n14:43 - 1st\n\n0\n\nCIN\n\n7\n\nBYU\n\nB. Bachmeier pass to L. Glasker for 77 yds, for a TD (M. Dunn KICK)\n\n1 play, 77 yards, 0:11\n\nField Goal\n\n7:21 - 1st\n\n3\n\nCIN\n\n7\n\nBYU\n\nS. Rusnak 35 yd FG GOOD\n\n13 plays, 58 yards, 7:22\n\n2nd Quarter\n\nTouchdown\n\n11:34 - 2nd\n\n3\n\nCIN\n\n14"
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The second-quarter scoring entry lists Lyons's 29-yard touchdown reception from Bachmeier at 11:34.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856876/cincinnati-byu",
+          "excerpts": [
+            "CIN\n\n7\n\nBYU\n\nStephen Rusnak 35 Yd Field Goal\n\n13 plays, 58 yards, 7:22\n\n2nd Quarter\n\nTouchdown\n\n11:34 - 2nd\n\n3\n\nCIN\n\n14\n\nBYU\n\nWalker Lyons 29 Yd pass from Bear Bachmeier (Matthias Dunn Kick)\n\n8 plays, 76 yards, 4:26\n\nTouchdown\n\n0:32 - 2nd\n\n10\n\nCIN\n\n14\n\nBYU\n\nGavin Grover 16 Yd pass from JC French IV (Stephen Rusnak Kick)\n\n5 plays, 96 yards, 1:15\n\n3rd Quarter\n\nTouchdown\n\n5:54 - 3rd\n\n10\n\nCIN"
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The third-quarter scoring entry lists Martin's 4-yard touchdown run at 5:54.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401856876",
+          "excerpts": [
+            "Rusnak KICK)\n\n5 plays, 96 yards, 1:15\n\n3rd Quarter\n\nTouchdown\n\n5:54 - 3rd\n\n10\n\nCIN\n\n21\n\nBYU\n\nLJ Martin run for 4 yds, for a TD (M. Dunn KICK)\n\n4 plays, 75 yards, 2:13\n\nTouchdown\n\n2:12 - 3rd\n\n10\n\nCIN"
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring entry lists Bachmeier's 22-yard touchdown run at 2:12 in the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856876/cincinnati-byu",
+          "excerpts": [
+            "4 plays, 75 yards, 2:13\n\nTouchdown\n\n2:12 - 3rd\n\n10\n\nCIN\n\n28\n\nBYU\n\nBear Bachmeier 22 Yd Run (Matthias Dunn Kick)\n\n4 plays, 61 yards, 2:17\n\n4th Quarter\n\nTouchdown\n\n11:42 - 4th\n\n10\n\nCIN\n\n35\n\nBYU\n\nLegend Glasker 22 Yd pass from Bear Bachmeier (Matthias Dunn Kick)\n\n8 plays, 71 yards, 3:36\n\nTouchdown\n\n10:17 - 4th\n\n10\n\nCIN\n\n42\n\nBYU\n\nTommy Prassas 42 Yd Interception Return (Matthias Dunn Kick)"
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring entry lists Prassas's 42-yard interception-return touchdown at 10:17 in the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856876/cincinnati-byu",
+          "excerpts": [
+            "4 plays, 75 yards, 2:13\n\nTouchdown\n\n2:12 - 3rd\n\n10\n\nCIN\n\n28\n\nBYU\n\nBear Bachmeier 22 Yd Run (Matthias Dunn Kick)\n\n4 plays, 61 yards, 2:17\n\n4th Quarter\n\nTouchdown\n\n11:42 - 4th\n\n10\n\nCIN\n\n35\n\nBYU\n\nLegend Glasker 22 Yd pass from Bear Bachmeier (Matthias Dunn Kick)\n\n8 plays, 71 yards, 3:36\n\nTouchdown\n\n10:17 - 4th\n\n10\n\nCIN\n\n42\n\nBYU\n\nTommy Prassas 42 Yd Interception Return (Matthias Dunn Kick)"
+          ],
+          "title": "BYU 42-10 Cincinnati (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The game stats identify Bachmeier's 21/28 passing line, 332 yards and three passing touchdowns; the recap also says he ran for a touchdown.",
+      "citations": [
+        {
+          "url": "https://espn.com/college-football/matchup/_/gameId/401856876",
+          "excerpts": [
+            "Passing Yards\n\n[100 J. French IV QB 11/23, 1 TD, 1 INT 100](https://espn.com/college-football/player/_/id/4685345/jc-french-iv)\n\nPassing Yards\n\n[332 B. Bachmeier QB 21/28, 3 TD 332](https://espn.com/college-football/player/_/id/5141367/bear-bachmeier)\n\nRushing Yards\n\n[128 C."
+          ],
+          "title": "Cincinnati vs. BYU (Nov 28, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "Glasker's game statistics show eight receptions, 161 yards and two receiving touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5279329/legend-glasker",
+          "excerpts": [
+            "[logo Cincinnati 6-6 10 Final logo 10 BYU 10-2 42](https://www.espn.com/college-football/game/_/gameId/401856876/cincinnati-byu \"Game Summary\")\n\n## YDS/R\n\n* 20\\.1\n\n## Rec. Yards\n\n* 161\n\n## Receptions\n\n* 8\n\n## Receiving Touchdowns\n\n* 2\n\n|Splits |REC |YDS |AVG |TD |LNG |CAR |YDS |AVG |TD |LNG |FUM |LST |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|This Game |8 |161 |20\\.1 |2 |77 |0 |0 |0\\.0 |0 |0 |0 |0 |\n|Nov |15 |150 |10\\.0 |1 |75 |6 |7 |1\\.2 |0 |4 |1 |1 |\n|Home |23 |394 |17\\.1 |3 |75 |12 |61 |5\\.1 |1 |15 |0 |0 |\n\nSplits are updated nightly"
+          ],
+          "title": "Legend Glasker - BYU Cougars Wide Receiver - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "Martin's game entry lists 17 carries, 116 yards and one touchdown, and the recap identifies his rushing contribution by name.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/4918126/lj-martin",
+          "excerpts": [
+            "|Sat 11/28 |vs CIN [CIN](https://www.espn.com/college-football/team/_/id/2132/cincinnati-bearcats \"Team - Cincinnati Bearcats\") |[W 42-10](https://www.espn.com/college-football/game/_/gameId/401856876/cincinnati-byu) |17 |116 |6\\.8 |1 |54 |\n\nLatest News"
+          ],
+          "title": "LJ Martin - BYU Cougars Running Back - ESPN"
+        },
+        {
+          "url": "https://africa.espn.com/college-football/recap/_/gameId/401856876",
+          "excerpts": [
+            "10 CFP) stay in contention for a CFP bid. [LJ Martin](http://www.espn.com/college-football/player/_/id/4918126/lj-martin) added 116 yards and a touchdown on the ground."
+          ],
+          "title": "BYU 42-10 Cincinnati (28 Nov, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The box-score summary records French IV's 11/23, 100-yard, one-touchdown, one-interception passing line; the player listing spells his name JC French IV.",
+      "citations": [
+        {
+          "url": "https://espn.com/college-football/matchup/_/gameId/401856876",
+          "excerpts": [
+            "Passing Yards\n\n[100 J. French IV QB 11/23, 1 TD, 1 INT 100](https://espn.com/college-football/player/_/id/4685345/jc-french-iv)\n\nPassing Yards\n\n[332 B. Bachmeier QB 21/28, 3 TD 332](https://espn.com/college-football/player/_/id/5141367/bear-bachmeier)\n\nRushing Yards\n\n[128 C."
+          ],
+          "title": "Cincinnati vs. BYU (Nov 28, 2026) Game Stats - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/team/_/id/2132",
+          "excerpts": [
+            "### 2026 Team Leaders\n\n[## Passing Yards JC French IV ### JC French IV QB #4 2,295 TD 18 QBR 64\\.2](https://www.espn.com/college-football/player/_/id/4685345/jc-french-iv)"
+          ],
+          "title": "Cincinnati Bearcats Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_score",
+      "away_team",
+      "game_was_played",
+      "home_record_after",
+      "home_score",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "77 yards made for a spectacular start! Bear Bachmeier zipped a touchdown pass to Legend Glasker. He later found Walker Lyons for another score and ran for one, too. LJ Martin rumbled in for a touchdown. Tommy Prassas added a 42-yard pick-six! No. 10 BYU beat Cincinnati 42-10 in Utah. The Cougars finished 10-2 with 3 straight wins and stayed in the playoff hunt.",
+    "big_words": [
+      {
+        "word": "spectacular",
+        "definition": "Amazing to see.",
+        "example": "Nia made spectacular cookies with bright pink icing."
+      }
+    ],
+    "opener": "Start with a striking number from the facts (yards, points, a streak, a record).",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1255,
+        "output": 153
+      },
+      {
+        "input": 1429,
+        "output": 205
+      }
+    ]
+  }
+}

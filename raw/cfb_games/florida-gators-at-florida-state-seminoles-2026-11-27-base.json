@@ -1,0 +1,418 @@
+{
+  "run_id": "trun_bd5aff7f279040ea9f33b33cf59b38b2",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 173.9,
+  "input": {
+    "away_team": "Florida Gators",
+    "home_team": "Florida State Seminoles",
+    "game_date": "2026-11-27",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Florida Gators",
+    "key_plays": [
+      "Q1 1:41: Jadan Baugh ran 3 yards for a touchdown, giving Florida a 7-0 lead.",
+      "Q3 10:55: Tramell Jones Jr. scored on a 1-yard run to put Florida ahead 17-3.",
+      "Q3 3:01: Kevin Sperry threw a 9-yard touchdown pass to Landen Thomas, cutting Florida State\u2019s deficit to 17-10.",
+      "Q4 4:01: J\u2019Vari Flowers intercepted Ashton Daniels; review nullified the apparent interception-return touchdown, and Florida kept possession at the Florida State 15.",
+      "Q4 1:56: Patrick Durkin made a 25-yard field goal to complete the scoring at 26-10."
+    ],
+    "away_score": 26,
+    "storyline": "Florida beat Florida State for the third consecutive season and finished the regular season 8-4. Jadan Baugh became the first Florida player with back-to-back 1,000-yard rushing seasons.",
+    "top_performers": [
+      {
+        "stat_line": "19 carries, 77 yards, 1 TD",
+        "team": "Florida Gators",
+        "name": "Jadan Baugh"
+      },
+      {
+        "stat_line": "4/4 FG (33, 37, 42, 25 yards), 2/2 PAT",
+        "team": "Florida Gators",
+        "name": "Patrick Durkin"
+      },
+      {
+        "stat_line": "2 INT, 48 interception-return yards",
+        "team": "Florida Gators",
+        "name": "J\u2019Vari Flowers"
+      },
+      {
+        "stat_line": "4 receptions, 71 yards",
+        "team": "Florida Gators",
+        "name": "Eric Singleton Jr."
+      }
+    ],
+    "home_record_after": "5-7",
+    "tough_day": [
+      {
+        "stat_line": "18/32, 183 yards, 0 TD, 2 INT; sacked 6 times",
+        "team": "Florida State Seminoles",
+        "name": "Ashton Daniels"
+      },
+      {
+        "stat_line": "2/4, 9 yards, 0 TD, 1 INT",
+        "team": "Florida State Seminoles",
+        "name": "Tramell Jones Jr."
+      }
+    ],
+    "away_record_after": "8-4",
+    "home_team": "Florida State Seminoles",
+    "home_score": 10
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official box score marks the contest final and gives the completed quarter-by-quarter score.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "10 Final 26 Florida 8-4 , 5-4 |Team |1st quarter 1 |2nd quarter 2 |3rd quarter 3 |4th quarter 4 |Total | |Florida St. |0 |3 |7 |0 |10 | |Florida |7 |3 |7 |9 |26 |"
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game listing identifies Florida Gators as the visiting team in the matchup.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856759/florida-florida-st",
+          "excerpts": [
+            "[Florida Gators Florida FLA](https://www.espn.com/college-football/team/_/id/57/florida-gators)\n\n8-4 , 4-1 Away\n\n26\n\n8-4 , 4-1 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |",
+            "[Florida State Seminoles Florida St FSU](https://www.espn.com/college-football/team/_/id/52/florida-state-seminoles)\n\n5-7 , 3-4 Home\n\n10\n\n5-7 , 3-4 Home\n\n# Florida Gators @ Florida State Seminoles"
+          ],
+          "title": "Florida 26-10 Florida State (Nov 27, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The scoring summary gives the sequence and timing of the touchdowns and field goals. The play-by-play records Flowers\u2019 interception and the subsequent review that left Florida with possession at the Florida State 15.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "| |1st |FLA |01:41 |FLA - Baugh,Jadan 3 yd run (Durkin,Patrick kick), 3 plays, 19 yards, TOP 01:21 |0 |7 | | |2nd |FSU |10:09 |FSU - Panikowski,Gabe 27 yd field goal 8 plays, 80 yards, TOP 04:03 |3 |7 | | |2nd |FLA |04:15 |FLA - Durkin,Patrick 33 yd field goal 11 plays, 58 yards, TOP 05:47 |3 |10 | | |3rd |FLA |10:55 |FLA - Jones Jr.,Tramell 1 yd run (Durkin,Patrick kick), 8 plays, 81 yards, TOP 03:59 |3 |17 | | |3rd |FSU |03:01 |FSU - Thomas,Landen 9 yd pass from Sperry,Kevin (Panikowski,Gabe kick) 13 plays, 75 yards, TOP 07:54 |10 |17 | | |4th |FLA |13:37 |FLA - Durkin,Patrick 37 yd field goal 5 plays, 17 yards, TOP 02:18 |10 |20 | | |4th |FLA |04:24 |FLA - Durkin,Patrick 42 yd field goal 4 plays, 7 yards, TOP 00:22 |10 |23 | | |4th |FLA |01:56 |FLA - Durkin,Patrick 25 yd field goal 4 plays, 8 yards, TOP 01:48 |10 |26 |",
+            "2nd and 2 at FSU33 - (04:01) No Huddle-Shotgun Daniels,Ashton pass intercepted by Flowers,J'Vari at FSU49 Flowers,J'Vari return 48 yards to the FSU01 (Pabst,Nate) PENALTY FLA UNS: Unsportsmanlike Conduct 14 yards from FSU01 to FSU15. The previous play is under automatic review - \"Short of the goal line\". CALL OVERTURNED. (Original Play: (04:01) No Huddle-Shotgun #14 A.Daniels pass intercepted by #6 J.Flowers at FSU49 QB hurried by #8 A.Chiles #6 J.Flowers return 49 yards to the FSU00 TOUCHDOWN, clock 03:44). 2nd and 2 at FSU33 - FLA ball on FSU15."
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final score row lists Florida with 26 points.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "|Florida |7 |3 |7 |9 |26 |"
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap says Florida beat Florida State for a third consecutive season and finished 8-4. It also states that Baugh became the first Florida player with consecutive 1,000-yard rushing seasons.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/news/2026/11/27/football-final-florida-26-florida-state-10",
+          "excerpts": [
+            "TALLAHASSEE, Fla. \u2014 The Gators lost starting quarterback **[Aaron Philo](https://floridagators.com/sports/football/roster/aaron-philo/18345)** early in the third quarter, but they beat Florida State for the third consecutive season on Friday afternoon at Doak Campbell Stadium. Florida (8-4) doubled its regular-season win total from a season ago with a 26-10 victory, knocking off the Seminoles (5-7) in the 70th all-time meeting between the in-state rivals. Running back **[Jadan Baugh](https://floridagators.com/sports/football/roster/jadan-baugh/18251)** rushed for 77 yards and a touchdown, backup quarterback **[Tramell Jones Jr.](https://floridagators.com/sports/football/roster/tramell-jones-jr-/18278)** added a 1-yard run, and kicker **[Patrick Durkin](https://floridagators.com/sports/football/roster/patrick-durkin/18325)** booted four field goals in the win. _Check FloridaGators.com later for a more complete report._ Baugh, Jadan (2026 at Florida State) **Jadan Baugh** surpassed 1,000 yards rushing on the season with a 28-yard run in the second quarter on Friday at Doak Campbell Stadium. (Photo: **Cassie Baker** /UAA Communications) What it Means Florida continued its late-season surge, improving from four wins a season ago to eight wins in head coach **[Jon Sumrall](https://floridagators.com/sports/football/roster/coaches/jon-sumrall/2153)** 's first season. The Gators closed the regular season with three consecutive wins after losing four of five. \"I'm not pleased or comfortable with 8-4, but I'm pleased at growth,'' Sumrall said. In the Spotlight Baugh ran deeper into Florida's record books with a 28-yard run in the second quarter, putting him over 1,000 yards for the season. That means Baugh, who went over 1,000 yards rushing in last season's game against FSU to become Florida's first 1,000-yard rusher since **Kelvin Taylor** in 2015, eclipsed 1,000 yards again this season. Baugh became the first UF player in program history with back-to-back 1,000-yard rushing seasons."
+          ],
+          "title": "FINAL: Florida 26, Florida State 10 - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official box score lists Baugh\u2019s rushing totals, Durkin\u2019s four successful field goals and two successful PATs, Flowers\u2019 two interceptions and return yardage, and Singleton Jr.\u2019s receiving totals.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "|[Baugh, Jadan](https://floridagators.com/sports/football/roster/jadan-baugh/18251) |19 |80 |3 |77 |1 |28 |4\\.1 |",
+            "|[Durkin, Patrick](https://floridagators.com/sports/football/roster/patrick-durkin/18325) |2 |04:15 |33 |GOOD | |[Durkin, Patrick](https://floridagators.com/sports/football/roster/patrick-durkin/18325) |4 |13:37 |37 |GOOD | |[Durkin, Patrick](https://floridagators.com/sports/football/roster/patrick-durkin/18325) |4 |04:24 |42 |GOOD | |[Durkin, Patrick](https://floridagators.com/sports/football/roster/patrick-durkin/18325) |4 |01:56 |25 |GOOD |",
+            "|[Durkin, Patrick](https://floridagators.com/sports/football/roster/patrick-durkin/18325) |2 |2 |0 |0 |",
+            "|[Flowers, J'vari](https://floridagators.com/sports/football/roster/j-vari-flowers/18263) |0 |0 |0 |0 |0 |0 |2 |48 |48 |",
+            "|[Singleton Jr., Eric](https://floridagators.com/sports/football/roster/eric-singleton-jr/18349) |4 |71 |0 |65 |"
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final game listing shows Florida State at 5-7.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856759/florida-florida-st",
+          "excerpts": [
+            "[Florida Gators Florida FLA](https://www.espn.com/college-football/team/_/id/57/florida-gators)\n\n8-4 , 4-1 Away\n\n26\n\n8-4 , 4-1 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |",
+            "[Florida State Seminoles Florida St FSU](https://www.espn.com/college-football/team/_/id/52/florida-state-seminoles)\n\n5-7 , 3-4 Home\n\n10\n\n5-7 , 3-4 Home\n\n# Florida Gators @ Florida State Seminoles"
+          ],
+          "title": "Florida 26-10 Florida State (Nov 27, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The box score records Daniels\u2019 two interceptions and six sacks, and Jones Jr.\u2019s nine passing yards and one interception.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "|Daniels, Ashton |18 |32 |183 |0 |2 |64 |6 |",
+            "|[Jones Jr., Tramell](https://floridagators.com/sports/football/roster/tramell-jones-jr/18278) |2 |4 |9 |0 |1 |10 |1 |"
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final game listing shows Florida at 8-4.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856759/florida-florida-st",
+          "excerpts": [
+            "[Florida Gators Florida FLA](https://www.espn.com/college-football/team/_/id/57/florida-gators)\n\n8-4 , 4-1 Away\n\n26\n\n8-4 , 4-1 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |",
+            "[Florida State Seminoles Florida St FSU](https://www.espn.com/college-football/team/_/id/52/florida-state-seminoles)\n\n5-7 , 3-4 Home\n\n10\n\n5-7 , 3-4 Home\n\n# Florida Gators @ Florida State Seminoles"
+          ],
+          "title": "Florida 26-10 Florida State (Nov 27, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game listing names Florida State Seminoles as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856759/florida-florida-st",
+          "excerpts": [
+            "[Florida State Seminoles Florida St FSU](https://www.espn.com/college-football/team/_/id/52/florida-state-seminoles)\n\n5-7 , 3-4 Home\n\n10\n\n5-7 , 3-4 Home\n\n# Florida Gators @ Florida State Seminoles"
+          ],
+          "title": "Florida 26-10 Florida State (Nov 27, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final score row lists Florida State with 10 points.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "|Florida St. |0 |3 |7 |0 |10 |"
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The play-by-play records Baugh\u2019s 3-yard touchdown run at 1:41 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "2nd and 3 at FSU3 - (01:44) Shotgun Baugh,Jadan rush right for 3 yards gain to the FSU00 TOUCHDOWN, clock 01:41."
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The play-by-play records Jones Jr.\u2019s 1-yard touchdown run at 10:55 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "2nd and 1 at FSU1 - (10:57) Shotgun Jones Jr.,Tramell rush right for 1 yard gain to the FSU00 TOUCHDOWN, clock 10:55."
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The play-by-play records Sperry\u2019s 9-yard touchdown pass to Thomas at 3:01 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "4th and 6 at FLA9 - (03:07) No Huddle-Shotgun Sperry,Kevin pass complete short middle to Thomas,Landen caught at FLA00, for 9 yards to the FLA00 TOUCHDOWN, clock 03:01, 1ST DOWN."
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The play-by-play records Flowers\u2019 interception of Daniels and shows the review ruling that Florida retained possession at the Florida State 15.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "2nd and 2 at FSU33 - (04:01) No Huddle-Shotgun Daniels,Ashton pass intercepted by Flowers,J'Vari at FSU49 Flowers,J'Vari return 48 yards to the FSU01 (Pabst,Nate) PENALTY FLA UNS: Unsportsmanlike Conduct 14 yards from FSU01 to FSU15. The previous play is under automatic review - \"Short of the goal line\". CALL OVERTURNED. (Original Play: (04:01) No Huddle-Shotgun #14 A.Daniels pass intercepted by #6 J.Flowers at FSU49 QB hurried by #8 A.Chiles #6 J.Flowers return 49 yards to the FSU00 TOUCHDOWN, clock 03:44). 2nd and 2 at FSU33 - FLA ball on FSU15."
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play records Durkin\u2019s successful 25-yard field goal at 1:56 of the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "4th and 2 at FSU7 - (01:55) Durkin,Patrick field goal attempt from 25 yards GOOD (H: Clark,Alec, LS: Anderson,Lincoln), clock 01:56."
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The rushing table lists Baugh with 19 attempts, 77 net yards, and one touchdown.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "|[Baugh, Jadan](https://floridagators.com/sports/football/roster/jadan-baugh/18251) |19 |80 |3 |77 |1 |28 |4\\.1 |"
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The kicking tables show Durkin made four field goals and both PAT attempts.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "|[Durkin, Patrick](https://floridagators.com/sports/football/roster/patrick-durkin/18325) |2 |04:15 |33 |GOOD | |[Durkin, Patrick](https://floridagators.com/sports/football/roster/patrick-durkin/18325) |4 |13:37 |37 |GOOD | |[Durkin, Patrick](https://floridagators.com/sports/football/roster/patrick-durkin/18325) |4 |04:24 |42 |GOOD | |[Durkin, Patrick](https://floridagators.com/sports/football/roster/patrick-durkin/18325) |4 |01:56 |25 |GOOD |",
+            "|[Durkin, Patrick](https://floridagators.com/sports/football/roster/patrick-durkin/18325) |2 |2 |0 |0 |"
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The box score credits Flowers with two interceptions and 48 return yards; the recap also identifies him as having two interceptions.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "|[Flowers, J'vari](https://floridagators.com/sports/football/roster/j-vari-flowers/18263) |0 |0 |0 |0 |0 |0 |2 |48 |48 |"
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        },
+        {
+          "url": "https://floridagators.com/news/2026/11/27/football-final-florida-26-florida-state-10",
+          "excerpts": [
+            "In the second half, cornerback **[J'Vari Flowers](https://floridagators.com/sports/football/roster/j-vari-flowers/18263)** had two interceptions."
+          ],
+          "title": "FINAL: Florida 26, Florida State 10 - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The receiving table lists Singleton Jr. with four receptions for 71 yards.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "|[Singleton Jr., Eric](https://floridagators.com/sports/football/roster/eric-singleton-jr/18349) |4 |71 |0 |65 |"
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The passing table lists Daniels with two interceptions and six sacks taken.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "|Daniels, Ashton |18 |32 |183 |0 |2 |64 |6 |"
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The passing table lists Jones Jr. with two completions on four attempts, nine yards, no touchdowns, and one interception.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-st-/boxscore/27914",
+          "excerpts": [
+            "|[Jones Jr., Tramell](https://floridagators.com/sports/football/roster/tramell-jones-jr/18278) |2 |4 |9 |0 |1 |10 |1 |"
+          ],
+          "title": "Football vs Florida St. on 11/27/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "top_performers"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "77 yards helped Jadan Baugh make Florida history! He became the first Gator with 2 straight 1,000-yard rushing seasons. Baugh also ran for a touchdown as No. 20 Florida beat Florida State 26-10. Tramell Jones Jr. ran in for another Florida touchdown. Patrick Durkin was perfect on 4 field goals. Florida beat Florida State for the third straight season and finished 8-4.",
+    "big_words": [
+      {
+        "word": "perfect",
+        "definition": "Without a single mistake.",
+        "example": "Hana made a perfect circle of stones around the campsite."
+      }
+    ],
+    "opener": "Start with a striking number from the facts (yards, points, a streak, a record).",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1379,
+        "output": 204
+      }
+    ]
+  }
+}

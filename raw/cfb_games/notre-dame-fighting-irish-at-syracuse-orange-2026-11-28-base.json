@@ -1,0 +1,484 @@
+{
+  "run_id": "trun_bd5aff7f279040ea9c9878443c8953de",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 138.8,
+  "input": {
+    "away_team": "Notre Dame Fighting Irish",
+    "home_team": "Syracuse Orange",
+    "game_date": "2026-11-28",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Notre Dame Fighting Irish",
+    "key_plays": [
+      "Q1 8:10: CJ Carr threw a 5-yard touchdown pass to Jordan Faison, tying the game.",
+      "Q1 3:59: Leonard Moore intercepted Malachi Nelson and returned it 66 yards to the Syracuse 22.",
+      "Q2 3:04: Nolan James Jr. ran 11 yards for a touchdown, extending Notre Dame\u2019s lead to 28-10.",
+      "Q2 0:21: CJ Carr connected with Elijah Burress for a 25-yard touchdown, making it 35-10.",
+      "Q3 14:47: Jonaz Walton returned the second-half kickoff 100 yards for a touchdown. "
+    ],
+    "away_score": 52,
+    "storyline": "Notre Dame\u2019s win improved its record to 11-1 and strengthened its College Football Playoff position after it capitalized on three Syracuse turnovers. The Irish scored at least 50 points against Syracuse for the second consecutive season, the first team to do so since Louisville in 2016 and 2017.",
+    "top_performers": [
+      {
+        "stat_line": "15 of 23, 269 yards, 3 passing TD, 1 INT; 1 rushing TD (13 yards)",
+        "team": "Notre Dame Fighting Irish",
+        "name": "CJ Carr"
+      },
+      {
+        "stat_line": "6 receptions, 112 yards, 1 TD",
+        "team": "Notre Dame Fighting Irish",
+        "name": "Jordan Faison"
+      },
+      {
+        "stat_line": "6 carries, 35 yards, 1 rushing TD; 100-yard kickoff-return TD",
+        "team": "Notre Dame Fighting Irish",
+        "name": "Jonaz Walton"
+      },
+      {
+        "stat_line": "10 carries, 45 yards, 1 rushing TD; 2 total TD",
+        "team": "Notre Dame Fighting Irish",
+        "name": "Nolan James Jr."
+      }
+    ],
+    "home_record_after": "5-7",
+    "tough_day": [
+      {
+        "stat_line": "3 turnovers: two interceptions and a fumble",
+        "team": "Syracuse Orange",
+        "name": "Syracuse offense"
+      }
+    ],
+    "away_record_after": "11-1",
+    "home_team": "Syracuse Orange",
+    "home_score": 17
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game summary identifies Notre Dame and Syracuse and marks the November 28, 2026 result as final.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604146",
+          "excerpts": [
+            "View All Scores\n\n  \n  ### Sports\n  \n  #### Fall\n  \n  #### Winter\n  \n  #### Spring\n  \n  #### Trending Sports"
+          ],
+          "title": "Notre Dame vs Syracuse Football Game Summary - November 28, 2026 | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game listing identifies the away side as the Notre Dame Fighting Irish.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/video/_/gameId/401858314",
+          "excerpts": [
+            "[Notre Dame Fighting Irish Notre Dame ND](https://www.espn.com/college-football/team/_/id/87/notre-dame-fighting-irish)\n\n11-1 , 3-1 Away\n\n52\n\n11-1 , 3-1 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Notre Dame](https://www.espn.com/college-football/team/_/id/87/notre-dame-fighting-irish) ND |21 |14 |14 |3 |52 |"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Video Highlights - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The game\u2019s scoring summary and play-by-play give the listed players, clock times, touchdowns, interception, and kickoff return in chronological order.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse",
+          "excerpts": [
+            "Nov 28, 2026, 08:28 pm - AP](https://www.espn.com/college-football/recap/_/gameId/401858314)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nTouchdown\n\n9:34 - 1st\n\n0\n\nND\n\n7\n\nSYR\n\nDaunte Bacheyie 1 Yd Run (Tripp Woody Kick)\n\n11 plays, 75 yards, 5:26\n\nTouchdown\n\n8:10 - 1st\n\n7\n\nND\n\n7\n\nSYR\n\nJordan Faison 5 Yd pass from CJ Carr (Spencer Porath Kick)\n\n3 plays, 75 yards, 1:24",
+            "7 plays, 95 yards, 0:56\n\n3rd Quarter\n\nTouchdown\n\n14:47 - 3rd\n\n42\n\nND\n\n10\n\nSYR\n\nJonaz Walton 100 Yd Kickoff Return (Spencer Porath Kick)\n\n1 play, 100 yards, 0:00\n\nTouchdown\n\n10:30 - 3rd\n\n49\n\nND\n\n10"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://espn.com/college-football/playbyplay/_/gameId/401858314",
+          "excerpts": [
+            "8 plays, 35 yards, 4:11\n\n7\n\nND\n\n7\n\nSYR\n\nInterception\n\n3:59 - 1st\n\nNo Huddle-Shotgun #16 M.Nelson pass intercepted by #15 L.Moore at NDE12 #15 L.Moore return 66 yards to the SYR22 ( J.Cruz)"
+          ],
+          "title": "Notre Dame  vs. Syracuse (Nov 28, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401858314",
+          "excerpts": [
+            "3:04 - 2nd\n\n28\n\nND\n\n10\n\nSYR\n\nNolan James Jr. 11 Yd Run (Spencer Porath Kick)\n\n13 plays, 75 yards, 6:35\n\nTouchdown\n\n0:21 - 2nd\n\n35\n\nND\n\n10\n\nSYR\n\nElijah Burress 25 Yd pass from CJ Carr (Spencer Porath Kick)\n\n7 plays, 95 yards, 0:56\n\n3rd Quarter\n\nTouchdown\n\n14:47 - 3rd\n\n42\n\nND\n\n10\n\nSYR\n\nJonaz Walton 100 Yd Kickoff Return (Spencer Porath Kick)"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final scoring table assigns Notre Dame 52 points and Syracuse 17.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/video/_/gameId/401858314",
+          "excerpts": [
+            "[Notre Dame Fighting Irish Notre Dame ND](https://www.espn.com/college-football/team/_/id/87/notre-dame-fighting-irish)\n\n11-1 , 3-1 Away\n\n52\n\n11-1 , 3-1 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Notre Dame](https://www.espn.com/college-football/team/_/id/87/notre-dame-fighting-irish) ND |21 |14 |14 |3 |52 |\n|[Syracuse](https://www.espn.com/college-football/team/_/id/183/syracuse-orange) SYR |7 |3 |0 |7 |17 |\n\n[](https://www.espn.com/college-football/team/_/id/183/syracuse-orange)\n\n[Syracuse Orange Syracuse SYR](https://www.espn.com/college-football/team/_/id/183/syracuse-orange)\n\n5-7 , 2-4 Home\n\n17\n\n5-7 , 2-4 Home\n\n# Notre Dame Fighting Irish @ Syracuse Orange"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Video Highlights - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap says the win solidified Notre Dame\u2019s playoff position and notes that the team scored at least 50 against Syracuse in consecutive games, a first since Louisville in 2016 and 2017.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858314",
+          "excerpts": [
+            "3 Notre Dame capitalized on three turnovers to rout Syracuse 52-17 Saturday and solidify its position in the College Football Playoff.",
+            "Notre Dame tied things a little more than a minute later on a 5-yard pass from Carr to Faison.\n\nNotre Dame scored on seven of its nine possessions and amassed 520 total yards.\n\nNotre Dame defeated Syracuse 70-7 last year and is the first team to score at least 50 points in consecutive games against the Orange since Louisville in 2016 and 2017."
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The player statistics and game recap report Carr\u2019s passing and rushing scores, Faison\u2019s receiving line, Walton\u2019s rushing and kickoff-return scores, and James\u2019s rushing statistics and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5079369/cj-carr",
+          "excerpts": [
+            "|Sat 11/28 |@ SYR [SYR](https://www.espn.com/college-football/team/_/id/183/syracuse-orange \"Team - Syracuse Orange\") |[W 52-17](https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse) |15 |23 |269 |65\\.2 |11\\.7 |3 |1 |67 |0 |197\\.8 |97\\.2 |\n\nLatest News\n\n[See All](https://www.espn.com/college-football/player/news/_/id/5079369/cj-carr)\n\n### Racing Positions\n\n* CJ Carr checks it down to Jordan Faison for a Notre Dame TD\n  \n    + 1d"
+          ],
+          "title": "CJ Carr - Notre Dame Fighting Irish Quarterback - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse",
+          "excerpts": [
+            "SYR\n\nCJ Carr 13 Yd Run (Spencer Porath Kick)\n\n7 plays, 79 yards, 2:51\n\n4th Quarter\n\nTouchdown\n\n13:09 - 4th\n\n49\n\nND\n\n17\n\nSYR\n\nAhmad Miller 1 Yd Run (Tripp Woody Kick)\n\n13 plays, 70 yards, 5:58",
+            "7 plays, 95 yards, 0:56\n\n3rd Quarter\n\nTouchdown\n\n14:47 - 3rd\n\n42\n\nND\n\n10\n\nSYR\n\nJonaz Walton 100 Yd Kickoff Return (Spencer Porath Kick)\n\n1 play, 100 yards, 0:00\n\nTouchdown\n\n10:30 - 3rd\n\n49\n\nND\n\n10"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5150424/jordan-faison",
+          "excerpts": [
+            "[logo 4 Notre Dame 11-1 52 Final logo Syracuse 5-7 17](https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse \"Game Summary\")\n\n## YDS/R\n\n* 18\\.7\n\n## Rec. Yards\n\n* 112\n\n## Receptions\n\n* 6\n\n## Receiving Touchdowns\n\n* 1\n\n|Splits |REC |YDS |AVG |TD |LNG |CAR |YDS |AVG |TD |LNG |FUM |LST |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|This Game |6 |112 |18\\.7 |1 |67 |0 |0 |0\\.0 |0 |0 |0 |0 |\n|Nov |24 |339 |14\\.1 |4 |67 |1 |28 |28\\.0 |0 |28 |2 |2 |\n|Away |24 |374 |15\\.6 |3 |67 |0 |0 |0\\.0 |0 |0 |1 |0 |\n\nSplits are updated nightly"
+          ],
+          "title": "Jordan Faison - Notre Dame Fighting Irish Wide Receiver - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5159087/jonaz-walton",
+          "excerpts": [
+            "|Sat 11/28 |@ SYR [SYR](https://www.espn.com/college-football/team/_/id/183/syracuse-orange \"Team - Syracuse Orange\") |[W 52-17](https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse) |6 |35 |5\\.8 |1 |17 |\n\nLatest News"
+          ],
+          "title": "Jonaz Walton - Notre Dame Fighting Irish Running Back - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5189515/nolan-james-jr",
+          "excerpts": [
+            "|Sat 11/28 |@ SYR [SYR](https://www.espn.com/college-football/team/_/id/183/syracuse-orange \"Team - Syracuse Orange\") |[W 52-17](https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse) |10 |45 |4\\.5 |1 |11 |\n\nLatest News"
+          ],
+          "title": "Nolan James Jr. - Notre Dame Fighting Irish Running Back - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858314",
+          "excerpts": [
+            "Nov 28, 2026, 03:28 pm\n\nFacebook Facebook Messenger Twitter Email\n\nSYRACUSE, N.Y. -- \u2014 Quarterback [CJ Carr](http://www.espn.com/college-football/player/_/id/5079369/cj-carr) accounted for four touchdowns, [Nolan James Jr](http://www.espn.com/college-football/player/_/id/5189515/nolan-james-jr) . and [Jonaz Walton](http://www.espn.com/college-football/player/_/id/5159087/jonaz-walton) each scored twice and No. 3 Notre Dame capitalized on three turnovers to rout Syracuse 52-17 Saturday and solidify its position in the College Football Playoff.\n\nCarr was 15 of 23 for 269 yards and one interception with scoring strikes of 5, 22 and 25 yards to [Jordan Faison](http://www.espn.com/college-football/player/_/id/5150424/jordan-faison) , James and"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final game listing gives Syracuse\u2019s postgame overall record as 5-7.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/video/_/gameId/401858314",
+          "excerpts": [
+            "[Syracuse Orange Syracuse SYR](https://www.espn.com/college-football/team/_/id/183/syracuse-orange)\n\n5-7 , 2-4 Home\n\n17\n\n5-7 , 2-4 Home\n\n# Notre Dame Fighting Irish @ Syracuse Orange"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Video Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The recap attributes three Syracuse turnovers\u2014two interceptions and a fumble\u2014to the offense, which directly supports the listed team statistic.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858314",
+          "excerpts": [
+            "One of Walton\u2019s touchdowns came on a 100-yard kickoff return to start the second half.\n\nNotre Dame scored 21 points as the result of two interceptions and a fumble by third-string Syracuse quarterback [Malachi Nelson](http://www.espn.com/college-football/player/_/id/4870928/malachi-nelson) . Nelson was 12 of 23 for 211 yards and three interceptions.\n\nFaison led Fighting Irish receivers with six receptions for 112 yards and one touchdown. Only three Orange receivers caught a pass, led by [Calvin Russell III](http://www.espn.com/college-football/player/_/id/5159036/calvin-russell) , who had six."
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final game listing gives Notre Dame\u2019s postgame overall record as 11-1.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/video/_/gameId/401858314",
+          "excerpts": [
+            "[Notre Dame Fighting Irish Notre Dame ND](https://www.espn.com/college-football/team/_/id/87/notre-dame-fighting-irish)\n\n11-1 , 3-1 Away\n\n52\n\n11-1 , 3-1 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Notre Dame](https://www.espn.com/college-football/team/_/id/87/notre-dame-fighting-irish) ND |21 |14 |14 |3 |52 |"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Video Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game listing identifies Syracuse Orange as the home side.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/video/_/gameId/401858314",
+          "excerpts": [
+            "[Syracuse Orange Syracuse SYR](https://www.espn.com/college-football/team/_/id/183/syracuse-orange)\n\n5-7 , 2-4 Home\n\n17\n\n5-7 , 2-4 Home\n\n# Notre Dame Fighting Irish @ Syracuse Orange"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Video Highlights - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final scoring table assigns Syracuse 17 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/video/_/gameId/401858314",
+          "excerpts": [
+            "[Notre Dame Fighting Irish Notre Dame ND](https://www.espn.com/college-football/team/_/id/87/notre-dame-fighting-irish)\n\n11-1 , 3-1 Away\n\n52\n\n11-1 , 3-1 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Notre Dame](https://www.espn.com/college-football/team/_/id/87/notre-dame-fighting-irish) ND |21 |14 |14 |3 |52 |\n|[Syracuse](https://www.espn.com/college-football/team/_/id/183/syracuse-orange) SYR |7 |3 |0 |7 |17 |\n\n[](https://www.espn.com/college-football/team/_/id/183/syracuse-orange)\n\n[Syracuse Orange Syracuse SYR](https://www.espn.com/college-football/team/_/id/183/syracuse-orange)\n\n5-7 , 2-4 Home\n\n17\n\n5-7 , 2-4 Home\n\n# Notre Dame Fighting Irish @ Syracuse Orange"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Video Highlights - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records Carr\u2019s 5-yard touchdown pass to Faison at 8:10 in the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse",
+          "excerpts": [
+            "Nov 28, 2026, 08:28 pm - AP](https://www.espn.com/college-football/recap/_/gameId/401858314)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nTouchdown\n\n9:34 - 1st\n\n0\n\nND\n\n7\n\nSYR\n\nDaunte Bacheyie 1 Yd Run (Tripp Woody Kick)\n\n11 plays, 75 yards, 5:26\n\nTouchdown\n\n8:10 - 1st\n\n7\n\nND\n\n7\n\nSYR\n\nJordan Faison 5 Yd pass from CJ Carr (Spencer Porath Kick)\n\n3 plays, 75 yards, 1:24"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The play-by-play records Moore\u2019s interception of Nelson at 3:59 in the first quarter and the 66-yard return to the Syracuse 22.",
+      "citations": [
+        {
+          "url": "https://espn.com/college-football/playbyplay/_/gameId/401858314",
+          "excerpts": [
+            "8 plays, 35 yards, 4:11\n\n7\n\nND\n\n7\n\nSYR\n\nInterception\n\n3:59 - 1st\n\nNo Huddle-Shotgun #16 M.Nelson pass intercepted by #15 L.Moore at NDE12 #15 L.Moore return 66 yards to the SYR22 ( J.Cruz)"
+          ],
+          "title": "Notre Dame  vs. Syracuse (Nov 28, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records James\u2019s 11-yard rushing touchdown at 3:04 in the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401858314",
+          "excerpts": [
+            "3:04 - 2nd\n\n28\n\nND\n\n10\n\nSYR\n\nNolan James Jr. 11 Yd Run (Spencer Porath Kick)\n\n13 plays, 75 yards, 6:35\n\nTouchdown\n\n0:21 - 2nd\n\n35\n\nND\n\n10\n\nSYR\n\nElijah Burress 25 Yd pass from CJ Carr (Spencer Porath Kick)\n\n7 plays, 95 yards, 0:56\n\n3rd Quarter\n\nTouchdown\n\n14:47 - 3rd\n\n42\n\nND\n\n10\n\nSYR\n\nJonaz Walton 100 Yd Kickoff Return (Spencer Porath Kick)"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records Carr\u2019s 25-yard touchdown pass to Burress at 0:21 in the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401858314",
+          "excerpts": [
+            "3:04 - 2nd\n\n28\n\nND\n\n10\n\nSYR\n\nNolan James Jr. 11 Yd Run (Spencer Porath Kick)\n\n13 plays, 75 yards, 6:35\n\nTouchdown\n\n0:21 - 2nd\n\n35\n\nND\n\n10\n\nSYR\n\nElijah Burress 25 Yd pass from CJ Carr (Spencer Porath Kick)\n\n7 plays, 95 yards, 0:56\n\n3rd Quarter\n\nTouchdown\n\n14:47 - 3rd\n\n42\n\nND\n\n10\n\nSYR\n\nJonaz Walton 100 Yd Kickoff Return (Spencer Porath Kick)"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary identifies Walton\u2019s 100-yard kickoff-return touchdown at 14:47 in the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse",
+          "excerpts": [
+            "7 plays, 95 yards, 0:56\n\n3rd Quarter\n\nTouchdown\n\n14:47 - 3rd\n\n42\n\nND\n\n10\n\nSYR\n\nJonaz Walton 100 Yd Kickoff Return (Spencer Porath Kick)\n\n1 play, 100 yards, 0:00\n\nTouchdown\n\n10:30 - 3rd\n\n49\n\nND\n\n10"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "Carr\u2019s game line shows 15 completions on 23 attempts, 269 passing yards, three passing touchdowns, and one interception; the scoring summary also lists his 13-yard rushing touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5079369/cj-carr",
+          "excerpts": [
+            "|Sat 11/28 |@ SYR [SYR](https://www.espn.com/college-football/team/_/id/183/syracuse-orange \"Team - Syracuse Orange\") |[W 52-17](https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse) |15 |23 |269 |65\\.2 |11\\.7 |3 |1 |67 |0 |197\\.8 |97\\.2 |\n\nLatest News\n\n[See All](https://www.espn.com/college-football/player/news/_/id/5079369/cj-carr)\n\n### Racing Positions\n\n* CJ Carr checks it down to Jordan Faison for a Notre Dame TD\n  \n    + 1d"
+          ],
+          "title": "CJ Carr - Notre Dame Fighting Irish Quarterback - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse",
+          "excerpts": [
+            "SYR\n\nCJ Carr 13 Yd Run (Spencer Porath Kick)\n\n7 plays, 79 yards, 2:51\n\n4th Quarter\n\nTouchdown\n\n13:09 - 4th\n\n49\n\nND\n\n17\n\nSYR\n\nAhmad Miller 1 Yd Run (Tripp Woody Kick)\n\n13 plays, 70 yards, 5:58"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "Faison\u2019s game split reports six receptions for 112 yards and one receiving touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5150424/jordan-faison",
+          "excerpts": [
+            "[logo 4 Notre Dame 11-1 52 Final logo Syracuse 5-7 17](https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse \"Game Summary\")\n\n## YDS/R\n\n* 18\\.7\n\n## Rec. Yards\n\n* 112\n\n## Receptions\n\n* 6\n\n## Receiving Touchdowns\n\n* 1\n\n|Splits |REC |YDS |AVG |TD |LNG |CAR |YDS |AVG |TD |LNG |FUM |LST |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|This Game |6 |112 |18\\.7 |1 |67 |0 |0 |0\\.0 |0 |0 |0 |0 |\n|Nov |24 |339 |14\\.1 |4 |67 |1 |28 |28\\.0 |0 |28 |2 |2 |\n|Away |24 |374 |15\\.6 |3 |67 |0 |0 |0\\.0 |0 |0 |1 |0 |\n\nSplits are updated nightly"
+          ],
+          "title": "Jordan Faison - Notre Dame Fighting Irish Wide Receiver - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "Walton\u2019s game split reports six carries for 35 yards and a rushing touchdown; the scoring summary records his 100-yard kickoff-return touchdown, and the recap says he scored twice.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5159087/jonaz-walton",
+          "excerpts": [
+            "|Sat 11/28 |@ SYR [SYR](https://www.espn.com/college-football/team/_/id/183/syracuse-orange \"Team - Syracuse Orange\") |[W 52-17](https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse) |6 |35 |5\\.8 |1 |17 |\n\nLatest News"
+          ],
+          "title": "Jonaz Walton - Notre Dame Fighting Irish Running Back - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse",
+          "excerpts": [
+            "7 plays, 95 yards, 0:56\n\n3rd Quarter\n\nTouchdown\n\n14:47 - 3rd\n\n42\n\nND\n\n10\n\nSYR\n\nJonaz Walton 100 Yd Kickoff Return (Spencer Porath Kick)\n\n1 play, 100 yards, 0:00\n\nTouchdown\n\n10:30 - 3rd\n\n49\n\nND\n\n10"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858314",
+          "excerpts": [
+            "Nov 28, 2026, 03:28 pm\n\nFacebook Facebook Messenger Twitter Email\n\nSYRACUSE, N.Y. -- \u2014 Quarterback [CJ Carr](http://www.espn.com/college-football/player/_/id/5079369/cj-carr) accounted for four touchdowns, [Nolan James Jr](http://www.espn.com/college-football/player/_/id/5189515/nolan-james-jr) . and [Jonaz Walton](http://www.espn.com/college-football/player/_/id/5159087/jonaz-walton) each scored twice and No. 3 Notre Dame capitalized on three turnovers to rout Syracuse 52-17 Saturday and solidify its position in the College Football Playoff.\n\nCarr was 15 of 23 for 269 yards and one interception with scoring strikes of 5, 22 and 25 yards to [Jordan Faison](http://www.espn.com/college-football/player/_/id/5150424/jordan-faison) , James and"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "James\u2019s game line reports 10 carries, 45 yards, and one rushing touchdown; the recap says he scored twice.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5189515/nolan-james-jr",
+          "excerpts": [
+            "|Sat 11/28 |@ SYR [SYR](https://www.espn.com/college-football/team/_/id/183/syracuse-orange \"Team - Syracuse Orange\") |[W 52-17](https://www.espn.com/college-football/game/_/gameId/401858314/notre-dame-syracuse) |10 |45 |4\\.5 |1 |11 |\n\nLatest News"
+          ],
+          "title": "Nolan James Jr. - Notre Dame Fighting Irish Running Back - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858314",
+          "excerpts": [
+            "Nov 28, 2026, 03:28 pm\n\nFacebook Facebook Messenger Twitter Email\n\nSYRACUSE, N.Y. -- \u2014 Quarterback [CJ Carr](http://www.espn.com/college-football/player/_/id/5079369/cj-carr) accounted for four touchdowns, [Nolan James Jr](http://www.espn.com/college-football/player/_/id/5189515/nolan-james-jr) . and [Jonaz Walton](http://www.espn.com/college-football/player/_/id/5159087/jonaz-walton) each scored twice and No. 3 Notre Dame capitalized on three turnovers to rout Syracuse 52-17 Saturday and solidify its position in the College Football Playoff.\n\nCarr was 15 of 23 for 269 yards and one interception with scoring strikes of 5, 22 and 25 yards to [Jordan Faison](http://www.espn.com/college-football/player/_/id/5150424/jordan-faison) , James and"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The recap describes three turnovers by Syracuse\u2014two interceptions and a fumble\u2014which supports the listed struggling unit and turnover total.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858314",
+          "excerpts": [
+            "One of Walton\u2019s touchdowns came on a 100-yard kickoff return to start the second half.\n\nNotre Dame scored 21 points as the result of two interceptions and a fumble by third-string Syracuse quarterback [Malachi Nelson](http://www.espn.com/college-football/player/_/id/4870928/malachi-nelson) . Nelson was 12 of 23 for 211 yards and three interceptions.\n\nFaison led Fighting Irish receivers with six receptions for 112 yards and one touchdown. Only three Orange receivers caught a pass, led by [Calvin Russell III](http://www.espn.com/college-football/player/_/id/5159036/calvin-russell) , who had six."
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "home_record_after",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Who ruled the day in Syracuse? No. 4 Notre Dame beat Syracuse 52-17. CJ Carr tossed a touchdown to Jordan Faison to tie the game. Leonard Moore snagged an interception and raced 66 yards. Nolan James Jr. ran for a score as the Irish built momentum. Jonaz Walton opened the second half with a 100-yard kickoff return touchdown! The win lifted Notre Dame to 11-1 and boosted its College Football Playoff hopes.",
+    "big_words": [
+      {
+        "word": "momentum",
+        "definition": "Energy that helps you keep going strong.",
+        "example": "Ava gained momentum as she raced up the zoo path to see the lions."
+      }
+    ],
+    "opener": "Start with a short question a fan might ask, then answer it.",
+    "attempts": 3,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1349,
+        "output": 278
+      },
+      {
+        "input": 1518,
+        "output": 214
+      },
+      {
+        "input": 1520,
+        "output": 217
+      }
+    ]
+  }
+}

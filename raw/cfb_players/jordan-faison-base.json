@@ -1,0 +1,164 @@
+{
+  "run_id": "trun_1d63cf7e4268416eb9f16dee44ad2dff",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 197.4,
+  "input": {
+    "player": "Jordan Faison",
+    "team": "Notre Dame Fighting Irish",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "fun_facts": [
+      "Jordan Faison played both football and lacrosse at Notre Dame, lining up as a wide receiver in football and a midfielder in lacrosse.",
+      "As a Notre Dame lacrosse freshman in 2024, Jordan Faison scored 22 goals and had eight assists while helping the Irish win the national title.",
+      "Jordan Faison was named Sun Bowl MVP after making five catches for 115 yards and a touchdown.",
+      "By late November 2026, Jordan Faison had caught a pass in 33 consecutive games\u2014the longest such streak by a Notre Dame wide receiver since 1998.",
+      "In the 2026 regular season, Jordan Faison recorded 62 catches for 836 yards and eight touchdowns."
+    ],
+    "high_school": "Pine Crest School",
+    "hometown": "Weston, Florida"
+  },
+  "basis": [
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages describe Jordan Faison's football and lacrosse roles, his lacrosse goals, assists and national title, his Sun Bowl MVP performance, his consecutive-games reception streak, and his 2026 receiving totals.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/47482708/notre-dame-wr-jordan-faison-play-lacrosse-season",
+          "excerpts": [
+            "A top-50 national lacrosse recruit from Florida, Faison started for Notre Dame as a freshman in 2024 and had 22 goals and eight assists, helping the Irish to the national title."
+          ],
+          "title": "Notre Dame WR Jordan Faison won't play lacrosse this season - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/40165532/ncaa-lacrosse-notre-dame-football-jordan-faison-two-way-star-player",
+          "excerpts": [
+            "But then football had to come first. He made 19 receptions in seven games as a slot receiver, tied for second on the team in touchdown catches (4) and earned Sun Bowl MVP honors with five catches for 115 yards and a touchdown."
+          ],
+          "title": "Between lacrosse and football, Jordan Faison does it all for Notre Dame - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858314",
+          "excerpts": [
+            "Notre Dame has won 15 straight November games under Freeman and scored at least 24 points in 24 straight games, a program record. Faison has now caught a pass in 33 consecutive games, eclipsing T.J. Jones for the longest streak by a Notre Dame wide receiver since 1998.\n\nThird time not the charm\n\nThe Fighting Irish gave up more than 10 points for the first time in three games.\n\nThe Takeaway"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5150424/jordan-faison",
+          "excerpts": [
+            "Weston, FL\n* Status\n  \n  Active\n\n## 2026 season stats\n\n* REC\n  \n  62\n  \n  Tied-44th\n  \n  YDS\n  \n  836\n  \n  49th\n  \n  TD\n  \n  8\n  \n  Tied-28th\n  \n  AVG\n  \n  13\\.5\n  \n  150+"
+          ],
+          "title": "Jordan Faison - Notre Dame Fighting Irish Wide Receiver - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The passage identifies Pine Crest School in Fort Lauderdale as the school where Jordan Faison played quarterback and defensive back.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/40165532/ncaa-lacrosse-notre-dame-football-jordan-faison-two-way-star-player",
+          "excerpts": [
+            "48 in Inside Lacrosse's recruiting rankings. Faison didn't receive as much attention for football until later in his career as a quarterback and defensive back at Pine Crest School in Fort Lauderdale."
+          ],
+          "title": "Between lacrosse and football, Jordan Faison does it all for Notre Dame - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "hometown",
+      "reasoning": "The roster row for Jordan Faison lists Weston, Florida as his hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/team/roster/_/id/87/sort/height/dir/asc",
+          "excerpts": [
+            "|[https://a.espncdn.com/i/headshots/college-football/players/full/5150424.png](https://www.espn.com/college-football/player/_/id/5150424/jordan-faison) |[Jordan Faison](https://www.espn.com/college-football/player/_/id/5150424/jordan-faison) 6 |WR |5' 11\" |185 lbs |SR |Weston, FL |"
+          ],
+          "title": "Notre Dame Fighting Irish College Football Roster - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The passage identifies Faison as playing football and lacrosse for Notre Dame and describes his roles in each sport.",
+      "citations": [],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The passage states that Faison had 22 goals and eight assists as a 2024 freshman and helped Notre Dame win the national title.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/47482708/notre-dame-wr-jordan-faison-play-lacrosse-season",
+          "excerpts": [
+            "A top-50 national lacrosse recruit from Florida, Faison started for Notre Dame as a freshman in 2024 and had 22 goals and eight assists, helping the Irish to the national title."
+          ],
+          "title": "Notre Dame WR Jordan Faison won't play lacrosse this season - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The passage says Faison earned Sun Bowl MVP honors with five catches, 115 yards and a touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/40165532/ncaa-lacrosse-notre-dame-football-jordan-faison-two-way-star-player",
+          "excerpts": [
+            "But then football had to come first. He made 19 receptions in seven games as a slot receiver, tied for second on the team in touchdown catches (4) and earned Sun Bowl MVP honors with five catches for 115 yards and a touchdown."
+          ],
+          "title": "Between lacrosse and football, Jordan Faison does it all for Notre Dame - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The passage reports that Faison had caught a pass in 33 consecutive games, the longest streak by a Notre Dame wide receiver since 1998.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858314",
+          "excerpts": [
+            "Notre Dame has won 15 straight November games under Freeman and scored at least 24 points in 24 straight games, a program record. Faison has now caught a pass in 33 consecutive games, eclipsing T.J. Jones for the longest streak by a Notre Dame wide receiver since 1998.\n\nThird time not the charm\n\nThe Fighting Irish gave up more than 10 points for the first time in three games.\n\nThe Takeaway"
+          ],
+          "title": "Notre Dame 52-17 Syracuse (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The passage lists Faison's 2026 season totals as 62 receptions, 836 yards and eight touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5150424/jordan-faison",
+          "excerpts": [
+            "Weston, FL\n* Status\n  \n  Active\n\n## 2026 season stats\n\n* REC\n  \n  62\n  \n  Tied-44th\n  \n  YDS\n  \n  836\n  \n  49th\n  \n  TD\n  \n  8\n  \n  Tied-28th\n  \n  AVG\n  \n  13\\.5\n  \n  150+"
+          ],
+          "title": "Jordan Faison - Notre Dame Fighting Irish Wide Receiver - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

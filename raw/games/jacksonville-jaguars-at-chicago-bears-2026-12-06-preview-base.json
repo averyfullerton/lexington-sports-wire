@@ -1,0 +1,308 @@
+{
+  "run_id": "trun_1714e31eeb204d32aba38560add67891",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 102.8,
+  "input": {
+    "away_team": "Jacksonville Jaguars",
+    "home_team": "Chicago Bears",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "away_record": "8-3",
+    "away_team": "Jacksonville Jaguars",
+    "storyline": "The 8-3 Jaguars enter as AFC South leaders with a three-game division lead, while Chicago's Thanksgiving win moved the 9-2 Bears into first place in the NFC North. The matchup brings the two division leaders together in December.",
+    "matchup_notes": [
+      "Jacksonville beat Tennessee 37-20 in Week 12 and improved to 8-3.",
+      "Chicago beat Detroit 39-35 on Thanksgiving, coming back from an 11-point fourth-quarter deficit to take first place in the NFC North.",
+      "Chicago enters the matchup on a six-game winning streak.",
+      "Jacksonville entered December with a three-game lead in the AFC South."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "22 passing touchdowns, 7 interceptions",
+        "team": "Jacksonville Jaguars",
+        "name": "Trevor Lawrence"
+      },
+      {
+        "stat_line": "2,072 passing yards, 12 touchdowns, 6 interceptions",
+        "team": "Chicago Bears",
+        "name": "Caleb Williams"
+      }
+    ],
+    "home_record": "9-2",
+    "home_team": "Chicago Bears",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The game center lists Jacksonville at 8 wins, 3 losses, and 0 ties before the Week 13 matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jaguars-at-bears-2026-reg-13",
+          "excerpts": [
+            "Skip to main content Jacksonville Jaguars JAX Jacksonville Jaguars JAGUARS Jacksonville Jaguars JACKSONVILLE JAGUARS 8-3 8 wins, 3 losses, 0 ties Chicago Bears CHI Chicago Bears BEARS Chicago Bears CHICAGO BEARS 9-2 9 wins, 2 losses, 0 ties FOX network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Jacksonville Jaguars at Chicago Bears 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game center identifies the visiting team as the Jacksonville Jaguars.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jaguars-at-bears-2026-reg-13",
+          "excerpts": [
+            "Skip to main content Jacksonville Jaguars JAX Jacksonville Jaguars JAGUARS Jacksonville Jaguars JACKSONVILLE JAGUARS 8-3 8 wins, 3 losses, 0 ties Chicago Bears CHI Chicago Bears BEARS Chicago Bears CHICAGO BEARS 9-2 9 wins, 2 losses, 0 ties FOX network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Jacksonville Jaguars at Chicago Bears 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "Jacksonville's three-game AFC South lead is stated alongside its 8-3 record. The Bears' Thanksgiving win moved them into first place in the NFC North, and the game center lists Chicago at 9-2.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/that-is-how-you-respond-quick-thoughts-after-jaguars-week-12-win-over-titans",
+          "excerpts": [
+            "**December calling.** There is an NFL saying that you play September, October and November to get in position to decide your season in December and January. The Jaguars have done that, entering December with a three-game lead in the AFC South and an 8-3 record that's tied for second-best in the AFC. However they got there, they're there \u2013 and it sets up a critical, tricky December: At the Chicago Bears, home against the Pittsburgh Steelers, at the Houston Texans and at the Dallas Cowboys. That's at least two serious contenders (Bears, Steelers) with two road games against dangerous, talented teams in the Texans and Cowboys. Two of those games \u2013 the Steelers and Cowboys \u2013 will be in primetime and the Bears game will also have national appeal."
+          ],
+          "title": "Quick Thoughts After Jaguars' Week 12 Win vs. Titans"
+        },
+        {
+          "url": "https://www.nfl.com/news/thanksgiving-tripleheader-what-we-learned-from-bears-lions-eagles-cowboys-chiefs-bills",
+          "excerpts": [
+            "**The Bears exorcise Ford Field demons, stand alone atop league\u2019s best division.** And did they ever have to earn it in a drama-filled battle that turned into an instant Thanksgiving classic. ... With that high-drama grab, the Bears completed a stunning comeback from an 11-point fourth-quarter deficit to defeat the Lions and overtake them for first place in the NFC North, the league\u2019s only division with four above-.500 teams."
+          ],
+          "title": "Thanksgiving tripleheader: What We Learned from Bears-Lions, Eagles-Cowboys, Chiefs-Bills | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/jaguars-at-bears-2026-reg-13",
+          "excerpts": [
+            "Skip to main content Jacksonville Jaguars JAX Jacksonville Jaguars JAGUARS Jacksonville Jaguars JACKSONVILLE JAGUARS 8-3 8 wins, 3 losses, 0 ties Chicago Bears CHI Chicago Bears BEARS Chicago Bears CHICAGO BEARS 9-2 9 wins, 2 losses, 0 ties FOX network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Jacksonville Jaguars at Chicago Bears 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited passages give Jacksonville's Week 12 score and record, Chicago's Week 12 comeback win and division position, the Bears' six-win streak, and Jacksonville's three-game division lead.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-12-jaguars-37-titans-20",
+          "excerpts": [
+            "Chris Rodriguez Jr. rushed for three touchdowns and quarterback Trevor Lawrence ran for another, with the AFC South-leading Jaguars overcoming an early deficit before pulling away for a 37-20 victory over the Tennessee Titans on a gray, cool Sunday at EverBank Stadium. The four touchdowns all came in the first half, with kicker Cam Little's three second-half field goals securing the victory. Defensive end Josh Hines-Allen registered a pass breakup and a sack to stop Titans fourth-quarter drives, with each play setting up field goals by Little. ... Wide receiver Parker Washington, the Jaguars' leading receiver, also missed the game \u2013 as did starting center Robert Hainsey. The Jaguars (8-3) won for a fourth time in five games, and have won six consecutive games against the Titans (1-10)."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 37, Tennessee Titans 20"
+        },
+        {
+          "url": "https://www.nfl.com/news/thanksgiving-tripleheader-what-we-learned-from-bears-lions-eagles-cowboys-chiefs-bills",
+          "excerpts": [
+            "_Around The NFL breaks down what you need to know from Thanksgiving's tripleheader in Week 12 of the 2026 NFL season._ SCORE 39 [Chicago Bears 9-2](https://www.nfl.com/teams/chicago-bears) SCORE 35 [Detroit Lions 8-3](https://www.nfl.com/teams/detroit-lions) **REWATCH** : [Bears-Lions on NFL+ Premium](https://www.nfl.com/plus/replays/2026/reg12/) **READ:** [Bears' playoff odds rise to 95% after win](https://www.nfl.com/standings/playoff-picture) ... **The Bears exorcise Ford Field demons, stand alone atop league\u2019s best division.** And did they ever have to earn it in a drama-filled battle that turned into an instant Thanksgiving classic. ... With that high-drama grab, the Bears completed a stunning comeback from an 11-point fourth-quarter deficit to defeat the Lions and overtake them for first place in the NFC North, the league\u2019s only division with four above-.500 teams."
+          ],
+          "title": "Thanksgiving tripleheader: What We Learned from Bears-Lions, Eagles-Cowboys, Chiefs-Bills | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/standings/league/2026/reg",
+          "excerpts": [
+            "| [Chicago Bears Bears](https://www.nfl.com/teams/chicago-bears/) | 9 | 2 | 0 | 0.818 | 301 | 232 | 69 | 5 - 1 - 0 | 4 - 1 - 0 | 1 - 2 - 0 | 0.333 | 7 - 2 - 0 | 0.778 | 2 - 0 - 0 | 6W | 5 - 0 - 0 |"
+          ],
+          "title": "2026 NFL League Standings"
+        },
+        {
+          "url": "https://www.jaguars.com/news/that-is-how-you-respond-quick-thoughts-after-jaguars-week-12-win-over-titans",
+          "excerpts": [
+            "**December calling.** There is an NFL saying that you play September, October and November to get in position to decide your season in December and January. The Jaguars have done that, entering December with a three-game lead in the AFC South and an 8-3 record that's tied for second-best in the AFC. However they got there, they're there \u2013 and it sets up a critical, tricky December: At the Chicago Bears, home against the Pittsburgh Steelers, at the Houston Texans and at the Dallas Cowboys. That's at least two serious contenders (Bears, Steelers) with two road games against dangerous, talented teams in the Texans and Cowboys. Two of those games \u2013 the Steelers and Cowboys \u2013 will be in primetime and the Bears game will also have national appeal."
+          ],
+          "title": "Quick Thoughts After Jaguars' Week 12 Win vs. Titans"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The Jaguars' Week 12 coverage states Lawrence's season touchdown and interception totals. The NFL player statistics identify Williams and list his 2026 passing yards, touchdowns, and interceptions.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/top-storylines-from-jaguars-week-12-victory-over-titans-next-men-up",
+          "excerpts": [
+            "**3\\.Dialed in.** Jaguars quarterback [Trevor Lawrence](https://www.jaguars.com/team/players-roster/trevor-lawrence/ \"Trevor Lawrence\") , playing without Washington \u2013 the team's leading receiver \u2013 for the first time this season, completed 25 of 31 passes for 258 yards with no touchdowns and no interceptions Sunday. He has 22 touchdown passes with seven interceptions this season."
+          ],
+          "title": "Top Storylines from Jaguars' Week 12 vs. Titans"
+        },
+        {
+          "url": "https://www.nfl.com/players/caleb-williams/stats/career",
+          "excerpts": [
+            "# Caleb Williams Career Stats | NFL.com\n\n# Caleb Williams\n\nQB \u2022 \\#18\n\n[Chicago Bears](https://www.nfl.com/teams/chicago-bears/)\n\n### active\n\n* [Info](https://www.nfl.com/players/caleb-williams/)",
+            "|YEAR |TEAM |G |ATT |COMP |PCT |YDS |AVG |LNG |TD |INT |1st |1st% |20+ |SCK |SCKY |RATE |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|2026 |Chicago Bears |8 |262 |179 |68\\.3 |2072 |7\\.9 |58 |12 |6 |94 |35\\.9 |28 |20 |143 |97\\.7 |\n|2025 |Chicago Bears |17 |568 |330 |58\\.1 |3942 |6\\.9 |65 |27 |7 |187 |32\\.9 |58 |24 |165 |90\\.1 |"
+          ],
+          "title": "Caleb Williams Career Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game center lists Chicago at 9 wins, 2 losses, and 0 ties before the Week 13 matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jaguars-at-bears-2026-reg-13",
+          "excerpts": [
+            "Skip to main content Jacksonville Jaguars JAX Jacksonville Jaguars JAGUARS Jacksonville Jaguars JACKSONVILLE JAGUARS 8-3 8 wins, 3 losses, 0 ties Chicago Bears CHI Chicago Bears BEARS Chicago Bears CHICAGO BEARS 9-2 9 wins, 2 losses, 0 ties FOX network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Jacksonville Jaguars at Chicago Bears 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game center identifies the home team as the Chicago Bears.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jaguars-at-bears-2026-reg-13",
+          "excerpts": [
+            "Skip to main content Jacksonville Jaguars JAX Jacksonville Jaguars JAGUARS Jacksonville Jaguars JACKSONVILLE JAGUARS 8-3 8 wins, 3 losses, 0 ties Chicago Bears CHI Chicago Bears BEARS Chicago Bears CHICAGO BEARS 9-2 9 wins, 2 losses, 0 ties FOX network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Jacksonville Jaguars at Chicago Bears 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The official schedule lists Jaguars at Bears for Sunday, December 6. Since the stated current date is December 1, this Week 13 game is still upcoming.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/jacksonville-jaguars",
+          "excerpts": [
+            "Jacksonville Jaguars Team Logo JAGUARS 8-3\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/titans-at-jaguars-2026-reg-12)\n\n### Week 13\n\n* [Jaguars at Bears, Sunday, December 6th, 1:00 PM, FOX](https://www.nfl.com/games/jaguars-at-bears-2026-reg-13)\n  \n  LOCAL\n  \n  Jacksonville Jaguars Team Logo JAGUARS"
+          ],
+          "title": "NFL 2026 Jacksonville Jaguars Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The game report gives Jacksonville's 37-20 Week 12 victory and states the Jaguars were 8-3.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-12-jaguars-37-titans-20",
+          "excerpts": [
+            "Chris Rodriguez Jr. rushed for three touchdowns and quarterback Trevor Lawrence ran for another, with the AFC South-leading Jaguars overcoming an early deficit before pulling away for a 37-20 victory over the Tennessee Titans on a gray, cool Sunday at EverBank Stadium. The four touchdowns all came in the first half, with kicker Cam Little's three second-half field goals securing the victory. Defensive end Josh Hines-Allen registered a pass breakup and a sack to stop Titans fourth-quarter drives, with each play setting up field goals by Little. ... Wide receiver Parker Washington, the Jaguars' leading receiver, also missed the game \u2013 as did starting center Robert Hainsey. The Jaguars (8-3) won for a fourth time in five games, and have won six consecutive games against the Titans (1-10)."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 37, Tennessee Titans 20"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The report gives the Bears-Lions final score and says Chicago overtook Detroit for first place in the NFC North after its comeback.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/thanksgiving-tripleheader-what-we-learned-from-bears-lions-eagles-cowboys-chiefs-bills",
+          "excerpts": [
+            "_Around The NFL breaks down what you need to know from Thanksgiving's tripleheader in Week 12 of the 2026 NFL season._ SCORE 39 [Chicago Bears 9-2](https://www.nfl.com/teams/chicago-bears) SCORE 35 [Detroit Lions 8-3](https://www.nfl.com/teams/detroit-lions) **REWATCH** : [Bears-Lions on NFL+ Premium](https://www.nfl.com/plus/replays/2026/reg12/) **READ:** [Bears' playoff odds rise to 95% after win](https://www.nfl.com/standings/playoff-picture) ... **The Bears exorcise Ford Field demons, stand alone atop league\u2019s best division.** And did they ever have to earn it in a drama-filled battle that turned into an instant Thanksgiving classic. ... With that high-drama grab, the Bears completed a stunning comeback from an 11-point fourth-quarter deficit to defeat the Lions and overtake them for first place in the NFC North, the league\u2019s only division with four above-.500 teams."
+          ],
+          "title": "Thanksgiving tripleheader: What We Learned from Bears-Lions, Eagles-Cowboys, Chiefs-Bills | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The standings row lists Chicago's current streak as 6W.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/league/2026/reg",
+          "excerpts": [
+            "| [Chicago Bears Bears](https://www.nfl.com/teams/chicago-bears/) | 9 | 2 | 0 | 0.818 | 301 | 232 | 69 | 5 - 1 - 0 | 4 - 1 - 0 | 1 - 2 - 0 | 0.333 | 7 - 2 - 0 | 0.778 | 2 - 0 - 0 | 6W | 5 - 0 - 0 |"
+          ],
+          "title": "2026 NFL League Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The Jaguars' official coverage states that the team entered December with an 8-3 record and a three-game lead in the AFC South.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/that-is-how-you-respond-quick-thoughts-after-jaguars-week-12-win-over-titans",
+          "excerpts": [
+            "**December calling.** There is an NFL saying that you play September, October and November to get in position to decide your season in December and January. The Jaguars have done that, entering December with a three-game lead in the AFC South and an 8-3 record that's tied for second-best in the AFC. However they got there, they're there \u2013 and it sets up a critical, tricky December: At the Chicago Bears, home against the Pittsburgh Steelers, at the Houston Texans and at the Dallas Cowboys. That's at least two serious contenders (Bears, Steelers) with two road games against dangerous, talented teams in the Texans and Cowboys. Two of those games \u2013 the Steelers and Cowboys \u2013 will be in primetime and the Bears game will also have national appeal."
+          ],
+          "title": "Quick Thoughts After Jaguars' Week 12 Win vs. Titans"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The Jaguars' Week 12 coverage names Trevor Lawrence and states that he had 22 touchdown passes and 7 interceptions this season.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/top-storylines-from-jaguars-week-12-victory-over-titans-next-men-up",
+          "excerpts": [
+            "**3\\.Dialed in.** Jaguars quarterback [Trevor Lawrence](https://www.jaguars.com/team/players-roster/trevor-lawrence/ \"Trevor Lawrence\") , playing without Washington \u2013 the team's leading receiver \u2013 for the first time this season, completed 25 of 31 passes for 258 yards with no touchdowns and no interceptions Sunday. He has 22 touchdown passes with seven interceptions this season."
+          ],
+          "title": "Top Storylines from Jaguars' Week 12 vs. Titans"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The NFL player-stat record names Caleb Williams and lists 2,072 passing yards, 12 touchdowns, and 6 interceptions for 2026.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/caleb-williams/stats/career",
+          "excerpts": [
+            "# Caleb Williams Career Stats | NFL.com\n\n# Caleb Williams\n\nQB \u2022 \\#18\n\n[Chicago Bears](https://www.nfl.com/teams/chicago-bears/)\n\n### active\n\n* [Info](https://www.nfl.com/players/caleb-williams/)",
+            "|YEAR |TEAM |G |ATT |COMP |PCT |YDS |AVG |LNG |TD |INT |1st |1st% |20+ |SCK |SCKY |RATE |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|2026 |Chicago Bears |8 |262 |179 |68\\.3 |2072 |7\\.9 |58 |12 |6 |94 |35\\.9 |28 |20 |143 |97\\.7 |\n|2025 |Chicago Bears |17 |568 |330 |58\\.1 |3942 |6\\.9 |65 |27 |7 |187 |32\\.9 |58 |24 |165 |90\\.1 |"
+          ],
+          "title": "Caleb Williams Career Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Can the Jaguars slow down the Bears? The 8-3 Jacksonville Jaguars visit the 9-2 Chicago Bears. Trevor Lawrence has thrown 22 touchdown passes for Jacksonville. Chicago's Caleb Williams has thrown for 2,072 yards and 12 touchdowns! This thrilling game brings 2 division leaders together. Kickoff is Sunday, Dec 6, in Chicago.",
+    "big_words": [
+      {
+        "word": "thrilling",
+        "definition": "Very exciting.",
+        "example": "Lily builds a thrilling tower of blocks that almost touches the table!"
+      }
+    ],
+    "opener": "Start with a short question a fan might ask about this game.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1025,
+        "output": 243
+      }
+    ]
+  }
+}

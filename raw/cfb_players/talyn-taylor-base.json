@@ -1,0 +1,177 @@
+{
+  "run_id": "trun_1d63cf7e4268416e9d8affea55a3de5f",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 71.4,
+  "input": {
+    "player": "Talyn Taylor",
+    "team": "Georgia Bulldogs",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "fun_facts": [
+      "Talyn Taylor is from Geneva, Illinois.",
+      "He played high school football at Geneva High School.",
+      "In 2026, he recorded 30 catches for 537 yards and six touchdowns for Georgia.",
+      "Against Oklahoma in 2026, he caught a 35-yard touchdown pass.",
+      "Against Ole Miss in 2026, he caught four passes for 140 yards and three touchdowns, including scores of 6, 58 and 65 yards."
+    ],
+    "high_school": "Geneva High School",
+    "hometown": "Geneva, Illinois"
+  },
+  "basis": [
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited profile lists Geneva, Illinois, and Geneva High School. The 2026 statistics show Taylor's Georgia receiving totals, while the game records describe his 35-yard touchdown catch against Oklahoma and his three-touchdown, 140-yard performance against Ole Miss.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/254553/talyn-taylor",
+          "excerpts": [
+            "# Talyn Taylor\n\n* \n\n6-1, 175 | Class of 2025\n\n* Hometown [Geneva, Ill.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/18/hometown/3945/class/2025)\n* School [Geneva High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2025/highschool/5005)\n* Position [Wide Receiver](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/position/WR/class/2025)\n* Status Signed [Georgia](https://www.espn.com/college-sports/football/recruiting/school/_/id/61) 06/11/2024\n\n#### Scout Grade\n\n* 86\n*\n\n|4 [POSITION](https://www.espn.com/college-sports/football/recruiting/playerrankings/_/position/wide-receiver/class/2025/view/position) |\n| --- |"
+          ],
+          "title": "Talyn Taylor Wide Receiver Recruiting Profile - ESPN"
+        },
+        {
+          "url": "https://floridagators.com/documents/download/2025/11/4/Flip_Card_Georgia.pdf",
+          "excerpts": [
+            "**No. Name Pos. Ht. Wt. Class Hometown/Previous School**\n\n4 Abrams, TJ WR 5-10 196.2 R-Fr."
+          ],
+          "title": "FLORIDA"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/stats/_/id/5141671/talyn-taylor",
+          "excerpts": [
+            "* [Georgia Bulldogs](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n* \\#1\n* Wide Receiver WR\n\n* Class\n  \n  Sophomore\n* HT/WT\n  \n  6' 0\", 190 lbs\n* Birthplace\n  \n  Geneva, IL\n\nFollow\n\n* Class\n  \n  Sophomore\n* HT/WT\n  \n  6' 0\", 190 lbs\n* Birthplace\n  \n  Geneva, IL\n* Status\n  \n  Active\n\n## 2026 season stats\n\n* REC\n  \n  30\n  \n  150+\n  \n  YDS\n  \n  537\n  \n  132nd\n  \n  TD\n  \n  6\n  \n  Tied-51st\n  \n  AVG\n  \n  17\\.9\n  \n  27th\n\n* [Overview](https://www.espn.com/college-football/player/_/id/5141671/talyn-taylor)"
+          ],
+          "title": "Talyn Taylor Career Stats - NCAAF - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856700",
+          "excerpts": [
+            "1st & 10 at OU 42\n\n35-yd Touchdown Pass\n\n14:20 - 2nd\n\nTalyn Taylor 35 Yd pass from Gunner Stockton (Peyton Woodring Kick)\n\n2nd & 3 at OU 35\n\nFumble Return Touchdown\n\n9 plays, 60 yards, 5:22\n\n0\n\nOU\n\n21\n\nUGA\n\nKickoff\n\n14:20 - 2nd\n\n\\#91 P.Woodring kickoff 65 yards to the OU 00, Touchback"
+          ],
+          "title": "Georgia 41-13 Oklahoma (Sep 26, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856741",
+          "excerpts": [
+            "[Talyn Taylor](http://www.espn.com/college-football/player/_/id/5141671/talyn-taylor) had touchdown receptions of 6, 58 and 65 yards, while [Ethan Barbour](http://www.espn.com/college-football/player/_/id/5141371/ethan-barbour) had a 3-yard TD catch. Taylor finished with 140 yards on four receptions.\n\n[Craig Dandridge](http://www.espn.com/college-football/player/_/id/5263766/craig-dandridge) Jr. had a 4-yard touchdown run and Stockton rushed for a 15-yard score."
+          ],
+          "title": "Georgia 42-7 Ole Miss (Nov 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "Georgia's roster entry identifies Talyn Taylor and lists Geneva High School as his previous school.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/documents/download/2025/11/4/Flip_Card_Georgia.pdf",
+          "excerpts": [
+            "**No. Name Pos. Ht. Wt. Class Hometown/Previous School**\n\n4 Abrams, TJ WR 5-10 196.2 R-Fr."
+          ],
+          "title": "FLORIDA"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "hometown",
+      "reasoning": "Taylor's profile explicitly lists Geneva, Illinois, as his hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/254553/talyn-taylor",
+          "excerpts": [
+            "# Talyn Taylor\n\n* \n\n6-1, 175 | Class of 2025\n\n* Hometown [Geneva, Ill.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/18/hometown/3945/class/2025)\n* School [Geneva High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2025/highschool/5005)\n* Position [Wide Receiver](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/position/WR/class/2025)\n* Status Signed [Georgia](https://www.espn.com/college-sports/football/recruiting/school/_/id/61) 06/11/2024\n\n#### Scout Grade\n\n* 86\n*\n\n|4 [POSITION](https://www.espn.com/college-sports/football/recruiting/playerrankings/_/position/wide-receiver/class/2025/view/position) |\n| --- |"
+          ],
+          "title": "Talyn Taylor Wide Receiver Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "His profile lists Geneva, Illinois, as his hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/254553/talyn-taylor",
+          "excerpts": [
+            "# Talyn Taylor\n\n* \n\n6-1, 175 | Class of 2025\n\n* Hometown [Geneva, Ill.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/18/hometown/3945/class/2025)\n* School [Geneva High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2025/highschool/5005)\n* Position [Wide Receiver](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/position/WR/class/2025)\n* Status Signed [Georgia](https://www.espn.com/college-sports/football/recruiting/school/_/id/61) 06/11/2024\n\n#### Scout Grade\n\n* 86\n*\n\n|4 [POSITION](https://www.espn.com/college-sports/football/recruiting/playerrankings/_/position/wide-receiver/class/2025/view/position) |\n| --- |"
+          ],
+          "title": "Talyn Taylor Wide Receiver Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The roster entry lists Geneva High School as Taylor's previous school.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/documents/download/2025/11/4/Flip_Card_Georgia.pdf",
+          "excerpts": [
+            "**No. Name Pos. Ht. Wt. Class Hometown/Previous School**\n\n4 Abrams, TJ WR 5-10 196.2 R-Fr."
+          ],
+          "title": "FLORIDA"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The 2026 statistics list 30 receptions, 537 receiving yards and six touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/stats/_/id/5141671/talyn-taylor",
+          "excerpts": [
+            "* [Georgia Bulldogs](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n* \\#1\n* Wide Receiver WR\n\n* Class\n  \n  Sophomore\n* HT/WT\n  \n  6' 0\", 190 lbs\n* Birthplace\n  \n  Geneva, IL\n\nFollow\n\n* Class\n  \n  Sophomore\n* HT/WT\n  \n  6' 0\", 190 lbs\n* Birthplace\n  \n  Geneva, IL\n* Status\n  \n  Active\n\n## 2026 season stats\n\n* REC\n  \n  30\n  \n  150+\n  \n  YDS\n  \n  537\n  \n  132nd\n  \n  TD\n  \n  6\n  \n  Tied-51st\n  \n  AVG\n  \n  17\\.9\n  \n  27th\n\n* [Overview](https://www.espn.com/college-football/player/_/id/5141671/talyn-taylor)"
+          ],
+          "title": "Talyn Taylor Career Stats - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The Oklahoma play-by-play records Taylor catching a 35-yard touchdown pass.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856700",
+          "excerpts": [
+            "1st & 10 at OU 42\n\n35-yd Touchdown Pass\n\n14:20 - 2nd\n\nTalyn Taylor 35 Yd pass from Gunner Stockton (Peyton Woodring Kick)\n\n2nd & 3 at OU 35\n\nFumble Return Touchdown\n\n9 plays, 60 yards, 5:22\n\n0\n\nOU\n\n21\n\nUGA\n\nKickoff\n\n14:20 - 2nd\n\n\\#91 P.Woodring kickoff 65 yards to the OU 00, Touchback"
+          ],
+          "title": "Georgia 41-13 Oklahoma (Sep 26, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The Ole Miss recap says Taylor had four catches for 140 yards and touchdown receptions of 6, 58 and 65 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856741",
+          "excerpts": [
+            "[Talyn Taylor](http://www.espn.com/college-football/player/_/id/5141671/talyn-taylor) had touchdown receptions of 6, 58 and 65 yards, while [Ethan Barbour](http://www.espn.com/college-football/player/_/id/5141371/ethan-barbour) had a 3-yard TD catch. Taylor finished with 140 yards on four receptions.\n\n[Craig Dandridge](http://www.espn.com/college-football/player/_/id/5263766/craig-dandridge) Jr. had a 4-yard touchdown run and Stockton rushed for a 15-yard score."
+          ],
+          "title": "Georgia 42-7 Ole Miss (Nov 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

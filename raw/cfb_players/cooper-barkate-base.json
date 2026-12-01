@@ -1,0 +1,156 @@
+{
+  "run_id": "trun_1d63cf7e4268416eae4fdbb041d39aa1",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 58.8,
+  "input": {
+    "player": "Cooper Barkate",
+    "team": "Miami Hurricanes",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "fun_facts": [
+      "In 2025, Cooper Barkate caught 72 passes for 1,106 yards and seven touchdowns at Duke.",
+      "In 2026 against Duke, Cooper Barkate made eight catches for 134 yards\u2014his first 100-yard game for Miami.",
+      "In Miami\u2019s 2026 season opener against Stanford, Cooper Barkate caught four passes for 67 yards and a touchdown.",
+      "Against Boston College in 2026, Cooper Barkate caught two touchdown passes in the same game."
+    ],
+    "high_school": "Mater Dei Catholic High School",
+    "hometown": "Newport Beach, California"
+  },
+  "basis": [
+    {
+      "field": "fun_facts",
+      "reasoning": "The evidence gives Barkate\u2019s 2025 Duke receiving totals, describes his eight-catch, 134-yard performance against Duke as his first 100-yard game for Miami, reports his catches and touchdown against Stanford, and says he caught two scoring throws against Boston College.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/48947564/2026-acc-college-football-preview-predictions-top-transfers-more",
+          "excerpts": [
+            "1 receiver with him. After transferring from Harvard, Barkate caught 72 balls for 1,106 yards and seven touchdowns last season at Duke, and his 2.3 yards per route was one of the conference's highest averages."
+          ],
+          "title": "2026 ACC college football preview, predictions, top transfers and more - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858296",
+          "excerpts": [
+            "7 CFP), which tied a school mark with its 11th consecutive ACC victory. [Cooper Barkate](http://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) \u2014 like Mensah, a former Duke star \u2014 had his first 100-yard game for Miami, catching eight passes for 134 yards."
+          ],
+          "title": "Miami 36-25 Duke (Nov 14, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/49832250/mensah-toney-shatter-miami-records-blowout-stanford",
+          "excerpts": [
+            "[Cooper Barkate](https://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) , who also transferred from Duke, had four catches for 67 yards and a score.\n\nGAMBLING PROBLEM?"
+          ],
+          "title": "Toney, Mensah shatter Miami records in blowout of Stanford - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858311",
+          "excerpts": [
+            "The Hurricanes know the best time of year is finally here.\n\n[Darian Mensah](http://www.espn.com/college-football/player/_/id/5121169/darian-mensah) tied a career-high with five touchdown passes and threw for 431 yards, [Vandrevius Jacobs](http://www.espn.com/college-football/player/_/id/4870842/vandrevius-jacobs) and [Cooper Barkate](http://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) each caught a pair of scoring throws and No. 4 Miami rolled past Boston College 45-11 on Saturday \u2014 the final tune-up before playing for the Atlantic Coast Conference title next weekend."
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The profile identifies Mater Dei Catholic High School as the school listed for Barkate.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/245726/cooper-barkate",
+          "excerpts": [
+            "# Cooper Barkate\n\n* \n\n6-1, 180 | Class of 2022\n\n* Hometown [Chula Vista, Calif.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/6/hometown/3788/class/2022)\n* School [Mater Dei Catholic High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2022/highschool/16782)\n* Position [Wide Receiver](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/position/WR/class/2022)\n* Status Committed [Harvard](https://www.espn.com/college-sports/football/recruiting/school/_/id/108) 08/29/2021\n\n#### Scout Grade\n\n* 78\n*"
+          ],
+          "title": "Cooper Barkate Wide Receiver Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "hometown",
+      "reasoning": "The profile explicitly lists Newport Beach, California, as Barkate\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/271111/cooper-barkate",
+          "excerpts": [
+            "# Cooper Barkate\n\n* \n\n6-1, 195 | Class of 2026\n\n* Hometown [Newport Beach, Calif.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/6/hometown/1796/class/2026)\n* School [Duke University](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2026/highschool/3718)\n* Position [Wide Receiver](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/position/WR/class/2026)\n* Status Signed [Miami](https://www.espn.com/college-sports/football/recruiting/school/_/id/2390) 01/27/2026\n\n|#### Scout Grade\n\n* \n* | |\n| --- | --- |\n\n* [Recruiting Activity](https://www.espn.com/college-sports/football/recruiting/player/_/id/271111/cooper-barkate)"
+          ],
+          "title": "Cooper Barkate Wide Receiver Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The passage states that Barkate caught 72 balls for 1,106 yards and seven touchdowns at Duke in the preceding season.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/48947564/2026-acc-college-football-preview-predictions-top-transfers-more",
+          "excerpts": [
+            "1 receiver with him. After transferring from Harvard, Barkate caught 72 balls for 1,106 yards and seven touchdowns last season at Duke, and his 2.3 yards per route was one of the conference's highest averages."
+          ],
+          "title": "2026 ACC college football preview, predictions, top transfers and more - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The game recap states that Barkate had his first 100-yard game for Miami, catching eight passes for 134 yards against Duke.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858296",
+          "excerpts": [
+            "7 CFP), which tied a school mark with its 11th consecutive ACC victory. [Cooper Barkate](http://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) \u2014 like Mensah, a former Duke star \u2014 had his first 100-yard game for Miami, catching eight passes for 134 yards."
+          ],
+          "title": "Miami 36-25 Duke (Nov 14, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The Stanford game report says Barkate had four catches for 67 yards and a score.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/49832250/mensah-toney-shatter-miami-records-blowout-stanford",
+          "excerpts": [
+            "[Cooper Barkate](https://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) , who also transferred from Duke, had four catches for 67 yards and a score.\n\nGAMBLING PROBLEM?"
+          ],
+          "title": "Toney, Mensah shatter Miami records in blowout of Stanford - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The Boston College recap says Barkate caught a pair of scoring throws in the game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858311",
+          "excerpts": [
+            "The Hurricanes know the best time of year is finally here.\n\n[Darian Mensah](http://www.espn.com/college-football/player/_/id/5121169/darian-mensah) tied a career-high with five touchdown passes and threw for 431 yards, [Vandrevius Jacobs](http://www.espn.com/college-football/player/_/id/4870842/vandrevius-jacobs) and [Cooper Barkate](http://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) each caught a pair of scoring throws and No. 4 Miami rolled past Boston College 45-11 on Saturday \u2014 the final tune-up before playing for the Atlantic Coast Conference title next weekend."
+          ],
+          "title": "Miami 45-11 Boston College (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

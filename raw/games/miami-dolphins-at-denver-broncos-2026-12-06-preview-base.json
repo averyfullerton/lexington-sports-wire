@@ -1,0 +1,336 @@
+{
+  "run_id": "trun_1714e31eeb204d3287e9f1ee129da598",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 123.9,
+  "input": {
+    "away_team": "Miami Dolphins",
+    "home_team": "Denver Broncos",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "away_record": "1-10",
+    "away_team": "Miami Dolphins",
+    "storyline": "The AFC West-leading Broncos (8-3) host the 1-10 Dolphins. Denver is averaging 21.9 points per game (18th), compared with Miami\u2019s 15.4 (32nd).",
+    "matchup_notes": [
+      "Miami lost to the New York Jets 23-12 in Week 12.",
+      "Denver lost to the Pittsburgh Steelers 27-5 in Week 12.",
+      "Denver is first in the AFC West at 8-3.",
+      "The Broncos average 21.9 points per game (18th); the Dolphins average 15.4 (32nd)."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "446 receiving yards, 27 receptions, 2 TD",
+        "team": "Miami Dolphins",
+        "name": "Caleb Douglas"
+      },
+      {
+        "stat_line": "2,124 passing yards, 12 TD, 7 INT",
+        "team": "Denver Broncos",
+        "name": "Bo Nix"
+      },
+      {
+        "stat_line": "451 receiving yards, 38 receptions, 2 TD",
+        "team": "Denver Broncos",
+        "name": "Jaylen Waddle"
+      }
+    ],
+    "home_record": "8-3",
+    "home_team": "Denver Broncos",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The game preview lists Miami at 1-10, or one win, ten losses and no ties, entering the matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?tab=preview",
+          "excerpts": [
+            "1-10 1 win, 10 losses, 0 ties"
+          ],
+          "title": "Miami Dolphins at Denver Broncos 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The preview identifies the visiting team as the Miami Dolphins and gives its record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Miami Dolphins MIA Miami Dolphins DOLPHINS Miami Dolphins MIAMI DOLPHINS 1-10 1 win, 10 losses, 0 ties"
+          ],
+          "title": "Miami Dolphins at Denver Broncos 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The team statistics identify Denver as first in the AFC West with an 8-3 record, while the preview gives Miami a 1-10 record and contrasts the teams\u2019 points-per-game averages and rankings.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/denver-broncos/stats",
+          "excerpts": [
+            "Denver Broncos 1st AFC West 8 - 3 - 0 [Buy Gear](https://www.nflshop.com/denver-broncos/t-36822485+z-9547652-3724901295?_s=bm-nflcom-team-page-buy-gear-052220-Broncos)"
+          ],
+          "title": "Denver Broncos 2026 Stats | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?tab=preview",
+          "excerpts": [
+            "1-10 1 win, 10 losses, 0 ties",
+            "Miami Dolphins, POINTS PER GAME, 15.4, ranked 32nd. 15\\.4 32ND POINTS PER GAME Denver Broncos, POINTS PER GAME, 21.9, ranked 18th"
+          ],
+          "title": "Miami Dolphins at Denver Broncos 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited game summaries state each team\u2019s Week 12 result; the Broncos team listing gives its AFC West position and record; and the game preview provides the teams\u2019 points-per-game figures and ranks.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?tab=preview",
+          "excerpts": [
+            "[Week 12 Wk 12 vs versus New York Jets Logo JETS L Loss 23-12 23 to 12 points Watch Replay Replay Button]",
+            "Miami Dolphins, POINTS PER GAME, 15.4, ranked 32nd. 15\\.4 32ND POINTS PER GAME Denver Broncos, POINTS PER GAME, 21.9, ranked 18th"
+          ],
+          "title": "Miami Dolphins at Denver Broncos 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/denver-broncos",
+          "excerpts": [
+            "[Broncos 5, Steelers 27, FINAL, Friday, November 27th](https://www.nfl.com/games/broncos-at-steelers-2026-reg-12) Final Denver Broncos Team Logo BRONCOS 8-3 Hidden Score Pittsburgh Steelers Team Logo STEELERS 7-4 Hidden Score Final [Watch Replay](https://www.nfl.com/games/broncos-at-steelers-2026-reg-12)"
+          ],
+          "title": "NFL 2026 Denver Broncos Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/denver-broncos/stats",
+          "excerpts": [
+            "Denver Broncos 1st AFC West 8 - 3 - 0 [Buy Gear](https://www.nflshop.com/denver-broncos/t-36822485+z-9547652-3724901295?_s=bm-nflcom-team-page-buy-gear-052220-Broncos)"
+          ],
+          "title": "Denver Broncos 2026 Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The preview\u2019s team-leader entries give these players\u2019 season passing or receiving statistics. The linked player profiles identify the full names corresponding to the abbreviated leader labels.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Willis 1396 YDS 58\\.2%CMP 6TD 6INT",
+            "Douglas 446 YDS 27REC 2TD 16\\.5AVG",
+            "Nix 2124 YDS 59\\.4%CMP 12TD 7INT",
+            "Waddle 451 YDS 38REC 2TD 11\\.9AVG"
+          ],
+          "title": "Miami Dolphins at Denver Broncos 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game preview lists Denver at 8-3, or eight wins, three losses and no ties, entering the matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?tab=preview",
+          "excerpts": [
+            "8-3 8 wins, 3 losses, 0 ties"
+          ],
+          "title": "Miami Dolphins at Denver Broncos 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The preview identifies Denver as the home team and states its current record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Denver Broncos DEN Denver Broncos BRONCOS Denver Broncos DENVER BRONCOS 8-3 8 wins, 3 losses, 0 ties"
+          ],
+          "title": "Miami Dolphins at Denver Broncos 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The schedule lists Miami at Denver for Sunday, December 6. Since the supplied current date is December 1, the scheduled game has not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/miami-dolphins",
+          "excerpts": [
+            "Week 13 [Dolphins at Broncos, Sunday, December 6th, 4:05 PM, FOX](https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13) LOCAL"
+          ],
+          "title": "NFL 2026 Miami Dolphins Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Week 12 game listing records Miami\u2019s 23-12 loss to the Jets.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?tab=preview",
+          "excerpts": [
+            "[Week 12 Wk 12 vs versus New York Jets Logo JETS L Loss 23-12 23 to 12 points Watch Replay Replay Button]"
+          ],
+          "title": "Miami Dolphins at Denver Broncos 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Week 12 schedule result records Denver\u2019s 5-27 loss to Pittsburgh.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/denver-broncos",
+          "excerpts": [
+            "[Broncos 5, Steelers 27, FINAL, Friday, November 27th](https://www.nfl.com/games/broncos-at-steelers-2026-reg-12) Final Denver Broncos Team Logo BRONCOS 8-3 Hidden Score Pittsburgh Steelers Team Logo STEELERS 7-4 Hidden Score Final [Watch Replay](https://www.nfl.com/games/broncos-at-steelers-2026-reg-12)"
+          ],
+          "title": "NFL 2026 Denver Broncos Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The team listing identifies Denver as first in the AFC West with an 8-3 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/denver-broncos/stats",
+          "excerpts": [
+            "Denver Broncos 1st AFC West 8 - 3 - 0 [Buy Gear](https://www.nflshop.com/denver-broncos/t-36822485+z-9547652-3724901295?_s=bm-nflcom-team-page-buy-gear-052220-Broncos)"
+          ],
+          "title": "Denver Broncos 2026 Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The preview ranks Miami 32nd at 15.4 points per game and Denver 18th at 21.9 points per game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Miami Dolphins, POINTS PER GAME, 15.4, ranked 32nd. 15\\.4 32ND POINTS PER GAME Denver Broncos, POINTS PER GAME, 21.9, ranked 18th"
+          ],
+          "title": "Miami Dolphins at Denver Broncos 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The Dolphins\u2019 passing leader entry gives Willis 1,396 yards, six touchdowns and six interceptions; the linked player profile identifies him as Malik Willis.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Willis 1396 YDS 58\\.2%CMP 6TD 6INT"
+          ],
+          "title": "Miami Dolphins at Denver Broncos 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The Dolphins\u2019 receiving leader entry gives Douglas 446 yards, 27 receptions and two touchdowns; the linked player profile identifies him as Caleb Douglas.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Douglas 446 YDS 27REC 2TD 16\\.5AVG"
+          ],
+          "title": "Miami Dolphins at Denver Broncos 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "The Broncos\u2019 passing leader entry gives Nix 2,124 yards, 12 touchdowns and seven interceptions; the linked player profile identifies him as Bo Nix.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Nix 2124 YDS 59\\.4%CMP 12TD 7INT"
+          ],
+          "title": "Miami Dolphins at Denver Broncos 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.3",
+      "reasoning": "The Broncos\u2019 receiving leader entry gives Waddle 451 yards, 38 receptions and two touchdowns; the linked player profile identifies him as Jaylen Waddle.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Waddle 451 YDS 38REC 2TD 11\\.9AVG"
+          ],
+          "title": "Miami Dolphins at Denver Broncos 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "players_to_watch.2",
+      "players_to_watch.3",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "auto_corrections": [
+    {
+      "names": [],
+      "dropped_unavailable": [
+        "Malik Willis"
+      ]
+    }
+  ],
+  "recap": {
+    "paragraph": "The Broncos are perched in 1st place in the AFC West! Denver is 8-3 and hosts the 1-10 Miami Dolphins in Denver. Broncos QB Bo Nix has 2,124 passing yards and 12 TDs. Dolphins receiver Caleb Douglas has 446 receiving yards and 2 TDs. Watch for Nix against the Dolphins defense.",
+    "big_words": [
+      {
+        "word": "perched",
+        "definition": "Sitting or resting up high.",
+        "example": "Grace perched on the pool steps before her swimming lesson."
+      }
+    ],
+    "opener": "Start with what is at stake in the standings.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1077,
+        "output": 182
+      }
+    ]
+  }
+}

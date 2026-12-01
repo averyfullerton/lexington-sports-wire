@@ -1,0 +1,356 @@
+{
+  "run_id": "trun_1714e31eeb204d32abb79e77c3d10d2d",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 97.0,
+  "input": {
+    "away_team": "Los Angeles Chargers",
+    "home_team": "Tampa Bay Buccaneers",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "away_record": "1-10",
+    "away_team": "Los Angeles Chargers",
+    "storyline": "The Chargers and Buccaneers both enter after Week 12 losses: Los Angeles fell 35-10 to New England, while Tampa Bay lost 38-20 to Carolina. The teams enter at 1-10 and 3-8, respectively.",
+    "matchup_notes": [
+      "The Chargers lost 35-10 to New England in Week 12 and enter at 1-10.",
+      "The Buccaneers lost 38-20 to Carolina in Week 12 and enter at 3-8.",
+      "Omarion Hampton had 119 total yards and a touchdown against New England in Week 12.",
+      "Bucky Irving rushed for 144 yards and two touchdowns against Carolina in Week 12."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "1,851 passing yards, 8 TD, 11 INT",
+        "team": "Los Angeles Chargers",
+        "name": "Justin Herbert"
+      },
+      {
+        "stat_line": "663 rushing yards, 5 rushing TD",
+        "team": "Los Angeles Chargers",
+        "name": "Omarion Hampton"
+      },
+      {
+        "stat_line": "1,037 rushing yards, 10 rushing TD",
+        "team": "Tampa Bay Buccaneers",
+        "name": "Bucky Irving"
+      }
+    ],
+    "home_record": "3-8",
+    "home_team": "Tampa Bay Buccaneers",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The Week 13 opponent listing gives the Los Angeles Chargers\u2019 record as 1-10.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2027-nfl-draft-order-biggest-needs-for-every-team",
+          "excerpts": [
+            "Pick\n\n2\n\n\u2014\n\nNo Pick change\n\n[Los Angeles Chargers 1-10](https://www.nfl.com/teams/los-angeles-chargers)\n\n**Strength of schedule:** .528\n\n**Remaining SOS:** .522 (15)\n\n**Week 13 opponent:** at Buccaneers\n\n**Biggest needs:** WR, Edge, IOL, DT, CB\n\nThe Chargers exercised receiver [Quentin Johnston](https://www.nfl.com/players/quentin-johnston/) 's fifth-year option for 2027, but his production this season (16 receptions, 1 TD in 10 games) isn't anywhere close to meeting expectations."
+          ],
+          "title": "2027 NFL Draft order entering Week 13: Ravens holding top-10 pick after seventh straight loss | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game-center matchup identifies the away team as the Los Angeles Chargers.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chargers-at-buccaneers-2026-reg-13?tab=overview",
+          "excerpts": [
+            "Los Angeles Chargers\n\nTampa Bay Buccaneers\n\nLos Angeles Chargers, POINTS PER GAME, 16.8, ranked 31st.\n\n16\\.8\n\n31ST\n\nPOINTS PER GAME\n\nTampa Bay Buccaneers, POINTS PER GAME, 22.3, ranked 14th.\n\n22\\.3"
+          ],
+          "title": "Los Angeles Chargers at Tampa Bay Buccaneers 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The Week 12 score and record for each team show that both lost immediately before this matchup: the Chargers lost 35-10 and the Buccaneers lost 38-20. Their records entering Week 13 are 1-10 and 3-8.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873093",
+          "excerpts": [
+            "6-5 , 3-4 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Patriots](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots) NE |0 |21 |7 |7 |35 |\n|[Chargers](https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers) LAC |7 |0 |3 |0 |10 |\n\n[](https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers)\n\n[Los Angeles Chargers Chargers LAC](https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers)\n\n1-10 , 0-6 Home\n\n10\n\n1-10 , 0-6 Home\n\n# New England Patriots @ Los Angeles Chargers"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers",
+          "excerpts": [
+            "6-5 , 4-2 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Panthers](https://www.espn.com/nfl/team/_/name/car/carolina-panthers) CAR |3 |14 |14 |7 |38 |\n|[Buccaneers](https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) TB |0 |7 |13 |0 |20 |\n\n[](https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers)\n\n[Tampa Bay Buccaneers Buccaneers TB](https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers)\n\n3-8 , 1-5 Home\n\n20\n\n3-8 , 1-5 Home\n\n# Carolina Panthers @ Tampa Bay Buccaneers"
+          ],
+          "title": "Panthers 38-20 Buccaneers (Nov 30, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The Week 12 game results support the notes about each team\u2019s loss and record. The Week 12 highlight and recap passages give Hampton\u2019s total-yardage and touchdown line and Irving\u2019s rushing yards and touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873093",
+          "excerpts": [
+            "6-5 , 3-4 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Patriots](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots) NE |0 |21 |7 |7 |35 |\n|[Chargers](https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers) LAC |7 |0 |3 |0 |10 |\n\n[](https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers)\n\n[Los Angeles Chargers Chargers LAC](https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers)\n\n1-10 , 0-6 Home\n\n10\n\n1-10 , 0-6 Home\n\n# New England Patriots @ Los Angeles Chargers"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers",
+          "excerpts": [
+            "6-5 , 4-2 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Panthers](https://www.espn.com/nfl/team/_/name/car/carolina-panthers) CAR |3 |14 |14 |7 |38 |\n|[Buccaneers](https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) TB |0 |7 |13 |0 |20 |\n\n[](https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers)\n\n[Tampa Bay Buccaneers Buccaneers TB](https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers)\n\n3-8 , 1-5 Home\n\n20\n\n3-8 , 1-5 Home\n\n# Carolina Panthers @ Tampa Bay Buccaneers"
+          ],
+          "title": "Panthers 38-20 Buccaneers (Nov 30, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/games/patriots-at-chargers-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Los Angeles Chargers\n\nLOS ANGELES\n\nCHARGERS\n\nHidden Score\n\nFinal\n\nWEEK 12\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n## HIGHLIGHTS\n\n6:00\n\nGAME HIGHLIGHT\n\nPatriots vs. Chargers highlights | Week 12 5:02\n\nTEAM HIGHLIGHT\n\nPatriots' top plays vs. Chargers | Week 12 0:26\n\nIN GAME HIGHLIGHT\n\nCharles Woods\u2019 second INT of 2026 season results in 45-yard return at SoFi Stadium 2:54\n\nPLAYER HIGHLIGHT\n\nRhamondre Stevenson's best plays from 140-total yard, 4-TD game vs. Chargers | Week 12 1:54\n\nPLAYER HIGHLIGHT\n\nOmarion Hampton best plays from 119-total yard, 1-TD game vs. Patriots | Week 12 0:26\n\nIN GAME HIGHLIGHT\n\nRhamondre Stevenson becomes first Patriot since Jonas Gray in 2014 to score four TDs in one game 0:21\n\nIN GAME HIGHLIGHT\n\nEli Raridon\u2019s third catch of game gets him up to a career-high 69 yards on the day 0:24"
+          ],
+          "title": "New England Patriots at Los Angeles Chargers 2026 REG 12 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873094",
+          "excerpts": [
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) had 144 yards rushing and two TDs but [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) struggled"
+          ],
+          "title": "Panthers 38-20 Buccaneers (Nov 30, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "Herbert\u2019s season stats are listed directly. Hampton\u2019s and Irving\u2019s season totals combine their listed pre-Week 12 totals with their Week 12 rushing production and touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/_/id/4038941/justin-herbert",
+          "excerpts": [
+            "|vs AFC |111 |184 |60\\.3 |1,196 |6\\.5 |6 |6 |58 |30 |76\\.7 |34 |189 |5\\.6 |2 |23 |\n|Nov |64 |94 |68\\.1 |710 |7\\.6 |3 |3 |58 |18 |87\\.6 |20 |105 |5\\.3 |2 |22 |\n\n### 2026 Passing\n\n[See All](https://www.espn.com/nfl/player/stats/_/id/4038941/justin-herbert)\n\n|Stats |\n| --- |\n|Regular Season |\n|Projected |\n|Last 5 Games |\n|Career |"
+          ],
+          "title": "Justin Herbert - Los Angeles Chargers Quarterback - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/players/omarion-hampton/stats",
+          "excerpts": [
+            "|2026 |Los Angeles Chargers |10 |9 |138 |563 |4\\.1 |4 |13 |67 |5\\.2 |18 |0 |3 |2 |\n|TOTAL | |19 |15 |262 |1108 |4\\.2 |8 |45 |259 |5\\.6 |22 |1 |4 |2 |"
+          ],
+          "title": "Omarion Hampton Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/omarion-hampton/stats/logs/2026",
+          "excerpts": [
+            "|2 |08/20/2026 |49ers |L 17 - 41 |1 |\\-1 |\\-1 |\\-1 |0 | | | | | | | |\n|1 |08/13/2026 |@Texans |W 27 - 7 | | | | | | | | | | | | |\n\n### Regular Season\n\n|WK |Game Date |OPP |RESULT |ATT |YDS |AVG |LNG |TD |REC |YDS |AVG |LNG |TD |FUM |LOST |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|12 |11/29/2026 |Patriots |L 10 - 35 |22 |100 |4\\.6 |24 |1 |2 |19 |9\\.5 |16 |0 | | |\n|11 |11/22/2026 |Jets |L 24 - 27 |14 |89 |6\\.4 |36 |0 |1 |4 |4 |4 |0 | | |\n|10 |11/16/2026 |@Ravens |W 23 - 20 |22 |105 |4\\.8 |19 |1 |1 |0 |0 |0 |0 |1 |0 |"
+          ],
+          "title": "Omarion Hampton 2026 Logs Stats | NFL.com"
+        },
+        {
+          "url": "https://www.pro-football-reference.com/teams/tam/2026.htm",
+          "excerpts": [
+            "|1 |[Bucky Irving](https://www.pro-football-reference.com/players/I/IrviBu00.htm) |24 |RB |10 |10 |185 |893 |8 |45 |51\\.9 |72 |4\\.8 |89\\.3 |18\\.5 |32 |25 |138 |5\\.5 |1 |7 |43\\.8 |22 |2\\.5 |13\\.8 |78\\.1 |4\\.3 |210 |4\\.9 |1031 |9 |4 | |"
+          ],
+          "title": "2026 Tampa Bay Buccaneers Rosters, Stats, Schedule, Team Draftees, Injury Reports | Pro-Football-Reference.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873094",
+          "excerpts": [
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) had 144 yards rushing and two TDs but [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) struggled"
+          ],
+          "title": "Panthers 38-20 Buccaneers (Nov 30, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The Week 13 opponent listing gives the Tampa Bay Buccaneers\u2019 record as 3-8.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2027-nfl-draft-order-biggest-needs-for-every-team",
+          "excerpts": [
+            "Pick\n\n8\n\nPick increased by\n\n2\n\n[Tampa Bay Buccaneers 3-8](https://www.nfl.com/teams/tampa-bay-buccaneers)\n\n**Strength of schedule:** .590\n\n**Remaining SOS:** .313 (32)\n\n**Week 13 opponent:** vs. Chargers\n\n**Biggest needs:** WR, DT, IOL, Edge, TE"
+          ],
+          "title": "2027 NFL Draft order entering Week 13: Ravens holding top-10 pick after seventh straight loss | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game-center matchup identifies Tampa Bay Buccaneers as the home team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chargers-at-buccaneers-2026-reg-13?tab=overview",
+          "excerpts": [
+            "Los Angeles Chargers\n\nTampa Bay Buccaneers\n\nLos Angeles Chargers, POINTS PER GAME, 16.8, ranked 31st.\n\n16\\.8\n\n31ST\n\nPOINTS PER GAME\n\nTampa Bay Buccaneers, POINTS PER GAME, 22.3, ranked 14th.\n\n22\\.3"
+          ],
+          "title": "Los Angeles Chargers at Tampa Bay Buccaneers 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists Chargers at Buccaneers for Sunday, December 6. With the stated current date of December 1, the scheduled game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "* [Chargers at Buccaneers, Sunday, December 6th, 1:00 PM, CBS](https://www.nfl.com/games/chargers-at-buccaneers-2026-reg-13)\n  \n  LOCAL\n  \n  Los Angeles Chargers Team Logo CHARGERS\n  \n  Tampa Bay Buccaneers Team Logo BUCCANEERS\n  \n* * *\n  \n  LOCAL"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Week 12 scoreboard shows New England beating the Chargers 35-10 and lists Los Angeles at 1-10.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873093",
+          "excerpts": [
+            "6-5 , 3-4 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Patriots](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots) NE |0 |21 |7 |7 |35 |\n|[Chargers](https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers) LAC |7 |0 |3 |0 |10 |\n\n[](https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers)\n\n[Los Angeles Chargers Chargers LAC](https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers)\n\n1-10 , 0-6 Home\n\n10\n\n1-10 , 0-6 Home\n\n# New England Patriots @ Los Angeles Chargers"
+          ],
+          "title": "Patriots 35-10 Chargers (Nov 29, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Week 12 scoreboard shows Carolina beating Tampa Bay 38-20 and lists the Buccaneers at 3-8.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers",
+          "excerpts": [
+            "6-5 , 4-2 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Panthers](https://www.espn.com/nfl/team/_/name/car/carolina-panthers) CAR |3 |14 |14 |7 |38 |\n|[Buccaneers](https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) TB |0 |7 |13 |0 |20 |\n\n[](https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers)\n\n[Tampa Bay Buccaneers Buccaneers TB](https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers)\n\n3-8 , 1-5 Home\n\n20\n\n3-8 , 1-5 Home\n\n# Carolina Panthers @ Tampa Bay Buccaneers"
+          ],
+          "title": "Panthers 38-20 Buccaneers (Nov 30, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Week 12 highlight entry describes Hampton\u2019s game against New England as 119 total yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/patriots-at-chargers-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Los Angeles Chargers\n\nLOS ANGELES\n\nCHARGERS\n\nHidden Score\n\nFinal\n\nWEEK 12\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n## HIGHLIGHTS\n\n6:00\n\nGAME HIGHLIGHT\n\nPatriots vs. Chargers highlights | Week 12 5:02\n\nTEAM HIGHLIGHT\n\nPatriots' top plays vs. Chargers | Week 12 0:26\n\nIN GAME HIGHLIGHT\n\nCharles Woods\u2019 second INT of 2026 season results in 45-yard return at SoFi Stadium 2:54\n\nPLAYER HIGHLIGHT\n\nRhamondre Stevenson's best plays from 140-total yard, 4-TD game vs. Chargers | Week 12 1:54\n\nPLAYER HIGHLIGHT\n\nOmarion Hampton best plays from 119-total yard, 1-TD game vs. Patriots | Week 12 0:26\n\nIN GAME HIGHLIGHT\n\nRhamondre Stevenson becomes first Patriot since Jonas Gray in 2014 to score four TDs in one game 0:21\n\nIN GAME HIGHLIGHT\n\nEli Raridon\u2019s third catch of game gets him up to a career-high 69 yards on the day 0:24"
+          ],
+          "title": "New England Patriots at Los Angeles Chargers 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The Week 12 recap states that Irving rushed for 144 yards and two touchdowns against Carolina.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873094",
+          "excerpts": [
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) had 144 yards rushing and two TDs but [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) struggled"
+          ],
+          "title": "Panthers 38-20 Buccaneers (Nov 30, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The 2026 regular-season statistics list Herbert with 1,851 passing yards, eight touchdowns, and 11 interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/_/id/4038941/justin-herbert",
+          "excerpts": [
+            "|vs AFC |111 |184 |60\\.3 |1,196 |6\\.5 |6 |6 |58 |30 |76\\.7 |34 |189 |5\\.6 |2 |23 |\n|Nov |64 |94 |68\\.1 |710 |7\\.6 |3 |3 |58 |18 |87\\.6 |20 |105 |5\\.3 |2 |22 |\n\n### 2026 Passing\n\n[See All](https://www.espn.com/nfl/player/stats/_/id/4038941/justin-herbert)\n\n|Stats |\n| --- |\n|Regular Season |\n|Projected |\n|Last 5 Games |\n|Career |"
+          ],
+          "title": "Justin Herbert - Los Angeles Chargers Quarterback - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "Hampton\u2019s season totals before Week 12 were 563 rushing yards and four touchdowns; his Week 12 line added 100 rushing yards and one touchdown, producing 663 yards and five touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/omarion-hampton/stats",
+          "excerpts": [
+            "|2026 |Los Angeles Chargers |10 |9 |138 |563 |4\\.1 |4 |13 |67 |5\\.2 |18 |0 |3 |2 |\n|TOTAL | |19 |15 |262 |1108 |4\\.2 |8 |45 |259 |5\\.6 |22 |1 |4 |2 |"
+          ],
+          "title": "Omarion Hampton Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/omarion-hampton/stats/logs/2026",
+          "excerpts": [
+            "|2 |08/20/2026 |49ers |L 17 - 41 |1 |\\-1 |\\-1 |\\-1 |0 | | | | | | | |\n|1 |08/13/2026 |@Texans |W 27 - 7 | | | | | | | | | | | | |\n\n### Regular Season\n\n|WK |Game Date |OPP |RESULT |ATT |YDS |AVG |LNG |TD |REC |YDS |AVG |LNG |TD |FUM |LOST |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|12 |11/29/2026 |Patriots |L 10 - 35 |22 |100 |4\\.6 |24 |1 |2 |19 |9\\.5 |16 |0 | | |\n|11 |11/22/2026 |Jets |L 24 - 27 |14 |89 |6\\.4 |36 |0 |1 |4 |4 |4 |0 | | |\n|10 |11/16/2026 |@Ravens |W 23 - 20 |22 |105 |4\\.8 |19 |1 |1 |0 |0 |0 |0 |1 |0 |"
+          ],
+          "title": "Omarion Hampton 2026 Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "Irving\u2019s season totals before Week 12 were 893 rushing yards and eight touchdowns; his Week 12 performance added 144 yards and two touchdowns, producing 1,037 yards and 10 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.pro-football-reference.com/teams/tam/2026.htm",
+          "excerpts": [
+            "|1 |[Bucky Irving](https://www.pro-football-reference.com/players/I/IrviBu00.htm) |24 |RB |10 |10 |185 |893 |8 |45 |51\\.9 |72 |4\\.8 |89\\.3 |18\\.5 |32 |25 |138 |5\\.5 |1 |7 |43\\.8 |22 |2\\.5 |13\\.8 |78\\.1 |4\\.3 |210 |4\\.9 |1031 |9 |4 | |"
+          ],
+          "title": "2026 Tampa Bay Buccaneers Rosters, Stats, Schedule, Team Draftees, Injury Reports | Pro-Football-Reference.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873094",
+          "excerpts": [
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) had 144 yards rushing and two TDs but [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) struggled"
+          ],
+          "title": "Panthers 38-20 Buccaneers (Nov 30, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "players_to_watch",
+      "players_to_watch.1",
+      "players_to_watch.2",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Bucky Irving has 1,037 rushing yards and 10 rushing touchdowns this season. His 3-8 Buccaneers host the 1-10 Chargers in Tampa Bay. Both teams hope to rebound after Week 12 losses! Chargers back Omarion Hampton has 663 rushing yards and 5 rushing touchdowns.",
+    "big_words": [
+      {
+        "word": "rebound",
+        "definition": "To do better after something goes wrong.",
+        "example": "Omar hoped to rebound after dropping his zoo map."
+      }
+    ],
+    "opener": "Start with the star player to watch and his numbers this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1097,
+        "output": 191
+      }
+    ]
+  }
+}

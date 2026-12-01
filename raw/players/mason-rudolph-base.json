@@ -1,0 +1,175 @@
+{
+  "run_id": "trun_415f3f698c1f435bb75546862bda9f42",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 114.1,
+  "input": {
+    "player": "Mason Rudolph",
+    "team": "Pittsburgh Steelers",
+    "position": "Quarterback",
+    "season": 2026
+  },
+  "content": {
+    "college": "Oklahoma State",
+    "fun_facts": [
+      "Mason Rudolph grew up in Virginia before his family moved to South Carolina.",
+      "In high school, Mason Rudolph played basketball, was a big rebounder, and averaged about 10 points a game.",
+      "As a senior, Mason Rudolph led Northwestern to a 15\u20130 record and passed for eight touchdowns in the state title game.",
+      "Mason Rudolph set Oklahoma State passing records, including 13,618 career passing yards, 4,904 passing yards in a season, and 92 career passing touchdowns.",
+      "Mason Rudolph won the Johnny Unitas Golden Arm Award and finished the 2017 regular season as the FBS leading passer with 4,553 yards."
+    ],
+    "draft": "2018, round 3, pick 76"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The biography identifies Oklahoma State as Mason Rudolph\u2019s college.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/3116407/mason-rudolph/1000",
+          "excerpts": [
+            "### Biography\n\nTeam [Pittsburgh Steelers](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers)\n\nPosition Quarterback\n\nHT/WT 6' 5\", 235 lbs\n\nBirthdate 7/17/1995 (30)\n\nCollege [Oklahoma State](https://www.espn.com/college-football/team/_/id/197/oklahoma-state-cowboys)\n\nDraft Info 2018: Rd 3, Pk 76 (PIT)\n\nStatus Active\n\nExperience 8th Season"
+          ],
+          "title": "Mason Rudolph Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages describe Rudolph\u2019s move from Virginia to South Carolina, his basketball play and high-school scoring, his undefeated senior season and state-title performance, Oklahoma State passing records, and his Johnny Unitas Award and FBS-leading passing total.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/21262748/how-bedlam-became-matchup-college-football-best-qbs-baker-mayfield-mason-rudolph",
+          "excerpts": [
+            "At the beginning of high school, neither Mason Rudolph nor Baker Mayfield looked like future star college QBs.\n\nRudolph grew up in Virginia before his family moved to South Carolina.",
+            "As a senior, Rudolph led Northwestern to a 15-0 record and passed for eight touchdowns in a 62-35 victory in the state title game."
+          ],
+          "title": "How Bedlam became the matchup of college football's best QBs - ESPN"
+        },
+        {
+          "url": "https://www.ncaa.com/news/football/article/2017-12-07/5-questions-oklahoma-states-mason-rudolph-his-famous-social-media",
+          "excerpts": [
+            "**NCAA.com: What is your hidden talent?**\n\nMR: \u201cI enjoy playing basketball. I'm pretty good, I can hang with the guys on the team. They kind of look at me as the white quarterback. I get physical down low. In high school I was a big rebounder, averaged like 10 points a game so I can still score and play with those guys. I can\u2019t think of anything else right now."
+          ],
+          "title": "One-on-one with Oklahoma State's Mason Rudolph | NCAA.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/steelers-ranked-mason-rudolph-among-draft-s-top-qbs-0ap3000000930369",
+          "excerpts": [
+            "In three seasons as Oklahoma State's starter, Rudolph compiled a bevy of school records, including career passing yards (13,618), single-season passing yards (4,904) and career passing TDs (92). Rudolph is an excellent deep-ball thrower but has questions about his mobility, mechanics and whether he can succeed outside of OK State's system."
+          ],
+          "title": "Steelers ranked Mason Rudolph among draft's top QBs | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/21621236/mason-rudolph-oklahoma-state-cowboys-beats-baker-mayfield-oklahoma-sooners-unitas-award",
+          "excerpts": [
+            "# Mason Rudolph beats out Baker Mayfield for Johnny Unitas Award\n\n* ESPN\n\nNov 30, 2017, 03:52 PM ET\n\n* Copy Link",
+            "Rudolph finished the regular season as the leading passer in the FBS, with 4,553 passing yards and an average of 379.4 yards per game.\n\n## Editor's Picks"
+          ],
+          "title": "Mason Rudolph beats out Baker Mayfield for Johnny Unitas Award - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The passage states that the Steelers selected Rudolph in the third round, 76th overall, of the 2018 NFL Draft.",
+      "citations": [
+        {
+          "url": "http://insider.espn.com/nfl/story/_/id/44236023/qb-mason-rudolph-reaches-2-year-deal-steelers-sources-say",
+          "excerpts": [
+            "The Steelers selected Rudolph in the third round (76th overall) of the 2018 NFL draft after trading their third-round (79th overall) and seventh-round (220th overall) picks to the [Seattle Seahawks](http://insider.espn.com/nfl/team/_/name/sea/seattle-seahawks) to move up three spots. Rudolph was the sixth quarterback selected in 2018."
+          ],
+          "title": "QB Mason Rudolph reaches 2-year deal with Steelers, sources say - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The passage says Rudolph grew up in Virginia before his family moved to South Carolina.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/21262748/how-bedlam-became-matchup-college-football-best-qbs-baker-mayfield-mason-rudolph",
+          "excerpts": [
+            "At the beginning of high school, neither Mason Rudolph nor Baker Mayfield looked like future star college QBs.\n\nRudolph grew up in Virginia before his family moved to South Carolina."
+          ],
+          "title": "How Bedlam became the matchup of college football's best QBs - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "In his answer about a hidden talent, Rudolph says he enjoys basketball and recalls being a high-school rebounder who averaged about 10 points per game.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2017-12-07/5-questions-oklahoma-states-mason-rudolph-his-famous-social-media",
+          "excerpts": [
+            "**NCAA.com: What is your hidden talent?**\n\nMR: \u201cI enjoy playing basketball. I'm pretty good, I can hang with the guys on the team. They kind of look at me as the white quarterback. I get physical down low. In high school I was a big rebounder, averaged like 10 points a game so I can still score and play with those guys. I can\u2019t think of anything else right now."
+          ],
+          "title": "One-on-one with Oklahoma State's Mason Rudolph | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The passage says Rudolph led Northwestern to a 15\u20130 record and passed for eight touchdowns in the state-title victory.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/21262748/how-bedlam-became-matchup-college-football-best-qbs-baker-mayfield-mason-rudolph",
+          "excerpts": [
+            "As a senior, Rudolph led Northwestern to a 15-0 record and passed for eight touchdowns in a 62-35 victory in the state title game."
+          ],
+          "title": "How Bedlam became the matchup of college football's best QBs - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The passage lists Oklahoma State records Rudolph compiled, including 13,618 career passing yards, 4,904 passing yards in one season, and 92 career passing touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/steelers-ranked-mason-rudolph-among-draft-s-top-qbs-0ap3000000930369",
+          "excerpts": [
+            "In three seasons as Oklahoma State's starter, Rudolph compiled a bevy of school records, including career passing yards (13,618), single-season passing yards (4,904) and career passing TDs (92). Rudolph is an excellent deep-ball thrower but has questions about his mobility, mechanics and whether he can succeed outside of OK State's system."
+          ],
+          "title": "Steelers ranked Mason Rudolph among draft's top QBs | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The article identifies Rudolph as the Johnny Unitas Award winner and says he finished the regular season as the FBS leading passer with 4,553 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/21621236/mason-rudolph-oklahoma-state-cowboys-beats-baker-mayfield-oklahoma-sooners-unitas-award",
+          "excerpts": [
+            "# Mason Rudolph beats out Baker Mayfield for Johnny Unitas Award\n\n* ESPN\n\nNov 30, 2017, 03:52 PM ET\n\n* Copy Link",
+            "Rudolph finished the regular season as the leading passer in the FBS, with 4,553 passing yards and an average of 379.4 yards per game.\n\n## Editor's Picks"
+          ],
+          "title": "Mason Rudolph beats out Baker Mayfield for Johnny Unitas Award - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "draft",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

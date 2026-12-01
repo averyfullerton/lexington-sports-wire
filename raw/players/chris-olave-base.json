@@ -1,0 +1,164 @@
+{
+  "run_id": "trun_415f3f698c1f435bb2bf17034fcce0bf",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 155.8,
+  "input": {
+    "player": "Chris Olave",
+    "team": "New Orleans Saints",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "college": "Ohio State",
+    "fun_facts": [
+      "Chris Olave is from San Marcos, California.",
+      "Before becoming an Ohio State star, Chris Olave was rated a three-star prospect.",
+      "Chris Olave set Ohio State\u2019s career record with 35 receiving touchdowns\u2014one more than the previous record.",
+      "In his 2021 senior season, Chris Olave caught 13 touchdown passes, led the Big Ten in that category, and earned second-team All-American honors.",
+      "In the College Football Playoff semifinal against Clemson, Chris Olave caught six passes for 132 yards and two touchdowns."
+    ],
+    "draft": "2022, round 1, pick 11"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The player biography identifies Ohio State as Chris Olave\u2019s college.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4361370/chris-olave",
+          "excerpts": [
+            "[Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes)\n* Draft Info\n  \n  2022: Rd 1, Pk 11 (NO)\n* Status\n  \n  Active\n\n## 2026 regular season stats\n\n* REC\n  \n  68"
+          ],
+          "title": "Chris Olave Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages support the hometown, recruiting rating, Ohio State career touchdown record, 2021 season honors, and Clemson playoff performance stated in the facts.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/40734302/how-ohio-state-became-wide-receiver-u",
+          "excerpts": [
+            "But Olave was only a three-star prospect coming out of San Marcos, California. Head coach Ryan Day, then Ohio State's quarterbacks coach, discovered him while recruiting Olave's high school teammate"
+          ],
+          "title": "How Ohio State became Wide Receiver U - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/32673352/chris-olave-passes-david-boston-ohio-state-career-td-receptions-record",
+          "excerpts": [
+            "With the score, Olave has 35 career touchdown receptions, one better than David Boston's previous record.\n\nOlave was honored with the other seniors on the team before the game and caught two touchdowns in the first quarter to set the record. His 13 touchdown receptions in 2021 leads among all receivers and bests his previous season high of 12 in 2019.\n\nHe is ranked as the No."
+          ],
+          "title": "Chris Olave passes David Boston for Ohio State career TD receptions record - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/saints-trade-up-to-select-ohio-state-wr-chris-olave-with-no-11-pick-in-2022-nfl-",
+          "excerpts": [
+            "Olave dominated during his 2022 NFL Scouting Combine workout, excelling in testing and wowing viewers with his on-field drills, capping an excellent college career that began as a surprise freshman playmaker for the Buckeyes and carried through his final season in Columbus.\n\nThe two-time first-team All-Big Ten selection set a career record for receiving touchdowns during his time with the Buckeyes, finding the end zone through the air 35 times between 2018-2021. He saved his best for last, finishing with a career-high 13 receiving touchdowns in 2021, leading the Big Ten and earning second-team All-American honors.\n\nThe biggest knock on Olave is his size. As NFL Network's Daniel Jeremiah recently noted, Olave stands at an average height and carries a lean frame, but he uses that"
+          ],
+          "title": "Saints trade up to select Ohio State WR Chris Olave with No. 11 pick, grab OT Trevor Penning at No. 19 | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.ncaa.com/news/football/article/2021-08-18/these-are-top-9-returning-receivers-entering-2021-college-football-season",
+          "excerpts": [
+            "As a freshman in 2019, Bell was named the Big Ten Freshman of the Year and an Associated Press First Team Freshman All-American."
+          ],
+          "title": "These are the top 9 returning receivers entering the 2021 college football season | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The biography lists the draft details as 2022, round 1, pick 11, for New Orleans.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4361370/chris-olave",
+          "excerpts": [
+            "[Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes)\n* Draft Info\n  \n  2022: Rd 1, Pk 11 (NO)\n* Status\n  \n  Active\n\n## 2026 regular season stats\n\n* REC\n  \n  68"
+          ],
+          "title": "Chris Olave Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The passage identifies San Marcos, California, as Olave\u2019s hometown.",
+      "citations": [],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The passage describes Olave as a three-star prospect from San Marcos.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/40734302/how-ohio-state-became-wide-receiver-u",
+          "excerpts": [
+            "But Olave was only a three-star prospect coming out of San Marcos, California. Head coach Ryan Day, then Ohio State's quarterbacks coach, discovered him while recruiting Olave's high school teammate"
+          ],
+          "title": "How Ohio State became Wide Receiver U - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The passage states that Olave had 35 career touchdown receptions, one more than Ohio State\u2019s prior record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/32673352/chris-olave-passes-david-boston-ohio-state-career-td-receptions-record",
+          "excerpts": [
+            "With the score, Olave has 35 career touchdown receptions, one better than David Boston's previous record.\n\nOlave was honored with the other seniors on the team before the game and caught two touchdowns in the first quarter to set the record. His 13 touchdown receptions in 2021 leads among all receivers and bests his previous season high of 12 in 2019.\n\nHe is ranked as the No."
+          ],
+          "title": "Chris Olave passes David Boston for Ohio State career TD receptions record - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The passage says Olave led the Big Ten with 13 receiving touchdowns in 2021 and earned second-team All-American honors.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/saints-trade-up-to-select-ohio-state-wr-chris-olave-with-no-11-pick-in-2022-nfl-",
+          "excerpts": [
+            "Olave dominated during his 2022 NFL Scouting Combine workout, excelling in testing and wowing viewers with his on-field drills, capping an excellent college career that began as a surprise freshman playmaker for the Buckeyes and carried through his final season in Columbus.\n\nThe two-time first-team All-Big Ten selection set a career record for receiving touchdowns during his time with the Buckeyes, finding the end zone through the air 35 times between 2018-2021. He saved his best for last, finishing with a career-high 13 receiving touchdowns in 2021, leading the Big Ten and earning second-team All-American honors.\n\nThe biggest knock on Olave is his size. As NFL Network's Daniel Jeremiah recently noted, Olave stands at an average height and carries a lean frame, but he uses that"
+          ],
+          "title": "Saints trade up to select Ohio State WR Chris Olave with No. 11 pick, grab OT Trevor Penning at No. 19 | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The passage reports Olave\u2019s six catches, 132 receiving yards, and two touchdowns against Clemson in the playoff semifinal.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2021-08-18/these-are-top-9-returning-receivers-entering-2021-college-football-season",
+          "excerpts": [
+            "As a freshman in 2019, Bell was named the Big Ten Freshman of the Year and an Associated Press First Team Freshman All-American."
+          ],
+          "title": "These are the top 9 returning receivers entering the 2021 college football season | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "draft",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "run_id": "trun_1714e31eeb204d328523543b89baf097",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 106.5,
+  "input": {
+    "away_team": "Cincinnati Bengals",
+    "home_team": "Cleveland Browns",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "away_record": "8-3",
+    "away_team": "Cincinnati Bengals",
+    "storyline": "This is an AFC North matchup between division-leading Cincinnati (8-3) and third-place Cleveland (6-5), with Pittsburgh (7-4) between them in the standings.",
+    "matchup_notes": [
+      "The Bengals are first in the AFC North at 8-3; the Browns are third at 6-5, behind Pittsburgh (7-4).",
+      "Cincinnati beat the New Orleans Saints 19-9 in Week 12.",
+      "Cleveland lost to the Las Vegas Raiders 16-13 in Week 12.",
+      "The Bengals average 28.8 points per game, sixth in the NFL; the Browns average 18.3, 29th."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "3,236 passing yards, 30 TD, 6 INT",
+        "team": "Cincinnati Bengals",
+        "name": "Joe Burrow"
+      },
+      {
+        "stat_line": "924 receiving yards, 70 receptions, 7 TD",
+        "team": "Cincinnati Bengals",
+        "name": "Ja'Marr Chase"
+      },
+      {
+        "stat_line": "2,388 passing yards, 8 TD, 4 INT",
+        "team": "Cleveland Browns",
+        "name": "Deshaun Watson"
+      },
+      {
+        "stat_line": "596 receiving yards, 50 receptions, 4 TD",
+        "team": "Cleveland Browns",
+        "name": "Harold Fannin Jr."
+      }
+    ],
+    "home_record": "6-5",
+    "home_team": "Cleveland Browns",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The game listing gives Cincinnati a record of 8 wins, 3 losses, and 0 ties before the matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bengals-at-browns-2026-reg-13?tab=preview",
+          "excerpts": [
+            "8-3 8 wins, 3 losses, 0 ties"
+          ],
+          "title": "Cincinnati Bengals at Cleveland Browns 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game listing identifies the visiting team as the Cincinnati Bengals.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bengals-at-browns-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Cincinnati Bengals CIN Cincinnati Bengals BENGALS Cincinnati Bengals CINCINNATI BENGALS 8-3"
+          ],
+          "title": "Cincinnati Bengals at Cleveland Browns 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The AFC North standings place Cincinnati first at 8-3, Pittsburgh second at 7-4, and Cleveland third at 6-5, making the divisional positioning relevant to this matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/",
+          "excerpts": [
+            "AFC NORTH | W | L | T | PCT | PF | PA | Net Pts | Home | Road | Div | Pct | Conf | Pct | Non-Conf | Strk | Last 5 | | [Cincinnati Bengals Bengals](https://www.nfl.com/teams/cincinnati-bengals/) | 8 | 3 | 0 | 0.727 | 317 | 224 | 93 | 4 - 1 - 0 | 4 - 2 - 0 | 2 - 1 - 0 | 0.667 | 5 - 2 - 0 | 0.714 | 3 - 1 - 0 | 1W | 4 - 1 - 0 | | [Pittsburgh Steelers Steelers](https://www.nfl.com/teams/pittsburgh-steelers/) | 7 | 4 | 0 | 0.636 | 241 | 206 | 35 | 5 - 0 - 0 | 2 - 4 - 0 | 2 - 2 - 0 | 0.500 | 4 - 3 - 0 | 0.571 | 3 - 1 - 0 | 1W | 3 - 2 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited standings show both teams' divisional positions and records. The Week 12 results show Cincinnati's win over New Orleans and Cleveland's loss to Las Vegas. The game preview lists each team's points-per-game average and NFL ranking.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/",
+          "excerpts": [
+            "AFC NORTH | W | L | T | PCT | PF | PA | Net Pts | Home | Road | Div | Pct | Conf | Pct | Non-Conf | Strk | Last 5 | | [Cincinnati Bengals Bengals](https://www.nfl.com/teams/cincinnati-bengals/) | 8 | 3 | 0 | 0.727 | 317 | 224 | 93 | 4 - 1 - 0 | 4 - 2 - 0 | 2 - 1 - 0 | 0.667 | 5 - 2 - 0 | 0.714 | 3 - 1 - 0 | 1W | 4 - 1 - 0 | | [Pittsburgh Steelers Steelers](https://www.nfl.com/teams/pittsburgh-steelers/) | 7 | 4 | 0 | 0.636 | 241 | 206 | 35 | 5 - 0 - 0 | 2 - 4 - 0 | 2 - 2 - 0 | 0.500 | 4 - 3 - 0 | 0.571 | 3 - 1 - 0 | 1W | 3 - 2 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games?remove_header",
+          "excerpts": [
+            "Cincinnati Bengals 19, New Orleans Saints 9"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+          "excerpts": [
+            "### Sunday Night Football\n\n* [Raiders 16, Browns 13, FINAL, Sunday, November 29th](https://www.nfl.com/games/raiders-at-browns-2026-reg-12)\n  \n  Final\n  \n  Las Vegas Raiders Team Logo RAIDERS 5-7\n  \n  Hidden Score\n  \n  Cleveland Browns Team Logo BROWNS 6-5\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/raiders-at-browns-2026-reg-12)\n\nMNF football logo\n\n### Monday Night Football\n\n* [Panthers 38, Buccaneers 20, FINAL, Monday, November 30th](https://www.nfl.com/games/panthers-at-buccaneers-2026-reg-12)\n  \n  Final"
+          ],
+          "title": "NFL Week 12 Schedule 2026: Games, Times, Matchups & Tickets"
+        },
+        {
+          "url": "https://www.nfl.com/games/bengals-at-browns-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Cincinnati Bengals, POINTS PER GAME, 28.8, ranked 6th. 28\\.8 6TH POINTS PER GAME Cleveland Browns, POINTS PER GAME, 18.3, ranked 29th"
+          ],
+          "title": "Cincinnati Bengals at Cleveland Browns 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The official matchup preview lists the passing and receiving leaders with their season-to-date yards, touchdowns, and interceptions or receptions. Player profile headings give the full names used here.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bengals-at-browns-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Burrow 3236 YDS 73\\.4%CMP 30TD 6INT](https://www.nfl.com/players/joe-burrow/stats)",
+            "Chase 924 YDS 70REC 7TD 13\\.2AVG](https://www.nfl.com/players/jamarr-chase/stats)",
+            "Watson 2388 YDS 65%CMP 8TD 4INT](https://www.nfl.com/players/deshaun-watson/stats)",
+            "Fannin 596 YDS 50REC 4TD 11\\.9AVG](https://www.nfl.com/players/harold-fannin-jr/stats)"
+          ],
+          "title": "Cincinnati Bengals at Cleveland Browns 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/joe-burrow/stats",
+          "excerpts": [
+            "# Joe Burrow Stats Summary | NFL.com\n\n# Joe Burrow\n\nQB \u2022 \\#9\n\n[Cincinnati Bengals](https://www.nfl.com/teams/cincinnati-bengals/)\n\n### active\n\n* [Info](https://www.nfl.com/players/joe-burrow/)"
+          ],
+          "title": "Joe Burrow Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/ja-marr-chase/stats/logs/2026",
+          "excerpts": [
+            "# Ja'Marr Chase 2026 Logs Stats | NFL.com\n\n# Ja'Marr Chase\n\nWR \u2022 \\#1\n\n[Cincinnati Bengals](https://www.nfl.com/teams/cincinnati-bengals/)\n\n### active"
+          ],
+          "title": "Ja'Marr Chase 2026 Logs Stats | NFL.com"
+        },
+        {
+          "url": "https://amp.nfl.com/players/deshaun-watson/stats",
+          "excerpts": [
+            "# Deshaun Watson Stats Summary | NFL.com\n\n# Deshaun Watson\n\nQB \u2022 \\#4\n\n[Cleveland Browns](https://amp.nfl.com/teams/cleveland-browns/)\n\n### active"
+          ],
+          "title": "Deshaun Watson Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/harold-fannin-jr/stats/logs/2026",
+          "excerpts": [
+            "# Harold Fannin Jr. 2026 Logs Stats | NFL.com\n\n# Harold Fannin Jr.\n\nTE \u2022 \\#44\n\n[Cleveland Browns](https://www.nfl.com/teams/cleveland-browns/)\n\n### active"
+          ],
+          "title": "Harold Fannin Jr. 2026 Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game listing gives Cleveland a record of 6 wins, 5 losses, and 0 ties before the matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bengals-at-browns-2026-reg-13?tab=preview",
+          "excerpts": [
+            "6-5 6 wins, 5 losses, 0 ties"
+          ],
+          "title": "Cincinnati Bengals at Cleveland Browns 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game listing identifies the home team as the Cleveland Browns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bengals-at-browns-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Cleveland Browns CLE Cleveland Browns BROWNS Cleveland Browns CLEVELAND BROWNS 6-5"
+          ],
+          "title": "Cincinnati Bengals at Cleveland Browns 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists Bengals at Browns for December 6. The supplied current date is December 1, so the scheduled game has not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "Bengals at Browns, Sunday, December 6th, 1:00 PM, CBS"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The standings list Cincinnati at 8-3, Pittsburgh at 7-4, and Cleveland at 6-5 in the AFC North.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/",
+          "excerpts": [
+            "AFC NORTH | W | L | T | PCT | PF | PA | Net Pts | Home | Road | Div | Pct | Conf | Pct | Non-Conf | Strk | Last 5 | | [Cincinnati Bengals Bengals](https://www.nfl.com/teams/cincinnati-bengals/) | 8 | 3 | 0 | 0.727 | 317 | 224 | 93 | 4 - 1 - 0 | 4 - 2 - 0 | 2 - 1 - 0 | 0.667 | 5 - 2 - 0 | 0.714 | 3 - 1 - 0 | 1W | 4 - 1 - 0 | | [Pittsburgh Steelers Steelers](https://www.nfl.com/teams/pittsburgh-steelers/) | 7 | 4 | 0 | 0.636 | 241 | 206 | 35 | 5 - 0 - 0 | 2 - 4 - 0 | 2 - 2 - 0 | 0.500 | 4 - 3 - 0 | 0.571 | 3 - 1 - 0 | 1W | 3 - 2 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Week 12 result states that Cincinnati beat New Orleans 19-9.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games?remove_header",
+          "excerpts": [
+            "Cincinnati Bengals 19, New Orleans Saints 9"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Week 12 schedule result shows Las Vegas defeating Cleveland 16-13.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-12",
+          "excerpts": [
+            "### Sunday Night Football\n\n* [Raiders 16, Browns 13, FINAL, Sunday, November 29th](https://www.nfl.com/games/raiders-at-browns-2026-reg-12)\n  \n  Final\n  \n  Las Vegas Raiders Team Logo RAIDERS 5-7\n  \n  Hidden Score\n  \n  Cleveland Browns Team Logo BROWNS 6-5\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/raiders-at-browns-2026-reg-12)\n\nMNF football logo\n\n### Monday Night Football\n\n* [Panthers 38, Buccaneers 20, FINAL, Monday, November 30th](https://www.nfl.com/games/panthers-at-buccaneers-2026-reg-12)\n  \n  Final"
+          ],
+          "title": "NFL Week 12 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The preview lists Cincinnati at 28.8 points per game, ranked sixth, and Cleveland at 18.3, ranked 29th.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bengals-at-browns-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Cincinnati Bengals, POINTS PER GAME, 28.8, ranked 6th. 28\\.8 6TH POINTS PER GAME Cleveland Browns, POINTS PER GAME, 18.3, ranked 29th"
+          ],
+          "title": "Cincinnati Bengals at Cleveland Browns 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The matchup preview lists Burrow with 3,236 passing yards, 30 touchdowns, and 6 interceptions; the player profile identifies him as Joe Burrow.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bengals-at-browns-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Burrow 3236 YDS 73\\.4%CMP 30TD 6INT](https://www.nfl.com/players/joe-burrow/stats)"
+          ],
+          "title": "Cincinnati Bengals at Cleveland Browns 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/joe-burrow/stats",
+          "excerpts": [
+            "# Joe Burrow Stats Summary | NFL.com\n\n# Joe Burrow\n\nQB \u2022 \\#9\n\n[Cincinnati Bengals](https://www.nfl.com/teams/cincinnati-bengals/)\n\n### active\n\n* [Info](https://www.nfl.com/players/joe-burrow/)"
+          ],
+          "title": "Joe Burrow Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The matchup preview lists Chase with 924 receiving yards, 70 receptions, and 7 touchdowns; the player profile gives his full name as Ja'Marr Chase.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bengals-at-browns-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Chase 924 YDS 70REC 7TD 13\\.2AVG](https://www.nfl.com/players/jamarr-chase/stats)"
+          ],
+          "title": "Cincinnati Bengals at Cleveland Browns 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/ja-marr-chase/stats/logs/2026",
+          "excerpts": [
+            "# Ja'Marr Chase 2026 Logs Stats | NFL.com\n\n# Ja'Marr Chase\n\nWR \u2022 \\#1\n\n[Cincinnati Bengals](https://www.nfl.com/teams/cincinnati-bengals/)\n\n### active"
+          ],
+          "title": "Ja'Marr Chase 2026 Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "The matchup preview lists Watson with 2,388 passing yards, 8 touchdowns, and 4 interceptions; the player profile identifies him as Deshaun Watson.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bengals-at-browns-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Watson 2388 YDS 65%CMP 8TD 4INT](https://www.nfl.com/players/deshaun-watson/stats)"
+          ],
+          "title": "Cincinnati Bengals at Cleveland Browns 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://amp.nfl.com/players/deshaun-watson/stats",
+          "excerpts": [
+            "# Deshaun Watson Stats Summary | NFL.com\n\n# Deshaun Watson\n\nQB \u2022 \\#4\n\n[Cleveland Browns](https://amp.nfl.com/teams/cleveland-browns/)\n\n### active"
+          ],
+          "title": "Deshaun Watson Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.3",
+      "reasoning": "The matchup preview lists Fannin with 596 receiving yards, 50 receptions, and 4 touchdowns; the player profile identifies him as Harold Fannin Jr.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bengals-at-browns-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Fannin 596 YDS 50REC 4TD 11\\.9AVG](https://www.nfl.com/players/harold-fannin-jr/stats)"
+          ],
+          "title": "Cincinnati Bengals at Cleveland Browns 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/harold-fannin-jr/stats/logs/2026",
+          "excerpts": [
+            "# Harold Fannin Jr. 2026 Logs Stats | NFL.com\n\n# Harold Fannin Jr.\n\nTE \u2022 \\#44\n\n[Cleveland Browns](https://www.nfl.com/teams/cleveland-browns/)\n\n### active"
+          ],
+          "title": "Harold Fannin Jr. 2026 Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "game_was_played",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "30 touchdown passes! That\u2019s how many Joe Burrow has for the Cincinnati Bengals this season. The 8-3 Bengals visit the 6-5 Cleveland Browns in Cleveland. Cincinnati is first in the AFC North. The third-place Browns are chasing the teams ahead of them!",
+    "big_words": [
+      {
+        "word": "chasing",
+        "definition": "Trying to catch up to someone or something.",
+        "example": "Mateo went chasing a butterfly through the garden."
+      }
+    ],
+    "opener": "Start with a striking number from this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1125,
+        "output": 142
+      }
+    ]
+  }
+}

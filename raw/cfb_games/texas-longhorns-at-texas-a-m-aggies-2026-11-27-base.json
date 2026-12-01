@@ -1,0 +1,507 @@
+{
+  "run_id": "trun_bd5aff7f279040eaa59e69fb037717f0",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 218.8,
+  "input": {
+    "away_team": "Texas Longhorns",
+    "home_team": "Texas A&M Aggies",
+    "game_date": "2026-11-27",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Texas Longhorns",
+    "key_plays": [
+      "Q1 9:49: Gianni Spetic 54-yard field goal put Texas ahead 3-0.",
+      "Q2 11:57: Arch Manning 3-yard touchdown pass to Cam Coleman; Texas led 10-0.",
+      "Q2 0:00: David Olano 52-yard field goal cut Texas\u2019s lead to 10-3 at halftime.",
+      "Q3 4:02: David Olano 35-yard field goal brought Texas A&M within 13-6.",
+      "Q4 5:19: Gianni Spetic 42-yard field goal extended Texas\u2019s lead to 16-6."
+    ],
+    "away_score": 16,
+    "storyline": "Texas\u2019s win clinched a place in the SEC Championship Game against Georgia. It was the Longhorns\u2019 fourth straight victory over Texas A&M.",
+    "top_performers": [
+      {
+        "stat_line": "18 of 34, 143 yards, 1 TD, 1 INT",
+        "team": "Texas Longhorns",
+        "name": "Arch Manning"
+      },
+      {
+        "stat_line": "22 of 35, 201 yards",
+        "team": "Texas A&M Aggies",
+        "name": "Brady Hart"
+      },
+      {
+        "stat_line": "7 receptions, 120 yards",
+        "team": "Texas A&M Aggies",
+        "name": "Aaron Gregory"
+      },
+      {
+        "stat_line": "4 receptions, 37 yards, 1 TD",
+        "team": "Texas Longhorns",
+        "name": "Cam Coleman"
+      }
+    ],
+    "home_record_after": "4-8",
+    "tough_day": [
+      {
+        "stat_line": "33 yards on 25 carries, 1.3 yards per rush",
+        "team": "Texas A&M Aggies",
+        "name": "Texas A&M rushing offense"
+      },
+      {
+        "stat_line": "1 fumble lost",
+        "team": "Texas A&M Aggies",
+        "name": "Mario Craver"
+      }
+    ],
+    "away_record_after": "10-2",
+    "home_team": "Texas A&M Aggies",
+    "home_score": 6
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game summary gives the matchup a final score, and the score table identifies the result as Final.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604262",
+          "excerpts": [
+            "View All Scores\n\n  \n  ### Sports\n  \n  #### Fall\n  \n  #### Winter\n  \n  #### Spring\n  \n  #### Trending Sports"
+          ],
+          "title": "Texas vs Texas A&M Football Game Summary - November 27, 2026 | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856756",
+          "excerpts": [
+            "[](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n3\n\n[Texas Longhorns Texas TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n10-2 , 7-2 SEC\n\n16\n\n10-2 , 7-2 SEC\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Texas](https://www.espn.com/college-football/team/_/id/251/texas-longhorns) TEX |3 |7 |3 |3 |16 |\n|[Texas A&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) TA&M |0 |3 |3 |0 |6 |\n\n[](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies)\n\n[Texas A&M Aggies Texas A&M TA&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies)\n\n4-8 , 1-8 SEC\n\n6\n\n4-8 , 1-8 SEC\n\n## Texas Longhorns @ Texas A&M Aggies"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The matchup heading identifies Texas Longhorns as the visiting team and Texas A&M Aggies as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856756",
+          "excerpts": [
+            "Texas Longhorns @ Texas A&M Aggies"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The cited scoring summaries list the opening field goal and touchdown, the halftime field goal, the Aggies\u2019 third-quarter field goal, and Texas\u2019s late fourth-quarter field goal in game order.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856756/texas-texas-am",
+          "excerpts": [
+            "## David Olano kicks 35-yard field goal\n* 0:11\n  \n  ## Gianni Spetic kicks 33-yard field goal\n\n[## Arch Manning and No. 5 Texas grind past Texas A&M 16-6 to secure SEC title game spot \u2014 Texas coach Steve Sarkisian wanted to make sure his team wasn't looking ahead and was only focused on Texas A&M on Friday night. Nov 28, 2026, 05:41 am - AP](https://www.espn.com/college-football/recap/_/gameId/401856756)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nField Goal\n\n9:49 - 1st\n\n3\n\nTEX\n\n0\n\nTA&M\n\nGianni Spetic 54 Yd Field Goal\n\n4 plays, -4 yards, 0:51\n\n2nd Quarter\n\nTouchdown\n\n11:57 - 2nd\n\n10\n\nTEX\n\n0\n\nTA&M\n\nCam Coleman 3 Yd pass from Arch Manning (Gianni Spetic Kick)",
+            "Nov 28, 2026, 05:41 am - AP](https://www.espn.com/college-football/recap/_/gameId/401856756)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nField Goal\n\n9:49 - 1st\n\n3\n\nTEX\n\n0\n\nTA&M\n\nGianni Spetic 54 Yd Field Goal\n\n4 plays, -4 yards, 0:51\n\n2nd Quarter\n\nTouchdown\n\n11:57 - 2nd\n\n10\n\nTEX\n\n0\n\nTA&M\n\nCam Coleman 3 Yd pass from Arch Manning (Gianni Spetic Kick)"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856756/",
+          "excerpts": [
+            "TA&M\n\nCam Coleman 3 Yd pass from Arch Manning (Gianni Spetic Kick)\n\n12 plays, 88 yards, 6:02\n\nField Goal\n\n0:00 - 2nd\n\n10\n\nTEX\n\n3\n\nTA&M\n\nDavid Olano 52 Yd Field Goal\n\n9 plays, 43 yards, 1:38",
+            "3rd Quarter\n\nField Goal\n\n9:01 - 3rd\n\n13\n\nTEX\n\n3\n\nTA&M\n\nGianni Spetic 33 Yd Field Goal\n\n11 plays, 19 yards, 4:15\n\nField Goal\n\n4:02 - 3rd\n\n13\n\nTEX\n\n6\n\nTA&M\n\nDavid Olano 35 Yd Field Goal"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856756",
+          "excerpts": [
+            "Texas A&M couldn\u2019t cash in on the error and Texas got the ball back after a failed fourth-down attempt. Spetic, who made a 33-yard field goal in the third, extended the lead to 16-6 with a 42-yarder with about five minutes to go."
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final score is listed as Texas 16 and Texas A&M 6; Texas is the away team in this matchup.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604262",
+          "excerpts": [
+            "View All Scores\n\n  \n  ### Sports\n  \n  #### Fall\n  \n  #### Winter\n  \n  #### Spring\n  \n  #### Trending Sports"
+          ],
+          "title": "Texas vs Texas A&M Football Game Summary - November 27, 2026 | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856756",
+          "excerpts": [
+            "[](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n3\n\n[Texas Longhorns Texas TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n10-2 , 7-2 SEC\n\n16\n\n10-2 , 7-2 SEC\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Texas](https://www.espn.com/college-football/team/_/id/251/texas-longhorns) TEX |3 |7 |3 |3 |16 |\n|[Texas A&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) TA&M |0 |3 |3 |0 |6 |\n\n[](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies)\n\n[Texas A&M Aggies Texas A&M TA&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies)\n\n4-8 , 1-8 SEC\n\n6\n\n4-8 , 1-8 SEC\n\n## Texas Longhorns @ Texas A&M Aggies"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states Texas beat Texas A&M to clinch a spot in the SEC Championship Game, notes the Longhorns would meet Georgia, and says Texas had downed its archrival for a fourth straight time.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856756",
+          "excerpts": [
+            "COLLEGE STATION, Texas -- \u2014 [Arch Manning](http://www.espn.com/college-football/player/_/id/4870906/arch-manning) threw a touchdown pass early and [Gianni Spetic](http://www.espn.com/college-football/player/_/id/5092217/gianni-spetic) made two second-half field goals to help No. 5 Texas beat Texas A&M 16-6 on Friday night and clinch a spot in the Southeastern Conference championship game. The Longhorns (10-2, 7-2, No. 3 CFP) will meet top-ranked Georgia on Dec. 5 in Atlanta in their second trip to the title game in three seasons as an SEC school after downing their archrival for a fourth straight time. Texas lost to the Bulldogs 22-19 in overtime in the 2024 title game. The Longhorns entered the game needing a win to secure their spot in the game after [Ole Miss beat Mississippi State 41-17](https://apnews.com/article/mississippi-mississippi-state-college-football-score-6688a1e490e32b2515d53e8677e6c0ec) in the Egg Bowl earlier Friday."
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The recap and game-leader statistics provide Manning\u2019s passing line, Hart\u2019s completion and passing-yard totals, Gregory\u2019s receiving production, and Coleman\u2019s catches, yards, and touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50619461/texas-not-perfect-finds-way-again-win-texas-am",
+          "excerpts": [
+            "The Aggies (4-8, 1-8) held the Longhorns to season lows in points (16), yards (242) and yards per play (3.6). [Arch Manning](https://www.espn.com/college-football/player/_/id/4870906/arch-manning) had trouble finding a rhythm, going 18-of-34 for 143 yards with a touchdown and an interception while averaging a career-low 4.2 yards per pass attempt.",
+            "Texas held the Aggies' offense, led by quarterback [Brady Hart](https://www.espn.com/college-football/player/_/id/5295969/brady-hart) in his second career start, in check all evening with just 234 total yards."
+          ],
+          "title": "Texas 'not perfect' but finds way again in win at Texas A&M - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856756/texas-texas-am",
+          "excerpts": [
+            "Manning QB 18/34, 1 TD, 1 INT 143](https://www.espn.com/college-football/player/_/id/4870906/arch-manning)\n\nPassing Yards\n\n[201 B. Hart QB 22/35 201](https://www.espn.com/college-football/player/_/id/5295969/brady-hart)\n\nRushing Yards\n\n[50 M. Terry III RB 12 CAR 50](https://www.espn.com/college-football/player/_/id/5141729/michael-terry-iii)\n\nRushing Yards\n\n[21 K. Edwards RB 7 CAR 21](https://www.espn.com/college-football/player/_/id/5158975/kj-edwards)\n\nReceiving Yards\n\n[37 C. Coleman WR 4 REC, 1 TD 37](https://www.espn.com/college-football/player/_/id/5079376/cam-coleman)\n\nReceiving Yards\n\n[120 A.",
+            "TA&M\n\nGianni Spetic 54 Yd Field Goal\n\n4 plays, -4 yards, 0:51\n\n2nd Quarter\n\nTouchdown\n\n11:57 - 2nd\n\n10\n\nTEX\n\n0\n\nTA&M\n\nCam Coleman 3 Yd pass from Arch Manning (Gianni Spetic Kick)"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856756",
+          "excerpts": [
+            "Hart had a 30-yard throw to [Aaron Gregory](http://www.espn.com/college-football/player/_/id/5158998/aaron-gregory) on A&M\u2019s next drive to get the Aggies into scoring position.",
+            "Texas extended the lead to 10-0 when Manning capped a 12-play, 88-yard drive with a 3-yard touchdown pass to [Cam Coleman](http://www.espn.com/college-football/player/_/id/5079376/cam-coleman) early in the second quarter."
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final scoreboard lists Texas A&M at 4-8 after the loss.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856756",
+          "excerpts": [
+            "[](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n3\n\n[Texas Longhorns Texas TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n10-2 , 7-2 SEC\n\n16\n\n10-2 , 7-2 SEC\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Texas](https://www.espn.com/college-football/team/_/id/251/texas-longhorns) TEX |3 |7 |3 |3 |16 |\n|[Texas A&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) TA&M |0 |3 |3 |0 |6 |\n\n[](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies)\n\n[Texas A&M Aggies Texas A&M TA&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies)\n\n4-8 , 1-8 SEC\n\n6\n\n4-8 , 1-8 SEC\n\n## Texas Longhorns @ Texas A&M Aggies"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The team statistics show Texas A&M managed 33 rushing yards on 25 attempts. The recap says Mario Craver fumbled after a reception and Jelani McDonald recovered it.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup/_/gameId/401856756",
+          "excerpts": [
+            "|Statistics |Texas Longhorns |Texas A&M Aggies |\n| --- | --- | --- |\n|1st Downs |18 |13 |\n|3rd down efficiency |6-17 |5-15 |\n|4th down efficiency |1-2 |1-3 |\n|Total Yards |242 |234 |\n|Passing |143 |201 |\n|Comp/Att |18/34 |22/35 |\n|Yards per pass |4\\.2 |5\\.7 |\n|Interceptions thrown |1 |0 |\n|Rushing |99 |33 |\n|Rushing Attempts |34 |25 |\n|Yards per rush |2\\.9 |1\\.3 |\n|Penalties |8-75 |7-55 |"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Stats - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856756",
+          "excerpts": [
+            "But [Mario Craver](http://www.espn.com/college-football/player/_/id/5079345/mario-craver) fumbled after a reception on Texas A&M\u2019s second play and it was recovered by [Jelani McDonald](http://www.espn.com/college-football/player/_/id/4922989/jelani-mcdonald) on the 34."
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final scoreboard lists Texas at 10-2 after the win.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856756",
+          "excerpts": [
+            "[](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n3\n\n[Texas Longhorns Texas TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n10-2 , 7-2 SEC\n\n16\n\n10-2 , 7-2 SEC\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Texas](https://www.espn.com/college-football/team/_/id/251/texas-longhorns) TEX |3 |7 |3 |3 |16 |\n|[Texas A&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) TA&M |0 |3 |3 |0 |6 |\n\n[](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies)\n\n[Texas A&M Aggies Texas A&M TA&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies)\n\n4-8 , 1-8 SEC\n\n6\n\n4-8 , 1-8 SEC\n\n## Texas Longhorns @ Texas A&M Aggies"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The matchup heading identifies Texas A&M Aggies as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856756",
+          "excerpts": [
+            "Texas Longhorns @ Texas A&M Aggies"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final score is listed as Texas 16 and Texas A&M 6; Texas A&M is the home team in this matchup.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604262",
+          "excerpts": [
+            "View All Scores\n\n  \n  ### Sports\n  \n  #### Fall\n  \n  #### Winter\n  \n  #### Spring\n  \n  #### Trending Sports"
+          ],
+          "title": "Texas vs Texas A&M Football Game Summary - November 27, 2026 | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856756",
+          "excerpts": [
+            "[](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n3\n\n[Texas Longhorns Texas TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n10-2 , 7-2 SEC\n\n16\n\n10-2 , 7-2 SEC\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Texas](https://www.espn.com/college-football/team/_/id/251/texas-longhorns) TEX |3 |7 |3 |3 |16 |\n|[Texas A&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) TA&M |0 |3 |3 |0 |6 |\n\n[](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies)\n\n[Texas A&M Aggies Texas A&M TA&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies)\n\n4-8 , 1-8 SEC\n\n6\n\n4-8 , 1-8 SEC\n\n## Texas Longhorns @ Texas A&M Aggies"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary identifies Spetic\u2019s 54-yard first-quarter field goal.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856756/texas-texas-am",
+          "excerpts": [
+            "## David Olano kicks 35-yard field goal\n* 0:11\n  \n  ## Gianni Spetic kicks 33-yard field goal\n\n[## Arch Manning and No. 5 Texas grind past Texas A&M 16-6 to secure SEC title game spot \u2014 Texas coach Steve Sarkisian wanted to make sure his team wasn't looking ahead and was only focused on Texas A&M on Friday night. Nov 28, 2026, 05:41 am - AP](https://www.espn.com/college-football/recap/_/gameId/401856756)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nField Goal\n\n9:49 - 1st\n\n3\n\nTEX\n\n0\n\nTA&M\n\nGianni Spetic 54 Yd Field Goal\n\n4 plays, -4 yards, 0:51\n\n2nd Quarter\n\nTouchdown\n\n11:57 - 2nd\n\n10\n\nTEX\n\n0\n\nTA&M\n\nCam Coleman 3 Yd pass from Arch Manning (Gianni Spetic Kick)"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary lists Manning\u2019s touchdown pass to Coleman at 11:57 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856756/texas-texas-am",
+          "excerpts": [
+            "## David Olano kicks 35-yard field goal\n* 0:11\n  \n  ## Gianni Spetic kicks 33-yard field goal\n\n[## Arch Manning and No. 5 Texas grind past Texas A&M 16-6 to secure SEC title game spot \u2014 Texas coach Steve Sarkisian wanted to make sure his team wasn't looking ahead and was only focused on Texas A&M on Friday night. Nov 28, 2026, 05:41 am - AP](https://www.espn.com/college-football/recap/_/gameId/401856756)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nField Goal\n\n9:49 - 1st\n\n3\n\nTEX\n\n0\n\nTA&M\n\nGianni Spetic 54 Yd Field Goal\n\n4 plays, -4 yards, 0:51\n\n2nd Quarter\n\nTouchdown\n\n11:57 - 2nd\n\n10\n\nTEX\n\n0\n\nTA&M\n\nCam Coleman 3 Yd pass from Arch Manning (Gianni Spetic Kick)"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary lists Olano\u2019s 52-yard field goal at the end of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856756/",
+          "excerpts": [
+            "TA&M\n\nCam Coleman 3 Yd pass from Arch Manning (Gianni Spetic Kick)\n\n12 plays, 88 yards, 6:02\n\nField Goal\n\n0:00 - 2nd\n\n10\n\nTEX\n\n3\n\nTA&M\n\nDavid Olano 52 Yd Field Goal\n\n9 plays, 43 yards, 1:38"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary lists Olano\u2019s 35-yard field goal at 4:02 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856756/",
+          "excerpts": [
+            "3rd Quarter\n\nField Goal\n\n9:01 - 3rd\n\n13\n\nTEX\n\n3\n\nTA&M\n\nGianni Spetic 33 Yd Field Goal\n\n11 plays, 19 yards, 4:15\n\nField Goal\n\n4:02 - 3rd\n\n13\n\nTEX\n\n6\n\nTA&M\n\nDavid Olano 35 Yd Field Goal"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring information records the fourth-quarter field goal at 5:19, and the recap identifies Spetic\u2019s 42-yarder as the score that extended Texas\u2019s lead to 16-6.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856756/texas-texas-am",
+          "excerpts": [
+            "Nov 28, 2026, 05:41 am - AP](https://www.espn.com/college-football/recap/_/gameId/401856756)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nField Goal\n\n9:49 - 1st\n\n3\n\nTEX\n\n0\n\nTA&M\n\nGianni Spetic 54 Yd Field Goal\n\n4 plays, -4 yards, 0:51\n\n2nd Quarter\n\nTouchdown\n\n11:57 - 2nd\n\n10\n\nTEX\n\n0\n\nTA&M\n\nCam Coleman 3 Yd pass from Arch Manning (Gianni Spetic Kick)"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856756",
+          "excerpts": [
+            "Texas A&M couldn\u2019t cash in on the error and Texas got the ball back after a failed fourth-down attempt. Spetic, who made a 33-yard field goal in the third, extended the lead to 16-6 with a 42-yarder with about five minutes to go."
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The recap gives Manning\u2019s 18-of-34 passing performance, 143 yards, a touchdown, and an interception.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50619461/texas-not-perfect-finds-way-again-win-texas-am",
+          "excerpts": [
+            "The Aggies (4-8, 1-8) held the Longhorns to season lows in points (16), yards (242) and yards per play (3.6). [Arch Manning](https://www.espn.com/college-football/player/_/id/4870906/arch-manning) had trouble finding a rhythm, going 18-of-34 for 143 yards with a touchdown and an interception while averaging a career-low 4.2 yards per pass attempt."
+          ],
+          "title": "Texas 'not perfect' but finds way again in win at Texas A&M - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The game leaders list Hart at 22-of-35 for 201 yards, and the recap identifies the quarterback as Brady Hart.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856756/texas-texas-am",
+          "excerpts": [
+            "Manning QB 18/34, 1 TD, 1 INT 143](https://www.espn.com/college-football/player/_/id/4870906/arch-manning)\n\nPassing Yards\n\n[201 B. Hart QB 22/35 201](https://www.espn.com/college-football/player/_/id/5295969/brady-hart)\n\nRushing Yards\n\n[50 M. Terry III RB 12 CAR 50](https://www.espn.com/college-football/player/_/id/5141729/michael-terry-iii)\n\nRushing Yards\n\n[21 K. Edwards RB 7 CAR 21](https://www.espn.com/college-football/player/_/id/5158975/kj-edwards)\n\nReceiving Yards\n\n[37 C. Coleman WR 4 REC, 1 TD 37](https://www.espn.com/college-football/player/_/id/5079376/cam-coleman)\n\nReceiving Yards\n\n[120 A."
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50619461/texas-not-perfect-finds-way-again-win-texas-am",
+          "excerpts": [
+            "Texas held the Aggies' offense, led by quarterback [Brady Hart](https://www.espn.com/college-football/player/_/id/5295969/brady-hart) in his second career start, in check all evening with just 234 total yards."
+          ],
+          "title": "Texas 'not perfect' but finds way again in win at Texas A&M - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The game leaders list Gregory with seven receptions for 120 yards; the recap gives his full name as Aaron Gregory.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856756/texas-texas-am",
+          "excerpts": [
+            "TA&M\n\nGianni Spetic 54 Yd Field Goal\n\n4 plays, -4 yards, 0:51\n\n2nd Quarter\n\nTouchdown\n\n11:57 - 2nd\n\n10\n\nTEX\n\n0\n\nTA&M\n\nCam Coleman 3 Yd pass from Arch Manning (Gianni Spetic Kick)"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856756",
+          "excerpts": [
+            "Hart had a 30-yard throw to [Aaron Gregory](http://www.espn.com/college-football/player/_/id/5158998/aaron-gregory) on A&M\u2019s next drive to get the Aggies into scoring position."
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The game leaders list Coleman with four receptions for 37 yards and a touchdown; the recap identifies him as Cam Coleman and describes his scoring catch.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856756/texas-texas-am",
+          "excerpts": [
+            "TA&M\n\nGianni Spetic 54 Yd Field Goal\n\n4 plays, -4 yards, 0:51\n\n2nd Quarter\n\nTouchdown\n\n11:57 - 2nd\n\n10\n\nTEX\n\n0\n\nTA&M\n\nCam Coleman 3 Yd pass from Arch Manning (Gianni Spetic Kick)"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856756",
+          "excerpts": [
+            "Texas extended the lead to 10-0 when Manning capped a 12-play, 88-yard drive with a 3-yard touchdown pass to [Cam Coleman](http://www.espn.com/college-football/player/_/id/5079376/cam-coleman) early in the second quarter."
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The team statistics give Texas A&M\u2019s rushing total as 33 yards on 25 attempts, or 1.3 yards per rush.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup/_/gameId/401856756",
+          "excerpts": [
+            "|Statistics |Texas Longhorns |Texas A&M Aggies |\n| --- | --- | --- |\n|1st Downs |18 |13 |\n|3rd down efficiency |6-17 |5-15 |\n|4th down efficiency |1-2 |1-3 |\n|Total Yards |242 |234 |\n|Passing |143 |201 |\n|Comp/Att |18/34 |22/35 |\n|Yards per pass |4\\.2 |5\\.7 |\n|Interceptions thrown |1 |0 |\n|Rushing |99 |33 |\n|Rushing Attempts |34 |25 |\n|Yards per rush |2\\.9 |1\\.3 |\n|Penalties |8-75 |7-55 |"
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The recap states that Mario Craver fumbled after a reception and Texas recovered the ball.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856756",
+          "excerpts": [
+            "But [Mario Craver](http://www.espn.com/college-football/player/_/id/5079345/mario-craver) fumbled after a reception on Texas A&M\u2019s second play and it was recovered by [Jelani McDonald](http://www.espn.com/college-football/player/_/id/4922989/jelani-mcdonald) on the 34."
+          ],
+          "title": "Texas 16-6 Texas A&M (Nov 27, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_team",
+      "home_record_after",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0",
+      "tough_day.1"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Arch Manning tossed a touchdown pass to Cam Coleman as No. 3 Texas beat Texas A&M 16-6! Gianni Spetic kicked a 54-yard field goal to put Texas up first. David Olano kicked 2 field goals to keep Texas A&M close. Then Spetic booted a 42-yarder in the fourth quarter. The win sent Texas to the SEC Championship Game against Georgia! It was the Longhorns\u2019 fourth straight victory over Texas A&M.",
+    "big_words": [
+      {
+        "word": "victory",
+        "definition": "A win.",
+        "example": "Jamal cheered his victory when his block tower stayed up."
+      }
+    ],
+    "opener": "Start with the star player's name and what he did.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1321,
+        "output": 140
+      }
+    ]
+  }
+}

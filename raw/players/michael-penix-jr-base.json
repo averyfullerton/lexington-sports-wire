@@ -1,0 +1,167 @@
+{
+  "run_id": "trun_415f3f698c1f435b9c2a209e83526d5c",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 70.6,
+  "input": {
+    "player": "Michael Penix Jr.",
+    "team": "Atlanta Falcons",
+    "position": "Quarterback",
+    "season": 2026
+  },
+  "content": {
+    "college": "Washington",
+    "fun_facts": [
+      "Growing up in Tampa, Florida, Michael Penix Jr. started playing football around age 4 or 5; his parents signed him up.",
+      "As a high school freshman, Michael Penix Jr. received his first scholarship offer, from Florida Atlantic. At Tampa Bay Tech, he later became the county player of the year.",
+      "Michael Penix Jr. is a left-handed quarterback. He won the Maxwell Award, finished runner-up for the Heisman Trophy, and led Washington to a 14\u20131 season.",
+      "He passed for at least 4,500 yards in two straight seasons\u2014a first since Patrick Mahomes did it in 2015 and 2016.",
+      "In the Sugar Bowl against Texas, Michael Penix Jr. completed 29 of 38 passes for 430 yards and two touchdowns as Washington won."
+    ],
+    "draft": "2024, round 1, pick 8"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The player profile lists Washington as his college, supporting Washington as the last college he played for.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4360423/michael-penix-jr",
+          "excerpts": [
+            "College [Washington](https://www.espn.com/college-football/team/_/id/264/washington-huskies)\n\nDraft Info 2024: Rd 1, Pk 8 (ATL)\n\nStatus Active\n\nExperience 3rd Season\n\nBirthplace Tampa, FL"
+          ],
+          "title": "Michael Penix Jr. Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages describe Penix's Tampa upbringing and early football, high-school recognition, left-handed throwing and college awards, consecutive high-yardage seasons, and Sugar Bowl performance against Texas.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/38623422/washington-electric-offense-fueled-michael-penix-jr-talented-receiving-corps",
+          "excerpts": [
+            "His father played running back at [Tennessee Tech](https://www.espn.com/college-football/team/_/id/2635/tennessee-tech-golden-eagles) and his uncle played at [South Florida](https://www.espn.com/college-football/team/_/id/58/south-florida-bulls) , so when he was old enough -- around 4 or 5 years old -- his parents signed him up. It was one of many sports he played to stay busy, growing up in Tampa, Florida.",
+            "As a freshman in high school, he earned his first scholarship offer -- from nearby Florida Atlantic -- preceding a standout career at Tampa Bay Tech, where he was the county player of the year."
+          ],
+          "title": "Michael Penix Jr. and the receiving corps behind the country's most high-power offense - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/40026310/falcons-surprise-select-qb-michael-penix-jr-no-8-pick",
+          "excerpts": [
+            "Penix was the runner-up for the Heisman Trophy last year and won the Maxwell Award after leading Washington to a 14-1 record and an appearance in the national championship game, where the Huskies lost to [Michigan](https://www.espn.com/college-football/team/_/id/130/michigan-wolverines) . The left-handed Penix led the FBS with 4,903 passing yards in 2023 and was second in the FBS in 2022 (4,641).",
+            "The left-handed Penix led the FBS with 4,903 passing yards in 2023 and was second in the FBS in 2022 (4,641). He is the first player with 4,500 passing yards or more in two straight seasons since [Patrick Mahomes](https://www.espn.com/nfl/player/_/id/3139477/patrick-mahomes) did it in 2015 and 2016 for [Texas Tech](https://www.espn.com/college-football/team/_/id/2641/texas-tech-red-raiders) ."
+          ],
+          "title": "Michael Penix Jr. taken by Falcons in NFL draft surprise - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/39226314/washington-huskies-top-texas-longhorns-seal-cfp-final-spot",
+          "excerpts": [
+            "Washington tops Texas in Sugar Bowl, seals CFP final spot Editor's Picks When it was all said and done, Penix went 29-of-38 passing for 430 yards and two touchdowns."
+          ],
+          "title": "Washington tops Texas in Sugar Bowl, seals CFP final spot - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL draft report identifies Penix as a first-round selection in the 2024 draft and states that Atlanta picked him eighth overall.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/falcons-select-washington-qb-michael-penix-jr-with-the-no-8-overall-pick-in-2024-nfl-draft",
+          "excerpts": [
+            "Skip to main content\n\n[Around the NFL](https://www.nfl.com/news/series/around-the-nfl-news)\n\n# Falcons select Washington QB Michael Penix Jr. with No. 8 overall pick in 2024 NFL Draft\n\nPublished:",
+            "Atlanta has drafted the heir apparent to [Kirk Cousins](https://www.nfl.com/players/kirk-cousins/) in the first round of the 2024 NFL Draft.\n\nThe Falcons selected Washington quarterback [Michel Penix Jr.](https://www.nfl.com/prospects/michael-penix-jr./32005045-4e23-8127-7dad-e744751fdd0c) with the No. 8 overall pick.\n\nIt's a stunning move for Atlanta, who inked Cousins to a [four-year, $180 million"
+          ],
+          "title": "Falcons select Washington QB Michael Penix Jr. with No. 8 overall pick in 2024 NFL Draft | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The passage says Penix grew up in Tampa, Florida, and that his parents signed him up for football around age four or five.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/38623422/washington-electric-offense-fueled-michael-penix-jr-talented-receiving-corps",
+          "excerpts": [
+            "His father played running back at [Tennessee Tech](https://www.espn.com/college-football/team/_/id/2635/tennessee-tech-golden-eagles) and his uncle played at [South Florida](https://www.espn.com/college-football/team/_/id/58/south-florida-bulls) , so when he was old enough -- around 4 or 5 years old -- his parents signed him up. It was one of many sports he played to stay busy, growing up in Tampa, Florida."
+          ],
+          "title": "Michael Penix Jr. and the receiving corps behind the country's most high-power offense - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The passage states that he received his first scholarship offer from Florida Atlantic as a high-school freshman and later was county player of the year at Tampa Bay Tech.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/38623422/washington-electric-offense-fueled-michael-penix-jr-talented-receiving-corps",
+          "excerpts": [
+            "As a freshman in high school, he earned his first scholarship offer -- from nearby Florida Atlantic -- preceding a standout career at Tampa Bay Tech, where he was the county player of the year."
+          ],
+          "title": "Michael Penix Jr. and the receiving corps behind the country's most high-power offense - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The passage identifies him as left-handed, says he won the Maxwell Award and was the Heisman runner-up, and notes Washington's 14\u20131 record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/40026310/falcons-surprise-select-qb-michael-penix-jr-no-8-pick",
+          "excerpts": [
+            "Penix was the runner-up for the Heisman Trophy last year and won the Maxwell Award after leading Washington to a 14-1 record and an appearance in the national championship game, where the Huskies lost to [Michigan](https://www.espn.com/college-football/team/_/id/130/michigan-wolverines) . The left-handed Penix led the FBS with 4,903 passing yards in 2023 and was second in the FBS in 2022 (4,641)."
+          ],
+          "title": "Michael Penix Jr. taken by Falcons in NFL draft surprise - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The passage gives his 2022 and 2023 passing totals and says he was the first player since Patrick Mahomes in 2015\u201316 to pass for at least 4,500 yards in two consecutive seasons.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/40026310/falcons-surprise-select-qb-michael-penix-jr-no-8-pick",
+          "excerpts": [
+            "The left-handed Penix led the FBS with 4,903 passing yards in 2023 and was second in the FBS in 2022 (4,641). He is the first player with 4,500 passing yards or more in two straight seasons since [Patrick Mahomes](https://www.espn.com/nfl/player/_/id/3139477/patrick-mahomes) did it in 2015 and 2016 for [Texas Tech](https://www.espn.com/college-football/team/_/id/2641/texas-tech-red-raiders) ."
+          ],
+          "title": "Michael Penix Jr. taken by Falcons in NFL draft surprise - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The passage identifies the game as Washington's Sugar Bowl win over Texas and records Penix's 29 completions on 38 attempts, 430 passing yards, and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/39226314/washington-huskies-top-texas-longhorns-seal-cfp-final-spot",
+          "excerpts": [
+            "Washington tops Texas in Sugar Bowl, seals CFP final spot Editor's Picks When it was all said and done, Penix went 29-of-38 passing for 430 yards and two touchdowns."
+          ],
+          "title": "Washington tops Texas in Sugar Bowl, seals CFP final spot - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

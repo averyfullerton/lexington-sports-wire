@@ -1,0 +1,304 @@
+{
+  "run_id": "trun_1714e31eeb204d329669171f6c20f7c1",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 106.0,
+  "input": {
+    "away_team": "Carolina Panthers",
+    "home_team": "Minnesota Vikings",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "away_record": "6-5",
+    "away_team": "Carolina Panthers",
+    "storyline": "Carolina comes in after a 38\u201320 Week 12 win that improved its record to 6\u20135 and strengthened its position in the NFC South. Minnesota is 8\u20133 after a 28\u201314 Week 12 win over Atlanta, with the Vikings and Lions holding matching records in the NFC North.",
+    "matchup_notes": [
+      "Carolina beat Tampa Bay 38\u201320 in Week 12, improving to 6\u20135.",
+      "Chuba Hubbard rushed for 198 yards and three touchdowns against Tampa Bay in Week 12.",
+      "Minnesota beat Atlanta 28\u201314 in Week 12 to move to 8\u20133.",
+      "Minnesota and Detroit both stood at 8\u20133 in the NFC North standings."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "2,955 passing yards, 20 passing TD",
+        "team": "Carolina Panthers",
+        "name": "Bryce Young"
+      },
+      {
+        "stat_line": "1,029 rushing yards, 12 rushing TD",
+        "team": "Carolina Panthers",
+        "name": "Chuba Hubbard"
+      },
+      {
+        "stat_line": "553 receiving yards, 4 receiving TD",
+        "team": "Minnesota Vikings",
+        "name": "Justin Jefferson"
+      }
+    ],
+    "home_record": "8-3",
+    "home_team": "Minnesota Vikings",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The game preview lists Carolina at 6-5, with six wins, five losses and no ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/panthers-at-vikings-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nCarolina Panthers\n\nCAR\n\nCarolina Panthers\n\nPANTHERS\n\nCarolina Panthers\n\nCAROLINA\n\nPANTHERS\n\n6-5\n\n6 wins, 5 losses, 0 ties\n\nMinnesota Vikings\n\nMIN\n\nMinnesota Vikings\n\nVIKINGS\n\nMinnesota Vikings\n\nMINNESOTA\n\nVIKINGS\n\n8-3\n\n8 wins, 3 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nCarolina Panthers\n\nMinnesota Vikings\n\nCarolina Panthers, POINTS PER GAME, 26.5, ranked 8th.\n\n26\\.5\n\n8TH\n\nPOINTS PER GAME\n\nMinnesota Vikings, POINTS PER GAME, 19.5, ranked 26th.\n\n19\\.5\n\n26TH"
+          ],
+          "title": "Carolina Panthers at Minnesota Vikings 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The preview identifies the visiting team as the Carolina Panthers.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/panthers-at-vikings-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nCarolina Panthers\n\nCAR\n\nCarolina Panthers\n\nPANTHERS\n\nCarolina Panthers\n\nCAROLINA\n\nPANTHERS\n\n6-5\n\n6 wins, 5 losses, 0 ties\n\nMinnesota Vikings\n\nMIN\n\nMinnesota Vikings\n\nVIKINGS\n\nMinnesota Vikings\n\nMINNESOTA\n\nVIKINGS\n\n8-3\n\n8 wins, 3 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nCarolina Panthers\n\nMinnesota Vikings\n\nCarolina Panthers, POINTS PER GAME, 26.5, ranked 8th.\n\n26\\.5\n\n8TH\n\nPOINTS PER GAME\n\nMinnesota Vikings, POINTS PER GAME, 19.5, ranked 26th.\n\n19\\.5\n\n26TH"
+          ],
+          "title": "Carolina Panthers at Minnesota Vikings 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The Panthers report describes Carolina's 6-5 record and strong division position. The Week 12 results show Minnesota beat Atlanta 28-14, and the NFC North standings list Minnesota and Detroit at 8-3.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/panthers-buccaneers-on-monday-night-football-what-we-learned-from-carolina-s-38-20-win?remove_header",
+          "excerpts": [
+            "The Panthers instead dominated to establish a stranglehold on the division with a 6-5 mark and an [86% chance to make the"
+          ],
+          "title": "Panthers-Buccaneers on 'Monday Night Football': What We Learned from Carolina's 38-20 win | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Minnesota Vikings 28, Atlanta Falcons 14\n* Jacksonville Jaguars 37, Tennessee Titans 20\n\n**Late Window**\n\n* New England Patriots 35, Los Angeles Chargers 10"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|NFC NORTH |W |L |T |PCT |PF |PA |Net Pts |Home |Road |Div |Pct |Conf |Pct |Non-Conf |Strk |Last 5 |",
+            "|[Detroit Lions Lions](https://www.nfl.com/teams/detroit-lions/) |8 |3 |0 |0\\.727 |323 |259 |64 |6 - 1 - 0 |2 - 2 - 0 |2 - 1 - 0 |0\\.667 |5 - 2 - 0 |0\\.714 |3 - 1 - 0 |1L |4 - 1 - 0 |\n|[Minnesota Vikings Vikings](https://www.nfl.com/teams/minnesota-vikings/) |8 |3 |0 |0\\.727 |214 |175 |39 |4 - 1 - 0 |4 - 2 - 0 |3 - 1 - 0 |0\\.750 |6 - 2 - 0 |0\\.750 |2 - 1 - 0 |1W |2 - 3 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited Week 12 recap gives Carolina's win and Hubbard's rushing performance; Minnesota's Week 12 result and record are shown in the Vikings recap; the standings show the Vikings and Lions with matching 8-3 records.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Minnesota Vikings 28, Atlanta Falcons 14\n* Jacksonville Jaguars 37, Tennessee Titans 20\n\n**Late Window**\n\n* New England Patriots 35, Los Angeles Chargers 10",
+            "Highlights from the Week 12 matchup between the Atlanta Falcons and the Minnesota Vikings during the 2026 NFL season.\n\nSCORE\n\n14\n\n[Atlanta Falcons 3-8](https://www.nfl.com/teams/atlanta-falcons)\n\nSCORE\n\n28\n\n[Minnesota Vikings 8-3](https://www.nfl.com/teams/minnesota-vikings)"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|NFC NORTH |W |L |T |PCT |PF |PA |Net Pts |Home |Road |Div |Pct |Conf |Pct |Non-Conf |Strk |Last 5 |",
+            "|[Detroit Lions Lions](https://www.nfl.com/teams/detroit-lions/) |8 |3 |0 |0\\.727 |323 |259 |64 |6 - 1 - 0 |2 - 2 - 0 |2 - 1 - 0 |0\\.667 |5 - 2 - 0 |0\\.714 |3 - 1 - 0 |1L |4 - 1 - 0 |\n|[Minnesota Vikings Vikings](https://www.nfl.com/teams/minnesota-vikings/) |8 |3 |0 |0\\.727 |214 |175 |39 |4 - 1 - 0 |4 - 2 - 0 |3 - 1 - 0 |0\\.750 |6 - 2 - 0 |0\\.750 |2 - 1 - 0 |1W |2 - 3 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "For Young and Hubbard, the Carolina season-leader totals are combined with their Week 12 passing and rushing performances, respectively. Jefferson's 2026 line lists 553 receiving yards and four touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.pro-football-reference.com/boxscores/202611300tam.htm",
+          "excerpts": [
+            "_Logos [via Sports Logos.net](http://www.sportslogos.net/) / [About logos](https://www.sports-reference.com/blog/2016/06/redesign-team-and-league-logos-courtesy-sportslogos-net/)_\n\n## 2026 Leaders\n\n|Carolina Panthers 2026 Leaders | |\n| --- | --- |\n|[Bryce Young](https://www.pro-football-reference.com/players/Y/YounBr01.htm) |225/368, 2651 yds, 18 TDs |\n|[Tetairoa McMillan](https://www.pro-football-reference.com/players/M/McMiTe00.htm) |55 rec, 731 yds, 4 TDs |\n|[Chuba Hubbard](https://www.pro-football-reference.com/players/H/HubbCh01.htm) |188 rush, 831 yds, 9 TDs |\n|Tampa Bay Buccaneers 2026 Leaders | |"
+          ],
+          "title": "Carolina Panthers  at  Tampa Bay Buccaneers - November 30th, 2026 - Raymond James Stadium | Pro-Football-Reference.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/justin-jefferson/stats",
+          "excerpts": [
+            "|2024 |Minnesota Vikings |17 |17 |103 |1533 |14\\.9 |97 |10 |1 |3 |3 |3 |0 |1 |0 |\n|2025 |Minnesota Vikings |17 |17 |84 |1048 |12\\.5 |50 |2 |2 |7 |3\\.5 |4 |0 | | |\n|2026 |Minnesota Vikings |9 |9 |47 |553 |11\\.8 |39 |4 |2 |\\-10 |\\-5 |1 |0 |2 |1 |"
+          ],
+          "title": "Justin Jefferson Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game preview lists Minnesota at 8-3, with eight wins, three losses and no ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/panthers-at-vikings-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nCarolina Panthers\n\nCAR\n\nCarolina Panthers\n\nPANTHERS\n\nCarolina Panthers\n\nCAROLINA\n\nPANTHERS\n\n6-5\n\n6 wins, 5 losses, 0 ties\n\nMinnesota Vikings\n\nMIN\n\nMinnesota Vikings\n\nVIKINGS\n\nMinnesota Vikings\n\nMINNESOTA\n\nVIKINGS\n\n8-3\n\n8 wins, 3 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nCarolina Panthers\n\nMinnesota Vikings\n\nCarolina Panthers, POINTS PER GAME, 26.5, ranked 8th.\n\n26\\.5\n\n8TH\n\nPOINTS PER GAME\n\nMinnesota Vikings, POINTS PER GAME, 19.5, ranked 26th.\n\n19\\.5\n\n26TH"
+          ],
+          "title": "Carolina Panthers at Minnesota Vikings 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The preview identifies the home team as the Minnesota Vikings and places the game in Minneapolis.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/panthers-at-vikings-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Skip to main content\n\nCarolina Panthers\n\nCAR\n\nCarolina Panthers\n\nPANTHERS\n\nCarolina Panthers\n\nCAROLINA\n\nPANTHERS\n\n6-5\n\n6 wins, 5 losses, 0 ties\n\nMinnesota Vikings\n\nMIN\n\nMinnesota Vikings\n\nVIKINGS\n\nMinnesota Vikings\n\nMINNESOTA\n\nVIKINGS\n\n8-3\n\n8 wins, 3 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nCarolina Panthers\n\nMinnesota Vikings\n\nCarolina Panthers, POINTS PER GAME, 26.5, ranked 8th.\n\n26\\.5\n\n8TH\n\nPOINTS PER GAME\n\nMinnesota Vikings, POINTS PER GAME, 19.5, ranked 26th.\n\n19\\.5\n\n26TH"
+          ],
+          "title": "Carolina Panthers at Minnesota Vikings 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The schedule lists Panthers at Vikings for Sunday, December 6. That date is after the stated current date of December 1, 2026, so the game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/carolina-panthers",
+          "excerpts": [
+            "### Week 13\n\n* [Panthers at Vikings, Sunday, December 6th, 4:25 PM, CBS](https://www.nfl.com/games/panthers-at-vikings-2026-reg-13)\n  \n  LOCAL"
+          ],
+          "title": "NFL 2026 Carolina Panthers Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The recap states that Hubbard's rushing performance helped Carolina beat Tampa Bay 38-20; the preview lists Carolina at 6-5.",
+      "citations": [],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The recap reports Hubbard rushed for 198 yards and three touchdowns against Tampa Bay.",
+      "citations": [],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Week 12 recap reports Minnesota's 28-14 win over Atlanta and lists the Vikings at 8-3.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Minnesota Vikings 28, Atlanta Falcons 14\n* Jacksonville Jaguars 37, Tennessee Titans 20\n\n**Late Window**\n\n* New England Patriots 35, Los Angeles Chargers 10",
+            "Highlights from the Week 12 matchup between the Atlanta Falcons and the Minnesota Vikings during the 2026 NFL season.\n\nSCORE\n\n14\n\n[Atlanta Falcons 3-8](https://www.nfl.com/teams/atlanta-falcons)\n\nSCORE\n\n28\n\n[Minnesota Vikings 8-3](https://www.nfl.com/teams/minnesota-vikings)"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The NFC North standings list both Detroit and Minnesota with 8 wins and 3 losses.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|NFC NORTH |W |L |T |PCT |PF |PA |Net Pts |Home |Road |Div |Pct |Conf |Pct |Non-Conf |Strk |Last 5 |",
+            "|[Detroit Lions Lions](https://www.nfl.com/teams/detroit-lions/) |8 |3 |0 |0\\.727 |323 |259 |64 |6 - 1 - 0 |2 - 2 - 0 |2 - 1 - 0 |0\\.667 |5 - 2 - 0 |0\\.714 |3 - 1 - 0 |1L |4 - 1 - 0 |\n|[Minnesota Vikings Vikings](https://www.nfl.com/teams/minnesota-vikings/) |8 |3 |0 |0\\.727 |214 |175 |39 |4 - 1 - 0 |4 - 2 - 0 |3 - 1 - 0 |0\\.750 |6 - 2 - 0 |0\\.750 |2 - 1 - 0 |1W |2 - 3 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The Carolina leader totals show Young at 2,651 passing yards and 18 touchdowns before the Week 12 game; the recap adds his 304 passing yards and two touchdowns in that game.",
+      "citations": [
+        {
+          "url": "https://www.pro-football-reference.com/boxscores/202611300tam.htm",
+          "excerpts": [
+            "_Logos [via Sports Logos.net](http://www.sportslogos.net/) / [About logos](https://www.sports-reference.com/blog/2016/06/redesign-team-and-league-logos-courtesy-sportslogos-net/)_\n\n## 2026 Leaders\n\n|Carolina Panthers 2026 Leaders | |\n| --- | --- |\n|[Bryce Young](https://www.pro-football-reference.com/players/Y/YounBr01.htm) |225/368, 2651 yds, 18 TDs |\n|[Tetairoa McMillan](https://www.pro-football-reference.com/players/M/McMiTe00.htm) |55 rec, 731 yds, 4 TDs |\n|[Chuba Hubbard](https://www.pro-football-reference.com/players/H/HubbCh01.htm) |188 rush, 831 yds, 9 TDs |\n|Tampa Bay Buccaneers 2026 Leaders | |"
+          ],
+          "title": "Carolina Panthers  at  Tampa Bay Buccaneers - November 30th, 2026 - Raymond James Stadium | Pro-Football-Reference.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The Carolina leader totals show Hubbard at 831 rushing yards and nine touchdowns before Week 12; the recap reports another 198 yards and three touchdowns in that game.",
+      "citations": [
+        {
+          "url": "https://www.pro-football-reference.com/boxscores/202611300tam.htm",
+          "excerpts": [
+            "_Logos [via Sports Logos.net](http://www.sportslogos.net/) / [About logos](https://www.sports-reference.com/blog/2016/06/redesign-team-and-league-logos-courtesy-sportslogos-net/)_\n\n## 2026 Leaders\n\n|Carolina Panthers 2026 Leaders | |\n| --- | --- |\n|[Bryce Young](https://www.pro-football-reference.com/players/Y/YounBr01.htm) |225/368, 2651 yds, 18 TDs |\n|[Tetairoa McMillan](https://www.pro-football-reference.com/players/M/McMiTe00.htm) |55 rec, 731 yds, 4 TDs |\n|[Chuba Hubbard](https://www.pro-football-reference.com/players/H/HubbCh01.htm) |188 rush, 831 yds, 9 TDs |\n|Tampa Bay Buccaneers 2026 Leaders | |"
+          ],
+          "title": "Carolina Panthers  at  Tampa Bay Buccaneers - November 30th, 2026 - Raymond James Stadium | Pro-Football-Reference.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "Jefferson's 2026 season row lists 553 receiving yards and four receiving touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/justin-jefferson/stats",
+          "excerpts": [
+            "|2024 |Minnesota Vikings |17 |17 |103 |1533 |14\\.9 |97 |10 |1 |3 |3 |3 |0 |1 |0 |\n|2025 |Minnesota Vikings |17 |17 |84 |1048 |12\\.5 |50 |2 |2 |7 |3\\.5 |4 |0 | | |\n|2026 |Minnesota Vikings |9 |9 |47 |553 |11\\.8 |39 |4 |2 |\\-10 |\\-5 |1 |0 |2 |1 |"
+          ],
+          "title": "Justin Jefferson Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "matchup_notes.0",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "2,955 passing yards! That\u2019s the mighty mark for Panthers QB Bryce Young this season. The 6-5 Carolina Panthers visit the 8-3 Minnesota Vikings in Minnesota. Panthers runner Chuba Hubbard has 1,029 rushing yards and 12 touchdowns. Minnesota needs this game to get ahead of Detroit in the NFC North; both teams are 8-3.",
+    "big_words": [
+      {
+        "word": "mighty",
+        "definition": "Very big or strong.",
+        "example": "Priya gave a mighty bow after her talent show dance."
+      }
+    ],
+    "opener": "Start with a striking number from this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1108,
+        "output": 230
+      }
+    ]
+  }
+}

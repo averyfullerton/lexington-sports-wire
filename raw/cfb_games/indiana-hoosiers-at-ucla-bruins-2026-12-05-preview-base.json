@@ -1,0 +1,304 @@
+{
+  "run_id": "trun_acf50aaad34243e0bde5d3fb3b015c84",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 218.2,
+  "input": {
+    "away_team": "Indiana Hoosiers",
+    "home_team": "UCLA Bruins",
+    "game_date": "2026-12-05",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "10-2",
+    "away_team": "Indiana Hoosiers",
+    "storyline": "The Big Ten championship is at stake. Indiana\u2019s conference-title win would also give the Hoosiers a path to the College Football Playoff.",
+    "matchup_notes": [
+      "Both teams were 10-2 overall and 7-2 in Big Ten play entering the championship game.",
+      "Indiana beat Purdue 41-14 on Nov. 28 and advanced to the Big Ten title game.",
+      "UCLA lost 45-10 to USC on Nov. 28.",
+      "The Big Ten Championship is scheduled for Dec. 5 at Lucas Oil Stadium in Indianapolis."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "1,246 receiving yards, 13 receiving TD",
+        "team": "Indiana Hoosiers",
+        "name": "Charlie Becker"
+      },
+      {
+        "stat_line": "890 rushing yards, 13 rushing TD",
+        "team": "UCLA Bruins",
+        "name": "Wayne Knight"
+      }
+    ],
+    "home_record": "10-2",
+    "home_team": "UCLA Bruins",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The Big Ten standings list Indiana at 10-2 overall before the championship game.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/standings/football/fbs",
+          "excerpts": [
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| |W |L |W |L |PF |PA |HOME |AWAY |STREAK |\n|Indiana |7 |2 |10 |2 |384 |166 |7-1 |3-1 |Won 1 |\n|UCLA |7 |2 |10 |2 |350 |204 |6-1 |4-1 |Lost 2 |\n|Iowa |7 |2 |10 |2 |343 |141 |6-1 |4-1 |Won 5 |\n|Southern California |6 |3 |9 |3 |385 |276 |6-1 |3-2 |Won 2 |\n|Ohio St. |6 |3 |8 |4 |422 |215 |6-1 |2-3 |Won 1 |\n|Oregon |6 |3 |8 |4 |410 |246 |5-2 |3-2 |Lost 1 |\n|Wisconsin |6 |3 |8 |4 |311 |186 |6-0 |2-3 |Won 2 |\n|Washington |5 |4 |8 |4 |318 |262 |4-3 |4-1 |Won 3 |"
+          ],
+          "title": "NCAA College Football FBS Standings | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The scheduled matchup identifies Indiana Hoosiers as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401869534/indiana-ucla",
+          "excerpts": [
+            "[Indiana Hoosiers Indiana IU](https://www.espn.com/college-football/team/_/id/84/indiana-hoosiers)\n\n10-2\n\nDec 6\n\n1:00 AM\n\nFox\n\n[](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n9\n\n[UCLA Bruins UCLA UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n10-2\n\n# UCLA Bruins vs Indiana Hoosiers"
+          ],
+          "title": "Indiana vs. UCLA (Dec 5, 2026) Live Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The matchup is identified as the Big Ten Championship Game, and the playoff analysis states Indiana would have a playoff path if it wins the Big Ten.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2026-11-28/2026-big-ten-championship-game-date-time-tv-channel-history",
+          "excerpts": [
+            "**Indiana will play UCLA** in the Big Ten Championship Game after multiple tiebreaker scenarios were in play across the final week.\n\n> It comes down to the regular season\u2019s final 2 games tonight."
+          ],
+          "title": "2026 Big Ten Championship Game: Date, time, TV channel, history | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50596213/rivalry-week-live-cfp-takeaways",
+          "excerpts": [
+            "Reigning champion [Indiana](https://www.espn.com/college-football/team/_/id/84/indiana-hoosiers) started the week on the outside looking in."
+          ],
+          "title": "Rivalry Week top highlights and live CFP takeaways - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited standings give both teams\u2019 records, the recaps report the teams\u2019 most recent results, and the championship listing gives its date and venue.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/standings/football/fbs",
+          "excerpts": [
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| |W |L |W |L |PF |PA |HOME |AWAY |STREAK |\n|Indiana |7 |2 |10 |2 |384 |166 |7-1 |3-1 |Won 1 |\n|UCLA |7 |2 |10 |2 |350 |204 |6-1 |4-1 |Lost 2 |\n|Iowa |7 |2 |10 |2 |343 |141 |6-1 |4-1 |Won 5 |\n|Southern California |6 |3 |9 |3 |385 |276 |6-1 |3-2 |Won 2 |\n|Ohio St. |6 |3 |8 |4 |422 |215 |6-1 |2-3 |Won 1 |\n|Oregon |6 |3 |8 |4 |410 |246 |5-2 |3-2 |Lost 1 |\n|Wisconsin |6 |3 |8 |4 |311 |186 |6-0 |2-3 |Won 2 |\n|Washington |5 |4 |8 |4 |318 |262 |4-3 |4-1 |Won 3 |"
+          ],
+          "title": "NCAA College Football FBS Standings | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858538",
+          "excerpts": [
+            "12 Indiana keep its Big Ten championship game hopes alive with a 41-14 victory over rival Purdue on Saturday night."
+          ],
+          "title": "Indiana 41-14 Purdue (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858543",
+          "excerpts": [
+            "[USC Trojans USC USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans)\n\n9-3 , 6-3 Big Ten\n\n45\n\n9-3 , 6-3 Big Ten\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans) USC |14 |14 |7 |10 |45 |\n|[UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) UCLA |3 |0 |0 |7 |10 |\n\n[](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n9"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.ncaa.com/news/football/article/2026-11-28/2026-big-ten-championship-game-date-time-tv-channel-history",
+          "excerpts": [
+            "The 2026 Big Ten Championship is on Saturday, Dec. 5, 2026. The title game kickoff time is 8 p.m. ET and will air live on FOX.\n\n## Where is the 2026 Big Ten Championship?\n\nThe Big Ten Championship Game is played at Lucas Oil Stadium in Indianapolis, Indiana."
+          ],
+          "title": "2026 Big Ten Championship Game: Date, time, TV channel, history | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The player statistics list Charlie Becker\u2019s receiving yards and touchdowns and Wayne Knight\u2019s rushing yards and touchdowns for the 2026 season.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5146735/charlie-becker",
+          "excerpts": [
+            "Active\n\n## 2026 season stats\n\n* REC\n  \n  64\n  \n  Tied-37th\n  \n  YDS\n  \n  1,246\n  \n  7th\n  \n  TD\n  \n  13\n  \n  Tied-5th\n  \n  AVG\n  \n  19\\.5\n  \n  Tied-9th"
+          ],
+          "title": "Charlie Becker - Indiana Hoosiers Wide Receiver - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/4912342/wayne-knight",
+          "excerpts": [
+            "Senior\n* HT/WT\n  \n  5' 7\", 193 lbs\n* Birthplace\n  \n  Smyrna, DE\n* Status\n  \n  Active\n\n## 2026 season stats\n\n* CAR\n  \n  166\n  \n  43rd\n  \n  YDS\n  \n  890\n  \n  38th\n  \n  TD\n  \n  13\n  \n  Tied-14th\n  \n  AVG\n  \n  5\\.4\n  \n  Tied-74th"
+          ],
+          "title": "Wayne Knight - UCLA Bruins Running Back - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The Big Ten standings list UCLA at 10-2 overall before the championship game.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/standings/football/fbs",
+          "excerpts": [
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| |W |L |W |L |PF |PA |HOME |AWAY |STREAK |\n|Indiana |7 |2 |10 |2 |384 |166 |7-1 |3-1 |Won 1 |\n|UCLA |7 |2 |10 |2 |350 |204 |6-1 |4-1 |Lost 2 |\n|Iowa |7 |2 |10 |2 |343 |141 |6-1 |4-1 |Won 5 |\n|Southern California |6 |3 |9 |3 |385 |276 |6-1 |3-2 |Won 2 |\n|Ohio St. |6 |3 |8 |4 |422 |215 |6-1 |2-3 |Won 1 |\n|Oregon |6 |3 |8 |4 |410 |246 |5-2 |3-2 |Lost 1 |\n|Wisconsin |6 |3 |8 |4 |311 |186 |6-0 |2-3 |Won 2 |\n|Washington |5 |4 |8 |4 |318 |262 |4-3 |4-1 |Won 3 |"
+          ],
+          "title": "NCAA College Football FBS Standings | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The scheduled matchup identifies UCLA Bruins as the other team; the input designates UCLA as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401869534/indiana-ucla",
+          "excerpts": [
+            "[Indiana Hoosiers Indiana IU](https://www.espn.com/college-football/team/_/id/84/indiana-hoosiers)\n\n10-2\n\nDec 6\n\n1:00 AM\n\nFox\n\n[](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n9\n\n[UCLA Bruins UCLA UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n10-2\n\n# UCLA Bruins vs Indiana Hoosiers"
+          ],
+          "title": "Indiana vs. UCLA (Dec 5, 2026) Live Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The championship is scheduled for Dec. 5, 2026, which is after the stated current date of Dec. 1, 2026.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2026-11-28/2026-big-ten-championship-game-date-time-tv-channel-history",
+          "excerpts": [
+            "The 2026 Big Ten Championship is on Saturday, Dec. 5, 2026. The title game kickoff time is 8 p.m. ET and will air live on FOX.\n\n## Where is the 2026 Big Ten Championship?\n\nThe Big Ten Championship Game is played at Lucas Oil Stadium in Indianapolis, Indiana."
+          ],
+          "title": "2026 Big Ten Championship Game: Date, time, TV channel, history | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The standings list Indiana and UCLA at 10-2 overall and 7-2 in conference play.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/standings/football/fbs",
+          "excerpts": [
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| |W |L |W |L |PF |PA |HOME |AWAY |STREAK |\n|Indiana |7 |2 |10 |2 |384 |166 |7-1 |3-1 |Won 1 |\n|UCLA |7 |2 |10 |2 |350 |204 |6-1 |4-1 |Lost 2 |\n|Iowa |7 |2 |10 |2 |343 |141 |6-1 |4-1 |Won 5 |\n|Southern California |6 |3 |9 |3 |385 |276 |6-1 |3-2 |Won 2 |\n|Ohio St. |6 |3 |8 |4 |422 |215 |6-1 |2-3 |Won 1 |\n|Oregon |6 |3 |8 |4 |410 |246 |5-2 |3-2 |Lost 1 |\n|Wisconsin |6 |3 |8 |4 |311 |186 |6-0 |2-3 |Won 2 |\n|Washington |5 |4 |8 |4 |318 |262 |4-3 |4-1 |Won 3 |"
+          ],
+          "title": "NCAA College Football FBS Standings | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The recap reports Indiana\u2019s 41-14 victory over Purdue and its advancement to the Big Ten title game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858538",
+          "excerpts": [
+            "12 Indiana keep its Big Ten championship game hopes alive with a 41-14 victory over rival Purdue on Saturday night."
+          ],
+          "title": "Indiana 41-14 Purdue (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The scoreline records UCLA\u2019s 10 points against USC\u2019s 45 in the Nov. 28 game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858543",
+          "excerpts": [
+            "[USC Trojans USC USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans)\n\n9-3 , 6-3 Big Ten\n\n45\n\n9-3 , 6-3 Big Ten\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans) USC |14 |14 |7 |10 |45 |\n|[UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) UCLA |3 |0 |0 |7 |10 |\n\n[](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n9"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The championship information gives Dec. 5, 2026, and Lucas Oil Stadium in Indianapolis as the date and venue.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2026-11-28/2026-big-ten-championship-game-date-time-tv-channel-history",
+          "excerpts": [
+            "The 2026 Big Ten Championship is on Saturday, Dec. 5, 2026. The title game kickoff time is 8 p.m. ET and will air live on FOX.\n\n## Where is the 2026 Big Ten Championship?\n\nThe Big Ten Championship Game is played at Lucas Oil Stadium in Indianapolis, Indiana."
+          ],
+          "title": "2026 Big Ten Championship Game: Date, time, TV channel, history | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The 2026 season statistics give Charlie Becker 1,246 receiving yards and 13 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5146735/charlie-becker",
+          "excerpts": [
+            "Active\n\n## 2026 season stats\n\n* REC\n  \n  64\n  \n  Tied-37th\n  \n  YDS\n  \n  1,246\n  \n  7th\n  \n  TD\n  \n  13\n  \n  Tied-5th\n  \n  AVG\n  \n  19\\.5\n  \n  Tied-9th"
+          ],
+          "title": "Charlie Becker - Indiana Hoosiers Wide Receiver - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The 2026 season statistics give Wayne Knight 890 rushing yards and 13 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/4912342/wayne-knight",
+          "excerpts": [
+            "Senior\n* HT/WT\n  \n  5' 7\", 193 lbs\n* Birthplace\n  \n  Smyrna, DE\n* Status\n  \n  Active\n\n## 2026 season stats\n\n* CAR\n  \n  166\n  \n  43rd\n  \n  YDS\n  \n  890\n  \n  38th\n  \n  TD\n  \n  13\n  \n  Tied-14th\n  \n  AVG\n  \n  5\\.4\n  \n  Tied-74th"
+          ],
+          "title": "Wayne Knight - UCLA Bruins Running Back - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "matchup_notes.1",
+      "matchup_notes.2",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "13 touchdowns each! Indiana's Charlie Becker has 1,246 receiving yards, while UCLA's Wayne Knight has 890 rushing yards. On Saturday, No. 10 Indiana and No. 15 UCLA play in Indianapolis. Both teams are 10-2, and the Big Ten title is at stake. Watch the exciting matchup between Becker and Knight!",
+    "big_words": [
+      {
+        "word": "exciting",
+        "definition": "Something that makes you feel happy and full of energy.",
+        "example": "Omar had an exciting race with his dog in the yard."
+      }
+    ],
+    "opener": "Start with a striking number from this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1129,
+        "output": 122
+      }
+    ]
+  }
+}

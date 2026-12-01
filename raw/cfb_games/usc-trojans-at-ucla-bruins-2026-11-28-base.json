@@ -1,0 +1,423 @@
+{
+  "run_id": "trun_bd5aff7f279040eaa9706de52dd24de6",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 144.0,
+  "input": {
+    "away_team": "USC Trojans",
+    "home_team": "UCLA Bruins",
+    "game_date": "2026-11-28",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "USC Trojans",
+    "key_plays": [
+      "Q1 10:06: Jayden Maiava 4-yard TD pass to Tanook Hines.",
+      "Q1 4:10: Waymond Jordan 9-yard TD run.",
+      "Q2 8:40: Jayden Maiava 4-yard TD pass to Mark Bowman.",
+      "Q4 5:59: Caden Chittenden 37-yard field goal.",
+      "Q4 3:44: Ty Dieffenbach 14-yard TD pass to Semaj Morgan."
+    ],
+    "away_score": 45,
+    "storyline": "USC\u2019s 45\u201310 rivalry win put UCLA\u2019s Big Ten title-game hopes in jeopardy. UCLA finished the game 10\u20132 overall and 7\u20132 in the Big Ten.",
+    "top_performers": [
+      {
+        "stat_line": "3 touchdowns scored; threw 1 TD pass",
+        "team": "USC Trojans",
+        "name": "Waymond Jordan"
+      },
+      {
+        "stat_line": "16 of 22, 179 yards, 2 TD, 1 INT",
+        "team": "USC Trojans",
+        "name": "Jayden Maiava"
+      },
+      {
+        "stat_line": "9 receptions, 132 yards, 1 TD",
+        "team": "UCLA Bruins",
+        "name": "Semaj Morgan"
+      }
+    ],
+    "home_record_after": "10-2",
+    "tough_day": [
+      {
+        "stat_line": "18 of 35, 196 yards, 1 TD, 3 INT, 2 sacks",
+        "team": "UCLA Bruins",
+        "name": "Ty Dieffenbach"
+      },
+      {
+        "stat_line": "5 turnovers: 3 interceptions and 2 lost fumbles",
+        "team": "UCLA Bruins",
+        "name": "UCLA offense"
+      }
+    ],
+    "away_record_after": "9-3",
+    "home_team": "UCLA Bruins",
+    "home_score": 10
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game listing gives the final score and marks the matchup as final, confirming the game was played to completion.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "[USC Trojans USC USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans)\n\n9-3 , 6-3 Big Ten\n\n45\n\n9-3 , 6-3 Big Ten\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans) USC |14 |14 |7 |10 |45 |\n|[UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) UCLA |3 |0 |0 |7 |10 |\n\n[](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n9\n\n[UCLA Bruins UCLA UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n10-2 , 7-2 Big Ten\n\n10\n\n10-2 , 7-2 Big Ten\n\n# USC Trojans @ UCLA Bruins\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The matchup listing identifies USC Trojans as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "[USC Trojans USC USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans)\n\n9-3 , 6-3 Big Ten\n\n45\n\n9-3 , 6-3 Big Ten\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans) USC |14 |14 |7 |10 |45 |\n|[UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) UCLA |3 |0 |0 |7 |10 |\n\n[](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n9\n\n[UCLA Bruins UCLA UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n10-2 , 7-2 Big Ten\n\n10\n\n10-2 , 7-2 Big Ten\n\n# USC Trojans @ UCLA Bruins\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The scoring summary identifies the two first-quarter USC touchdowns, the second-quarter Maiava-to-Bowman touchdown, the fourth-quarter field goal, and UCLA\u2019s late touchdown pass, with their times and scoring details.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "Nov 29, 2026, 04:53 am - AP](https://www.espn.com/college-football/recap/_/gameId/401858543)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nTouchdown\n\n10:06 - 1st\n\n7\n\nUSC\n\n0\n\nUCLA\n\nTanook Hines 4 Yd pass from Jayden Maiava (Caden Chittenden Kick)\n\n11 plays, 75 yards, 4:54\n\nTouchdown\n\n4:10 - 1st\n\n14\n\nUSC\n\n0\n\nUCLA\n\nWaymond Jordan 9 Yd Run (Caden Chittenden Kick)",
+            "6 plays, 75 yards, 3:21\n\nTouchdown\n\n8:40 - 2nd\n\n28\n\nUSC\n\n3\n\nUCLA\n\nMark Bowman 4 Yd pass from Jayden Maiava (Caden Chittenden Kick)\n\n5 plays, 21 yards, 2:59\n\n3rd Quarter\n\nTouchdown\n\n0:55 - 3rd\n\n35",
+            "5:59 - 4th\n\n45\n\nUSC\n\n3\n\nUCLA\n\nCaden Chittenden 37 Yd Field Goal\n\n8 plays, 43 yards, 4:20\n\nTouchdown\n\n3:44 - 4th\n\n45\n\nUSC\n\n10\n\nUCLA\n\nSemaj Morgan 14 Yd pass from Ty Dieffenbach (Mateen Bhaghani Kick)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final scoreboard lists USC with 45 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "[USC Trojans USC USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans)\n\n9-3 , 6-3 Big Ten\n\n45\n\n9-3 , 6-3 Big Ten\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans) USC |14 |14 |7 |10 |45 |\n|[UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) UCLA |3 |0 |0 |7 |10 |\n\n[](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n9\n\n[UCLA Bruins UCLA UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n10-2 , 7-2 Big Ten\n\n10\n\n10-2 , 7-2 Big Ten\n\n# USC Trojans @ UCLA Bruins\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The game account describes the crosstown rivalry win and states that it put UCLA\u2019s Big Ten title-game hopes in jeopardy.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50627172/usc-beats-rival-ucla-ending-magical-run-bruins-rout",
+          "excerpts": [
+            "* [Print](https://www.espn.com/espn/print?id=50627172)\n\nOpen Extended Reactions\n\nPASADENA, Calif. -- [Waymond Jordan](https://www.espn.com/college-football/player/_/id/5295318/waymond-jordan) scored three touchdowns and passed for another, and No. 15 USC thrashed No. 9 UCLA 45-10 in their crosstown rivalry on Saturday, putting the Bruins' Big Ten title game hopes in jeopardy after a two-loss regular season."
+          ],
+          "title": "USC beats rival UCLA, ending magical run for Bruins with rout - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The game account credits Waymond Jordan with three touchdowns and a touchdown pass, reports Jayden Maiava\u2019s passing line, and the receiving entry gives Semaj Morgan\u2019s catches, yardage, and touchdown. The scoring summary identifies Morgan by full name on UCLA\u2019s late touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50627172/usc-beats-rival-ucla-ending-magical-run-bruins-rout",
+          "excerpts": [
+            "* [Print](https://www.espn.com/espn/print?id=50627172)\n\nOpen Extended Reactions\n\nPASADENA, Calif. -- [Waymond Jordan](https://www.espn.com/college-football/player/_/id/5295318/waymond-jordan) scored three touchdowns and passed for another, and No. 15 USC thrashed No. 9 UCLA 45-10 in their crosstown rivalry on Saturday, putting the Bruins' Big Ten title game hopes in jeopardy after a two-loss regular season."
+          ],
+          "title": "USC beats rival UCLA, ending magical run for Bruins with rout - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858543",
+          "excerpts": [
+            "Maiava completed 16 of 22 passes for 179 yards, two scores and one interception while going 3-0 in his career against the Bruins.\n\n\u201cWe were trying to uphold the standard,\u201d Maiava said.\n\nUCLA had a chance to cool USC's momentum when [King Miller](http://www.espn.com/college-football/player/_/id/5233016/king-miller)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "Receiving Yards\n\n[62 M. Bowman TE 4 REC, 1 TD 62](https://www.espn.com/college-football/player/_/id/5264686/mark-bowman)\n\nReceiving Yards\n\n[132 S. Morgan WR 9 REC, 1 TD 132](https://www.espn.com/college-football/player/_/id/4899366/semaj-morgan)",
+            "5:59 - 4th\n\n45\n\nUSC\n\n3\n\nUCLA\n\nCaden Chittenden 37 Yd Field Goal\n\n8 plays, 43 yards, 4:20\n\nTouchdown\n\n3:44 - 4th\n\n45\n\nUSC\n\n10\n\nUCLA\n\nSemaj Morgan 14 Yd pass from Ty Dieffenbach (Mateen Bhaghani Kick)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final game listing shows UCLA at 10\u20132 after the loss.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "[USC Trojans USC USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans)\n\n9-3 , 6-3 Big Ten\n\n45\n\n9-3 , 6-3 Big Ten\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans) USC |14 |14 |7 |10 |45 |\n|[UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) UCLA |3 |0 |0 |7 |10 |\n\n[](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n9\n\n[UCLA Bruins UCLA UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n10-2 , 7-2 Big Ten\n\n10\n\n10-2 , 7-2 Big Ten\n\n# USC Trojans @ UCLA Bruins\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The box-score entry identifies Ty Dieffenbach and his passing totals; the game account adds two sacks. UCLA\u2019s team statistics show five turnovers, including three interceptions and two lost fumbles.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/college-football/boxscore/_/gameId/401858543",
+          "excerpts": [
+            "UCLA Passing\n\n| |\n| --- |\n|[Ty Dieffenbach](https://africa.espn.com/college-football/player/_/id/5092275/ty-dieffenbach) \\#14 |\n|team |\n\n|C/ATT |YDS |TD |INT | |\n| --- | --- | --- | --- | --- |\n|18/35 |196 |1 |3 | |\n|18/35 |196 |1 |3 | |\n\nUSC\n\nUSC Rushing\n\n| |\n| --- |\n|[Waymond Jordan](https://africa.espn.com/college-football/player/_/id/5295318/waymond-jordan) \\#2 |\n|[King Miller](https://africa.espn.com/college-football/player/_/id/5233016/king-miller) \\#8 |\n|[Shahn Alston](https://africa.espn.com/college-football/player/_/id/5158934/shahn-alston) \\#22 |"
+          ],
+          "title": "USC 45-10 UCLA (28 Nov, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858543",
+          "excerpts": [
+            "He was 18 of 35 for 196 yards with three interceptions and two sacks.\n\nUSC quarterback [Jayden Maiava](http://www.espn.com/college-football/player/_/id/4685454/jayden-maiava) hit [Tanook"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://africa.espn.com/college-football/matchup/_/gameId/401858543",
+          "excerpts": [
+            "|Penalties |5-56 |4-37 |\n|Turnovers |1 |5 |\n|Fumbles lost |0 |2 |\n|Interceptions thrown |1 |3 |\n|Possession |38:47 |21:13 |\n\n## Game Information\n\n#### 8:30 PM, 28 November 2026\n\n#### Rose Bowl"
+          ],
+          "title": "USC 45-10 UCLA (28 Nov, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final game listing shows USC at 9\u20133 after the win.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "[USC Trojans USC USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans)\n\n9-3 , 6-3 Big Ten\n\n45\n\n9-3 , 6-3 Big Ten\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans) USC |14 |14 |7 |10 |45 |\n|[UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) UCLA |3 |0 |0 |7 |10 |\n\n[](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n9\n\n[UCLA Bruins UCLA UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n10-2 , 7-2 Big Ten\n\n10\n\n10-2 , 7-2 Big Ten\n\n# USC Trojans @ UCLA Bruins\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The matchup listing identifies UCLA Bruins as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "[USC Trojans USC USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans)\n\n9-3 , 6-3 Big Ten\n\n45\n\n9-3 , 6-3 Big Ten\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans) USC |14 |14 |7 |10 |45 |\n|[UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) UCLA |3 |0 |0 |7 |10 |\n\n[](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n9\n\n[UCLA Bruins UCLA UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n10-2 , 7-2 Big Ten\n\n10\n\n10-2 , 7-2 Big Ten\n\n# USC Trojans @ UCLA Bruins\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final scoreboard lists UCLA with 10 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "[USC Trojans USC USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans)\n\n9-3 , 6-3 Big Ten\n\n45\n\n9-3 , 6-3 Big Ten\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans) USC |14 |14 |7 |10 |45 |\n|[UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) UCLA |3 |0 |0 |7 |10 |\n\n[](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n9\n\n[UCLA Bruins UCLA UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins)\n\n10-2 , 7-2 Big Ten\n\n10\n\n10-2 , 7-2 Big Ten\n\n# USC Trojans @ UCLA Bruins\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records Tanook Hines\u2019s 4-yard touchdown reception from Jayden Maiava at 10:06 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "Nov 29, 2026, 04:53 am - AP](https://www.espn.com/college-football/recap/_/gameId/401858543)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nTouchdown\n\n10:06 - 1st\n\n7\n\nUSC\n\n0\n\nUCLA\n\nTanook Hines 4 Yd pass from Jayden Maiava (Caden Chittenden Kick)\n\n11 plays, 75 yards, 4:54\n\nTouchdown\n\n4:10 - 1st\n\n14\n\nUSC\n\n0\n\nUCLA\n\nWaymond Jordan 9 Yd Run (Caden Chittenden Kick)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records Waymond Jordan\u2019s 9-yard touchdown run at 4:10 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "Nov 29, 2026, 04:53 am - AP](https://www.espn.com/college-football/recap/_/gameId/401858543)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nTouchdown\n\n10:06 - 1st\n\n7\n\nUSC\n\n0\n\nUCLA\n\nTanook Hines 4 Yd pass from Jayden Maiava (Caden Chittenden Kick)\n\n11 plays, 75 yards, 4:54\n\nTouchdown\n\n4:10 - 1st\n\n14\n\nUSC\n\n0\n\nUCLA\n\nWaymond Jordan 9 Yd Run (Caden Chittenden Kick)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records Mark Bowman\u2019s 4-yard touchdown reception from Jayden Maiava at 8:40 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "6 plays, 75 yards, 3:21\n\nTouchdown\n\n8:40 - 2nd\n\n28\n\nUSC\n\n3\n\nUCLA\n\nMark Bowman 4 Yd pass from Jayden Maiava (Caden Chittenden Kick)\n\n5 plays, 21 yards, 2:59\n\n3rd Quarter\n\nTouchdown\n\n0:55 - 3rd\n\n35"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records Caden Chittenden\u2019s 37-yard field goal at 5:59 of the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "5:59 - 4th\n\n45\n\nUSC\n\n3\n\nUCLA\n\nCaden Chittenden 37 Yd Field Goal\n\n8 plays, 43 yards, 4:20\n\nTouchdown\n\n3:44 - 4th\n\n45\n\nUSC\n\n10\n\nUCLA\n\nSemaj Morgan 14 Yd pass from Ty Dieffenbach (Mateen Bhaghani Kick)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary records Semaj Morgan\u2019s 14-yard touchdown reception from Ty Dieffenbach at 3:44 of the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "5:59 - 4th\n\n45\n\nUSC\n\n3\n\nUCLA\n\nCaden Chittenden 37 Yd Field Goal\n\n8 plays, 43 yards, 4:20\n\nTouchdown\n\n3:44 - 4th\n\n45\n\nUSC\n\n10\n\nUCLA\n\nSemaj Morgan 14 Yd pass from Ty Dieffenbach (Mateen Bhaghani Kick)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The game account credits Waymond Jordan with three touchdowns and says he passed for another.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50627172/usc-beats-rival-ucla-ending-magical-run-bruins-rout",
+          "excerpts": [
+            "* [Print](https://www.espn.com/espn/print?id=50627172)\n\nOpen Extended Reactions\n\nPASADENA, Calif. -- [Waymond Jordan](https://www.espn.com/college-football/player/_/id/5295318/waymond-jordan) scored three touchdowns and passed for another, and No. 15 USC thrashed No. 9 UCLA 45-10 in their crosstown rivalry on Saturday, putting the Bruins' Big Ten title game hopes in jeopardy after a two-loss regular season."
+          ],
+          "title": "USC beats rival UCLA, ending magical run for Bruins with rout - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The game account gives Jayden Maiava\u2019s final passing line as 16 completions in 22 attempts for 179 yards, two scores, and one interception.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858543",
+          "excerpts": [
+            "Maiava completed 16 of 22 passes for 179 yards, two scores and one interception while going 3-0 in his career against the Bruins.\n\n\u201cWe were trying to uphold the standard,\u201d Maiava said.\n\nUCLA had a chance to cool USC's momentum when [King Miller](http://www.espn.com/college-football/player/_/id/5233016/king-miller)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The receiving entry reports 9 catches, 132 yards, and a touchdown for S. Morgan; the scoring summary names the scorer as Semaj Morgan.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858543/usc-ucla",
+          "excerpts": [
+            "Receiving Yards\n\n[62 M. Bowman TE 4 REC, 1 TD 62](https://www.espn.com/college-football/player/_/id/5264686/mark-bowman)\n\nReceiving Yards\n\n[132 S. Morgan WR 9 REC, 1 TD 132](https://www.espn.com/college-football/player/_/id/4899366/semaj-morgan)",
+            "5:59 - 4th\n\n45\n\nUSC\n\n3\n\nUCLA\n\nCaden Chittenden 37 Yd Field Goal\n\n8 plays, 43 yards, 4:20\n\nTouchdown\n\n3:44 - 4th\n\n45\n\nUSC\n\n10\n\nUCLA\n\nSemaj Morgan 14 Yd pass from Ty Dieffenbach (Mateen Bhaghani Kick)"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The UCLA passing table identifies Ty Dieffenbach and reports 18 completions in 35 attempts, 196 yards, one touchdown, and three interceptions; the recap also reports two sacks.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/college-football/boxscore/_/gameId/401858543",
+          "excerpts": [
+            "UCLA Passing\n\n| |\n| --- |\n|[Ty Dieffenbach](https://africa.espn.com/college-football/player/_/id/5092275/ty-dieffenbach) \\#14 |\n|team |\n\n|C/ATT |YDS |TD |INT | |\n| --- | --- | --- | --- | --- |\n|18/35 |196 |1 |3 | |\n|18/35 |196 |1 |3 | |\n\nUSC\n\nUSC Rushing\n\n| |\n| --- |\n|[Waymond Jordan](https://africa.espn.com/college-football/player/_/id/5295318/waymond-jordan) \\#2 |\n|[King Miller](https://africa.espn.com/college-football/player/_/id/5233016/king-miller) \\#8 |\n|[Shahn Alston](https://africa.espn.com/college-football/player/_/id/5158934/shahn-alston) \\#22 |"
+          ],
+          "title": "USC 45-10 UCLA (28 Nov, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401858543",
+          "excerpts": [
+            "He was 18 of 35 for 196 yards with three interceptions and two sacks.\n\nUSC quarterback [Jayden Maiava](http://www.espn.com/college-football/player/_/id/4685454/jayden-maiava) hit [Tanook"
+          ],
+          "title": "USC 45-10 UCLA (Nov 28, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "UCLA\u2019s team statistics list five turnovers, three interceptions, and two fumbles lost.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/college-football/matchup/_/gameId/401858543",
+          "excerpts": [
+            "|Penalties |5-56 |4-37 |\n|Turnovers |1 |5 |\n|Fumbles lost |0 |2 |\n|Interceptions thrown |1 |3 |\n|Possession |38:47 |21:13 |\n\n## Game Information\n\n#### 8:30 PM, 28 November 2026\n\n#### Rose Bowl"
+          ],
+          "title": "USC 45-10 UCLA (28 Nov, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.2"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Waymond Jordan scored 3 touchdowns and threw for another! No. 15 USC beat No. 9 UCLA 45-10. Jordan rumbled in for a 9-yard score in the first quarter. Jayden Maiava tossed touchdown passes to Tanook Hines and Mark Bowman. Semaj Morgan caught a touchdown pass for UCLA in the fourth quarter! The loss left UCLA\u2019s Big Ten title-game hopes uncertain.",
+    "big_words": [
+      {
+        "word": "uncertain",
+        "definition": "Not sure what will happen.",
+        "example": "Ethan felt uncertain before his magic trick at the talent show."
+      }
+    ],
+    "opener": "Start with the star player's name and what he did.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1294,
+        "output": 214
+      }
+    ]
+  }
+}

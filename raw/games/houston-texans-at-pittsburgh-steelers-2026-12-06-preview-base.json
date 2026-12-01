@@ -1,0 +1,338 @@
+{
+  "run_id": "trun_1714e31eeb204d32b08d2bb57e70defb",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 73.1,
+  "input": {
+    "away_team": "Houston Texans",
+    "home_team": "Pittsburgh Steelers",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "away_record": "5-6",
+    "away_team": "Houston Texans",
+    "storyline": "Houston comes in after a 26-23 overtime win that kept its postseason hopes alive. Pittsburgh is 7-4 after a 27-5 Week 12 win over Denver.",
+    "matchup_notes": [
+      "Houston beat Baltimore 26-23 in overtime in Week 12.",
+      "Houston\u2019s win probability had fallen to 13% with 6:41 left in regulation before the Texans secured the overtime win.",
+      "Pittsburgh beat Denver 27-5 in Week 12 and enters at 7-4.",
+      "C.J. Stroud has thrown multiple touchdown passes in six consecutive games, tied for the longest such streak in Texans history."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "3,002 passing yards, 24 TD, 4 INT",
+        "team": "Houston Texans",
+        "name": "C.J. Stroud"
+      },
+      {
+        "stat_line": "638 receiving yards, 6 TD",
+        "team": "Houston Texans",
+        "name": "Nico Collins"
+      },
+      {
+        "stat_line": "2,241 passing yards, 16 TD, 6 INT",
+        "team": "Pittsburgh Steelers",
+        "name": "Aaron Rodgers"
+      }
+    ],
+    "home_record": "7-4",
+    "home_team": "Pittsburgh Steelers",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The official game preview lists Houston at 5-6, with five wins and six losses, before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/texans-at-steelers-2026-reg-13?tab=preview",
+          "excerpts": [
+            "5-6 5 wins, 6 losses, 0 ties"
+          ],
+          "title": "Houston Texans at Pittsburgh Steelers 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game preview identifies the away team as the Houston Texans.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/texans-at-steelers-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Houston Texans HOU Houston Texans"
+          ],
+          "title": "Houston Texans at Pittsburgh Steelers 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The Week 12 coverage records Houston\u2019s 26-23 overtime win and says the victory kept its postseason hopes alive. The Steelers\u2019 Week 12 result was a 27-5 win over Denver, and the preview lists Pittsburgh at 7-4.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "SCORE 23 (OT) [Baltimore Ravens 4-8](https://www.nfl.com/teams/baltimore-ravens) SCORE 26 [Houston Texans 5-6](https://www.nfl.com/teams/houston-texans) **REWATCH** : [Ravens-Texans on NFL+ Premium](https://www.nfl.com/plus/replays/2026/reg12/?campaign=nfl-nfl-ca-it-nu-3007807) **READ** : [Houston keeps postseason hopes alive with FG block](https://www.nfl.com/news/texans-keep-playoff-hopes-alive-with-field-goal-block-in-ot-win-over-ravens-that-s-our-season) ... **Texans' big comeback win keeps season alive.** Houston\u2019s special teams came up massive late. ... [nailed](https://www.nfl.com/videos/can-t-miss-play-walk-off-field-goal-fairbairn-s-57-yard-kick-sends-texans-to-26-23-win-in-ot) a 57-yarder to keep the Texans' playoff hopes alive. After starting the season 0-4, DeMeco Ryans' club has won five of its last seven games. It wasn\u2019t a beautiful win for the Texans, particularly with the defense -- which lost [Will Anderson Jr.](https://www.nfl.com/players/will-anderson-jr) early to an eye injury -- continuing to struggle to slow big plays; eight of [Jacoby ... The victory pushes Houston to 5-6 ahead of [a matchup](https://www.nfl.com/games/texans-at-steelers-2026-reg-13?tab=overview) with the Pittsburgh Steelers. The Texans still have a chance to streak back into the postseason."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/broncos-steelers-on-black-friday-what-we-learned-from-pittsburgh-s-27-5-win-over-denver",
+          "excerpts": [
+            "SCORE 5 [Denver Broncos 8-3](https://www.nfl.com/teams/denver-broncos) SCORE 27 [Pittsburgh Steelers 7-4](https://www.nfl.com/teams/pittsburgh-steelers)"
+          ],
+          "title": "Broncos-Steelers on Black Friday: What We Learned from Pittsburgh's 27-5 win over Denver | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited official game preview and Week 12 coverage document Houston\u2019s overtime win and its late-game deficit, Pittsburgh\u2019s 27-5 victory over Denver, and Stroud\u2019s six-game multiple-touchdown streak.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/texans-at-steelers-2026-reg-13?tab=preview",
+          "excerpts": [
+            "[Week 12 Wk 12 vs versus Baltimore Ravens Logo RAVENS W Win 23-26 23 to 26 points Watch Replay Replay Button"
+          ],
+          "title": "Houston Texans at Pittsburgh Steelers 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Next Gen Stats Insight for [Texans-Ravens](https://pro.nfl.com/games/game/abdfc3c2-4feb-11f1-abca-2c54536568a9?campaign=nfl-nfl-ca-ia-edi-3007501) (via NFL Pro):** The Texans' win probability was as low as 13% with 6:41 left in regulation before securing an overtime win over the Ravens.",
+            "The Texans QB now has multiple touchdown passes for the sixth straight game, the longest active streak in the NFL and tied for the longest streak in Texans history."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/broncos-steelers-on-black-friday-what-we-learned-from-pittsburgh-s-27-5-win-over-denver",
+          "excerpts": [
+            "SCORE 5 [Denver Broncos 8-3](https://www.nfl.com/teams/denver-broncos) SCORE 27 [Pittsburgh Steelers 7-4](https://www.nfl.com/teams/pittsburgh-steelers)"
+          ],
+          "title": "Broncos-Steelers on Black Friday: What We Learned from Pittsburgh's 27-5 win over Denver | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NFL preview lists the season-to-date passing line for Stroud, receiving line for Collins, and passing line for Rodgers. The accompanying player references identify Stroud and Collins by full name; Rodgers\u2019 official player link identifies Aaron Rodgers.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/texans-at-steelers-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Stroud 3002 YDS 63\\.8%CMP 24TD 4INT](https://www.nfl.com/players/c-j-stroud/stats)",
+            "Collins 638 YDS 46REC 6TD 13\\.9AVG](https://www.nfl.com/players/nico-collins/stats)",
+            "Rodgers 2241 YDS 60\\.9%CMP 16TD 6INT](https://www.nfl.com/players/aaron-rodgers/stats)"
+          ],
+          "title": "Houston Texans at Pittsburgh Steelers 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Stroud made big plays when needed.** C.J. Stroud didn\u2019t put on his best game, often looking rattled behind a faltering offensive line that was starting subs on Sunday."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/ravens-at-texans-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Skip to main content\n\nBaltimore Ravens\n\nBAL\n\nBaltimore Ravens\n\nRAVENS\n\nBaltimore Ravens\n\nBALTIMORE\n\nRAVENS\n\nHidden Score\n\nHouston Texans\n\nHOU\n\nHouston Texans\n\nTEXANS\n\nHouston Texans\n\nHOUSTON\n\nTEXANS\n\nHidden Score\n\nFinal\n\nWEEK 12\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n## HIGHLIGHTS\n\n7:04\n\nTEAM HIGHLIGHT\n\nTexans' top plays vs. Ravens | Week 12 0:45\n\nPLAYER HIGHLIGHT\n\nNico Collins' best catches from 102-yard game vs. Ravens | Week 12 5:00\n\nPLAYER HIGHLIGHT\n\nC.J. Stroud's best plays from 346-yard. 2-TD game vs. Ravens | Week 12 1:32\n\nPLAYER HIGHLIGHT"
+          ],
+          "title": "Baltimore Ravens at Houston Texans 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The official game preview lists Pittsburgh at 7-4, with seven wins and four losses, before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/texans-at-steelers-2026-reg-13?tab=preview",
+          "excerpts": [
+            "7-4 7 wins, 4 losses, 0 ties"
+          ],
+          "title": "Houston Texans at Pittsburgh Steelers 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game preview identifies the home team as the Pittsburgh Steelers.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/texans-at-steelers-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Pittsburgh Steelers PIT Pittsburgh Steelers"
+          ],
+          "title": "Houston Texans at Pittsburgh Steelers 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The Steelers\u2019 official schedule lists Texans at Steelers for Week 13 on Sunday, December 6; the stated current date is December 1, so the game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/pittsburgh-steelers",
+          "excerpts": [
+            "Week 13 [Texans at Steelers, Sunday, December 6th, 8:20 PM, NBC](https://www.nfl.com/games/texans-at-steelers-2026-reg-13) LOCAL"
+          ],
+          "title": "NFL 2026 Pittsburgh Steelers Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Week 12 results list Houston\u2019s 26-23 overtime win over Baltimore.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Houston Texans 26, Baltimore Ravens 23 (OT)"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The NFL account says Houston\u2019s win probability was as low as 13% with 6:41 remaining in regulation before it won in overtime.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Next Gen Stats Insight for [Texans-Ravens](https://pro.nfl.com/games/game/abdfc3c2-4feb-11f1-abca-2c54536568a9?campaign=nfl-nfl-ca-ia-edi-3007501) (via NFL Pro):** The Texans' win probability was as low as 13% with 6:41 left in regulation before securing an overtime win over the Ravens."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Week 12 recap records Pittsburgh\u2019s 27-5 win over Denver and gives the Steelers\u2019 7-4 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/broncos-steelers-on-black-friday-what-we-learned-from-pittsburgh-s-27-5-win-over-denver",
+          "excerpts": [
+            "SCORE 5 [Denver Broncos 8-3](https://www.nfl.com/teams/denver-broncos) SCORE 27 [Pittsburgh Steelers 7-4](https://www.nfl.com/teams/pittsburgh-steelers)"
+          ],
+          "title": "Broncos-Steelers on Black Friday: What We Learned from Pittsburgh's 27-5 win over Denver | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The NFL coverage states Stroud had multiple touchdown passes in six straight games, a streak tied for the longest in Texans history.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "The Texans QB now has multiple touchdown passes for the sixth straight game, the longest active streak in the NFL and tied for the longest streak in Texans history."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The preview gives Stroud\u2019s 3,002 passing yards, 24 touchdowns, and four interceptions; the NFL recap identifies the player as C.J. Stroud.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/texans-at-steelers-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Stroud 3002 YDS 63\\.8%CMP 24TD 4INT](https://www.nfl.com/players/c-j-stroud/stats)"
+          ],
+          "title": "Houston Texans at Pittsburgh Steelers 2026 REG 13 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Stroud made big plays when needed.** C.J. Stroud didn\u2019t put on his best game, often looking rattled behind a faltering offensive line that was starting subs on Sunday."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The NFL game coverage identifies Nico Collins, and the preview lists 638 receiving yards and six touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/ravens-at-texans-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Skip to main content\n\nBaltimore Ravens\n\nBAL\n\nBaltimore Ravens\n\nRAVENS\n\nBaltimore Ravens\n\nBALTIMORE\n\nRAVENS\n\nHidden Score\n\nHouston Texans\n\nHOU\n\nHouston Texans\n\nTEXANS\n\nHouston Texans\n\nHOUSTON\n\nTEXANS\n\nHidden Score\n\nFinal\n\nWEEK 12\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n## HIGHLIGHTS\n\n7:04\n\nTEAM HIGHLIGHT\n\nTexans' top plays vs. Ravens | Week 12 0:45\n\nPLAYER HIGHLIGHT\n\nNico Collins' best catches from 102-yard game vs. Ravens | Week 12 5:00\n\nPLAYER HIGHLIGHT\n\nC.J. Stroud's best plays from 346-yard. 2-TD game vs. Ravens | Week 12 1:32\n\nPLAYER HIGHLIGHT"
+          ],
+          "title": "Baltimore Ravens at Houston Texans 2026 REG 12 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/games/texans-at-steelers-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Collins 638 YDS 46REC 6TD 13\\.9AVG](https://www.nfl.com/players/nico-collins/stats)"
+          ],
+          "title": "Houston Texans at Pittsburgh Steelers 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "The official preview lists Rodgers\u2019 passing totals and links to the player page whose URL identifies Aaron Rodgers.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/texans-at-steelers-2026-reg-13?tab=preview",
+          "excerpts": [
+            "Rodgers 2241 YDS 60\\.9%CMP 16TD 6INT](https://www.nfl.com/players/aaron-rodgers/stats)"
+          ],
+          "title": "Houston Texans at Pittsburgh Steelers 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "players_to_watch.2",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Houston just beat Baltimore 26-23 in overtime! That win kept the Texans' playoff hopes alive. Now the 5-6 Texans visit the 7-4 Steelers in Pittsburgh. Watch C.J. Stroud throw: he has 3,002 passing yards and 24 touchdowns this season.",
+    "big_words": [
+      {
+        "word": "alive",
+        "definition": "Still going or still possible.",
+        "example": "Sofia kept her team's hopes alive with a goal at recess."
+      }
+    ],
+    "opener": "Start with one team's streak or last game.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1092,
+        "output": 201
+      }
+    ]
+  }
+}

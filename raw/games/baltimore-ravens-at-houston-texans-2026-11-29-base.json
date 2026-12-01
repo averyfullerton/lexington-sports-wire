@@ -1,0 +1,449 @@
+{
+  "run_id": "trun_64eebd575c4945059789515b6806e355",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 107.0,
+  "input": {
+    "away_team": "Baltimore Ravens",
+    "home_team": "Houston Texans",
+    "game_date": "2026-11-29",
+    "season": 2026,
+    "week": 12
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Baltimore Ravens",
+    "key_plays": [
+      "Q1 6:58: Justice Hill scored on a 3-yard rushing touchdown.",
+      "Q3 14:44: Jacoby Brissett threw a 75-yard touchdown pass to Zay Flowers.",
+      "Q4: C.J. Stroud connected with Marvin Harrison Jr. for a 32-yard flea-flicker touchdown to tie the game.",
+      "Q4: Dominique Robinson blocked Riley Patterson\u2019s 41-yard field-goal attempt in the closing seconds, sending the game to overtime.",
+      "OT 4:30: Ka\u2019imi Fairbairn made a 57-yard walk-off field goal."
+    ],
+    "away_score": 23,
+    "storyline": "Houston rallied from a 10-point fourth-quarter deficit to win on Ka\u2019imi Fairbairn\u2019s overtime field goal, keeping its playoff hopes alive. The loss was Baltimore\u2019s seventh straight.",
+    "top_performers": [
+      {
+        "stat_line": "346 passing yards, 2 TD",
+        "team": "Houston Texans",
+        "name": "C.J. Stroud"
+      },
+      {
+        "stat_line": "110 receiving yards, 1 TD",
+        "team": "Baltimore Ravens",
+        "name": "Zay Flowers"
+      },
+      {
+        "stat_line": "102 receiving yards",
+        "team": "Houston Texans",
+        "name": "Nico Collins"
+      },
+      {
+        "stat_line": "13 of 27, 251 yards, 1 TD, 0 INT",
+        "team": "Baltimore Ravens",
+        "name": "Jacoby Brissett"
+      },
+      {
+        "stat_line": "57-yard game-winning field goal in OT",
+        "team": "Houston Texans",
+        "name": "Ka\u2019imi Fairbairn"
+      }
+    ],
+    "home_record_after": "5-6",
+    "tough_day": [
+      {
+        "stat_line": "41-yard field-goal attempt blocked",
+        "team": "Baltimore Ravens",
+        "name": "Riley Patterson"
+      }
+    ],
+    "away_record_after": "4-8",
+    "home_team": "Houston Texans",
+    "home_score": 26
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The Week 12 game listing gives the Texans a 26-23 overtime win over the Ravens, confirming the game reached a final result.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Early Window** Cincinnati Bengals 19, New Orleans Saints 9 Houston Texans 26, Baltimore Ravens 23 (OT)"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game-center listing identifies Baltimore as one of the two teams in the matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/ravens-at-texans-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Baltimore Ravens BAL Baltimore Ravens RAVENS Baltimore Ravens BALTIMORE RAVENS Hidden Score Houston Texans"
+          ],
+          "title": "Baltimore Ravens at Houston Texans 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The scoring summary records Hill\u2019s first-quarter touchdown, Flowers\u2019 third-quarter touchdown, and Fairbairn\u2019s overtime kick. The game recap describes Stroud\u2019s flea-flicker touchdown and Robinson\u2019s blocked field-goal attempt that forced overtime.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game?gameId=401873085",
+          "excerpts": [
+            "Nov 29, 2026, 11:23 pm - AP](https://www.espn.com/nfl/recap/_/gameId/401873085)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nField Goal\n\n11:30 - 1st\n\n0\n\nBAL\n\n3\n\nHOU\n\nKa'imi Fairbairn 41 Yd Field Goal\n\n8 plays, 48 yards, 3:30\n\nTouchdown\n\n6:58 - 1st\n\n7\n\nBAL\n\n3\n\nHOU\n\nJustice Hill 3 Yd Rush (Riley Patterson Kick)\n\n4 plays, 58 yards, 1:52\n\n2nd Quarter\n\nField Goal\n\n10:49 - 2nd\n\n10\n\nBAL\n\n3\n\nHOU\n\nRiley Patterson 22 Yd Field Goal\n\n11 plays, 34 yards, 5:20\n\nField Goal\n\n4:39 - 2nd\n\n10\n\nBAL\n\n6\n\nHOU\n\nKa'imi Fairbairn 41 Yd Field Goal\n\n12 plays, 49 yards, 6:10",
+            "1 play, 75 yards, 0:16\n\nTouchdown\n\n3:32 - 3rd\n\n20\n\nBAL\n\n13\n\nHOU\n\nDalton Schultz 4 Yd pass from C.J. Stroud (Ka'imi Fairbairn Kick)\n\n9 plays, 42 yards, 5:49\n\n4th Quarter\n\nField Goal\n\n13:31 - 4th\n\n23",
+            "32 Yd pass from C.J. Stroud (Ka'imi Fairbairn Kick)\n\n5 plays, 56 yards, 2:02\n\nOvertime\n\nField Goal\n\n4:30 - OT\n\n23\n\nBAL\n\n26\n\nHOU\n\nKa'imi Fairbairn 57 Yd Field Goal\n\n8 plays, 45 yards, 3:03"
+          ],
+          "title": "Texans 26-23 Ravens (Nov 29, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Stroud made big plays when needed.** C.J. Stroud didn\u2019t put on his best game, often looking rattled behind a faltering offensive line that was starting subs on Sunday. The QB took sacks he\u2019d avoided for much of the season, getting taken down eight times. However, in the second half, Stroud was money, especially on third downs. For the game, the QB was 9 of 15 for 128 yards and a TD with two sacks on third downs, despite 11 QB pressures. He converted plays on third-and-16 and three separate third-and-10s. His biggest third-down conversion came in overtime, when he dropped [a perfect dime](https://www.nfl.com/videos/nico-collins-comes-up-big-to-get-texans-closer-to-fg-range) to [Nico Collins](https://www.nfl.com/players/nico-collins) to keep Houston's game-winning drive alive. Stroud\u2019s [flea-flicker TD pass](https://www.nfl.com/videos/can-t-miss-play-flea-flicker-td-stroud-s-32-yard-scoring-strike-to-harrison-jr-comes-via-trickery) to [Marvin Harrison Jr.](https://www.nfl.com/players/marvin-harrison-jr) to tie the game was picture-perfect. After struggling much of the first half, completing 11 of 21 passes for 123 yards, Stroud splashed 223 yards and two TDs in the final two quarters and OT to spearhead the win. The Texans QB now has multiple touchdown passes for the sixth straight game, the longest active streak in the NFL and tied for the longest streak in Texans history.",
+            "**Texans' big comeback win keeps season alive.** Houston\u2019s special teams came up massive late. [Dominique Robinson](https://www.nfl.com/players/dominique-robinson) [blocked](https://www.nfl.com/videos/can-t-miss-play-blocked-fg-in-the-clutch-texans-deny-patterson-s-kick-to-keep-score-tied-at-23) a potential game-winning 41-yard field goal for the Ravens in the closing seconds of the fourth quarter, sending the tilt to overtime. Then, after [C.J. Stroud](https://www.nfl.com/players/c-j-stroud) made a couple of big throws in OT, [Ka'imi Fairbairn](https://www.nfl.com/players/ka-imi-fairbairn) , who had an uncharacteristic miss earlier, [nailed](https://www.nfl.com/videos/can-t-miss-play-walk-off-field-goal-fairbairn-s-57-yard-kick-sends-texans-to-26-23-win-in-ot) a 57-yarder to keep the Texans' playoff hopes alive. After starting the season 0-4, DeMeco Ryans' club has won five of its last seven games. It wasn\u2019t a beautiful win for the Texans, particularly with the defense -- which lost [Will Anderson Jr.](https://www.nfl.com/players/will-anderson-jr) early to an eye injury -- continuing to struggle to slow big plays; eight of [Jacoby Brissett](https://www.nfl.com/players/jacoby-brissett) \u2019s completions went for 10-plus yards, including five for 17-plus yards, with explosives of [57](https://www.nfl.com/videos/can-t-miss-play-57-yard-deep-ball-houston-has-a-problem-defending-brissett-s-launch-to-walker) and [75 yards](https://www.nfl.com/videos/can-t-miss-play-75-yard-td-zay-flowers-double-move-creates-enough-space-for-huge-scoring-play) . However, a win is a win. The victory pushes Houston to 5-6 ahead of [a matchup](https://www.nfl.com/games/texans-at-steelers-2026-reg-13?tab=overview) with the Pittsburgh Steelers. The Texans still have a chance to streak back into the postseason."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official game summary\u2019s visitor line lists Baltimore\u2019s quarter-by-quarter scoring and a final total of 23.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039329/gamecenter/abdfc3c2-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Turner, Patrick (13)\n\nBlubaugh, Joe (57) Neale, Bryan (92)\n\nMeslow, David (118)\n\nYette, Greg (38)\n\n**Lineups**\n\nVISITOR: Baltimore Ravens 7 6 7 3 0 23\n\nHOME: Houston Texans 3 3 7 10 3 26\n\n**1 2 3 4 OT Total**\n\nReplay Official: Crudup, Denise (0)\n\n**Game Day Weather**\n\n**Field Goals (made ( ) & missed)**\n\n**Scoring Plays**\n\nDate: Sunday, 11/29/2026\n\n**Houston Texans Baltimore Ravens**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap describes Houston\u2019s comeback and overtime win as keeping its postseason hopes alive; the Week 12 account says Baltimore\u2019s loss was its seventh consecutive defeat.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873085",
+          "excerpts": [
+            "# Ka'imi Fairbairn drills 57-yard OT winner as the Texans rally from 10 down to beat the Ravens 26-23\n\n* * *\n\nBy AP\n\nNov 29, 2026, 04:43 pm\n\nFacebook Facebook Messenger Twitter Email\n\nHOUSTON -- \u2014 [C.J. Stroud](http://www.espn.com/nfl/player/_/id/4432577/cj-stroud) threw for 346 yards and two touchdowns, and Ka\u2019imi Fairbairn\u2019s 57-yard field goal in overtime lifted the [Houston Texans](http://www.espn.com/nfl/team/_/name/hou/houston-texans) to a 26-23 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday."
+          ],
+          "title": "Texans 26-23 Ravens (Nov 29, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Texans' big comeback win keeps season alive.** Houston\u2019s special teams came up massive late. [Dominique Robinson](https://www.nfl.com/players/dominique-robinson) [blocked](https://www.nfl.com/videos/can-t-miss-play-blocked-fg-in-the-clutch-texans-deny-patterson-s-kick-to-keep-score-tied-at-23) a potential game-winning 41-yard field goal for the Ravens in the closing seconds of the fourth quarter, sending the tilt to overtime. Then, after [C.J. Stroud](https://www.nfl.com/players/c-j-stroud) made a couple of big throws in OT, [Ka'imi Fairbairn](https://www.nfl.com/players/ka-imi-fairbairn) , who had an uncharacteristic miss earlier, [nailed](https://www.nfl.com/videos/can-t-miss-play-walk-off-field-goal-fairbairn-s-57-yard-kick-sends-texans-to-26-23-win-in-ot) a 57-yarder to keep the Texans' playoff hopes alive. After starting the season 0-4, DeMeco Ryans' club has won five of its last seven games. It wasn\u2019t a beautiful win for the Texans, particularly with the defense -- which lost [Will Anderson Jr.](https://www.nfl.com/players/will-anderson-jr) early to an eye injury -- continuing to struggle to slow big plays; eight of [Jacoby Brissett](https://www.nfl.com/players/jacoby-brissett) \u2019s completions went for 10-plus yards, including five for 17-plus yards, with explosives of [57](https://www.nfl.com/videos/can-t-miss-play-57-yard-deep-ball-houston-has-a-problem-defending-brissett-s-launch-to-walker) and [75 yards](https://www.nfl.com/videos/can-t-miss-play-75-yard-td-zay-flowers-double-move-creates-enough-space-for-huge-scoring-play) . However, a win is a win. The victory pushes Houston to 5-6 ahead of [a matchup](https://www.nfl.com/games/texans-at-steelers-2026-reg-13?tab=overview) with the Pittsburgh Steelers. The Texans still have a chance to streak back into the postseason."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The game recap gives Stroud\u2019s passing yards and touchdowns; the official game highlights give Flowers\u2019 and Collins\u2019 receiving yardage; Brissett\u2019s game log gives his passing line; and the official highlight identifies Fairbairn\u2019s 57-yard overtime winner.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Stroud made big plays when needed.** C.J. Stroud didn\u2019t put on his best game, often looking rattled behind a faltering offensive line that was starting subs on Sunday. The QB took sacks he\u2019d avoided for much of the season, getting taken down eight times. However, in the second half, Stroud was money, especially on third downs. For the game, the QB was 9 of 15 for 128 yards and a TD with two sacks on third downs, despite 11 QB pressures. He converted plays on third-and-16 and three separate third-and-10s. His biggest third-down conversion came in overtime, when he dropped [a perfect dime](https://www.nfl.com/videos/nico-collins-comes-up-big-to-get-texans-closer-to-fg-range) to [Nico Collins](https://www.nfl.com/players/nico-collins) to keep Houston's game-winning drive alive. Stroud\u2019s [flea-flicker TD pass](https://www.nfl.com/videos/can-t-miss-play-flea-flicker-td-stroud-s-32-yard-scoring-strike-to-harrison-jr-comes-via-trickery) to [Marvin Harrison Jr.](https://www.nfl.com/players/marvin-harrison-jr) to tie the game was picture-perfect. After struggling much of the first half, completing 11 of 21 passes for 123 yards, Stroud splashed 223 yards and two TDs in the final two quarters and OT to spearhead the win. The Texans QB now has multiple touchdown passes for the sixth straight game, the longest active streak in the NFL and tied for the longest streak in Texans history."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/ravens-at-texans-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Zay Flowers' best catches from 110-yard, 1-TD game vs. Texans | Week 12 5:04",
+            "Nico Collins' best catches from 102-yard game vs. Ravens | Week 12 5:00"
+          ],
+          "title": "Baltimore Ravens at Houston Texans 2026 REG 12 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/jacoby-brissett/stats/logs/2026",
+          "excerpts": [
+            "# Jacoby Brissett 2026 Logs Stats | NFL.com\n\n# Jacoby Brissett\n\nQB\n\n[Baltimore Ravens](https://www.nfl.com/teams/baltimore-ravens/)\n\n### active\n\n* [Info](https://www.nfl.com/players/jacoby-brissett/)",
+            "Year 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016\n\nSeason Preseason Regular season Post season\n\n### Preseason",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|3 |08/28/2026 |@Packers |L 38 - 42 | | | | | | | | | | | | | | | |\n|2 |08/22/2026 |Cowboys |L 13 - 34 | | | | | | | | | | | | | | | |\n|1 |08/13/2026 |@Raiders |W 27 - 14 |5 |5 |44 |8\\.8 |1 |0 |0 |0 |142\\.9 | | | | | | |\n|0 |08/06/2026 |Panthers |L 30 - 33 | | | | | | | | | | | | | | | |\n\n### Regular Season",
+            "|12 |11/29/2026 |@Texans |L 23 - 26 |13 |27 |251 |9\\.3 |1 |0 |0 |0 |93\\.3 |4 |4 |1 |0 | | |\n|11 |11/22/2026 |@Panthers |L 33 - 35 |24 |37 |276 |7\\.5 |1 |1 |2 |12 |85 |2 |7 |3\\.5 |0 | | |"
+          ],
+          "title": "Jacoby Brissett 2026 Logs Stats | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/videos/can-t-miss-play-walk-off-field-goal-fairbairn-s-57-yard-kick-sends-texans-to-26-23-win-in-ot",
+          "excerpts": [
+            "Houston Texans kicker Ka'imi Fairbairn makes a 57-yard field goal against the Baltimore Ravens in overtime to cement another win at home for the Texans.\n\n[NOW PLAYING video ### Can't-Miss Play: Blocked FG in the clutch! Texans deny Patterson's kick to keep score tied at 23 Houston Texans defensive end Dominique Robinson blocks the field goal kick by"
+          ],
+          "title": "Can\u2019t-Miss Play: Walk-off field goal! Fairbairn\u2019s 57-yard kick sends Texans to 26-23 win in OT"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame Week 12 listing shows Houston with a 5-6 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Houston Texans 5-6](https://www.nfl.com/teams/houston-texans)"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The recap states that Riley Patterson\u2019s potential 41-yard winning field goal was blocked in the closing seconds.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Ravens' spiral continues.** Jesse Minter\u2019s squad keeps finding ways to lose. On Sunday, the Ravens saw a 10-point fourth-quarter lead evaporate as the defense got diced up (again!), the offense sputtered, and special teams got bullied. It was the Ravens' seventh consecutive loss, and the third straight by three or fewer points. Baltimore plays on the razor's edge, and too often this season has suffered a self-inflicted cut. Sunday\u2019s gut punch was the blocked field goal on replacement kicker [Riley Patterson](https://www.nfl.com/players/riley-patterson) , which should have won Baltimore the game. However, the collapse began earlier, with the offense repeatedly bogging down. Early, the Ravens settled for two field goals in the second quarter despite getting inside the 10-yard line. A touchdown on either drive would have opened the game. Jacoby Brissett again rode a roller-coaster, completing just 48.1% of 27 attempts for 251 yards. It was either a big play or an incompletion.  The defense got divebombed, allowing the Texans to generate points on their final four non-end-of-half drives. After starting 4-1, Baltimore now sits at 4-8 heading into the bye. Next Gen Stats gives the Ravens a 2% chance to make the postseason."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame Week 12 listing shows Baltimore with a 4-8 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Baltimore Ravens 4-8](https://www.nfl.com/teams/baltimore-ravens)"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game-center listing identifies Houston as the home team in the matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/ravens-at-texans-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Baltimore Ravens BAL Baltimore Ravens RAVENS Baltimore Ravens BALTIMORE RAVENS Hidden Score Houston Texans"
+          ],
+          "title": "Baltimore Ravens at Houston Texans 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official game summary\u2019s home line lists Houston\u2019s quarter-by-quarter scoring and a final total of 26.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039329/gamecenter/abdfc3c2-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Turner, Patrick (13)\n\nBlubaugh, Joe (57) Neale, Bryan (92)\n\nMeslow, David (118)\n\nYette, Greg (38)\n\n**Lineups**\n\nVISITOR: Baltimore Ravens 7 6 7 3 0 23\n\nHOME: Houston Texans 3 3 7 10 3 26\n\n**1 2 3 4 OT Total**\n\nReplay Official: Crudup, Denise (0)\n\n**Game Day Weather**\n\n**Field Goals (made ( ) & missed)**\n\n**Scoring Plays**\n\nDate: Sunday, 11/29/2026\n\n**Houston Texans Baltimore Ravens**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary lists Justice Hill\u2019s 3-yard rushing touchdown at 6:58 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game?gameId=401873085",
+          "excerpts": [
+            "Nov 29, 2026, 11:23 pm - AP](https://www.espn.com/nfl/recap/_/gameId/401873085)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nField Goal\n\n11:30 - 1st\n\n0\n\nBAL\n\n3\n\nHOU\n\nKa'imi Fairbairn 41 Yd Field Goal\n\n8 plays, 48 yards, 3:30\n\nTouchdown\n\n6:58 - 1st\n\n7\n\nBAL\n\n3\n\nHOU\n\nJustice Hill 3 Yd Rush (Riley Patterson Kick)\n\n4 plays, 58 yards, 1:52\n\n2nd Quarter\n\nField Goal\n\n10:49 - 2nd\n\n10\n\nBAL\n\n3\n\nHOU\n\nRiley Patterson 22 Yd Field Goal\n\n11 plays, 34 yards, 5:20\n\nField Goal\n\n4:39 - 2nd\n\n10\n\nBAL\n\n6\n\nHOU\n\nKa'imi Fairbairn 41 Yd Field Goal\n\n12 plays, 49 yards, 6:10"
+          ],
+          "title": "Texans 26-23 Ravens (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records Brissett\u2019s 75-yard touchdown pass to Flowers at 14:44 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game?gameId=401873085",
+          "excerpts": [
+            "1 play, 75 yards, 0:16\n\nTouchdown\n\n3:32 - 3rd\n\n20\n\nBAL\n\n13\n\nHOU\n\nDalton Schultz 4 Yd pass from C.J. Stroud (Ka'imi Fairbairn Kick)\n\n9 plays, 42 yards, 5:49\n\n4th Quarter\n\nField Goal\n\n13:31 - 4th\n\n23"
+          ],
+          "title": "Texans 26-23 Ravens (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The recap identifies Stroud\u2019s flea-flicker touchdown pass to Marvin Harrison Jr. as the score that tied the game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Stroud made big plays when needed.** C.J. Stroud didn\u2019t put on his best game, often looking rattled behind a faltering offensive line that was starting subs on Sunday. The QB took sacks he\u2019d avoided for much of the season, getting taken down eight times. However, in the second half, Stroud was money, especially on third downs. For the game, the QB was 9 of 15 for 128 yards and a TD with two sacks on third downs, despite 11 QB pressures. He converted plays on third-and-16 and three separate third-and-10s. His biggest third-down conversion came in overtime, when he dropped [a perfect dime](https://www.nfl.com/videos/nico-collins-comes-up-big-to-get-texans-closer-to-fg-range) to [Nico Collins](https://www.nfl.com/players/nico-collins) to keep Houston's game-winning drive alive. Stroud\u2019s [flea-flicker TD pass](https://www.nfl.com/videos/can-t-miss-play-flea-flicker-td-stroud-s-32-yard-scoring-strike-to-harrison-jr-comes-via-trickery) to [Marvin Harrison Jr.](https://www.nfl.com/players/marvin-harrison-jr) to tie the game was picture-perfect. After struggling much of the first half, completing 11 of 21 passes for 123 yards, Stroud splashed 223 yards and two TDs in the final two quarters and OT to spearhead the win. The Texans QB now has multiple touchdown passes for the sixth straight game, the longest active streak in the NFL and tied for the longest streak in Texans history."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The recap says Houston blocked Baltimore\u2019s potential game-winning 41-yard field goal in the closing seconds, sending the game to overtime.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Texans' big comeback win keeps season alive.** Houston\u2019s special teams came up massive late. [Dominique Robinson](https://www.nfl.com/players/dominique-robinson) [blocked](https://www.nfl.com/videos/can-t-miss-play-blocked-fg-in-the-clutch-texans-deny-patterson-s-kick-to-keep-score-tied-at-23) a potential game-winning 41-yard field goal for the Ravens in the closing seconds of the fourth quarter, sending the tilt to overtime. Then, after [C.J. Stroud](https://www.nfl.com/players/c-j-stroud) made a couple of big throws in OT, [Ka'imi Fairbairn](https://www.nfl.com/players/ka-imi-fairbairn) , who had an uncharacteristic miss earlier, [nailed](https://www.nfl.com/videos/can-t-miss-play-walk-off-field-goal-fairbairn-s-57-yard-kick-sends-texans-to-26-23-win-in-ot) a 57-yarder to keep the Texans' playoff hopes alive. After starting the season 0-4, DeMeco Ryans' club has won five of its last seven games. It wasn\u2019t a beautiful win for the Texans, particularly with the defense -- which lost [Will Anderson Jr.](https://www.nfl.com/players/will-anderson-jr) early to an eye injury -- continuing to struggle to slow big plays; eight of [Jacoby Brissett](https://www.nfl.com/players/jacoby-brissett) \u2019s completions went for 10-plus yards, including five for 17-plus yards, with explosives of [57](https://www.nfl.com/videos/can-t-miss-play-57-yard-deep-ball-houston-has-a-problem-defending-brissett-s-launch-to-walker) and [75 yards](https://www.nfl.com/videos/can-t-miss-play-75-yard-td-zay-flowers-double-move-creates-enough-space-for-huge-scoring-play) . However, a win is a win. The victory pushes Houston to 5-6 ahead of [a matchup](https://www.nfl.com/games/texans-at-steelers-2026-reg-13?tab=overview) with the Pittsburgh Steelers. The Texans still have a chance to streak back into the postseason."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary lists Fairbairn\u2019s 57-yard field goal at 4:30 of overtime as the final score.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game?gameId=401873085",
+          "excerpts": [
+            "32 Yd pass from C.J. Stroud (Ka'imi Fairbairn Kick)\n\n5 plays, 56 yards, 2:02\n\nOvertime\n\nField Goal\n\n4:30 - OT\n\n23\n\nBAL\n\n26\n\nHOU\n\nKa'imi Fairbairn 57 Yd Field Goal\n\n8 plays, 45 yards, 3:03"
+          ],
+          "title": "Texans 26-23 Ravens (Nov 29, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The recap states that Stroud threw for 346 yards and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Stroud made big plays when needed.** C.J. Stroud didn\u2019t put on his best game, often looking rattled behind a faltering offensive line that was starting subs on Sunday. The QB took sacks he\u2019d avoided for much of the season, getting taken down eight times. However, in the second half, Stroud was money, especially on third downs. For the game, the QB was 9 of 15 for 128 yards and a TD with two sacks on third downs, despite 11 QB pressures. He converted plays on third-and-16 and three separate third-and-10s. His biggest third-down conversion came in overtime, when he dropped [a perfect dime](https://www.nfl.com/videos/nico-collins-comes-up-big-to-get-texans-closer-to-fg-range) to [Nico Collins](https://www.nfl.com/players/nico-collins) to keep Houston's game-winning drive alive. Stroud\u2019s [flea-flicker TD pass](https://www.nfl.com/videos/can-t-miss-play-flea-flicker-td-stroud-s-32-yard-scoring-strike-to-harrison-jr-comes-via-trickery) to [Marvin Harrison Jr.](https://www.nfl.com/players/marvin-harrison-jr) to tie the game was picture-perfect. After struggling much of the first half, completing 11 of 21 passes for 123 yards, Stroud splashed 223 yards and two TDs in the final two quarters and OT to spearhead the win. The Texans QB now has multiple touchdown passes for the sixth straight game, the longest active streak in the NFL and tied for the longest streak in Texans history."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The official game highlight identifies Flowers\u2019 110-yard, one-touchdown receiving performance.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/ravens-at-texans-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Zay Flowers' best catches from 110-yard, 1-TD game vs. Texans | Week 12 5:04"
+          ],
+          "title": "Baltimore Ravens at Houston Texans 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The official game highlight identifies Collins\u2019 102-yard receiving performance.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/ravens-at-texans-2026-reg-12?tab=highlights-replays",
+          "excerpts": [
+            "Nico Collins' best catches from 102-yard game vs. Ravens | Week 12 5:00"
+          ],
+          "title": "Baltimore Ravens at Houston Texans 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "Brissett\u2019s game log lists 13 completions on 27 attempts, 251 yards, one touchdown, and no interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/jacoby-brissett/stats/logs/2026",
+          "excerpts": [
+            "# Jacoby Brissett 2026 Logs Stats | NFL.com\n\n# Jacoby Brissett\n\nQB\n\n[Baltimore Ravens](https://www.nfl.com/teams/baltimore-ravens/)\n\n### active\n\n* [Info](https://www.nfl.com/players/jacoby-brissett/)",
+            "Year 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016\n\nSeason Preseason Regular season Post season\n\n### Preseason",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|3 |08/28/2026 |@Packers |L 38 - 42 | | | | | | | | | | | | | | | |\n|2 |08/22/2026 |Cowboys |L 13 - 34 | | | | | | | | | | | | | | | |\n|1 |08/13/2026 |@Raiders |W 27 - 14 |5 |5 |44 |8\\.8 |1 |0 |0 |0 |142\\.9 | | | | | | |\n|0 |08/06/2026 |Panthers |L 30 - 33 | | | | | | | | | | | | | | | |\n\n### Regular Season",
+            "|12 |11/29/2026 |@Texans |L 23 - 26 |13 |27 |251 |9\\.3 |1 |0 |0 |0 |93\\.3 |4 |4 |1 |0 | | |\n|11 |11/22/2026 |@Panthers |L 33 - 35 |24 |37 |276 |7\\.5 |1 |1 |2 |12 |85 |2 |7 |3\\.5 |0 | | |"
+          ],
+          "title": "Jacoby Brissett 2026 Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The official highlight identifies Fairbairn\u2019s 57-yard overtime kick as the game-winning score.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/videos/can-t-miss-play-walk-off-field-goal-fairbairn-s-57-yard-kick-sends-texans-to-26-23-win-in-ot",
+          "excerpts": [
+            "Houston Texans kicker Ka'imi Fairbairn makes a 57-yard field goal against the Baltimore Ravens in overtime to cement another win at home for the Texans.\n\n[NOW PLAYING video ### Can't-Miss Play: Blocked FG in the clutch! Texans deny Patterson's kick to keep score tied at 23 Houston Texans defensive end Dominique Robinson blocks the field goal kick by"
+          ],
+          "title": "Can\u2019t-Miss Play: Walk-off field goal! Fairbairn\u2019s 57-yard kick sends Texans to 26-23 win in OT"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The recap states that Patterson\u2019s potential 41-yard winning field-goal attempt was blocked.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Ravens' spiral continues.** Jesse Minter\u2019s squad keeps finding ways to lose. On Sunday, the Ravens saw a 10-point fourth-quarter lead evaporate as the defense got diced up (again!), the offense sputtered, and special teams got bullied. It was the Ravens' seventh consecutive loss, and the third straight by three or fewer points. Baltimore plays on the razor's edge, and too often this season has suffered a self-inflicted cut. Sunday\u2019s gut punch was the blocked field goal on replacement kicker [Riley Patterson](https://www.nfl.com/players/riley-patterson) , which should have won Baltimore the game. However, the collapse began earlier, with the offense repeatedly bogging down. Early, the Ravens settled for two field goals in the second quarter despite getting inside the 10-yard line. A touchdown on either drive would have opened the game. Jacoby Brissett again rode a roller-coaster, completing just 48.1% of 27 attempts for 251 yards. It was either a big play or an incompletion.  The defense got divebombed, allowing the Texans to generate points on their final four non-end-of-half drives. After starting 4-1, Baltimore now sits at 4-8 heading into the bye. Next Gen Stats gives the Ravens a 2% chance to make the postseason."
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "key_plays.2",
+      "storyline",
+      "top_performers",
+      "tough_day"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "57 yards stood between Ka\u2019imi Fairbairn and a Houston win. He nailed the overtime kick, and the Texans beat the Ravens 26-23! Earlier, Jacoby Brissett zipped a 75-yard touchdown pass to Zay Flowers. Houston trailed by 10 points in the fourth quarter. C.J. Stroud sparked Houston with a 32-yard flea-flicker touchdown to Marvin Harrison Jr. Dominique Robinson then blocked a Ravens field goal in the final seconds. The win kept Houston\u2019s playoff hopes alive and gave Baltimore its seventh straight loss.",
+    "big_words": [
+      {
+        "word": "sparked",
+        "definition": "Started something exciting or gave it a boost.",
+        "example": "Mateo\u2019s glowing volcano sparked cheers at the science fair."
+      }
+    ],
+    "opener": "Start with a striking number from the facts (yards, points, a streak, a record).",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1226,
+        "output": 255
+      }
+    ]
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "run_id": "trun_1d63cf7e4268416e816790aca3da1a19",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 47.5,
+  "input": {
+    "player": "Javin Gordon",
+    "team": "Tennessee Volunteers",
+    "position": "Running Back",
+    "season": 2026
+  },
+  "content": {
+    "fun_facts": [
+      "Javin Gordon\u2019s hometown is Toccoa, Georgia.",
+      "As a Tulane freshman in 2025, he ran for 516 yards and five touchdowns on 128 carries.",
+      "He also caught 13 passes for 93 yards and a touchdown in 2025.",
+      "In a 2025 game against Memphis, he rushed for 66 yards on 12 carries and scored a touchdown.",
+      "ESPN lists Javin Gordon at 5 feet 10 inches and 212 pounds."
+    ],
+    "high_school": null,
+    "hometown": "Toccoa, Georgia"
+  },
+  "basis": [
+    {
+      "field": "fun_facts",
+      "reasoning": "The recruiting profile gives Toccoa, Georgia, as Javin Gordon\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/269600/javin-gordon",
+          "excerpts": [
+            "# Javin Gordon\n\n* \n\n5-10, 200 | Class of 2026\n\n* Hometown [Toccoa, Ga.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/14/hometown/11295/class/2026)\n* School [Tulane University](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2026/highschool/30825)"
+          ],
+          "title": "Javin Gordon Running Back Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The profile lists Tulane University in its school field but does not identify a high school, so a high school name is not established here.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/269600/javin-gordon",
+          "excerpts": [
+            "# Javin Gordon\n\n* \n\n5-10, 200 | Class of 2026\n\n* Hometown [Toccoa, Ga.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/14/hometown/11295/class/2026)\n* School [Tulane University](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2026/highschool/30825)"
+          ],
+          "title": "Javin Gordon Running Back Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "field": "hometown",
+      "reasoning": "The profile explicitly lists Toccoa, Georgia, as Gordon\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/269600/javin-gordon",
+          "excerpts": [
+            "# Javin Gordon\n\n* \n\n5-10, 200 | Class of 2026\n\n* Hometown [Toccoa, Ga.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/14/hometown/11295/class/2026)\n* School [Tulane University](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2026/highschool/30825)"
+          ],
+          "title": "Javin Gordon Running Back Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The recruiting profile identifies Toccoa, Georgia, as Javin Gordon\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/269600/javin-gordon",
+          "excerpts": [
+            "# Javin Gordon\n\n* \n\n5-10, 200 | Class of 2026\n\n* Hometown [Toccoa, Ga.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/14/hometown/11295/class/2026)\n* School [Tulane University](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2026/highschool/30825)"
+          ],
+          "title": "Javin Gordon Running Back Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The 2025 season statistics show 128 carries, 516 rushing yards, and five rushing touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/gamelog/_/id/5294293/javin-gordon",
+          "excerpts": [
+            "Skip to main content Skip to navigation\n\n# Javin Gordon\n\nTulane Green Wave\n\n* [Tulane Green Wave](https://www.espn.com/college-football/team/_/id/2655/tulane-green-wave)\n* \\#23\n* Running Back\n\n* Class\n  \n  Freshman\n* HT/WT\n  \n  5' 10\", 200 lbs\n* Birthplace\n  \n  Toccoa, GA\n* Status\n  \n  Active\n\n## 2025 season stats\n\n* CAR\n  \n  128\n  \n  Tied-131st\n* YDS\n  \n  516\n  \n  150+\n* TD\n  \n  5\n  \n  150+\n* AVG\n  \n  4\\.0\n  \n  150+\n\n* [Overview](https://www.espn.com/college-football/player/_/id/5294293/javin-gordon)"
+          ],
+          "title": "Javin Gordon 2025 Stats per Game - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The career-stats table lists 13 receptions, 93 receiving yards, and one receiving touchdown for the 2025 season.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5294293/javin-gordon",
+          "excerpts": [
+            "10-2\n* 9\n  \n  UCLA\n  \n  10-2\n\nSun\n\n1:00 AM\n\nFox\n\n[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard)\n\n# Javin Gordon\n\nTennessee Volunteers\n\n* [Tennessee Volunteers](https://www.espn.com/college-football/team/_/id/2633/tennessee-volunteers)\n* \\#6\n* Running Back RB\n\n* Class\n  \n  Sophomore\n* HT/WT\n  \n  5' 10\", 212 lbs\n* Birthplace"
+          ],
+          "title": "Javin Gordon - Tennessee Volunteers Running Back - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The game information records Gordon with 12 carries, 66 rushing yards, and a touchdown against Memphis in 2025.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401762501/tulane-memphis",
+          "excerpts": [
+            "Gordon RB 12 CAR, 1 TD 66](https://www.espn.com/college-football/player/_/id/5294293/javin-gordon)\n\nRushing Yards\n\n[35 A.",
+            "Tulane Green Wave\n\nTouchdown\n\n12:33 - 1st\n\n7\n\nTULN\n\n0\n\nMEM\n\nShazz Preston 65 Yd pass from Jake Retzlaff (Patrick Durkin Kick)\n\n1 play, 65 yards, 0:09\n\nMemphis Tigers\n\nTouchdown\n\n10:38 - 1st\n\n7\n\nTULN\n\n7\n\nMEM\n\nJamari Hawkins 55 Yd pass from Brendon Lewis (Gianni Spetic Kick)\n\n5 plays, 20 yards, 1:55\n\nTulane Green Wave\n\nTouchdown\n\n4:58 - 1st\n\n14\n\nTULN\n\n7\n\nMEM\n\nJavin Gordon 5 Yd Run (Patrick Durkin Kick)\n\n10 plays, 35 yards, 5:40\n\n2nd Quarter\n\nMemphis Tigers\n\nTouchdown\n\n14:55 - 2nd\n\n14\n\nTULN\n\n14\n\nMEM\n\nArrington Maiden 21 Yd Run (Gianni Spetic Kick)\n\n5 plays, 66 yards, 1:51\n\nTulane Green Wave\n\nTouchdown\n\n12:02 - 2nd\n\n21\n\nTULN\n\n14\n\nMEM"
+          ],
+          "title": "Tulane 38-32 Memphis (Nov 7, 2025) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The player profile lists Gordon\u2019s height as 5 feet 10 inches and his weight as 212 pounds.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/bio/_/id/5294293/javin-gordon",
+          "excerpts": [
+            "Team [Tennessee Volunteers](https://www.espn.com/college-football/team/_/id/2633/tennessee-volunteers)\n\nPosition Running Back\n\nClass Sophomore\n\nHT/WT 5' 10\", 212 lbs\n\nBirthplace Toccoa, GA"
+          ],
+          "title": "Javin Gordon Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [
+      "high_school"
+    ],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

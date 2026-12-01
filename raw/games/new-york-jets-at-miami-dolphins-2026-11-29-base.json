@@ -1,0 +1,472 @@
+{
+  "run_id": "trun_64eebd575c4945058b5c09cfa2e66814",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 280.9,
+  "input": {
+    "away_team": "New York Jets",
+    "home_team": "Miami Dolphins",
+    "game_date": "2026-11-29",
+    "season": 2026,
+    "week": 12
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "New York Jets",
+    "key_plays": [
+      "Q1 8:01: Jason Sanders 41-yard field goal.",
+      "Q2 6:18: Geno Smith 54-yard touchdown pass to Adonai Mitchell.",
+      "Q2 1:26: Andrew Beck 1-yard rushing touchdown.",
+      "Q4 6:10: Jason Sanders 28-yard field goal.",
+      "Q4 1:45: Kyle McCord 1-yard touchdown pass to Greg Dulcich; the two-point conversion failed."
+    ],
+    "away_score": 23,
+    "storyline": "The Jets won at Miami for the first time since 2014, ending a 10-game road losing streak there, and earned consecutive wins for the first time this season. Rookie David Bailey had two sacks, breaking the Jets\u2019 rookie sacks record with 11.5 on the season.",
+    "top_performers": [
+      {
+        "stat_line": "14 of 22, 243 yards, 1 TD, 0 INT",
+        "team": "New York Jets",
+        "name": "Geno Smith"
+      },
+      {
+        "stat_line": "3 receptions, 65 yards, 1 TD",
+        "team": "New York Jets",
+        "name": "Adonai Mitchell"
+      },
+      {
+        "stat_line": "1 kickoff return, 93 yards",
+        "team": "New York Jets",
+        "name": "Isaiah Davis"
+      },
+      {
+        "stat_line": "2 sacks; 11.5 sacks on the season",
+        "team": "New York Jets",
+        "name": "David Bailey"
+      },
+      {
+        "stat_line": "3 field goals (41, 30, and 28 yards), 2 extra points",
+        "team": "New York Jets",
+        "name": "Jason Sanders"
+      }
+    ],
+    "home_record_after": "1-10",
+    "tough_day": [
+      {
+        "stat_line": "27 of 40, 218 yards, 1 TD, 2 INT",
+        "team": "Miami Dolphins",
+        "name": "Kyle McCord"
+      }
+    ],
+    "away_record_after": "4-8",
+    "home_team": "Miami Dolphins",
+    "home_score": 12
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL game center marks the Week 12 matchup final, and the official game summary records the Jets and Dolphins\u2019 completed scoring totals and the November 29 date.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jets-at-dolphins-2026-reg-12?tab=recap",
+          "excerpts": [
+            "Skip to main content\n\nNew York Jets\n\nNYJ\n\nNew York Jets\n\nJETS\n\nNew York Jets\n\nNEW YORK\n\nJETS\n\nHidden Score\n\nMiami Dolphins\n\nMIA\n\nMiami Dolphins\n\nDOLPHINS\n\nMiami Dolphins\n\nMIAMI\n\nDOLPHINS\n\nHidden Score\n\nFinal\n\nWEEK 12\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n[Download Game Book (PDF)](https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf)\n\nINFO RECAP STATS HIGHLIGHTS & REPLAYS\n\n[Download Game Book (PDF)](https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf)\n\nTEAM\n\nQ1\n\nQuarter 1\n\nQ2"
+          ],
+          "title": "New York Jets at Miami Dolphins 2026 REG 12 - Game Center"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: New York Jets 3 14 0 6 0 23 HOME: Miami Dolphins 0 3 3 6 0 12 **1 2 3 4 OT Total** Replay Official: Thompson, Bryant (0) **Game Day Weather** **Field Goals (made ( ) & missed)** **Scoring Plays** Paid Attendance: 57,877 Time: 3:20 Date: Sunday, 11/29/2026"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game summary identifies the matchup as New York Jets at Miami Dolphins.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New York Jets at Miami Dolphins** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring summary lists each scoring play, its quarter and game time, including the final failed two-point attempt.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home** Jets J.Sanders 41 yd. Field Goal (5-36, 2:57) 3 0 1 8:01 Jets A.Mitchell 54 yd. pass from G.Smith (J.Sanders kick) (3-56, 1:01) 10 0 2 6:18 Dolphins D.Carlson 35 yd. Field Goal (9-53, 4:27) 10 3 2 1:51 Jets A.Beck 1 yd. run (J.Sanders kick) (3-5, 0:25) 17 3 2 1:26 Dolphins D.Carlson 39 yd. Field Goal (14-56, 7:10) 17 6 3 7:50 Jets J.Sanders 30 yd. Field Goal (7-35, 2:34) 20 6 4 14:08 Jets J.Sanders 28 yd. Field Goal (10-50, 6:22) 23 6 4 6:10 Dolphins G.Dulcich 1 yd. pass from K.McCord (pass failed) (7-66, 1:28) 23 12 4 1:45"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official game summary gives the visiting Jets\u2019 final total as 23.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: New York Jets 3 14 0 6 0 23 HOME: Miami Dolphins 0 3 3 6 0 12 **1 2 3 4 OT Total**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap says the Jets ended a 10-game road losing streak at Miami, had their first back-to-back wins of the season, and reports Bailey\u2019s two sacks and rookie-record 11.5 sacks.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873089",
+          "excerpts": [
+            "MIAMI GARDENS, Fla. -- \u2014 [Geno Smith](http://www.espn.com/nfl/player/_/id/15864/geno-smith) passed for 243 yards and a touchdown, [Isaiah Davis](http://www.espn.com/nfl/player/_/id/4695404/isaiah-davis) had a 93-yard kickoff return to set up another score and the [New York Jets](http://www.espn.com/nfl/team/_/name/nyj/new-york-jets) ended a 10-game road losing streak against the [Miami Dolphins](http://www.espn.com/nfl/team/_/name/mia/miami-dolphins) with a 23-12 win on Sunday. [Andrew Beck](http://www.espn.com/nfl/player/_/id/3125107/andrew-beck) had a 1-yard score off a direct snap for the Jets, who hadn't won at Hard Rock Stadium since 2014 \u2014 getting outscored 252-152 in those games. Smith, a South Florida native who grew up just a few miles from where the Dolphins play, completed 14 of 22 passes and the Jets (4-8) got back-to-back wins for the first time this season.",
+            "Rookie stars A pair of rookie defensive stars hit milestones. Dolphins ILB [Jacob Rodriguez](http://www.espn.com/nfl/player/_/id/4566094/jacob-rodriguez) went over the 100-tackle mark, making him the first Miami rookie to get there since Pro Football Hall of Famer Zach Thomas in 1996. And Jets DL [David Bailey](http://www.espn.com/nfl/player/_/id/4685248/david-bailey) broke the team's rookie sacks record \u2014 he had two Sunday, giving him 11 1/2 this season. But he left in the fourth quarter, limping off with what the team said was a knee issue."
+          ],
+          "title": "Jets 23-12 Dolphins (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The gamebook provides the passing, receiving and scoring statistics; the recap supplies players\u2019 full names, Davis\u2019s 93-yard kickoff return and Bailey\u2019s sack milestone.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** G.Smith 243 1 22 14 2/13 0 116.3 K.McCord 218 1 40 27 5/33 2 68.5 38 **54**",
+            "PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** G.Wilson 94 23.5 0 4 5 G.Dulcich 48 6.9 1 7 8 38 38 A.Mitchell 65 21.7 1 3 4 O.Gordon 48 6.9 0 7 7 10 **54**",
+            "Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home** Jets J.Sanders 41 yd. Field Goal (5-36, 2:57) 3 0 1 8:01 Jets A.Mitchell 54 yd. pass from G.Smith (J.Sanders kick) (3-56, 1:01) 10 0 2 6:18 Dolphins D.Carlson 35 yd. Field Goal (9-53, 4:27) 10 3 2 1:51 Jets A.Beck 1 yd. run (J.Sanders kick) (3-5, 0:25) 17 3 2 1:26 Dolphins D.Carlson 39 yd. Field Goal (14-56, 7:10) 17 6 3 7:50 Jets J.Sanders 30 yd. Field Goal (7-35, 2:34) 20 6 4 14:08 Jets J.Sanders 28 yd. Field Goal (10-50, 6:22) 23 6 4 6:10 Dolphins G.Dulcich 1 yd. pass from K.McCord (pass failed) (7-66, 1:28) 23 12 4 1:45"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873089",
+          "excerpts": [
+            "MIAMI GARDENS, Fla. -- \u2014 [Geno Smith](http://www.espn.com/nfl/player/_/id/15864/geno-smith) passed for 243 yards and a touchdown, [Isaiah Davis](http://www.espn.com/nfl/player/_/id/4695404/isaiah-davis) had a 93-yard kickoff return to set up another score and the [New York Jets](http://www.espn.com/nfl/team/_/name/nyj/new-york-jets) ended a 10-game road losing streak against the [Miami Dolphins](http://www.espn.com/nfl/team/_/name/mia/miami-dolphins) with a 23-12 win on Sunday. [Andrew Beck](http://www.espn.com/nfl/player/_/id/3125107/andrew-beck) had a 1-yard score off a direct snap for the Jets, who hadn't won at Hard Rock Stadium since 2014 \u2014 getting outscored 252-152 in those games. Smith, a South Florida native who grew up just a few miles from where the Dolphins play, completed 14 of 22 passes and the Jets (4-8) got back-to-back wins for the first time this season.",
+            "Rookie stars A pair of rookie defensive stars hit milestones. Dolphins ILB [Jacob Rodriguez](http://www.espn.com/nfl/player/_/id/4566094/jacob-rodriguez) went over the 100-tackle mark, making him the first Miami rookie to get there since Pro Football Hall of Famer Zach Thomas in 1996. And Jets DL [David Bailey](http://www.espn.com/nfl/player/_/id/4685248/david-bailey) broke the team's rookie sacks record \u2014 he had two Sunday, giving him 11 1/2 this season. But he left in the fourth quarter, limping off with what the team said was a knee issue."
+          ],
+          "title": "Jets 23-12 Dolphins (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The AFC East standings shown after the game list Miami at 1-10.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jets-at-dolphins-2026-reg-12?tab=recap",
+          "excerpts": [
+            "AFC EAST TEAM W Wins L Losses T Ties PCT Win Percentage [BILLS BUF BILLS BILLS 10 10 wins 1 1 losses 0 0 ties 0.909 0.909 win percentage](https://www.nfl.com/teams/buffalo-bills) [PATRIOTS NE PATRIOTS PATRIOTS 6 6 wins 5 5 losses 0 0 ties 0.545 0.545 win percentage](https://www.nfl.com/teams/new-england-patriots) [JETS NYJ JETS JETS 4 4 wins 8 8 losses 0 0 ties 0.333 0.333 win percentage](https://www.nfl.com/teams/new-york-jets) [DOLPHINS MIA DOLPHINS DOLPHINS 1 1 wins 10 10 losses 0 0 ties 0.091 0.091 win percentage](https://www.nfl.com/teams/miami-dolphins) [See All](https://www.nfl.com/standings)"
+          ],
+          "title": "New York Jets at Miami Dolphins 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The official gamebook records McCord\u2019s passing line and two interceptions; the recap identifies him by his full name. The gamebook\u2019s completion total is used for the stat line.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** G.Smith 243 1 22 14 2/13 0 116.3 K.McCord 218 1 40 27 5/33 2 68.5 38 **54**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873089",
+          "excerpts": [
+            "McCord finished 29 of 40 for 218 yards. His scoring pass to [Greg Dulcich](http://www.espn.com/nfl/player/_/id/4367209/greg-dulcich) with 1:45 left was Miami's first touchdown in a span of 26 possessions, stretching over parts of three games."
+          ],
+          "title": "Jets 23-12 Dolphins (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The AFC East standings shown after the game list the Jets at 4-8.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jets-at-dolphins-2026-reg-12?tab=recap",
+          "excerpts": [
+            "AFC EAST TEAM W Wins L Losses T Ties PCT Win Percentage [BILLS BUF BILLS BILLS 10 10 wins 1 1 losses 0 0 ties 0.909 0.909 win percentage](https://www.nfl.com/teams/buffalo-bills) [PATRIOTS NE PATRIOTS PATRIOTS 6 6 wins 5 5 losses 0 0 ties 0.545 0.545 win percentage](https://www.nfl.com/teams/new-england-patriots) [JETS NYJ JETS JETS 4 4 wins 8 8 losses 0 0 ties 0.333 0.333 win percentage](https://www.nfl.com/teams/new-york-jets) [DOLPHINS MIA DOLPHINS DOLPHINS 1 1 wins 10 10 losses 0 0 ties 0.091 0.091 win percentage](https://www.nfl.com/teams/miami-dolphins) [See All](https://www.nfl.com/standings)"
+          ],
+          "title": "New York Jets at Miami Dolphins 2026 REG 12 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary identifies Miami as the home team in the New York Jets at Miami Dolphins matchup.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**New York Jets at Miami Dolphins** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official game summary gives the home Dolphins\u2019 final total as 12.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: New York Jets 3 14 0 6 0 23 HOME: Miami Dolphins 0 3 3 6 0 12 **1 2 3 4 OT Total**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records Sanders\u2019 41-yard field goal at 8:01 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Jets J.Sanders 41 yd. Field Goal (5-36, 2:57) 3 0 1 8:01"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary identifies Mitchell\u2019s 54-yard touchdown reception from Smith at 6:18 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Jets A.Mitchell 54 yd. pass from G.Smith (J.Sanders kick) (3-56, 1:01) 10 0 2 6:18"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records Beck\u2019s one-yard rushing touchdown at 1:26 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Jets A.Beck 1 yd. run (J.Sanders kick) (3-5, 0:25) 17 3 2 1:26"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records Sanders\u2019 28-yard field goal at 6:10 of the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Jets J.Sanders 28 yd. Field Goal (10-50, 6:22) 23 6 4 6:10"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary records Dulcich\u2019s one-yard touchdown reception from McCord at 1:45 of the fourth quarter, with the two-point attempt unsuccessful.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Dolphins G.Dulcich 1 yd. pass from K.McCord (pass failed) (7-66, 1:28) 23 12 4 1:45"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The recap names Geno Smith and gives his 243 passing yards, touchdown and 14 completions on 22 attempts; the official passing table supplies the interception figure.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873089",
+          "excerpts": [
+            "MIAMI GARDENS, Fla. -- \u2014 [Geno Smith](http://www.espn.com/nfl/player/_/id/15864/geno-smith) passed for 243 yards and a touchdown, [Isaiah Davis](http://www.espn.com/nfl/player/_/id/4695404/isaiah-davis) had a 93-yard kickoff return to set up another score and the [New York Jets](http://www.espn.com/nfl/team/_/name/nyj/new-york-jets) ended a 10-game road losing streak against the [Miami Dolphins](http://www.espn.com/nfl/team/_/name/mia/miami-dolphins) with a 23-12 win on Sunday. [Andrew Beck](http://www.espn.com/nfl/player/_/id/3125107/andrew-beck) had a 1-yard score off a direct snap for the Jets, who hadn't won at Hard Rock Stadium since 2014 \u2014 getting outscored 252-152 in those games. Smith, a South Florida native who grew up just a few miles from where the Dolphins play, completed 14 of 22 passes and the Jets (4-8) got back-to-back wins for the first time this season."
+          ],
+          "title": "Jets 23-12 Dolphins (Nov 29, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** G.Smith 243 1 22 14 2/13 0 116.3 K.McCord 218 1 40 27 5/33 2 68.5 38 **54**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The recap names Adonai Mitchell as the scorer on the 54-yard touchdown pass, and the gamebook lists his receptions, receiving yards and touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873089",
+          "excerpts": [
+            "Smith connected with [Adonai Mitchell](http://www.espn.com/nfl/player/_/id/4597500/adonai-mitchell) on a 54-yard touchdown pass midway through the second quarter to put the Jets up 10-0."
+          ],
+          "title": "Jets 23-12 Dolphins (Nov 29, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** G.Wilson 94 23.5 0 4 5 G.Dulcich 48 6.9 1 7 8 38 38 A.Mitchell 65 21.7 1 3 4 O.Gordon 48 6.9 0 7 7 10 **54**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The recap identifies Isaiah Davis\u2019s 93-yard kickoff return, and the gamebook\u2019s kickoff-return table records the return yardage.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873089",
+          "excerpts": [
+            "MIAMI GARDENS, Fla. -- \u2014 [Geno Smith](http://www.espn.com/nfl/player/_/id/15864/geno-smith) passed for 243 yards and a touchdown, [Isaiah Davis](http://www.espn.com/nfl/player/_/id/4695404/isaiah-davis) had a 93-yard kickoff return to set up another score and the [New York Jets](http://www.espn.com/nfl/team/_/name/nyj/new-york-jets) ended a 10-game road losing streak against the [Miami Dolphins](http://www.espn.com/nfl/team/_/name/mia/miami-dolphins) with a 23-12 win on Sunday. [Andrew Beck](http://www.espn.com/nfl/player/_/id/3125107/andrew-beck) had a 1-yard score off a direct snap for the Jets, who hadn't won at Hard Rock Stadium since 2014 \u2014 getting outscored 252-152 in those games. Smith, a South Florida native who grew up just a few miles from where the Dolphins play, completed 14 of 22 passes and the Jets (4-8) got back-to-back wins for the first time this season."
+          ],
+          "title": "Jets 23-12 Dolphins (Nov 29, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "KICKOFF RETURNS NO YDS LG TD AVG KICKOFF RETURNS NO YDS LG TD AVG FC FC** I.Davis 93 93.0 0"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The recap states Bailey had two sacks in the game and that his 11.5 sacks broke the Jets\u2019 rookie record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873089",
+          "excerpts": [
+            "Rookie stars A pair of rookie defensive stars hit milestones. Dolphins ILB [Jacob Rodriguez](http://www.espn.com/nfl/player/_/id/4566094/jacob-rodriguez) went over the 100-tackle mark, making him the first Miami rookie to get there since Pro Football Hall of Famer Zach Thomas in 1996. And Jets DL [David Bailey](http://www.espn.com/nfl/player/_/id/4685248/david-bailey) broke the team's rookie sacks record \u2014 he had two Sunday, giving him 11 1/2 this season. But he left in the fourth quarter, limping off with what the team said was a knee issue."
+          ],
+          "title": "Jets 23-12 Dolphins (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The recap identifies Jason Sanders and says he kicked three field goals; the official scoring summary gives their distances and records the extra points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873089",
+          "excerpts": [
+            "A pair of former Dolphins chipped in for the Jets as well: [Jason Sanders](http://www.espn.com/nfl/player/_/id/3124679/jason-sanders) had three field goals for New York, and [Minkah Fitzpatrick](http://www.espn.com/nfl/player/_/id/3925345/minkah-fitzpatrick) intercepted a pass from Miami's [Kyle McCord](http://www.espn.com/nfl/player/_/id/4433971/kyle-mccord) early in the fourth quarter."
+          ],
+          "title": "Jets 23-12 Dolphins (Nov 29, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home** Jets J.Sanders 41 yd. Field Goal (5-36, 2:57) 3 0 1 8:01 Jets A.Mitchell 54 yd. pass from G.Smith (J.Sanders kick) (3-56, 1:01) 10 0 2 6:18 Dolphins D.Carlson 35 yd. Field Goal (9-53, 4:27) 10 3 2 1:51 Jets A.Beck 1 yd. run (J.Sanders kick) (3-5, 0:25) 17 3 2 1:26 Dolphins D.Carlson 39 yd. Field Goal (14-56, 7:10) 17 6 3 7:50 Jets J.Sanders 30 yd. Field Goal (7-35, 2:34) 20 6 4 14:08 Jets J.Sanders 28 yd. Field Goal (10-50, 6:22) 23 6 4 6:10 Dolphins G.Dulcich 1 yd. pass from K.McCord (pass failed) (7-66, 1:28) 23 12 4 1:45"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The official gamebook records McCord\u2019s passing line and two interceptions; the recap states his full name. The gamebook completion count is used.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796039330/gamecenter/abdfd040-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** G.Smith 243 1 22 14 2/13 0 116.3 K.McCord 218 1 40 27 5/33 2 68.5 38 **54**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873089",
+          "excerpts": [
+            "McCord finished 29 of 40 for 218 yards. His scoring pass to [Greg Dulcich](http://www.espn.com/nfl/player/_/id/4367209/greg-dulcich) with 1:45 left was Miami's first touchdown in a span of 26 possessions, stretching over parts of three games."
+          ],
+          "title": "Jets 23-12 Dolphins (Nov 29, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Kyle McCord tossed a late touchdown to Greg Dulcich, but Miami missed the two-point try. The Jets won 23-12 in Miami! Earlier, Geno Smith zipped a 54-yard touchdown pass to Adonai Mitchell. Andrew Beck also ran 1 yard for a touchdown. Rookie David Bailey got 2 sacks and set the Jets\u2019 rookie sacks record with 11.5! It was a rare win for the Jets in Miami, their first there since 2014. The Jets also won 2 games in a row for the first time this season.",
+    "big_words": [
+      {
+        "word": "rare",
+        "definition": "Not happening very often.",
+        "example": "Ava spotted a rare blue bird on her bike ride."
+      }
+    ],
+    "opener": "Start with how the game ended: the last big moment.",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1213,
+        "output": 209
+      },
+      {
+        "input": 1389,
+        "output": 158
+      }
+    ]
+  }
+}

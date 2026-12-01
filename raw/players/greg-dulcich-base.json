@@ -1,0 +1,174 @@
+{
+  "run_id": "trun_415f3f698c1f435b980848e4cf1bc271",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 78.2,
+  "input": {
+    "player": "Greg Dulcich",
+    "team": "Miami Dolphins",
+    "position": "Tight End",
+    "season": 2026
+  },
+  "content": {
+    "college": "UCLA",
+    "fun_facts": [
+      "Greg Dulcich was born in Glendale, California.",
+      "In high school, Greg Dulcich started as a quarterback prospect, became a standout wide receiver, and later walked on at UCLA as a tight end.",
+      "At St. Francis, his senior-year playoff run included 490 receiving yards and seven touchdowns in four games.",
+      "In his final UCLA season, Greg Dulcich caught 42 passes for 725 yards and five touchdowns, and earned first-team All-Pac-12 honors.",
+      "Greg Dulcich had a 75-yard touchdown catch-and-run against LSU."
+    ],
+    "draft": "2022, round 3, pick 80"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The player profile identifies UCLA as Greg Dulcich\u2019s college.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/stats/_/id/4367209/type/college-football",
+          "excerpts": [
+            "College [UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) Follow"
+          ],
+          "title": "Greg Dulcich Career Stats - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages state Greg Dulcich\u2019s birthplace, his progression from high-school quarterback prospect to receiver and UCLA walk-on tight end, his high-school playoff production, his UCLA 2021 receiving totals and All-Pac-12 recognition, and his 75-yard touchdown against LSU.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4367209/greg-dulcich",
+          "excerpts": [
+            "Team [Miami Dolphins](https://www.espn.com/nfl/team/_/name/mia/miami-dolphins) Position Tight End HT/WT 6' 4\", 245 lbs Birthdate 3/26/2000 (26) College [UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) Draft Info 2022: Rd 3, Pk 80 (DEN) Status Active Experience 5th Season Birthplace Glendale, CA"
+          ],
+          "title": "Greg Dulcich Biography - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/ucla-te-greg-dulcich-on-much-ado-about-hairdo-i-roll-out-of-bed-and-look-like-th",
+          "excerpts": [
+            "Once a prospective quarterback in high school, he became a standout wide receiver only to walk on at UCLA as a tight end.",
+            "At 6-foot-4 and 210 pounds, Dulcich looked like he could be a prototypical quarterback, but he became a receiver whose field-stretching plays aided in St. Francis\u2019 run to a California Interscholastic Federation Southern Section Division III title game in his senior season. Dulcich had 127 yards and a touchdown on just four catches in his [final high school football game](https://www.latimes.com/socal/glendale-news-press/sports/tn-gnp-sp-stfrancisfootball-20171130-story.html) , putting an exclamation point on a playoff run in which he had 490 receiving yards and seven touchdowns in four games.",
+            "A first-team All-Pac-12 selection in 2021, Dulcich\u2019s production at UCLA has been backed by the raw abilities showcased prior to the draft.",
+            "Perhaps his greatest highlight was a 75-yard touchdown catch-and-run versus LSU. Dulcich was wide open off a crossing route and sprinted up the sideline before juking inside past a Tigers defender and then hurdling through a would-be tackler into the end zone 20 yards later."
+          ],
+          "title": "UCLA TE Greg Dulcich on much ado about hairdo: 'I roll out of bed and look like this' | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/player/stats/_/id/4367209/type/college-football",
+          "excerpts": [
+            "| season | Team | | 2018 | UCLA [UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) | | 2019 | UCLA [UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) | | 2020 | UCLA [UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) | | 2021 | UCLA [UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) | | Career |  | | REC | YDS | AVG | TD | LNG | | 1 | 6 | 6.0 | 0 | 6 | | 8 | 105 | 13.1 | 1 | 31 | | 26 | 517 | 19.9 | 5 | 69 | | 42 | 725 | 17.3 | 5 | 75 |"
+          ],
+          "title": "Greg Dulcich Career Stats - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The draft record lists Greg Dulcich at pick 80 in the third round, with UCLA shown as his college, in the 2022 draft.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/titans/o5rxewikhujwbcqnfefz",
+          "excerpts": [
+            "_87th ANNUAL SELECTION MEETING_\n\n_APRIL 28 - APRIL 30, 2022_\n\n**SELECTIONS BY POSITION**\n\n**AT THE END OF ROUND 7**\n\n**OFFENSE**\n\n**Tight End (TE)**\n\n**Round Name Overall Club College**\n\n2 McBride, Trey 55 ARZ Colorado State\n\n3 Woods, Jelani 73 IND Virginia\n\n3 Dulcich, Greg 80 DEN UCLA\n\n3 Ruckert, Jeremy 101 NYJ Ohio State\n\n4 Otton, Cade 106 TB Washington"
+          ],
+          "title": "Draft-Position"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The player biography gives Glendale, California, as Greg Dulcich\u2019s birthplace.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4367209/greg-dulcich",
+          "excerpts": [
+            "Team [Miami Dolphins](https://www.espn.com/nfl/team/_/name/mia/miami-dolphins) Position Tight End HT/WT 6' 4\", 245 lbs Birthdate 3/26/2000 (26) College [UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) Draft Info 2022: Rd 3, Pk 80 (DEN) Status Active Experience 5th Season Birthplace Glendale, CA"
+          ],
+          "title": "Greg Dulcich Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The passage says he was a quarterback prospect in high school, became a standout wide receiver, and walked on at UCLA as a tight end.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/ucla-te-greg-dulcich-on-much-ado-about-hairdo-i-roll-out-of-bed-and-look-like-th",
+          "excerpts": [
+            "Once a prospective quarterback in high school, he became a standout wide receiver only to walk on at UCLA as a tight end."
+          ],
+          "title": "UCLA TE Greg Dulcich on much ado about hairdo: 'I roll out of bed and look like this' | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The passage identifies his senior season title-game run and says the playoff stretch included 490 receiving yards and seven touchdowns in four games.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/ucla-te-greg-dulcich-on-much-ado-about-hairdo-i-roll-out-of-bed-and-look-like-th",
+          "excerpts": [
+            "At 6-foot-4 and 210 pounds, Dulcich looked like he could be a prototypical quarterback, but he became a receiver whose field-stretching plays aided in St. Francis\u2019 run to a California Interscholastic Federation Southern Section Division III title game in his senior season. Dulcich had 127 yards and a touchdown on just four catches in his [final high school football game](https://www.latimes.com/socal/glendale-news-press/sports/tn-gnp-sp-stfrancisfootball-20171130-story.html) , putting an exclamation point on a playoff run in which he had 490 receiving yards and seven touchdowns in four games."
+          ],
+          "title": "UCLA TE Greg Dulcich on much ado about hairdo: 'I roll out of bed and look like this' | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The UCLA receiving table shows 42 receptions, 725 yards, and five touchdowns for 2021; the accompanying passage identifies him as a first-team All-Pac-12 selection that year.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/stats/_/id/4367209/type/college-football",
+          "excerpts": [
+            "| season | Team | | 2018 | UCLA [UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) | | 2019 | UCLA [UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) | | 2020 | UCLA [UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) | | 2021 | UCLA [UCLA](https://www.espn.com/college-football/team/_/id/26/ucla-bruins) | | Career |  | | REC | YDS | AVG | TD | LNG | | 1 | 6 | 6.0 | 0 | 6 | | 8 | 105 | 13.1 | 1 | 31 | | 26 | 517 | 19.9 | 5 | 69 | | 42 | 725 | 17.3 | 5 | 75 |"
+          ],
+          "title": "Greg Dulcich Career Stats - NCAAF - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/ucla-te-greg-dulcich-on-much-ado-about-hairdo-i-roll-out-of-bed-and-look-like-th",
+          "excerpts": [
+            "A first-team All-Pac-12 selection in 2021, Dulcich\u2019s production at UCLA has been backed by the raw abilities showcased prior to the draft."
+          ],
+          "title": "UCLA TE Greg Dulcich on much ado about hairdo: 'I roll out of bed and look like this' | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The passage describes Greg Dulcich\u2019s 75-yard touchdown catch-and-run against LSU.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/ucla-te-greg-dulcich-on-much-ado-about-hairdo-i-roll-out-of-bed-and-look-like-th",
+          "excerpts": [
+            "Perhaps his greatest highlight was a 75-yard touchdown catch-and-run versus LSU. Dulcich was wide open off a crossing route and sprinted up the sideline before juking inside past a Tigers defender and then hurdling through a would-be tackler into the end zone 20 yards later."
+          ],
+          "title": "UCLA TE Greg Dulcich on much ado about hairdo: 'I roll out of bed and look like this' | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}
