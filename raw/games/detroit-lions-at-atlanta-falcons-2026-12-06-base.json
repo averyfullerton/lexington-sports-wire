@@ -1,0 +1,481 @@
+{
+  "run_id": "trun_64eebd575c4945058322e15438025a0d",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 154.3,
+  "input": {
+    "away_team": "Detroit Lions",
+    "home_team": "Atlanta Falcons",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Detroit Lions",
+    "key_plays": [
+      "Q1 9:13: Isaac TeSlaa caught a 38-yard touchdown pass from Jared Goff.",
+      "Q1 7:04: Za'Darius Smith sacked Jared Goff in the end zone for a safety.",
+      "Q3 1:32: Jahmyr Gibbs scored on a 3-yard run, extending Detroit's lead to 14-2.",
+      "Q4 6:52: Drake London caught a 4-yard touchdown pass from Andy Dalton, cutting Atlanta's deficit to 17-9.",
+      "Q4 4:10: Kerby Joseph intercepted Andy Dalton at Atlanta's 23; Detroit later added a Jake Bates field goal."
+    ],
+    "away_score": 20,
+    "storyline": "Detroit improved to 9-3 with the win, while Atlanta fell to 3-9 and suffered its fifth straight loss. The defeat guaranteed the Falcons' ninth consecutive losing season, the longest such stretch in franchise history.",
+    "top_performers": [
+      {
+        "stat_line": "19/29, 258 yards, 1 TD, 0 INT",
+        "team": "Detroit Lions",
+        "name": "Jared Goff"
+      },
+      {
+        "stat_line": "17 carries, 34 yards, 1 TD; 5 receptions, 91 yards",
+        "team": "Detroit Lions",
+        "name": "Jahmyr Gibbs"
+      },
+      {
+        "stat_line": "8 receptions, 88 yards, 1 TD",
+        "team": "Atlanta Falcons",
+        "name": "Drake London"
+      },
+      {
+        "stat_line": "6 receptions, 61 yards, 0 TD",
+        "team": "Detroit Lions",
+        "name": "Amon-Ra St. Brown"
+      }
+    ],
+    "home_record_after": "3-9",
+    "tough_day": [
+      {
+        "stat_line": "23/40, 253 yards, 1 TD, 2 INT",
+        "team": "Atlanta Falcons",
+        "name": "Andy Dalton"
+      },
+      {
+        "stat_line": "15 carries, 18 yards, 0 TD",
+        "team": "Atlanta Falcons",
+        "name": "Bijan Robinson"
+      }
+    ],
+    "away_record_after": "9-3",
+    "home_team": "Atlanta Falcons",
+    "home_score": 12
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary identifies Detroit as the visitor and Atlanta as the home team, records their final point totals, and labels the individual statistics as final for the December 6 game.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644133/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Detroit Lions 7 0 7 6 0 20 HOME: Atlanta Falcons 2 0 0 10 0 12 **1 2 3 4 OT Total**",
+            "Final Individual Statistics** **Detroit Lions vs Atlanta Falcons** **12/6/2026 at Mercedes-Benz Stadium"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game summary names the matchup as Detroit Lions at Atlanta Falcons, identifying Detroit as the visiting team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644133/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Detroit Lions at Atlanta Falcons** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official gamebook lists the touchdown and safety in the first quarter, Gibbs's touchdown in the third, London's touchdown in the fourth, and the fourth-quarter interception followed by Detroit's field goal. The game recap identifies the interceptor as Kerby Joseph.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644133/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Lions I.TeSlaa 38 yd. pass from J.Goff (J.Bates kick) (6-61, 3:12) 7 0 1 9:13",
+            "Falcons J.Goff sacked in end zone by Z.Smith for a Safety 7 2 1 7:04",
+            "Lions J.Gibbs 3 yd. run (J.Bates kick) (7-88, 4:17) 14 2 3 1:32",
+            "Falcons D.London 4 yd. pass from A.Dalton (J.Moody kick) (10-75, 4:24) 17 9 4 6:52",
+            "(4:10) (Shotgun) A.Dalton pass short middle intended for D.London INTERCEPTED by K.Joseph [A.McNeill] at ATL 23. K.Joseph to ATL 15 for 8 yards (J.Taylor). 2-10-ATL 17 **Detroit Lions at 4:01** (4:01) S.Vaki up the middle to ATL 13 for 2 yards (M.Smith; C.Thomas). 1-10-ATL 15 Timeout #1 by ATL at 03:56. (3:56) J.Williams left end to ATL 17 for -4 yards (X.Watts). 2-8-ATL 13 Timeout #2 by ATL at 03:50. (3:50) (Shotgun) S.Vaki left guard to ATL 14 for 3 yards (D.Hellams). 3-12-ATL 17 Timeout #3 by ATL at 03:44. **(3:44) J.Bates 32 yard field goal is GOOD, Center-H.Hatten, Holder-J.Fox.** 4-9-ATL 14 **DET 20 ATL 9, 4 plays, 1 yards, 0:21 drive, 11:20 elapsed"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Joseph\u2019s INT helps ice tilt.** In just his third game after an elongated knee injury, All-Pro safety [Kerby Joseph](https://www.nfl.com/players/kerby-joseph) [jumped](https://www.nfl.com/videos/kirby-joseph-juggles-and-secures-an-int-vs-falcons) an Andy Dalton pass late in the fourth quarter after Atlanta had cut the lead to eight and forced a stop on D."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The game summary assigns 20 points to visiting Detroit and lists the final score as 20-12.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644133/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Detroit Lions 7 0 7 6 0 20 HOME: Atlanta Falcons 2 0 0 10 0 12",
+            "20 12 **FINAL SCORE**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap reports Detroit's 9-3 record after the win and states that Atlanta fell to 3-9, suffered its fifth consecutive loss, and secured a ninth straight losing season\u2014the longest such stretch in franchise history.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873098",
+          "excerpts": [
+            "Gibbs ran for a third-quarter touchdown and Detroit's defense was dominant as the Lions beat the struggling [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) 20-12 on Sunday.\n\nGibbs had receptions for 42 and 20 yards on the touchdown drive before his 3-yard scoring run with 1:32 remaining in the third quarter gave the Lions (9-3) a 14-2 lead.",
+            "The Falcons (3-9) suffered their fifth straight loss and have lost seven of eight to lock in their ninth consecutive losing season. It is the longest stretch of futility in franchise history."
+          ],
+          "title": "Lions 20-12 Falcons (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The gamebook provides the passing, rushing, and receiving figures used for the four listed performances. The player-stat records and game recap provide the players' full names and corroborate the individual game figures.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644133/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Goff 258 1 29 19 2/12 0 105.2 A.Dalton 253 1 40 23 0/0 2 63.9 37 42 M.Penix 0 0 1 0 1/0 0 39.6 0 41 253 1 23 1/0 2 62.3 19 258 1 29 2/12 0 105.2 Total Total 37 42 **PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** A.St. Brown 61 10.2 0 6 9 D.London 88 11.0 1 8 11 19 23 J.Gibbs 91 18.2 0 5 5 B.Robinson 74 12.3 0 6 11 26 42 S.LaPorta 23 7.7 0 3 7 K.Pitts 44 14.7 0 3 6 37 9 I.TeSlaa 38 38.0 1 1 1 C.Blair 19 9.5 0 2 4 10 **38** J.Williams 28 28.0 0 1 2 Z.Branch 14 7.0 0 2 5 13 28 T.Conklin 11 11.0 0 1 1 J.Miller 8 8.0 0 1 1 8 11 S.Vaki 4 4.0 0 1 1 A.Hooper 6 6.0 0 1 1 6 4 B.Wright 2 2.0 0 1 1 B.Collins 0 0.0 0 0 1 0 2 19 258 13.6 42 1 Total 27 23 253 11.0 37 1 Total 40"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/players/jahmyr-gibbs/stats/logs",
+          "excerpts": [
+            "# Jahmyr Gibbs Logs Stats | NFL.com\n\n# Jahmyr Gibbs\n\nRB\n\n[Detroit Lions](https://www.nfl.com/teams/detroit-lions/)\n\n### active\n\n* [Info](https://www.nfl.com/players/jahmyr-gibbs/)",
+            "* [Situational](https://www.nfl.com/players/jahmyr-gibbs/stats/situational/)\n\nYear 2026 2025 2024 2023\n\nSeason Preseason Regular season Post season\n\n### Regular Season\n\n|WK |Game Date |OPP |RESULT |ATT |YDS |AVG |LNG |TD |REC |YDS |AVG |LNG |TD |FUM |LOST |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|13 |12/06/2026 |@Falcons |W 20 - 12 |17 |34 |2 |19 |1 |5 |91 |18\\.2 |42 |0 | | |\n|12 |11/26/2026 |Bears |L 35 - 39 |21 |205 |9\\.8 |70 |3 |5 |47 |9\\.4 |14 |0 | | |\n|11 |11/22/2026 |Buccaneers |W 31 - 21 |23 |98 |4\\.3 |26 |2 |4 |20 |5 |10 |0 | | |\n|10 |11/15/2026 |Patriots |W 35 - 10 |22 |153 |7 |28 |2 |7 |99 |14\\.1 |50 |0 | | |"
+          ],
+          "title": "Jahmyr Gibbs Logs Stats | NFL.com"
+        },
+        {
+          "url": "https://www.pro-football-reference.com/boxscores/202612060atl.htm",
+          "excerpts": [
+            "Team Stats\n\nExpected Points\n\nPlayer Stats\n\nStarting Lineups\n\nSnap Counts\n\nDrives\n\nPlay-by-Play\n\n## Scoring\n\n|Quarter |Time |Tm |Detail |DET |ATL |\n| --- | --- | --- | --- | --- | --- |\n|1 |9:13 |Lions |[Isaac TeSlaa](https://www.pro-football-reference.com/players/T/TeSlIs00.htm) 38 yard pass from [Jared Goff](https://www.pro-football-reference.com/players/G/GoffJa00.htm) ( [Jake Bates](https://www.pro-football-reference.com/players/B/BateJa00.htm) kick) |7 |0 |\n| |7:04 |Falcons |Safety, Jared Goff sacked in end zone by Za'Darius Smith |7 |2 |\n|3 |1:32 |Lions |[Jahmyr Gibbs](https://www.pro-football-reference.com/players/G/GibbJa01.htm) 3 yard rush ( [Jake",
+            "short right to [Drake London](https://www.pro-football-reference.com/players/L/LondDr00.htm) for 6 yards (tackle by [Kerby Joseph](https://www.pro-football-reference.com/players/J/JoseKe03.htm) and"
+          ],
+          "title": "Detroit Lions at Atlanta Falcons - December 6th, 2026 | Pro-Football-Reference.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/amon-ra-st-brown/stats/logs/2026",
+          "excerpts": [
+            "# Amon-Ra St. Brown 2026 Logs Stats | NFL.com\n\n# Amon-Ra St. Brown\n\nWR \u2022 \\#14\n\n[Detroit Lions](https://www.nfl.com/teams/detroit-lions/)\n\n### active",
+            "* [Splits](https://www.nfl.com/players/amon-ra-st-brown/stats/splits/)\n* [Situational](https://www.nfl.com/players/amon-ra-st-brown/stats/situational/)\n\nYear 2026 2025 2024 2023 2022 2021\n\nSeason Preseason Regular season Post season\n\n### Regular Season\n\n|WK |Game Date |OPP |RESULT |REC |YDS |AVG |LNG |TD |ATT |YDS |AVG |LNG |TD |FUM |LOST |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|13 |12/06/2026 |@Falcons |W 20 - 12 |6 |61 |10\\.2 |23 |0 | | | | | | | |\n|12 |11/26/2026 |Bears |L 35 - 39 |7 |146 |20\\.9 |28 |0 | | | | | | | |\n|11 |11/22/2026 |Buccaneers |W 31 - 21 |5 |37 |7\\.4 |14 |1 | | | | | | | |\n|10 |11/15/2026 |Patriots |W 35 - 10 |4 |98 |24\\.5 |56 |2 | | | | | | | |\n|9 |11/08/2026 |@Dolphins |W 19 - 9 |8 |86 |10\\.8 |17 |0 | | | | | | | |"
+          ],
+          "title": "Amon-Ra St. Brown 2026 Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final game listing gives Atlanta's postgame record as 3-9, with a 1-6 home record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game?gameId=401873098",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/det/detroit-lions)\n\n[Detroit Lions Lions DET](https://www.espn.com/nfl/team/_/name/det/detroit-lions)\n\n9-3 , 3-2 Away\n\n20\n\n9-3 , 3-2 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Lions](https://www.espn.com/nfl/team/_/name/det/detroit-lions) DET |7 |0 |7 |6 |20 |\n|[Falcons](https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) ATL |2 |0 |0 |10 |12 |\n\n[](https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons)\n\n[Atlanta Falcons Falcons ATL](https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons)\n\n3-9 , 1-6 Home\n\n12\n\n3-9 , 1-6 Home\n\n# Detroit Lions @ Atlanta Falcons\n\n* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873098/lions-falcons)\n* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873098)"
+          ],
+          "title": "Lions 20-12 Falcons (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The game recap lists Dalton's 23-of-40 passing line with one touchdown and two interceptions, and reports that Robinson had 15 carries for 18 yards.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/falcons-qb-michael-penix-jr-left-shoulder-injury-lions",
+          "excerpts": [
+            "Penix was replaced under center by veteran [Andy Dalton](https://www.nfl.com/players/andy-dalton) .\n\nDalton went 23 of 40 for 253 yards with a touchdown and two interceptions in relief.\n\n## RELATED CONTENT"
+          ],
+          "title": "Falcons QB Michael Penix Jr. suffers left shoulder injury in loss to Lions | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "With [Bijan Robinson](https://www.nfl.com/players/bijan-robinson) stuffed (15 totes for 18 yards), Dalton finished with 253 passing yards on 23 of 40 attempts, with a TD and two INTs."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final game listing gives Detroit's postgame record as 9-3, with a 3-2 away record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game?gameId=401873098",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/det/detroit-lions)\n\n[Detroit Lions Lions DET](https://www.espn.com/nfl/team/_/name/det/detroit-lions)\n\n9-3 , 3-2 Away\n\n20\n\n9-3 , 3-2 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Lions](https://www.espn.com/nfl/team/_/name/det/detroit-lions) DET |7 |0 |7 |6 |20 |\n|[Falcons](https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) ATL |2 |0 |0 |10 |12 |\n\n[](https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons)\n\n[Atlanta Falcons Falcons ATL](https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons)\n\n3-9 , 1-6 Home\n\n12\n\n3-9 , 1-6 Home\n\n# Detroit Lions @ Atlanta Falcons\n\n* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873098/lions-falcons)\n* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873098)"
+          ],
+          "title": "Lions 20-12 Falcons (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary lists Atlanta Falcons as the home team in the Detroit-at-Atlanta matchup.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644133/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Detroit Lions at Atlanta Falcons** Start Time: 1:02 PM EST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The game summary assigns 12 points to the home Atlanta Falcons and lists the final score as 20-12.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644133/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Detroit Lions 7 0 7 6 0 20 HOME: Atlanta Falcons 2 0 0 10 0 12",
+            "20 12 **FINAL SCORE**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records Isaac TeSlaa's 38-yard touchdown reception from Jared Goff at 9:13 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644133/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Lions I.TeSlaa 38 yd. pass from J.Goff (J.Bates kick) (6-61, 3:12) 7 0 1 9:13"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records a first-quarter safety when Za'Darius Smith sacked Jared Goff in the end zone.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644133/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Falcons J.Goff sacked in end zone by Z.Smith for a Safety 7 2 1 7:04"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records Jahmyr Gibbs's 3-yard touchdown run at 1:32 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644133/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Lions J.Gibbs 3 yd. run (J.Bates kick) (7-88, 4:17) 14 2 3 1:32"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records Drake London's 4-yard touchdown reception from Andy Dalton in the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644133/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Falcons D.London 4 yd. pass from A.Dalton (J.Moody kick) (10-75, 4:24) 17 9 4 6:52"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play records the interception at Atlanta's 23 at 4:10, and the recap identifies Kerby Joseph as the interceptor. Detroit scored a field goal later on the drive.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644133/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(4:10) (Shotgun) A.Dalton pass short middle intended for D.London INTERCEPTED by K.Joseph [A.McNeill] at ATL 23. K.Joseph to ATL 15 for 8 yards (J.Taylor). 2-10-ATL 17 **Detroit Lions at 4:01** (4:01) S.Vaki up the middle to ATL 13 for 2 yards (M.Smith; C.Thomas). 1-10-ATL 15 Timeout #1 by ATL at 03:56. (3:56) J.Williams left end to ATL 17 for -4 yards (X.Watts). 2-8-ATL 13 Timeout #2 by ATL at 03:50. (3:50) (Shotgun) S.Vaki left guard to ATL 14 for 3 yards (D.Hellams). 3-12-ATL 17 Timeout #3 by ATL at 03:44. **(3:44) J.Bates 32 yard field goal is GOOD, Center-H.Hatten, Holder-J.Fox.** 4-9-ATL 14 **DET 20 ATL 9, 4 plays, 1 yards, 0:21 drive, 11:20 elapsed"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Joseph\u2019s INT helps ice tilt.** In just his third game after an elongated knee injury, All-Pro safety [Kerby Joseph](https://www.nfl.com/players/kerby-joseph) [jumped](https://www.nfl.com/videos/kirby-joseph-juggles-and-secures-an-int-vs-falcons) an Andy Dalton pass late in the fourth quarter after Atlanta had cut the lead to eight and forced a stop on D."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The box score gives Jared Goff's line as 19 completions on 29 attempts for 258 yards, one touchdown, and no interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873098",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873098)\n\nLions Overview Falcons\n\nLions\n\n## Detroit Passing\n\n| |\n| --- |\n|[Jared Goff](https://www.espn.com/nfl/player/_/id/3046779/jared-goff) \\#16 |\n|team |\n\n|C/ATT |YDS |TD |INT |SACKS |\n| --- | --- | --- | --- | --- |\n|19/29 |258 |1 |0 |2-12 |\n|19/29 |246 |1 |0 |2-12 |\n\nFalcons\n\n## Atlanta Passing\n\n| |\n| --- |"
+          ],
+          "title": "Lions 20-12 Falcons (Dec 6, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644133/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Goff 258 1 29 19 2/12 0 105.2 A.Dalton 253 1 40 23 0/0 2 63.9 37 42"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The player game log lists Gibbs with 17 carries for 34 yards and one rushing touchdown, plus five receptions for 91 yards.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/jahmyr-gibbs/stats/logs",
+          "excerpts": [
+            "# Jahmyr Gibbs Logs Stats | NFL.com\n\n# Jahmyr Gibbs\n\nRB\n\n[Detroit Lions](https://www.nfl.com/teams/detroit-lions/)\n\n### active\n\n* [Info](https://www.nfl.com/players/jahmyr-gibbs/)",
+            "* [Situational](https://www.nfl.com/players/jahmyr-gibbs/stats/situational/)\n\nYear 2026 2025 2024 2023\n\nSeason Preseason Regular season Post season\n\n### Regular Season\n\n|WK |Game Date |OPP |RESULT |ATT |YDS |AVG |LNG |TD |REC |YDS |AVG |LNG |TD |FUM |LOST |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|13 |12/06/2026 |@Falcons |W 20 - 12 |17 |34 |2 |19 |1 |5 |91 |18\\.2 |42 |0 | | |\n|12 |11/26/2026 |Bears |L 35 - 39 |21 |205 |9\\.8 |70 |3 |5 |47 |9\\.4 |14 |0 | | |\n|11 |11/22/2026 |Buccaneers |W 31 - 21 |23 |98 |4\\.3 |26 |2 |4 |20 |5 |10 |0 | | |\n|10 |11/15/2026 |Patriots |W 35 - 10 |22 |153 |7 |28 |2 |7 |99 |14\\.1 |50 |0 | | |"
+          ],
+          "title": "Jahmyr Gibbs Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The gamebook's receiving table records London's eight receptions, 88 yards, and one touchdown; the player is identified by full name in the game record.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644133/gamecenter/ac014f46-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** A.St. Brown 61 10.2 0 6 9 D.London 88 11.0 1 8 11 19 23"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.pro-football-reference.com/boxscores/202612060atl.htm",
+          "excerpts": [
+            "short right to [Drake London](https://www.pro-football-reference.com/players/L/LondDr00.htm) for 6 yards (tackle by [Kerby Joseph](https://www.pro-football-reference.com/players/J/JoseKe03.htm) and"
+          ],
+          "title": "Detroit Lions at Atlanta Falcons - December 6th, 2026 | Pro-Football-Reference.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "St. Brown's game log lists six receptions for 61 yards and no touchdown in this game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/amon-ra-st-brown/stats/logs/2026",
+          "excerpts": [
+            "# Amon-Ra St. Brown 2026 Logs Stats | NFL.com\n\n# Amon-Ra St. Brown\n\nWR \u2022 \\#14\n\n[Detroit Lions](https://www.nfl.com/teams/detroit-lions/)\n\n### active",
+            "* [Splits](https://www.nfl.com/players/amon-ra-st-brown/stats/splits/)\n* [Situational](https://www.nfl.com/players/amon-ra-st-brown/stats/situational/)\n\nYear 2026 2025 2024 2023 2022 2021\n\nSeason Preseason Regular season Post season\n\n### Regular Season\n\n|WK |Game Date |OPP |RESULT |REC |YDS |AVG |LNG |TD |ATT |YDS |AVG |LNG |TD |FUM |LOST |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|13 |12/06/2026 |@Falcons |W 20 - 12 |6 |61 |10\\.2 |23 |0 | | | | | | | |\n|12 |11/26/2026 |Bears |L 35 - 39 |7 |146 |20\\.9 |28 |0 | | | | | | | |\n|11 |11/22/2026 |Buccaneers |W 31 - 21 |5 |37 |7\\.4 |14 |1 | | | | | | | |\n|10 |11/15/2026 |Patriots |W 35 - 10 |4 |98 |24\\.5 |56 |2 | | | | | | | |\n|9 |11/08/2026 |@Dolphins |W 19 - 9 |8 |86 |10\\.8 |17 |0 | | | | | | | |"
+          ],
+          "title": "Amon-Ra St. Brown 2026 Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The game report gives Andy Dalton's passing line as 23 of 40 for 253 yards, one touchdown, and two interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/falcons-qb-michael-penix-jr-left-shoulder-injury-lions",
+          "excerpts": [
+            "Penix was replaced under center by veteran [Andy Dalton](https://www.nfl.com/players/andy-dalton) .\n\nDalton went 23 of 40 for 253 yards with a touchdown and two interceptions in relief.\n\n## RELATED CONTENT"
+          ],
+          "title": "Falcons QB Michael Penix Jr. suffers left shoulder injury in loss to Lions | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The recap states that Bijan Robinson was held to 15 carries for 18 yards.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "With [Bijan Robinson](https://www.nfl.com/players/bijan-robinson) stuffed (15 totes for 18 yards), Dalton finished with 253 passing yards on 23 of 40 attempts, with a TD and two INTs."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "home_record_after",
+      "key_plays",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.2",
+      "tough_day"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Jared Goff zipped a 38-yard touchdown pass to Isaac TeSlaa! The Lions beat the Falcons 20-12 in Atlanta. Jahmyr Gibbs ran in for another Detroit touchdown. Drake London caught a touchdown pass to bring Atlanta closer. Then Kerby Joseph snagged a pass, and Jake Bates kicked a field goal! Detroit improved to 9-3, while Atlanta fell to 3-9.",
+    "big_words": [
+      {
+        "word": "improved",
+        "definition": "Got better.",
+        "example": "Priya improved at soccer by passing to friends during recess."
+      }
+    ],
+    "opener": "Start with the star player's name and what he did.",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1232,
+        "output": 138
+      },
+      {
+        "input": 1391,
+        "output": 127
+      }
+    ]
+  }
+}

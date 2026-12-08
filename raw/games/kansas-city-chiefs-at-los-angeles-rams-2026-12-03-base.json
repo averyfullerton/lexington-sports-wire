@@ -1,0 +1,446 @@
+{
+  "run_id": "trun_64eebd575c49450592f2362e04506a61",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 203.2,
+  "input": {
+    "away_team": "Kansas City Chiefs",
+    "home_team": "Los Angeles Rams",
+    "game_date": "2026-12-03",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Kansas City Chiefs",
+    "key_plays": [
+      "Q2 12:36: Justin Tucker 49-yard field goal gave Kansas City the first points.",
+      "Q2 8:36: Max Klare caught a 16-yard touchdown pass from Matthew Stafford, putting Los Angeles ahead 7-3.",
+      "Q2 0:04: Justin Tucker made a 32-yard field goal to put Kansas City ahead 9-7.",
+      "Q3 10:03: Brandon McManus made a 22-yard field goal to give Los Angeles a 10-9 lead.",
+      "Q4 10:55: Kenneth Walker III scored on a 5-yard run; Patrick Mahomes completed the two-point pass to Travis Kelce for the 17-10 final."
+    ],
+    "away_score": 17,
+    "storyline": "Kansas City improved to 9-3 and moved into first place in the AFC West. The loss snapped the Rams\u2019 five-game winning streak.",
+    "top_performers": [
+      {
+        "stat_line": "28/43, 315 yards, 0 TD, 2 INT",
+        "team": "Kansas City Chiefs",
+        "name": "Patrick Mahomes"
+      },
+      {
+        "stat_line": "20 carries, 60 yards, 1 rushing TD; 3 receptions, 40 yards",
+        "team": "Kansas City Chiefs",
+        "name": "Kenneth Walker III"
+      },
+      {
+        "stat_line": "19 carries, 107 yards",
+        "team": "Los Angeles Rams",
+        "name": "Blake Corum"
+      },
+      {
+        "stat_line": "8 receptions, 86 yards",
+        "team": "Kansas City Chiefs",
+        "name": "Josh Downs"
+      }
+    ],
+    "home_record_after": "7-5",
+    "tough_day": [
+      {
+        "stat_line": "102 net passing yards; 3 sacks for 24 yards",
+        "team": "Los Angeles Rams",
+        "name": "Los Angeles Rams passing offense"
+      }
+    ],
+    "away_record_after": "9-3",
+    "home_team": "Los Angeles Rams",
+    "home_score": 10
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary identifies the visitors and home team, gives their final totals, and dates the game Thursday, December 3, 2026.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Kansas City Chiefs 0 9 0 8 0 17 HOME: Los Angeles Rams 0 7 3 0 0 10 **1 2 3 4 OT Total** Replay Official: Abezetian, Martin (0) **Game Day Weather** **Field Goals (made ( ) & missed)** **Scoring Plays** Paid Attendance: 72,662 Time: 2:48 Date: Thursday, 12/3/2026"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game summary names Kansas City as the visiting team at Los Angeles.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Kansas City Chiefs at Los Angeles Rams"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring summary lists the scoring plays in order, including the game\u2019s field goals, touchdown and two-point conversion.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Chiefs J.Tucker 49 yd. Field Goal (6-36, 3:18) 3 0 2 12:36 Rams M.Klare 16 yd. pass from M.Stafford (B.McManus kick) (8-65, 4:00) 3 7 2 8:36 Chiefs J.Tucker 34 yd. Field Goal (10-69, 4:50) 6 7 2 3:46 Chiefs J.Tucker 32 yd. Field Goal (12-66, 2:28) 9 7 2 0:04 Rams B.McManus 22 yd. Field Goal (9-81, 4:57) 9 10 3 10:03 Chiefs K.Walker 5 yd. run (P.Mahomes-T.Kelce pass) (10-80, 4:24) 17 10 4 10:55"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official game summary lists Kansas City\u2019s final score as 17.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Kansas City Chiefs 0 9 0 8 0 17"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap says the Chiefs reached 9-3 and first place in the AFC West, and that the result ended the Rams\u2019 five-game winning streak.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
+          "excerpts": [
+            "Mahomes was able to lead the Chiefs to a game-winning drive in the fourth quarter.\n\nDespite facing pressure for much of the game, Mahomes was never sacked. He finished with 315 passing yards and used his legs to gain the final first down the Chiefs needed to escape with a 9-3 record, moving them into first place in the AFC West.",
+            "## [Los Angeles Rams](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) (7-5)\n\nThe Rams snapped their five-game winning streak with the loss to the Chiefs."
+          ],
+          "title": "Kenneth Walker III returns and leads Chiefs to win over Rams - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official individual-statistics section reports the players\u2019 passing, rushing and receiving totals used to identify the leading performances.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** K.Walker 60 3.0 1 20 11 B.Corum 107 5.6 0 19 45 P.Mahomes 26 5.2 0 5 11 K.Williams 14 3.5 0 4 6 E.Johnson -2 -2.0 0 1 -2 M.Stafford 12 4.0 0 3 7 X.Smith 3 3.0 0 1 3 26 84 3.2 11 1 Total 27 136 5.0 45 0 Total **PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** P.Mahomes 315 0 43 28 0/0 2 67.5 M.Stafford 126 1 22 14 3/24 0 94.1 19 38 22 126 1 14 3/24 0 94.1 28 315 0 43 0/0 2 67.5 Total Total 19 38 **PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** J.Downs 86 10.8 0 8 10 C.Parkinson 29 7.3 0 4 4 15 27 R.Rice 52 13.0 0 4 7 K.Mumpfield 33 11.0 0 3 4 19 16 X.Worthy 55 18.3 0 3 4 T.Higbee 33 16.5 0 2 3 17 38 K.Walker 40 13.3 0 3 3 B.Corum 3 1.5 0 2 2 4 18 E.Johnson 32 10.7 0 3 3 M.Klare 16 16.0 1 1 2 **16** 19 T.Kelce 14 4.7 0 3 7 T.Atwell 11 11.0 0 1 1 11 8 N.Gray 21 10.5 0 2 3 K.Williams 1 1.0 0 1 2 1 15 C.Allen 15 7.5 0 2 4 C.Daniels 0 0.0 0 0 2 0 9 X.Smith 0 0.0 0 0 1 0 28 315 11.3 38 0 Total 41 14 126 9.0 19 1 Total 21"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The team schedule lists the December 3 final and the Rams\u2019 resulting 7-5 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/kansas-city-chiefs",
+          "excerpts": [
+            "### Schedule\n\n#### PREVIOUS GAME - Thu December 3, 2026\n\nFINAL \\-- KC Chiefs (9-3) \\-- LAR Rams (7-5)\n\n|Week |Date |Game |Time |\n| --- | --- | --- | --- |\n|REG 14 |12/13 |@ Bengals |1:00 PM EST |\n|REG 15 |12/21 |vs Patriots |8:15 PM EST |\n|REG 16 |12/27 |vs 49ers |4:25 PM EST |\n\n[Full Schedule](https://www.chiefs.com/schedule)"
+          ],
+          "title": "Kansas City Chiefs News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The official team statistics show Los Angeles with 102 net passing yards and three sacks for 24 yards lost.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "315 102 **NET YARDS PASSING** 0-0 3-24 Times thrown - yards lost attempting to pass 315 126 Gross yards passing 43-28-2 22-14-0 **PASS ATTEMPTS-COMPLETIONS-HAD INTERCEPTED**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The team schedule lists the December 3 final and Kansas City\u2019s resulting 9-3 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/kansas-city-chiefs",
+          "excerpts": [
+            "### Schedule\n\n#### PREVIOUS GAME - Thu December 3, 2026\n\nFINAL \\-- KC Chiefs (9-3) \\-- LAR Rams (7-5)\n\n|Week |Date |Game |Time |\n| --- | --- | --- | --- |\n|REG 14 |12/13 |@ Bengals |1:00 PM EST |\n|REG 15 |12/21 |vs Patriots |8:15 PM EST |\n|REG 16 |12/27 |vs 49ers |4:25 PM EST |\n\n[Full Schedule](https://www.chiefs.com/schedule)"
+          ],
+          "title": "Kansas City Chiefs News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game summary identifies Los Angeles as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Kansas City Chiefs at Los Angeles Rams"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official game summary lists the Rams\u2019 final score as 10.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Los Angeles Rams 0 7 3 0 0 10"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The official scoring summary records the 49-yard field goal at 12:36 of the second quarter; the scoring listing spells out Tucker\u2019s name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Chiefs J.Tucker 49 yd. Field Goal (6-36, 3:18) 3 0 2 12:36"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873096/chiefs-rams",
+          "excerpts": [
+            "Play-By-Play\n\nScoring Plays All Plays\n\n2nd Quarter\n\nField Goal\n\n12:36 - 2nd\n\n3\n\nKC\n\n0\n\nLAR\n\nJustin Tucker 49 Yd Field Goal\n\n6 plays, 36 yards, 3:18\n\nTouchdown\n\n8:36 - 2nd\n\n3\n\nKC\n\n7\n\nLAR\n\nMax Klare 16 Yd pass from Matthew Stafford (Brandon McManus Kick)\n\n8 plays, 65 yards, 4:00\n\nField Goal\n\n3:46 - 2nd\n\n6\n\nKC\n\n7\n\nLAR\n\nJustin Tucker 34 Yd Field Goal"
+          ],
+          "title": "Chiefs 17-10 Rams (Dec 3, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring record lists Klare\u2019s 16-yard touchdown reception from Stafford at 8:36 in the second quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Rams M.Klare 16 yd. pass from M.Stafford (B.McManus kick) (8-65, 4:00)"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873096/chiefs-rams",
+          "excerpts": [
+            "Play-By-Play\n\nScoring Plays All Plays\n\n2nd Quarter\n\nField Goal\n\n12:36 - 2nd\n\n3\n\nKC\n\n0\n\nLAR\n\nJustin Tucker 49 Yd Field Goal\n\n6 plays, 36 yards, 3:18\n\nTouchdown\n\n8:36 - 2nd\n\n3\n\nKC\n\n7\n\nLAR\n\nMax Klare 16 Yd pass from Matthew Stafford (Brandon McManus Kick)\n\n8 plays, 65 yards, 4:00\n\nField Goal\n\n3:46 - 2nd\n\n6\n\nKC\n\n7\n\nLAR\n\nJustin Tucker 34 Yd Field Goal"
+          ],
+          "title": "Chiefs 17-10 Rams (Dec 3, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The official scoring record shows Tucker\u2019s 32-yard field goal at 0:04 of the second quarter, making the score 9-7.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Chiefs J.Tucker 32 yd. Field Goal (12-66, 2:28) 9 7 2 0:04"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873096/chiefs-rams",
+          "excerpts": [
+            "9\n\nKC\n\n7\n\nLAR\n\nJustin Tucker 32 Yd Field Goal\n\n12 plays, 66 yards, 2:28\n\n3rd Quarter\n\nField Goal\n\n10:03 - 3rd\n\n9\n\nKC\n\n10\n\nLAR\n\nBrandon McManus 22 Yd Field Goal\n\n9 plays, 81 yards, 4:57\n\n4th Quarter\n\nTouchdown\n\n10:55 - 4th\n\n17\n\nKC\n\n10\n\nLAR\n\nKenneth Walker III 5 Yd Rush (Patrick Mahomes Pass to Travis Kelce for Two-Point Conversion)\n\n10 plays, 80 yards, 4:24"
+          ],
+          "title": "Chiefs 17-10 Rams (Dec 3, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring record lists McManus\u2019s 22-yard field goal at 10:03 of the third quarter, giving Los Angeles the lead.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Rams B.McManus 22 yd. Field Goal (9-81, 4:57) 9 10 3 10:03"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873096/chiefs-rams",
+          "excerpts": [
+            "9\n\nKC\n\n7\n\nLAR\n\nJustin Tucker 32 Yd Field Goal\n\n12 plays, 66 yards, 2:28\n\n3rd Quarter\n\nField Goal\n\n10:03 - 3rd\n\n9\n\nKC\n\n10\n\nLAR\n\nBrandon McManus 22 Yd Field Goal\n\n9 plays, 81 yards, 4:57\n\n4th Quarter\n\nTouchdown\n\n10:55 - 4th\n\n17\n\nKC\n\n10\n\nLAR\n\nKenneth Walker III 5 Yd Rush (Patrick Mahomes Pass to Travis Kelce for Two-Point Conversion)\n\n10 plays, 80 yards, 4:24"
+          ],
+          "title": "Chiefs 17-10 Rams (Dec 3, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The official record gives Walker\u2019s 5-yard touchdown and the Mahomes-to-Kelce two-point conversion at 10:55 of the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Chiefs K.Walker 5 yd. run (P.Mahomes-T.Kelce pass) (10-80, 4:24) 17 10 4 10:55"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873096",
+          "excerpts": [
+            "Touchdown\n\n10:55 - 4th\n\n17\n\nKC\n\n10\n\nLAR\n\nKenneth Walker III 5 Yd Rush (Patrick Mahomes Pass to Travis Kelce for Two-Point Conversion)\n\n10 plays, 80 yards, 4:24"
+          ],
+          "title": "Chiefs vs. Rams (Dec 3, 2026) Live Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The official game statistics show Mahomes with 28 completions on 43 attempts for 315 yards and two interceptions; the scoring summary records no Chiefs passing touchdown.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** P.Mahomes 315 0 43 28 0/0 2 67.5 M.Stafford 126 1 22 14 3/24 0 94.1 19 38"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873096?t=1796356509768",
+          "excerpts": [
+            "Chiefs Overview Rams\n\nChiefs\n\n## Kansas City Passing\n\n| |\n| --- |\n|[Patrick Mahomes](https://www.espn.com/nfl/player/_/id/3139477/patrick-mahomes) \\#15 |\n|team |\n\n|C/ATT |YDS |TD |INT |SACKS |"
+          ],
+          "title": "Chiefs vs. Rams (Dec 3, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The official individual statistics list Walker\u2019s 20 carries for 60 yards and a rushing touchdown, along with three receptions for 40 yards; the box-score listing gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** K.Walker 60 3.0 1 20 11 B.Corum 107 5.6 0 19 45 P.Mahomes 26 5.2 0 5 11 K.Williams 14 3.5 0 4 6",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** J.Downs 86 10.8 0 8 10 C.Parkinson 29 7.3 0 4 4 15 27 R.Rice 52 13.0 0 4 7 K.Mumpfield 33 11.0 0 3 4 19 16 X.Worthy 55 18.3 0 3 4 T.Higbee 33 16.5 0 2 3 17 38 K.Walker 40 13.3 0 3 3 B.Corum 3 1.5 0 2 2 4 18 E.Johnson 32 10.7 0 3 3 M.Klare 16 16.0 1 1 2 **16** 19"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873096?t=1796356509768",
+          "excerpts": [
+            "|14/22 |102 |1 |0 |3-24 |\n\nChiefs\n\n## Kansas City Rushing\n\n| |\n| --- |\n|[Kenneth Walker III](https://www.espn.com/nfl/player/_/id/4567048/kenneth-walker-iii) \\#9 |"
+          ],
+          "title": "Chiefs vs. Rams (Dec 3, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The official rushing statistics show Corum with 19 carries for 107 yards; the game highlight listing spells out his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** K.Walker 60 3.0 1 20 11 B.Corum 107 5.6 0 19 45 P.Mahomes 26 5.2 0 5 11 K.Williams 14 3.5 0 4 6"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/games/chiefs-at-rams-2026-reg-13?tab=highlights-replays",
+          "excerpts": [
+            "Skip to main content\n\nKansas City Chiefs\n\nKC\n\nKansas City Chiefs\n\nCHIEFS\n\nKansas City Chiefs\n\nKANSAS CITY\n\nCHIEFS\n\nHidden Score\n\nLos Angeles Rams\n\nLAR\n\nLos Angeles Rams\n\nRAMS\n\nLos Angeles Rams\n\nLOS ANGELES\n\nRAMS\n\nHidden Score\n\nFinal\n\nWEEK 13\n\nRECAP STATS HIGHLIGHTS & REPLAYS\n\n## HIGHLIGHTS\n\n6:04\n\nGAME HIGHLIGHT\n\nChiefs vs. Rams highlights | Week 13 1:38\n\nPLAYER HIGHLIGHT\n\nBlake Corum's best plays from 110-yard game vs. Chiefs | Week 13 4:54\n\nTEAM HIGHLIGHT\n\nChiefs' top plays vs. Rams | Week 13 1:46\n\nPLAYER HIGHLIGHT\n\nKenneth Walker III's best plays from 100-yard game vs. Rams | Week 13 0:24\n\nIN GAME HIGHLIGHT\n\nMahomes uses his wheels to send Chiefs into victory formation against Rams on \u2018TNF\u2019 0:15"
+          ],
+          "title": "Kansas City Chiefs at Los Angeles Rams 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The official receiving statistics show Downs with eight catches for 86 yards, and the box-score listing gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** J.Downs 86 10.8 0 8 10 C.Parkinson 29 7.3 0 4 4 15 27 R.Rice 52 13.0 0 4 7 K.Mumpfield 33 11.0 0 3 4 19 16"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873096?t=1796356509768",
+          "excerpts": [
+            "## Kansas City Receiving\n\n| |\n| --- |\n|[Josh Downs](https://www.espn.com/nfl/player/_/id/4688813/josh-downs) \\#12 |\n|[Xavier Worthy](https://www.espn.com/nfl/player/_/id/4683062/xavier-worthy) \\#1 |"
+          ],
+          "title": "Chiefs vs. Rams (Dec 3, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The final team statistics support the Rams passing offense entry: 102 net passing yards and three sacks for 24 yards lost.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796384929/gamecenter/abdfe9fb-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "315 102 **NET YARDS PASSING** 0-0 3-24 Times thrown - yards lost attempting to pass 315 126 Gross yards passing 43-28-2 22-14-0 **PASS ATTEMPTS-COMPLETIONS-HAD INTERCEPTED**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Kenneth Walker III rumbles 5 yards for a Chiefs touchdown! Patrick Mahomes then hits Travis Kelce for 2 more points. That gives Kansas City a 17-10 win over the Rams in Los Angeles. The lead had swung back and forth all game. Max Klare caught a touchdown pass for the Rams. Then Brandon McManus kicked a field goal to put them ahead 10-9. The Chiefs ended the Rams\u2019 5-game winning streak! Kansas City moved into first place in the AFC West at 9-3.",
+    "big_words": [
+      {
+        "word": "streak",
+        "definition": "A run of the same thing happening again and again.",
+        "example": "Leo\u2019s dog kept up his streak of catching every ball."
+      }
+    ],
+    "opener": "Start with the single biggest play, told as action, as if it is happening now.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1189,
+        "output": 161
+      }
+    ]
+  }
+}

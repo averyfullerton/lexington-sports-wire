@@ -1,0 +1,491 @@
+{
+  "run_id": "trun_64eebd575c4945058064a19e12f5a0bd",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 161.9,
+  "input": {
+    "away_team": "Jacksonville Jaguars",
+    "home_team": "Chicago Bears",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Jacksonville Jaguars",
+    "key_plays": [
+      "Q1 3:42: Trevor Lawrence 9-yard rushing TD; Cam Little missed the PAT.",
+      "Q2 0:34: Caleb Williams 49-yard TD pass to Rome Odunze.",
+      "Q2 0:02: Cairo Santos 47-yard field goal gave Chicago a 10-9 lead.",
+      "Q3 13:43: Caleb Williams 32-yard TD pass to Zavion Thomas.",
+      "Q4 2:16: Caleb Williams 44-yard TD pass to Rome Odunze."
+    ],
+    "away_score": 9,
+    "storyline": "Chicago improved to 10-2 with its seventh consecutive win, reaching that record for the first time since 2006. Jacksonville fell to 8-4 after its second loss in three games.",
+    "top_performers": [
+      {
+        "stat_line": "17/34, 234 yards, 3 TD, 0 INT",
+        "team": "Chicago Bears",
+        "name": "Caleb Williams"
+      },
+      {
+        "stat_line": "5 REC, 129 yards, 2 TD",
+        "team": "Chicago Bears",
+        "name": "Rome Odunze"
+      },
+      {
+        "stat_line": "9 REC, 83 yards, 0 TD",
+        "team": "Jacksonville Jaguars",
+        "name": "Jakobi Meyers"
+      }
+    ],
+    "home_record_after": "10-2",
+    "tough_day": [
+      {
+        "stat_line": "18/38, 149 yards, 0 TD, 3 INT",
+        "team": "Jacksonville Jaguars",
+        "name": "Trevor Lawrence"
+      },
+      {
+        "stat_line": "4 turnovers",
+        "team": "Jacksonville Jaguars",
+        "name": "Jacksonville Jaguars"
+      }
+    ],
+    "away_record_after": "8-4",
+    "home_team": "Chicago Bears",
+    "home_score": 27
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game summary explicitly labels the 9-27 result as the final score, confirming the game was played to completion.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "9 27 **FINAL SCORE**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game summary identifies Jacksonville as the visiting team in the matchup against Chicago.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Jacksonville Jaguars at Chicago Bears"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring sequence gives the first-quarter Lawrence touchdown, the two late-second-quarter Bears scores, the third-quarter Thomas touchdown and the fourth-quarter Odunze touchdown in order.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Jaguars T.Lawrence 9 yd. run (kick failed, hlu) (8-62, 5:08) 6 0 1 3:42 Jaguars C.Little 33 yd. Field Goal (14-66, 6:33) 9 0 2 7:34 Bears R.Odunze 49 yd. pass from C.Williams (C.Santos kick) (3-68, 1:22) 9 7 2 0:34 Bears C.Santos 47 yd. Field Goal (4--3, 0:26) 9 10 2 0:02 Bears Z.Thomas 32 yd. pass from C.Williams (C.Santos kick) (1-32, 0:06) 9 17 3 13:43 Bears C.Santos 37 yd. Field Goal (9-28, 5:02) 9 20 4 7:20 Bears R.Odunze 44 yd. pass from C.Williams (C.Santos kick) (6-64, 1:54) 9 27 4 2:16"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The game summary lists Jacksonville as the visitor and shows its final total as 9.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Jacksonville Jaguars 6 3 0 0 0 9"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The game report states Jacksonville was 8-4 after its second loss in three games and Chicago was 10-2 with a seventh straight win. The NFL season summary says Chicago had reached 10-2 for the first time since 2006.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-13-bears-27-jaguars-9",
+          "excerpts": [
+            "The Jaguars (8-4) lost for a second time in three games and lead the AFC South by two-and-a-half games over the Houston Texans (5-6), who play the Pittsburgh Steelers Sunday night. The Bears (10-2) won a seventh consecutive game."
+          ],
+          "title": "Game Report: Chicago Bears 27, Jacksonville Jaguars 9"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "_Dan Parr's takeaways:_\n\n1. **Bears further solidify status as title contender.** The Bears are 10-2 for the first time since 2006, the last time they made a Super Bowl."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The game box score records Williams' passing line and the receiving totals for Odunze and Meyers. The accompanying game report and player listing supply the full names for those performances.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "T.Lawrence 149 0 38 18 2/18 3 25.0 C.Williams 234 3 34 17 1/6 0 101.8 **49** 16 34 234 3 17 1/6 0 101.8 18 149 0 38 2/18 3 25.0 Total Total 49 16 **PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** J.Meyers 83 9.2 0 9 15 R.Odunze 129 25.8 2 5 7 **49** 15"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873100",
+          "excerpts": [
+            "Jaguars Overview Bears\n\nJaguars\n\n## Jacksonville Passing\n\n| |\n| --- |\n|[Trevor Lawrence](https://www.espn.com/nfl/player/_/id/4360310/trevor-lawrence) \\#16 |\n|team |\n\n|C/ATT |YDS |TD |INT |SACKS |\n| --- | --- | --- | --- | --- |\n|18/38 |149 |0 |3 |2-18 |\n|18/38 |131 |0 |3 |2-18 |\n\nBears\n\n## Chicago Passing\n\n| |\n| --- |\n|[Caleb Williams](https://www.espn.com/nfl/player/_/id/4431611/caleb-williams) \\#18 |\n|team |\n\n|C/ATT |YDS |TD |INT |SACKS |\n| --- | --- | --- | --- | --- |\n|17/34 |234 |3 |0 |1-6 |\n|17/34 |228 |3 |0 |1-6 |\n\nJaguars\n\n## Jacksonville Rushing\n\n| |\n| --- |\n|[Ameer Abdullah](https://www.espn.com/nfl/player/_/id/2576336/ameer-abdullah) \\#20 |"
+          ],
+          "title": "Bears 27-9 Jaguars (Dec 6, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://fantasy-www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "for [Jaguars-Bears](https://pro.nfl.com/games/game/ac015881-4feb-11f1-abca-2c54536568a9?campaign=nfl-nfl-ca-ia-edi-3007501) (via NFL Pro)** : Caleb Williams completed 17 of 34 passes for 234 yards and three touchdowns, including 3 of 6 for 125 yards and all three scores on passes over 20 air yards. He threw two of those touchdown passes over 30 air yards with a time to throw longer than five seconds; Williams entered the game with just one such TD pass in his career."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-13-bears-27-jaguars-9",
+          "excerpts": [
+            "Williams completed 16 of 33 passes for 190 yards and two touchdowns, with wide receiver Rome Odunze catching five passes for 129 yards and two touchdowns.",
+            "> \"We're going to be better in the future, for sure,\" wide receiver [Jakobi Meyers](https://www.jaguars.com/team/players-roster/jakobi-meyers/ \"Jakobi Meyers\") said. > >"
+          ],
+          "title": "Game Report: Chicago Bears 27, Jacksonville Jaguars 9"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final Week 13 result lists the Bears at 10-2 after the win.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Back to top\n\nLoading...\n\nHighlights from the Week 13 matchup between the Jacksonville Jaguars and the Chicago Bears during the 2026 NFL season.\n\nSCORE\n\n9\n\n[Jacksonville Jaguars 8-4](https://www.nfl.com/teams/jacksonville-jaguars)\n\nSCORE\n\n27\n\n[Chicago Bears 10-2](https://www.nfl.com/teams/chicago-bears)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The box score records Lawrence's three interceptions, and the Jaguars' game report states the team committed four turnovers.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "T.Lawrence 149 0 38 18 2/18 3 25.0 C.Williams 234 3 34 17 1/6 0 101.8 **49** 16"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-13-bears-27-jaguars-9",
+          "excerpts": [
+            "The Jaguars committed four turnovers Sunday and forced none."
+          ],
+          "title": "Game Report: Chicago Bears 27, Jacksonville Jaguars 9"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final Week 13 result lists the Jaguars at 8-4 after the loss.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Back to top\n\nLoading...\n\nHighlights from the Week 13 matchup between the Jacksonville Jaguars and the Chicago Bears during the 2026 NFL season.\n\nSCORE\n\n9\n\n[Jacksonville Jaguars 8-4](https://www.nfl.com/teams/jacksonville-jaguars)\n\nSCORE\n\n27\n\n[Chicago Bears 10-2](https://www.nfl.com/teams/chicago-bears)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game summary identifies Chicago as the home team in the matchup.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Jacksonville Jaguars at Chicago Bears"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The game summary lists Chicago as the home team and shows its final total as 27.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Chicago Bears 0 10 7 10 0 27"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records Lawrence's 9-yard rushing touchdown at 3:42 of the first quarter; the game listing identifies the missed PAT by Cam Little.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Jaguars T.Lawrence 9 yd. run (kick failed, hlu) (8-62, 5:08) 6 0 1 3:42"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873100/jaguars-bears",
+          "excerpts": [
+            "1st Quarter\n\nTouchdown\n\n3:42 - 1st\n\n6\n\nJAX\n\n0\n\nCHI\n\nTrevor Lawrence 9 Yd Rush (Cam Little PAT Failed)\n\n8 plays, 62 yards, 5:08\n\n2nd Quarter\n\nField Goal\n\n7:34 - 2nd\n\n9\n\nJAX\n\n0\n\nCHI"
+          ],
+          "title": "Bears 27-9 Jaguars (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records the 49-yard Odunze touchdown at 0:34 of the second quarter, and the play listing identifies Caleb Williams as the passer.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bears R.Odunze 49 yd. pass from C.Williams (C.Santos kick) (3-68, 1:22) 9 7 2 0:34"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873100/jaguars-bears",
+          "excerpts": [
+            "JAX\n\n7\n\nCHI\n\nRome Odunze 49 Yd pass from Caleb Williams (Cairo Santos Kick)\n\n3 plays, 68 yards, 1:22\n\nField Goal\n\n0:02 - 2nd\n\n9\n\nJAX\n\n10\n\nCHI\n\nCairo Santos 47 Yd Field Goal\n\n4 plays, -3 yards, 0:26"
+          ],
+          "title": "Bears 27-9 Jaguars (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records Santos' 47-yard field goal at 0:02 of the second quarter; the play listing gives his full name and the kick distance.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bears C.Santos 47 yd. Field Goal (4--3, 0:26) 9 10 2 0:02"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873100/jaguars-bears",
+          "excerpts": [
+            "JAX\n\n7\n\nCHI\n\nRome Odunze 49 Yd pass from Caleb Williams (Cairo Santos Kick)\n\n3 plays, 68 yards, 1:22\n\nField Goal\n\n0:02 - 2nd\n\n9\n\nJAX\n\n10\n\nCHI\n\nCairo Santos 47 Yd Field Goal\n\n4 plays, -3 yards, 0:26"
+          ],
+          "title": "Bears 27-9 Jaguars (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records the 32-yard touchdown pass at 13:43 of the third quarter, and the highlight identifies the receiver as Zavion Thomas.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bears Z.Thomas 32 yd. pass from C.Williams (C.Santos kick) (1-32, 0:06) 9 17 3 13:43"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/preview/_/gameId/401873100",
+          "excerpts": [
+            "## Caleb Williams links up with Zavion Thomas for his 1st NFL TD\n* 0:59\n  \n  ## Caleb Williams airs it out to Rome Odunze for a 49-yard Bears TD"
+          ],
+          "title": "Bears 27-9 Jaguars (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary records Odunze's 44-yard touchdown at 2:16 of the fourth quarter; the game scoring entry names Caleb Williams as the passer.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bears R.Odunze 44 yd. pass from C.Williams (C.Santos kick) (6-64, 1:54) 9 27 4 2:16"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.pro-football-reference.com/boxscores/202612060chi.htm",
+          "excerpts": [
+            "| |2:16 |Bears |[Rome Odunze](https://www.pro-football-reference.com/players/O/OdunRo00.htm) 44 yard pass from [Caleb Williams](https://www.pro-football-reference.com/players/W/WillCa03.htm) ( [Cairo Santos](https://www.pro-football-reference.com/players/S/SantCa01.htm) kick) |9 |27 |"
+          ],
+          "title": "Jacksonville Jaguars at Chicago Bears - December 6th, 2026 | Pro-Football-Reference.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The NFL statistical summary gives Williams' 17 completions on 34 attempts, 234 yards and three touchdowns; the game box score records no interceptions and identifies his name.",
+      "citations": [
+        {
+          "url": "https://fantasy-www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "for [Jaguars-Bears](https://pro.nfl.com/games/game/ac015881-4feb-11f1-abca-2c54536568a9?campaign=nfl-nfl-ca-ia-edi-3007501) (via NFL Pro)** : Caleb Williams completed 17 of 34 passes for 234 yards and three touchdowns, including 3 of 6 for 125 yards and all three scores on passes over 20 air yards. He threw two of those touchdown passes over 30 air yards with a time to throw longer than five seconds; Williams entered the game with just one such TD pass in his career."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "T.Lawrence 149 0 38 18 2/18 3 25.0 C.Williams 234 3 34 17 1/6 0 101.8 **49** 16"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873100",
+          "excerpts": [
+            "Jaguars Overview Bears\n\nJaguars\n\n## Jacksonville Passing\n\n| |\n| --- |\n|[Trevor Lawrence](https://www.espn.com/nfl/player/_/id/4360310/trevor-lawrence) \\#16 |\n|team |\n\n|C/ATT |YDS |TD |INT |SACKS |\n| --- | --- | --- | --- | --- |\n|18/38 |149 |0 |3 |2-18 |\n|18/38 |131 |0 |3 |2-18 |\n\nBears\n\n## Chicago Passing\n\n| |\n| --- |\n|[Caleb Williams](https://www.espn.com/nfl/player/_/id/4431611/caleb-williams) \\#18 |\n|team |\n\n|C/ATT |YDS |TD |INT |SACKS |\n| --- | --- | --- | --- | --- |\n|17/34 |234 |3 |0 |1-6 |\n|17/34 |228 |3 |0 |1-6 |\n\nJaguars\n\n## Jacksonville Rushing\n\n| |\n| --- |\n|[Ameer Abdullah](https://www.espn.com/nfl/player/_/id/2576336/ameer-abdullah) \\#20 |"
+          ],
+          "title": "Bears 27-9 Jaguars (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The game report identifies Rome Odunze and records five catches, 129 yards and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-13-bears-27-jaguars-9",
+          "excerpts": [
+            "Williams completed 16 of 33 passes for 190 yards and two touchdowns, with wide receiver Rome Odunze catching five passes for 129 yards and two touchdowns."
+          ],
+          "title": "Game Report: Chicago Bears 27, Jacksonville Jaguars 9"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The box-score receiving line records nine catches, 83 yards and no touchdowns for Meyers; the game report identifies him as Jakobi Meyers.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "J.Meyers 83 9.2 0 9 15 R.Odunze 129 25.8 2 5 7 **49** 15"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-13-bears-27-jaguars-9",
+          "excerpts": [
+            "> \"We're going to be better in the future, for sure,\" wide receiver [Jakobi Meyers](https://www.jaguars.com/team/players-roster/jakobi-meyers/ \"Jakobi Meyers\") said. > >"
+          ],
+          "title": "Game Report: Chicago Bears 27, Jacksonville Jaguars 9"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The passing box score identifies Trevor Lawrence and records 18 completions on 38 attempts, 149 yards, no touchdowns and three interceptions.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796633335/gamecenter/ac015881-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "T.Lawrence 149 0 38 18 2/18 3 25.0 C.Williams 234 3 34 17 1/6 0 101.8 **49** 16"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873100",
+          "excerpts": [
+            "Jaguars Overview Bears\n\nJaguars\n\n## Jacksonville Passing\n\n| |\n| --- |\n|[Trevor Lawrence](https://www.espn.com/nfl/player/_/id/4360310/trevor-lawrence) \\#16 |\n|team |\n\n|C/ATT |YDS |TD |INT |SACKS |\n| --- | --- | --- | --- | --- |\n|18/38 |149 |0 |3 |2-18 |\n|18/38 |131 |0 |3 |2-18 |\n\nBears\n\n## Chicago Passing\n\n| |\n| --- |\n|[Caleb Williams](https://www.espn.com/nfl/player/_/id/4431611/caleb-williams) \\#18 |\n|team |\n\n|C/ATT |YDS |TD |INT |SACKS |\n| --- | --- | --- | --- | --- |\n|17/34 |234 |3 |0 |1-6 |\n|17/34 |228 |3 |0 |1-6 |\n\nJaguars\n\n## Jacksonville Rushing\n\n| |\n| --- |\n|[Ameer Abdullah](https://www.espn.com/nfl/player/_/id/2576336/ameer-abdullah) \\#20 |"
+          ],
+          "title": "Bears 27-9 Jaguars (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The Jaguars' game report states that Jacksonville committed four turnovers and forced none.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-13-bears-27-jaguars-9",
+          "excerpts": [
+            "The Jaguars committed four turnovers Sunday and forced none."
+          ],
+          "title": "Game Report: Chicago Bears 27, Jacksonville Jaguars 9"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.2",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "49 yards! That was the length of Caleb Williams's touchdown pass to Rome Odunze in Chicago. Trevor Lawrence had run 9 yards for a Jaguars touchdown earlier. The Bears began a rally, and Cairo Santos kicked them ahead 10-9. Williams later zipped touchdown passes to Zavion Thomas and Odunze. The Bears beat the Jaguars 27-9 for their 7th win in a row. Chicago reached 10-2 for the first time since 2006.",
+    "big_words": [
+      {
+        "word": "rally",
+        "definition": "A push to get back ahead.",
+        "example": "Marcus made a rally in the garden, pulling weeds before lunch."
+      }
+    ],
+    "opener": "Start with a striking number from the facts (yards, points, a streak, a record).",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1144,
+        "output": 242
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "RJ Harvey",
+  "espn_id": "4568490",
+  "team": "Denver Broncos",
+  "team_abbr": "DEN",
+  "number": "12",
+  "position": "Running Back",
+  "position_abbr": "RB",
+  "college": "UCF",
+  "experience": 2,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "RJ ran for a 92-yard touchdown in UCF's win over Oklahoma State.",
+    "RJ scored four touchdowns against Sam Houston in 2024, with three in the first half.",
+    "RJ ran for 1,577 yards and 22 touchdowns at UCF in 2024."
+  ],
+  "stats": {
+    "kind": "rushing",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Carries",
+      "Yards",
+      "Avg",
+      "TDs"
+    ],
+    "rows": [
+      [
+        "2025",
+        "DEN",
+        "17",
+        "146",
+        "540",
+        "3.7",
+        "7"
+      ],
+      [
+        "2026",
+        "DEN",
+        "7",
+        "28",
+        "104",
+        "3.7",
+        "1"
+      ]
+    ]
+  }
+}

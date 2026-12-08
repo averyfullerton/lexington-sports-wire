@@ -1,0 +1,506 @@
+{
+  "run_id": "trun_64eebd575c49450586f2c4fc975a8c00",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 114.3,
+  "input": {
+    "away_team": "Miami Dolphins",
+    "home_team": "Denver Broncos",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Miami Dolphins",
+    "key_plays": [
+      "Q2 11:14: Evan Engram 1-yard rushing TD",
+      "Q2 0:47: Bo Nix 3-yard TD pass to Pat Bryant",
+      "Q3 12:17: Bo Nix 1-yard TD pass to Pat Bryant",
+      "Q3 5:32: Bo Nix 27-yard TD pass to RJ Harvey",
+      "Q4 12:02: Jonah Coleman 3-yard rushing TD"
+    ],
+    "away_score": 10,
+    "storyline": "Denver won 41\u201310 in its first game after assistant coach Jamar Cain died unexpectedly six days earlier; the Broncos honored him before the game. The win left Denver 9\u20133 and Miami 1\u201311.",
+    "top_performers": [
+      {
+        "stat_line": "23 of 27, 258 yards, 3 TD, 0 INT",
+        "team": "Denver Broncos",
+        "name": "Bo Nix"
+      },
+      {
+        "stat_line": "8 receptions, 115 yards, 2 TD",
+        "team": "Denver Broncos",
+        "name": "Pat Bryant"
+      },
+      {
+        "stat_line": "18 carries, 90 yards, 1 TD",
+        "team": "Denver Broncos",
+        "name": "Jonah Coleman"
+      },
+      {
+        "stat_line": "4 carries, 17 yards; 5 receptions, 49 yards, 1 TD",
+        "team": "Denver Broncos",
+        "name": "RJ Harvey"
+      }
+    ],
+    "home_record_after": "9-3",
+    "tough_day": [
+      {
+        "stat_line": "177 total yards; 1-for-10 on third down",
+        "team": "Miami Dolphins",
+        "name": "Miami Dolphins offense"
+      }
+    ],
+    "away_record_after": "1-11",
+    "home_team": "Denver Broncos",
+    "home_score": 41
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL game summary gives the visitor and home quarter-by-quarter lines and their final totals, establishing that this game was completed.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Miami Dolphins 3 0 0 7 0 10 HOME: Denver Broncos 6 14 14 7 0 41 **1 2 3 4 OT Total"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The final game summary identifies Miami as the visitor.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Miami Dolphins 3 0 0 7 0 10"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The NFL scoring summary lists these five Broncos touchdowns in chronological order, with the scoring players, play descriptions, quarters, and times. The associated player-name entries identify the full names corresponding to the summary\u2019s abbreviations.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Broncos E.Engram 1 yd. run (W.Lutz kick) (6-55, 2:17) 3 13 2 11:14 Broncos P.Bryant 3 yd. pass from B.Nix (W.Lutz kick) (13-91, 6:32) 3 20 2 0:47 Broncos P.Bryant 1 yd. pass from B.Nix (W.Lutz kick) (2-50, 0:57) 3 27 3 12:17 Broncos R.Harvey 27 yd. pass from B.Nix (W.Lutz kick) (8-80, 4:55) 3 34 3 5:32 Broncos J.Coleman 3 yd. run (W.Lutz kick) (12-54, 6:56) 3 41 4 12:02"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The NFL final summary lists Miami\u2019s quarter scores and final total as 10.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Miami Dolphins 3 0 0 7 0 10"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap says Denver won while honoring Jamar Cain, who had died unexpectedly six days earlier. The NFL Week 13 summary lists the postgame records as 9\u20133 for Denver and 1\u201311 for Miami.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873103",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873103)\n\n# Broncos push through grief, roll past Dolphins 41-10 as they pay tribute to Jamar Cain\n\n0:27\n\n## Evan Engram scores Broncos' first touchdown\n\n* * *\n\nBy AP\n\nUpdated: Dec 7, 2026, 02:09 am\n\nFacebook Facebook Messenger Twitter Email\n\nDENVER -- \u2014 Jamar Cain didn't just tutor Denver's defensive line. He served as a life coach to players at all positions.\n\nSo it was fitting that the Broncos produced their best all-around game of the season Sunday, powering through their grief and the [Miami Dolphins](http://www.espn.com/nfl/team/_/name/mia/miami-dolphins) alike for a 41-10 victory while [paying tribute to their beloved assistant coach](https://apnews.com/article/broncos-jamar-cain-tribute-b83992888896e05385256d7ce5a6b9ef) , who died unexpectedly six days earlier."
+          ],
+          "title": "Broncos 41-10 Dolphins (Dec 6, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Highlights of the Week 13 matchup between the Miami Dolphins and Denver Broncos during the 2026 NFL season.\n\nSCORE\n\n10\n\n[Miami Dolphins 1-11](https://www.nfl.com/teams/miami-dolphins)\n\nSCORE\n\n41\n\n[Denver Broncos 9-3](https://www.nfl.com/teams/denver-broncos)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The NFL final individual statistics list the passing, rushing, and receiving production for these players. The accompanying player listings provide the full names for the abbreviated game-summary entries.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "O.Gordon 32 4.6 0 7 17 J.Coleman 90 5.0 1 18 14 K.Allen 20 5.0 0 4 12 T.Badie 24 3.0 0 8 8 K.McCord 3 3.0 0 1 3 R.Harvey 17 4.3 0 4 18 J.Wright 1 0.3 0 4 1 J.Waddle 12 6.0 0 2 10 C.Bell -4 -2.0 0 2 7 A.Prentice 3 3.0 0 1 3 B.Nix 1 0.5 0 2 2 E.Engram 1 1.0 1 1 **1** J.Stidham -2 -1.0 0 2 -1 M.Mims -13 -6.5 0 2 -5 18 52 2.9 17 0 Total 40 133 3.3 18 2 Total **PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** K.McCord 162 1 25 15"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/teams/denver-broncos/roster",
+          "excerpts": [
+            "|[Nik Bonitto](https://www.nfl.com/players/nik-bonitto/) |15 |LB |ACT |75 |240 |5 |Oklahoma |\n|[Pat Bryant](https://www.nfl.com/players/pat-bryant/) |13 |WR |ACT |74 |204 |2 |Illinois |\n|[Kage Casey](https://www.nfl.com/players/kage-casey/) |78 |OT |ACT |77 |311 |R |Boise State |\n|[Jonah Coleman](https://www.nfl.com/players/jonah-coleman/) |20 |RB |ACT |68 |220 |R |Washington |",
+            "Dobbins](https://www.nfl.com/players/j-k-dobbins/) |27 |RB |TRD |70 |212 |7 |Ohio State |\n|[Sam Ehlinger](https://www.nfl.com/players/sam-ehlinger/) |4 |QB |ACT |73 |222 |6 |Texas |\n|[Jonah Elliss](https://www.nfl.com/players/jonah-elliss/) |52 |LB |RES |74 |246 |3 |Utah |\n|[Evan Engram](https://www.nfl.com/players/evan-engram/) |1 |TE |ACT |75 |240 |10 |Mississippi |"
+          ],
+          "title": "Denver Broncos 2026 Player Roster | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/roster/_/name/den/denver-broncos",
+          "excerpts": [
+            "|[headshot fallback image](https://www.espn.com/nfl/player/_/id/4426338/bo-nix) |[Bo Nix](https://www.espn.com/nfl/player/_/id/4426338/bo-nix) 10 |QB |26 |6' 2\" |217 lbs |3 |Oregon |$2,487,106 |"
+          ],
+          "title": "Denver Broncos NFL Roster - ESPN"
+        },
+        {
+          "url": "https://africa.espn.com/nfl/boxscore/_/gameId/401873103",
+          "excerpts": [
+            "|[Pat Bryant](https://africa.espn.com/nfl/player/_/id/4600981/pat-bryant) \\#13 |\n|[RJ Harvey](https://africa.espn.com/nfl/player/_/id/4568490/rj-harvey) \\#12 |"
+          ],
+          "title": "Dolphins vs. Broncos (6 Dec, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The NFL Week 13 summary lists Denver\u2019s record after the game as 9\u20133.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Highlights of the Week 13 matchup between the Miami Dolphins and Denver Broncos during the 2026 NFL season.\n\nSCORE\n\n10\n\n[Miami Dolphins 1-11](https://www.nfl.com/teams/miami-dolphins)\n\nSCORE\n\n41\n\n[Denver Broncos 9-3](https://www.nfl.com/teams/denver-broncos)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The NFL final team statistics show Miami had 177 net yards and converted 1 of 10 third-down attempts.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "1-10-10.0% 9-13-69.2% **THIRD DOWN EFFICIENCY** 1-2-50.0% 1-2-50.0% **FOURTH DOWN EFFICIENCY** 177 397 **TOTAL NET YARDS"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The NFL Week 13 summary lists Miami\u2019s record after the game as 1\u201311.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Highlights of the Week 13 matchup between the Miami Dolphins and Denver Broncos during the 2026 NFL season.\n\nSCORE\n\n10\n\n[Miami Dolphins 1-11](https://www.nfl.com/teams/miami-dolphins)\n\nSCORE\n\n41\n\n[Denver Broncos 9-3](https://www.nfl.com/teams/denver-broncos)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The final game summary identifies Denver as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Denver Broncos 6 14 14 7 0 41"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The NFL final summary lists Denver\u2019s quarter scores and final total as 41.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Denver Broncos 6 14 14 7 0 41"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records Evan Engram\u2019s 1-yard rushing touchdown in the second quarter at 11:14; the Broncos roster lists Evan Engram by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Broncos E.Engram 1 yd. run (W.Lutz kick) (6-55, 2:17) 3 13 2 11:14"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/teams/denver-broncos/roster",
+          "excerpts": [
+            "Dobbins](https://www.nfl.com/players/j-k-dobbins/) |27 |RB |TRD |70 |212 |7 |Ohio State |\n|[Sam Ehlinger](https://www.nfl.com/players/sam-ehlinger/) |4 |QB |ACT |73 |222 |6 |Texas |\n|[Jonah Elliss](https://www.nfl.com/players/jonah-elliss/) |52 |LB |RES |74 |246 |3 |Utah |\n|[Evan Engram](https://www.nfl.com/players/evan-engram/) |1 |TE |ACT |75 |240 |10 |Mississippi |"
+          ],
+          "title": "Denver Broncos 2026 Player Roster | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records a 3-yard Bo Nix touchdown pass to Pat Bryant with 0:47 left in the second quarter. The player listings give their full names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Broncos P.Bryant 3 yd. pass from B.Nix (W.Lutz kick) (13-91, 6:32) 3 20 2 0:47"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/teams/denver-broncos/roster",
+          "excerpts": [
+            "|[Nik Bonitto](https://www.nfl.com/players/nik-bonitto/) |15 |LB |ACT |75 |240 |5 |Oklahoma |\n|[Pat Bryant](https://www.nfl.com/players/pat-bryant/) |13 |WR |ACT |74 |204 |2 |Illinois |\n|[Kage Casey](https://www.nfl.com/players/kage-casey/) |78 |OT |ACT |77 |311 |R |Boise State |\n|[Jonah Coleman](https://www.nfl.com/players/jonah-coleman/) |20 |RB |ACT |68 |220 |R |Washington |"
+          ],
+          "title": "Denver Broncos 2026 Player Roster | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/roster/_/name/den/denver-broncos",
+          "excerpts": [
+            "|[headshot fallback image](https://www.espn.com/nfl/player/_/id/4426338/bo-nix) |[Bo Nix](https://www.espn.com/nfl/player/_/id/4426338/bo-nix) 10 |QB |26 |6' 2\" |217 lbs |3 |Oregon |$2,487,106 |"
+          ],
+          "title": "Denver Broncos NFL Roster - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records a 1-yard Bo Nix touchdown pass to Pat Bryant in the third quarter at 12:17. The player listings give their full names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Broncos P.Bryant 1 yd. pass from B.Nix (W.Lutz kick) (2-50, 0:57) 3 27 3 12:17"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/teams/denver-broncos/roster",
+          "excerpts": [
+            "|[Nik Bonitto](https://www.nfl.com/players/nik-bonitto/) |15 |LB |ACT |75 |240 |5 |Oklahoma |\n|[Pat Bryant](https://www.nfl.com/players/pat-bryant/) |13 |WR |ACT |74 |204 |2 |Illinois |\n|[Kage Casey](https://www.nfl.com/players/kage-casey/) |78 |OT |ACT |77 |311 |R |Boise State |\n|[Jonah Coleman](https://www.nfl.com/players/jonah-coleman/) |20 |RB |ACT |68 |220 |R |Washington |"
+          ],
+          "title": "Denver Broncos 2026 Player Roster | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/roster/_/name/den/denver-broncos",
+          "excerpts": [
+            "|[headshot fallback image](https://www.espn.com/nfl/player/_/id/4426338/bo-nix) |[Bo Nix](https://www.espn.com/nfl/player/_/id/4426338/bo-nix) 10 |QB |26 |6' 2\" |217 lbs |3 |Oregon |$2,487,106 |"
+          ],
+          "title": "Denver Broncos NFL Roster - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records a 27-yard Bo Nix touchdown pass to RJ Harvey in the third quarter at 5:32. The player listings give their full names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Broncos R.Harvey 27 yd. pass from B.Nix (W.Lutz kick) (8-80, 4:55) 3 34 3 5:32"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://africa.espn.com/nfl/boxscore/_/gameId/401873103",
+          "excerpts": [
+            "|[Pat Bryant](https://africa.espn.com/nfl/player/_/id/4600981/pat-bryant) \\#13 |\n|[RJ Harvey](https://africa.espn.com/nfl/player/_/id/4568490/rj-harvey) \\#12 |"
+          ],
+          "title": "Dolphins vs. Broncos (6 Dec, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/roster/_/name/den/denver-broncos",
+          "excerpts": [
+            "|[headshot fallback image](https://www.espn.com/nfl/player/_/id/4426338/bo-nix) |[Bo Nix](https://www.espn.com/nfl/player/_/id/4426338/bo-nix) 10 |QB |26 |6' 2\" |217 lbs |3 |Oregon |$2,487,106 |"
+          ],
+          "title": "Denver Broncos NFL Roster - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary records Jonah Coleman\u2019s 3-yard rushing touchdown in the fourth quarter at 12:02; the Broncos roster lists his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Broncos J.Coleman 3 yd. run (W.Lutz kick) (12-54, 6:56) 3 41 4 12:02"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/teams/denver-broncos/roster",
+          "excerpts": [
+            "|[Nik Bonitto](https://www.nfl.com/players/nik-bonitto/) |15 |LB |ACT |75 |240 |5 |Oklahoma |\n|[Pat Bryant](https://www.nfl.com/players/pat-bryant/) |13 |WR |ACT |74 |204 |2 |Illinois |\n|[Kage Casey](https://www.nfl.com/players/kage-casey/) |78 |OT |ACT |77 |311 |R |Boise State |\n|[Jonah Coleman](https://www.nfl.com/players/jonah-coleman/) |20 |RB |ACT |68 |220 |R |Washington |"
+          ],
+          "title": "Denver Broncos 2026 Player Roster | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The NFL final individual statistics give Bo Nix\u2019s passing totals, and the player listing supplies his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "K.McCord 162 1 25 15 4/37 0 92.4 B.Nix 258 3 27 23 1/8 0 143.5 31 **33** J.Stidham 14 0 2 1 0/0 0 72.9 14 29 272 3 24 1/8 0 140.2 15 162 1 25 4/37 0 92.4 Total Total 31 33"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/roster/_/name/den/denver-broncos",
+          "excerpts": [
+            "|[headshot fallback image](https://www.espn.com/nfl/player/_/id/4426338/bo-nix) |[Bo Nix](https://www.espn.com/nfl/player/_/id/4426338/bo-nix) 10 |QB |26 |6' 2\" |217 lbs |3 |Oregon |$2,487,106 |"
+          ],
+          "title": "Denver Broncos NFL Roster - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The NFL final receiving statistics list Pat Bryant with 8 receptions, 115 yards, and 2 touchdowns; the Broncos roster identifies him by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "C.Douglas 70 17.5 0 4 6 P.Bryant 115 14.4 2 8 8 29 27"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/teams/denver-broncos/roster",
+          "excerpts": [
+            "|[Nik Bonitto](https://www.nfl.com/players/nik-bonitto/) |15 |LB |ACT |75 |240 |5 |Oklahoma |\n|[Pat Bryant](https://www.nfl.com/players/pat-bryant/) |13 |WR |ACT |74 |204 |2 |Illinois |\n|[Kage Casey](https://www.nfl.com/players/kage-casey/) |78 |OT |ACT |77 |311 |R |Boise State |\n|[Jonah Coleman](https://www.nfl.com/players/jonah-coleman/) |20 |RB |ACT |68 |220 |R |Washington |"
+          ],
+          "title": "Denver Broncos 2026 Player Roster | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The NFL final rushing statistics list Jonah Coleman with 18 carries for 90 yards and a touchdown; the Broncos roster gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "O.Gordon 32 4.6 0 7 17 J.Coleman 90 5.0 1 18 14"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/teams/denver-broncos/roster",
+          "excerpts": [
+            "|[Nik Bonitto](https://www.nfl.com/players/nik-bonitto/) |15 |LB |ACT |75 |240 |5 |Oklahoma |\n|[Pat Bryant](https://www.nfl.com/players/pat-bryant/) |13 |WR |ACT |74 |204 |2 |Illinois |\n|[Kage Casey](https://www.nfl.com/players/kage-casey/) |78 |OT |ACT |77 |311 |R |Boise State |\n|[Jonah Coleman](https://www.nfl.com/players/jonah-coleman/) |20 |RB |ACT |68 |220 |R |Washington |"
+          ],
+          "title": "Denver Broncos 2026 Player Roster | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The NFL final statistics list RJ Harvey\u2019s rushing and receiving totals, including a receiving touchdown; the player listing supplies his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "K.McCord 3 3.0 0 1 3 R.Harvey 17 4.3 0 4 18",
+            "G.Dulcich 20 10.0 0 2 2 R.Harvey 49 9.8 1 5 5 **27** 15"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://africa.espn.com/nfl/boxscore/_/gameId/401873103",
+          "excerpts": [
+            "|[Pat Bryant](https://africa.espn.com/nfl/player/_/id/4600981/pat-bryant) \\#13 |\n|[RJ Harvey](https://africa.espn.com/nfl/player/_/id/4568490/rj-harvey) \\#12 |"
+          ],
+          "title": "Dolphins vs. Broncos (6 Dec, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The final team statistics show Miami\u2019s offense produced 177 net yards and converted 1 of 10 third-down attempts.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602023/gamecenter/ac016f2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "1-10-10.0% 9-13-69.2% **THIRD DOWN EFFICIENCY** 1-2-50.0% 1-2-50.0% **FOURTH DOWN EFFICIENCY** 177 397 **TOTAL NET YARDS"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Bo Nix zips a 27-yard touchdown pass to RJ Harvey! The Broncos kept rolling in Denver and beat the Dolphins 41-10. Nix also tossed 2 touchdown passes to Pat Bryant. Evan Engram and Jonah Coleman each ran for a score. Denver was dominant on defense, too, holding Miami to 177 yards. The win put the Broncos at 9-3, while the Dolphins fell to 1-11.",
+    "big_words": [
+      {
+        "word": "dominant",
+        "definition": "Much stronger than the other side.",
+        "example": "On a rainy day, Kofi was dominant in a board game."
+      }
+    ],
+    "opener": "Start with the single biggest play, told as action, as if it is happening now.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1159,
+        "output": 137
+      }
+    ]
+  }
+}

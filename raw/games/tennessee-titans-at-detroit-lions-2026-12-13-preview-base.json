@@ -1,0 +1,282 @@
+{
+  "run_id": "trun_1714e31eeb204d32b0d329559c44ad8e",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 134.0,
+  "input": {
+    "away_team": "Tennessee Titans",
+    "home_team": "Detroit Lions",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "2-10",
+    "away_team": "Tennessee Titans",
+    "storyline": "The 9-3 Lions host the 2-10 Titans after both teams won in Week 13; Tennessee\u2019s 27-20 win over Washington was its second victory of the season.",
+    "matchup_notes": [
+      "The Titans beat the Commanders 27-20 in Week 13 and enter at 2-10.",
+      "The Lions beat the Falcons 20-12 in Week 13 and enter at 9-3.",
+      "Both teams enter Week 14 on a one-game winning streak."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "2,500 passing yards, 13 TD, 6 INT",
+        "team": "Tennessee Titans",
+        "name": "Cam Ward"
+      },
+      {
+        "stat_line": "3,287 passing yards, 22 TD, 5 INT",
+        "team": "Detroit Lions",
+        "name": "Jared Goff"
+      }
+    ],
+    "home_record": "9-3",
+    "home_team": "Detroit Lions",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The game-center listing gives the Tennessee Titans a 2-10 record before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/titans-at-lions-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nTennessee Titans\n\nTEN\n\nTennessee Titans\n\nTITANS\n\nTennessee Titans\n\nTENNESSEE\n\nTITANS\n\n2-10\n\n2 wins, 10 losses, 0 ties\n\nDetroit Lions\n\nDET\n\nDetroit Lions\n\nLIONS\n\nDetroit Lions\n\nDETROIT\n\nLIONS\n\n9-3\n\n9 wins, 3 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nTennessee Titans\n\nDetroit Lions\n\nTennessee Titans, POINTS PER GAME, 20.3, ranked 22nd.\n\n20\\.3\n\n22ND\n\nPOINTS PER GAME\n\nDetroit Lions, POINTS PER GAME, 28.6, ranked 4th.\n\n28\\.6\n\n4TH\n\nTennessee Titans, YARDS PER GAME, 300.7, ranked 26th.\n\n300\\.7\n\n26TH\n\nYARDS PER GAME\n\nDetroit Lions, YARDS PER GAME, 400.3, ranked 1st.\n\n400\\.3\n\n1ST"
+          ],
+          "title": "Tennessee Titans at Detroit Lions 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game-center listing identifies the visiting team as the Tennessee Titans.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/titans-at-lions-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nTennessee Titans\n\nTEN\n\nTennessee Titans\n\nTITANS\n\nTennessee Titans\n\nTENNESSEE\n\nTITANS\n\n2-10\n\n2 wins, 10 losses, 0 ties\n\nDetroit Lions\n\nDET\n\nDetroit Lions\n\nLIONS\n\nDetroit Lions\n\nDETROIT\n\nLIONS\n\n9-3\n\n9 wins, 3 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nTennessee Titans\n\nDetroit Lions\n\nTennessee Titans, POINTS PER GAME, 20.3, ranked 22nd.\n\n20\\.3\n\n22ND\n\nPOINTS PER GAME\n\nDetroit Lions, POINTS PER GAME, 28.6, ranked 4th.\n\n28\\.6\n\n4TH\n\nTennessee Titans, YARDS PER GAME, 300.7, ranked 26th.\n\n300\\.7\n\n26TH\n\nYARDS PER GAME\n\nDetroit Lions, YARDS PER GAME, 400.3, ranked 1st.\n\n400\\.3\n\n1ST"
+          ],
+          "title": "Tennessee Titans at Detroit Lions 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The game-center listing shows Detroit at 9-3 and Tennessee at 2-10. The Week 13 results show the Titans beating Washington 27-20 and the Lions beating Atlanta 20-12, providing the immediate season context for the matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/titans-at-lions-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nTennessee Titans\n\nTEN\n\nTennessee Titans\n\nTITANS\n\nTennessee Titans\n\nTENNESSEE\n\nTITANS\n\n2-10\n\n2 wins, 10 losses, 0 ties\n\nDetroit Lions\n\nDET\n\nDetroit Lions\n\nLIONS\n\nDetroit Lions\n\nDETROIT\n\nLIONS\n\n9-3\n\n9 wins, 3 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nTennessee Titans\n\nDetroit Lions\n\nTennessee Titans, POINTS PER GAME, 20.3, ranked 22nd.\n\n20\\.3\n\n22ND\n\nPOINTS PER GAME\n\nDetroit Lions, POINTS PER GAME, 28.6, ranked 4th.\n\n28\\.6\n\n4TH\n\nTennessee Titans, YARDS PER GAME, 300.7, ranked 26th.\n\n300\\.7\n\n26TH\n\nYARDS PER GAME\n\nDetroit Lions, YARDS PER GAME, 400.3, ranked 1st.\n\n400\\.3\n\n1ST"
+          ],
+          "title": "Tennessee Titans at Detroit Lions 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Green Bay Packers 33, New Orleans Saints 20\n* San Francisco 49ers 33, New York Giants 23\n* Tampa Bay Buccaneers 20, Los Angeles Chargers 12\n* Tennessee Titans 27, Washington Commanders 20\n\n**Late Window**",
+            "* Pittsburgh Steelers 13, Houston Texans 10\n\nSCORE\n\n20\n\n[Detroit Lions 9-3](https://www.nfl.com/teams/detroit-lions)\n\nSCORE\n\n12\n\n[Atlanta Falcons 3-9](https://www.nfl.com/teams/atlanta-falcons)\n\n**REWATCH:** [Lions-Falcons on NFL+ Premium](https://www.nfl.com/plus/replays/2026/reg13/?campaign=nfl-nfl-ca-it-nu-3007807)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The Week 13 results list Tennessee\u2019s 27-20 win over Washington and the Detroit-Atlanta result of 20-12. The standings rows show a 1W streak for both teams.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Green Bay Packers 33, New Orleans Saints 20\n* San Francisco 49ers 33, New York Giants 23\n* Tampa Bay Buccaneers 20, Los Angeles Chargers 12\n* Tennessee Titans 27, Washington Commanders 20\n\n**Late Window**",
+            "* Pittsburgh Steelers 13, Houston Texans 10\n\nSCORE\n\n20\n\n[Detroit Lions 9-3](https://www.nfl.com/teams/detroit-lions)\n\nSCORE\n\n12\n\n[Atlanta Falcons 3-9](https://www.nfl.com/teams/atlanta-falcons)\n\n**REWATCH:** [Lions-Falcons on NFL+ Premium](https://www.nfl.com/plus/replays/2026/reg13/?campaign=nfl-nfl-ca-it-nu-3007807)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/standings/league/2026/reg",
+          "excerpts": [
+            "|[Tennessee Titans Titans](https://www.nfl.com/teams/tennessee-titans/) |2 |10 |0 |0\\.167 |244 |347 |\\-103 |1 - 5 - 0 |1 - 5 - 0 |1 - 3 - 0 |0\\.250 |1 - 7 - 0 |0\\.125 |1 - 3 - 0 |1W |1 - 4 - 0 |",
+            "|[Detroit Lions Lions](https://www.nfl.com/teams/detroit-lions/) |9 |3 |0 |0\\.750 |343 |271 |72 |6 - 1 - 0 |3 - 2 - 0 |2 - 1 - 0 |0\\.667 |6 - 2 - 0 |0\\.750 |3 - 1 - 0 |1W |4 - 1 - 0 |"
+          ],
+          "title": "2026 NFL League Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The game-center player leaders give Ward 2,500 passing yards, 13 touchdowns and 6 interceptions, and Goff 3,287 passing yards, 22 touchdowns and 5 interceptions. Goff\u2019s listed profile link identifies him as Jared Goff; Ward\u2019s profile link identifies Cam Ward.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/titans-at-lions-2026-reg-14",
+          "excerpts": [
+            "Ward 2500 YDS 66\\.1%CMP 13TD 6INT](https://www.nfl.com/players/cam-ward/stats)\n\nPASSING\n\n[J. Goff 3287 YDS 67\\.8%CMP 22TD 5INT](https://www.nfl.com/players/jared-goff/stats)\n\nRUSHING\n\n[T. Pollard 918 YDS 220ATT 6TD 4\\.2AVG](https://www.nfl.com/players/tony-pollard/stats)\n\nRUSHING\n\n[J. Gibbs 1337 YDS 260ATT 17TD 5\\.1AVG](https://www.nfl.com/players/jahmyr-gibbs/stats)\n\nRECEIVING\n\n[C. Tate 799 YDS 50REC 3TD 16AVG](https://www.nfl.com/players/carnell-tate/stats)\n\nRECEIVING\n\n[A. St."
+          ],
+          "title": "Tennessee Titans at Detroit Lions 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game-center listing gives the Detroit Lions a 9-3 record before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/titans-at-lions-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nTennessee Titans\n\nTEN\n\nTennessee Titans\n\nTITANS\n\nTennessee Titans\n\nTENNESSEE\n\nTITANS\n\n2-10\n\n2 wins, 10 losses, 0 ties\n\nDetroit Lions\n\nDET\n\nDetroit Lions\n\nLIONS\n\nDetroit Lions\n\nDETROIT\n\nLIONS\n\n9-3\n\n9 wins, 3 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nTennessee Titans\n\nDetroit Lions\n\nTennessee Titans, POINTS PER GAME, 20.3, ranked 22nd.\n\n20\\.3\n\n22ND\n\nPOINTS PER GAME\n\nDetroit Lions, POINTS PER GAME, 28.6, ranked 4th.\n\n28\\.6\n\n4TH\n\nTennessee Titans, YARDS PER GAME, 300.7, ranked 26th.\n\n300\\.7\n\n26TH\n\nYARDS PER GAME\n\nDetroit Lions, YARDS PER GAME, 400.3, ranked 1st.\n\n400\\.3\n\n1ST"
+          ],
+          "title": "Tennessee Titans at Detroit Lions 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game-center listing identifies the Detroit Lions as the home team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/titans-at-lions-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nTennessee Titans\n\nTEN\n\nTennessee Titans\n\nTITANS\n\nTennessee Titans\n\nTENNESSEE\n\nTITANS\n\n2-10\n\n2 wins, 10 losses, 0 ties\n\nDetroit Lions\n\nDET\n\nDetroit Lions\n\nLIONS\n\nDetroit Lions\n\nDETROIT\n\nLIONS\n\n9-3\n\n9 wins, 3 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nTennessee Titans\n\nDetroit Lions\n\nTennessee Titans, POINTS PER GAME, 20.3, ranked 22nd.\n\n20\\.3\n\n22ND\n\nPOINTS PER GAME\n\nDetroit Lions, POINTS PER GAME, 28.6, ranked 4th.\n\n28\\.6\n\n4TH\n\nTennessee Titans, YARDS PER GAME, 300.7, ranked 26th.\n\n300\\.7\n\n26TH\n\nYARDS PER GAME\n\nDetroit Lions, YARDS PER GAME, 400.3, ranked 1st.\n\n400\\.3\n\n1ST"
+          ],
+          "title": "Tennessee Titans at Detroit Lions 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists Titans at Lions for Sunday, December 13. The stated current date is December 8, 2026, so the scheduled game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+          "excerpts": [
+            "* [Titans at Lions, Sunday, December 13th, 1:00 PM, FOX](https://www.nfl.com/games/titans-at-lions-2026-reg-14)\n  \n  LOCAL\n  \n  Tennessee Titans Team Logo TITANS\n  \n  Detroit Lions Team Logo LIONS\n  \n* * *\n  \n  LOCAL\n  \n  [Tickets](https://www.ticketmaster.com/event/080064718D7239E3?wt.mc_id=NFL_LEAGUE_SCHED_PG_DET_LINK10&utm_source=NFL.com&utm_medium=client&utm_"
+          ],
+          "title": "NFL Week 14 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Week 13 results list Tennessee\u2019s 27-20 win over Washington, and the game-center listing gives the Titans\u2019 entering record as 2-10.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Green Bay Packers 33, New Orleans Saints 20\n* San Francisco 49ers 33, New York Giants 23\n* Tampa Bay Buccaneers 20, Los Angeles Chargers 12\n* Tennessee Titans 27, Washington Commanders 20\n\n**Late Window**"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/titans-at-lions-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nTennessee Titans\n\nTEN\n\nTennessee Titans\n\nTITANS\n\nTennessee Titans\n\nTENNESSEE\n\nTITANS\n\n2-10\n\n2 wins, 10 losses, 0 ties\n\nDetroit Lions\n\nDET\n\nDetroit Lions\n\nLIONS\n\nDetroit Lions\n\nDETROIT\n\nLIONS\n\n9-3\n\n9 wins, 3 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nTennessee Titans\n\nDetroit Lions\n\nTennessee Titans, POINTS PER GAME, 20.3, ranked 22nd.\n\n20\\.3\n\n22ND\n\nPOINTS PER GAME\n\nDetroit Lions, POINTS PER GAME, 28.6, ranked 4th.\n\n28\\.6\n\n4TH\n\nTennessee Titans, YARDS PER GAME, 300.7, ranked 26th.\n\n300\\.7\n\n26TH\n\nYARDS PER GAME\n\nDetroit Lions, YARDS PER GAME, 400.3, ranked 1st.\n\n400\\.3\n\n1ST"
+          ],
+          "title": "Tennessee Titans at Detroit Lions 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Week 13 result shows Detroit beating Atlanta 20-12, and the game-center listing gives Detroit\u2019s entering record as 9-3.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Pittsburgh Steelers 13, Houston Texans 10\n\nSCORE\n\n20\n\n[Detroit Lions 9-3](https://www.nfl.com/teams/detroit-lions)\n\nSCORE\n\n12\n\n[Atlanta Falcons 3-9](https://www.nfl.com/teams/atlanta-falcons)\n\n**REWATCH:** [Lions-Falcons on NFL+ Premium](https://www.nfl.com/plus/replays/2026/reg13/?campaign=nfl-nfl-ca-it-nu-3007807)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/titans-at-lions-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nTennessee Titans\n\nTEN\n\nTennessee Titans\n\nTITANS\n\nTennessee Titans\n\nTENNESSEE\n\nTITANS\n\n2-10\n\n2 wins, 10 losses, 0 ties\n\nDetroit Lions\n\nDET\n\nDetroit Lions\n\nLIONS\n\nDetroit Lions\n\nDETROIT\n\nLIONS\n\n9-3\n\n9 wins, 3 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nTennessee Titans\n\nDetroit Lions\n\nTennessee Titans, POINTS PER GAME, 20.3, ranked 22nd.\n\n20\\.3\n\n22ND\n\nPOINTS PER GAME\n\nDetroit Lions, POINTS PER GAME, 28.6, ranked 4th.\n\n28\\.6\n\n4TH\n\nTennessee Titans, YARDS PER GAME, 300.7, ranked 26th.\n\n300\\.7\n\n26TH\n\nYARDS PER GAME\n\nDetroit Lions, YARDS PER GAME, 400.3, ranked 1st.\n\n400\\.3\n\n1ST"
+          ],
+          "title": "Tennessee Titans at Detroit Lions 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The standings rows list a 1W streak for both Tennessee and Detroit.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/league/2026/reg",
+          "excerpts": [
+            "|[Tennessee Titans Titans](https://www.nfl.com/teams/tennessee-titans/) |2 |10 |0 |0\\.167 |244 |347 |\\-103 |1 - 5 - 0 |1 - 5 - 0 |1 - 3 - 0 |0\\.250 |1 - 7 - 0 |0\\.125 |1 - 3 - 0 |1W |1 - 4 - 0 |",
+            "|[Detroit Lions Lions](https://www.nfl.com/teams/detroit-lions/) |9 |3 |0 |0\\.750 |343 |271 |72 |6 - 1 - 0 |3 - 2 - 0 |2 - 1 - 0 |0\\.667 |6 - 2 - 0 |0\\.750 |3 - 1 - 0 |1W |4 - 1 - 0 |"
+          ],
+          "title": "2026 NFL League Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The player-leader listing supplies Ward\u2019s passing totals and links to his Cam Ward profile.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/titans-at-lions-2026-reg-14",
+          "excerpts": [
+            "Ward 2500 YDS 66\\.1%CMP 13TD 6INT](https://www.nfl.com/players/cam-ward/stats)\n\nPASSING\n\n[J. Goff 3287 YDS 67\\.8%CMP 22TD 5INT](https://www.nfl.com/players/jared-goff/stats)\n\nRUSHING\n\n[T. Pollard 918 YDS 220ATT 6TD 4\\.2AVG](https://www.nfl.com/players/tony-pollard/stats)\n\nRUSHING\n\n[J. Gibbs 1337 YDS 260ATT 17TD 5\\.1AVG](https://www.nfl.com/players/jahmyr-gibbs/stats)\n\nRECEIVING\n\n[C. Tate 799 YDS 50REC 3TD 16AVG](https://www.nfl.com/players/carnell-tate/stats)\n\nRECEIVING\n\n[A. St."
+          ],
+          "title": "Tennessee Titans at Detroit Lions 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The player-leader listing supplies Goff\u2019s passing totals and links to the Jared Goff NFL profile.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/titans-at-lions-2026-reg-14",
+          "excerpts": [
+            "Ward 2500 YDS 66\\.1%CMP 13TD 6INT](https://www.nfl.com/players/cam-ward/stats)\n\nPASSING\n\n[J. Goff 3287 YDS 67\\.8%CMP 22TD 5INT](https://www.nfl.com/players/jared-goff/stats)\n\nRUSHING\n\n[T. Pollard 918 YDS 220ATT 6TD 4\\.2AVG](https://www.nfl.com/players/tony-pollard/stats)\n\nRUSHING\n\n[J. Gibbs 1337 YDS 260ATT 17TD 5\\.1AVG](https://www.nfl.com/players/jahmyr-gibbs/stats)\n\nRECEIVING\n\n[C. Tate 799 YDS 50REC 3TD 16AVG](https://www.nfl.com/players/carnell-tate/stats)\n\nRECEIVING\n\n[A. St."
+          ],
+          "title": "Tennessee Titans at Detroit Lions 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "3,287 passing yards belong to Lions QB Jared Goff this season! He also has 22 TD passes. His 9-3 Lions host the 2-10 Titans in Detroit. Keep a curious eye on Titans QB Cam Ward, who has 2,500 passing yards and 13 TD passes. Both teams won last week, but the Titans need another win after their 2-10 start.",
+    "big_words": [
+      {
+        "word": "curious",
+        "definition": "Wanting to know more about something.",
+        "example": "Mateo was curious about the tiny green bug on his garden tomato."
+      }
+    ],
+    "opener": "Start with a striking number from this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1001,
+        "output": 340
+      }
+    ]
+  }
+}

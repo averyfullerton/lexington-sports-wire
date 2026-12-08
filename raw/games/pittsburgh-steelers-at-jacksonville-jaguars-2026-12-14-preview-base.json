@@ -1,0 +1,337 @@
+{
+  "run_id": "trun_1714e31eeb204d32b0e27e0826d85598",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 105.4,
+  "input": {
+    "away_team": "Pittsburgh Steelers",
+    "home_team": "Jacksonville Jaguars",
+    "game_date": "2026-12-14",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "8-4",
+    "away_team": "Pittsburgh Steelers",
+    "storyline": "This is a Monday-night matchup between two 8-4 AFC contenders. Pittsburgh is tied atop the AFC North and holds the tiebreaker over Cincinnati, while Jacksonville leads the AFC South.",
+    "matchup_notes": [
+      "Pittsburgh is 8-4 and tied with Cincinnati atop the AFC North, with the tiebreaker.",
+      "Jacksonville is 8-4 and leads the AFC South.",
+      "The Steelers beat the Texans 13-10 in Week 13.",
+      "The Jaguars lost 27-9 to the Bears in Week 13."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "856 rushing yards, 2 TD",
+        "team": "Pittsburgh Steelers",
+        "name": "Jaylen Warren"
+      },
+      {
+        "stat_line": "529 receiving yards, 43 receptions, 3 TD",
+        "team": "Pittsburgh Steelers",
+        "name": "DK Metcalf"
+      },
+      {
+        "stat_line": "2,992 passing yards, 22 TD, 10 INT",
+        "team": "Jacksonville Jaguars",
+        "name": "Trevor Lawrence"
+      },
+      {
+        "stat_line": "748 receiving yards, 44 receptions, 6 TD",
+        "team": "Jacksonville Jaguars",
+        "name": "Parker Washington"
+      }
+    ],
+    "home_record": "8-4",
+    "home_team": "Jacksonville Jaguars",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The Steelers' team page identifies Pittsburgh and lists its record as 8-4-0, which is an 8-4 win-loss record with no ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/pittsburgh-steelers",
+          "excerpts": [
+            "# Pittsburgh Steelers News, Scores, Stats, Schedule | NFL.com\n\nPittsburgh Steelers\n\n1st AFC North\n\n8 - 4 - 0"
+          ],
+          "title": "Pittsburgh Steelers News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The team page names the Pittsburgh Steelers, matching the away team in the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/pittsburgh-steelers",
+          "excerpts": [
+            "# Pittsburgh Steelers News, Scores, Stats, Schedule | NFL.com\n\nPittsburgh Steelers\n\n1st AFC North\n\n8 - 4 - 0"
+          ],
+          "title": "Pittsburgh Steelers News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The NFL describes the game as a Monday-night clash between AFC playoff contenders. The Steelers are tied atop the AFC North with the tiebreaker, and Jacksonville is listed as the AFC South leader with an 8-4 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "The Jaguars will get another chance to beat a team with a winning record next week, with the Steelers [visiting](https://www.nfl.com/games/steelers-at-jaguars-2026-reg-14?tab=overview) Jacksonville for a Monday night clash between AFC playoff contenders."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50706690/steelers-beat-texans-fourth-quarter-afc-playoff-race",
+          "excerpts": [
+            "The Steelers, playing in their second of three consecutive stand-alone games, are now tied the [Cincinnati Bengals](https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals) for first place in the AFC North at 8-4. The Steelers currently hold the tiebreaker.\n\nWhile the Steelers' defense wasn't quite as stout as a week earlier, the pass rush affected Texans quarterback [C.J. Stroud](https://www.espn.com/nfl/player/_/id/4432577/cj-stroud) , including late in the fourth quarter when it forced its first three-and-out after Pittsburgh's [Mason"
+          ],
+          "title": "Steelers rise to first in AFC North after win over Texans - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/teams/jacksonville-jaguars/",
+          "excerpts": [
+            "# Jacksonville Jaguars News, Scores, Stats, Schedule | NFL.com\n\nJacksonville Jaguars\n\n1st AFC South\n\n8 - 4 - 0\n\n[Buy Gear](https://www.nflshop.com/jacksonville-jaguars/t-14371424+z-9736823-4280408112?_s=bm-nflcom-team-page-buy-gear-052220-Jaguars)\n\n* [Official Website](https://www.jaguars.com/)\n* [@jacksonvillejaguars](https://www.facebook.com/jacksonvillejaguars)"
+          ],
+          "title": "Jacksonville Jaguars News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited passages state Pittsburgh's AFC North position and tiebreaker, Jacksonville's AFC South lead, and each team's Week 13 result.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50706690/steelers-beat-texans-fourth-quarter-afc-playoff-race",
+          "excerpts": [
+            "The Steelers, playing in their second of three consecutive stand-alone games, are now tied the [Cincinnati Bengals](https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals) for first place in the AFC North at 8-4. The Steelers currently hold the tiebreaker.\n\nWhile the Steelers' defense wasn't quite as stout as a week earlier, the pass rush affected Texans quarterback [C.J. Stroud](https://www.espn.com/nfl/player/_/id/4432577/cj-stroud) , including late in the fourth quarter when it forced its first three-and-out after Pittsburgh's [Mason"
+          ],
+          "title": "Steelers rise to first in AFC North after win over Texans - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/teams/jacksonville-jaguars/",
+          "excerpts": [
+            "# Jacksonville Jaguars News, Scores, Stats, Schedule | NFL.com\n\nJacksonville Jaguars\n\n1st AFC South\n\n8 - 4 - 0\n\n[Buy Gear](https://www.nflshop.com/jacksonville-jaguars/t-14371424+z-9736823-4280408112?_s=bm-nflcom-team-page-buy-gear-052220-Jaguars)\n\n* [Official Website](https://www.jaguars.com/)\n* [@jacksonvillejaguars](https://www.facebook.com/jacksonvillejaguars)"
+          ],
+          "title": "Jacksonville Jaguars News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "* [Texans 10, Steelers 13, FINAL, Sunday, December 6th](https://www.nfl.com/games/texans-at-steelers-2026-reg-13)\n  \n  Final\n  \n  Houston Texans Team Logo TEXANS 5-7\n  \n  Hidden Score"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-13-bears-27-jaguars-9",
+          "excerpts": [
+            "[Trevor Lawrence](https://www.jaguars.com/team/players-roster/trevor-lawrence/ \"Trevor Lawrence\") ran for an early touchdown and a gutty defense turned in strong start \u2013 but a slew of giveaways and big plays defined a wet, overcast Sunday for the [AFC South-leading Jaguars in a 27-9 loss to the NFC North-leading Chicago Bears](https://www.jaguars.com/game-day/2026/reg-week13/jaguars-at-bears/) in front of 59,077 at Soldier Field."
+          ],
+          "title": "Game Report: Chicago Bears 27, Jacksonville Jaguars 9"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The matchup page lists the cited Steelers and Jaguars players among the teams' season leaders and gives their season-to-date passing, rushing, and receiving totals.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/steelers-at-jaguars-2026-reg-14",
+          "excerpts": [
+            "Jacksonville Jaguars\n\nJAGUARS\n\nJacksonville Jaguars\n\nJACKSONVILLE\n\nJAGUARS\n\n8-4\n\n8 wins, 4 losses, 0 ties\n\nESPN network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE"
+          ],
+          "title": "Pittsburgh Steelers at Jacksonville Jaguars 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The Jaguars' team page lists Jacksonville's record as 8-4-0, which is an 8-4 win-loss record with no ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/jacksonville-jaguars/",
+          "excerpts": [
+            "# Jacksonville Jaguars News, Scores, Stats, Schedule | NFL.com\n\nJacksonville Jaguars\n\n1st AFC South\n\n8 - 4 - 0\n\n[Buy Gear](https://www.nflshop.com/jacksonville-jaguars/t-14371424+z-9736823-4280408112?_s=bm-nflcom-team-page-buy-gear-052220-Jaguars)\n\n* [Official Website](https://www.jaguars.com/)\n* [@jacksonvillejaguars](https://www.facebook.com/jacksonvillejaguars)"
+          ],
+          "title": "Jacksonville Jaguars News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The team page names the Jacksonville Jaguars, matching the home team in the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/jacksonville-jaguars/",
+          "excerpts": [
+            "# Jacksonville Jaguars News, Scores, Stats, Schedule | NFL.com\n\nJacksonville Jaguars\n\n1st AFC South\n\n8 - 4 - 0\n\n[Buy Gear](https://www.nflshop.com/jacksonville-jaguars/t-14371424+z-9736823-4280408112?_s=bm-nflcom-team-page-buy-gear-052220-Jaguars)\n\n* [Official Website](https://www.jaguars.com/)\n* [@jacksonvillejaguars](https://www.facebook.com/jacksonvillejaguars)"
+          ],
+          "title": "Jacksonville Jaguars News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists Steelers at Jaguars for Monday, December 14. That date is after December 8, the current date specified for this preview, so the game had not yet been played.",
+      "citations": [
+        {
+          "url": "http://www.nfl.com/schedules/2026/by-week/week-14",
+          "excerpts": [
+            "* [Steelers at Jaguars, Monday, December 14th, 8:15 PM, ESPN](http://www.nfl.com/games/steelers-at-jaguars-2026-reg-14)\n  \n  LOCAL\n  \n  Pittsburgh Steelers Team Logo STEELERS\n  \n  Jacksonville Jaguars Team Logo JAGUARS\n  \n* * *\n  \n  LOCAL"
+          ],
+          "title": "NFL Week 14 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The passage says Pittsburgh is tied with Cincinnati for first in the AFC North at 8-4 and holds the tiebreaker.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50706690/steelers-beat-texans-fourth-quarter-afc-playoff-race",
+          "excerpts": [
+            "The Steelers, playing in their second of three consecutive stand-alone games, are now tied the [Cincinnati Bengals](https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals) for first place in the AFC North at 8-4. The Steelers currently hold the tiebreaker.\n\nWhile the Steelers' defense wasn't quite as stout as a week earlier, the pass rush affected Texans quarterback [C.J. Stroud](https://www.espn.com/nfl/player/_/id/4432577/cj-stroud) , including late in the fourth quarter when it forced its first three-and-out after Pittsburgh's [Mason"
+          ],
+          "title": "Steelers rise to first in AFC North after win over Texans - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Jaguars' team page lists them as first in the AFC South with an 8-4 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/jacksonville-jaguars/",
+          "excerpts": [
+            "# Jacksonville Jaguars News, Scores, Stats, Schedule | NFL.com\n\nJacksonville Jaguars\n\n1st AFC South\n\n8 - 4 - 0\n\n[Buy Gear](https://www.nflshop.com/jacksonville-jaguars/t-14371424+z-9736823-4280408112?_s=bm-nflcom-team-page-buy-gear-052220-Jaguars)\n\n* [Official Website](https://www.jaguars.com/)\n* [@jacksonvillejaguars](https://www.facebook.com/jacksonvillejaguars)"
+          ],
+          "title": "Jacksonville Jaguars News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Week 13 schedule result lists Houston 10, Pittsburgh 13, final.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "* [Texans 10, Steelers 13, FINAL, Sunday, December 6th](https://www.nfl.com/games/texans-at-steelers-2026-reg-13)\n  \n  Final\n  \n  Houston Texans Team Logo TEXANS 5-7\n  \n  Hidden Score"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The Jaguars' game report describes their Week 13 result as a 27-9 loss to Chicago.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-13-bears-27-jaguars-9",
+          "excerpts": [
+            "[Trevor Lawrence](https://www.jaguars.com/team/players-roster/trevor-lawrence/ \"Trevor Lawrence\") ran for an early touchdown and a gutty defense turned in strong start \u2013 but a slew of giveaways and big plays defined a wet, overcast Sunday for the [AFC South-leading Jaguars in a 27-9 loss to the NFC North-leading Chicago Bears](https://www.jaguars.com/game-day/2026/reg-week13/jaguars-at-bears/) in front of 59,077 at Soldier Field."
+          ],
+          "title": "Game Report: Chicago Bears 27, Jacksonville Jaguars 9"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The season leaders list gives Jaylen Warren 856 rushing yards and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/steelers-at-jaguars-2026-reg-14",
+          "excerpts": [
+            "Jacksonville Jaguars\n\nJAGUARS\n\nJacksonville Jaguars\n\nJACKSONVILLE\n\nJAGUARS\n\n8-4\n\n8 wins, 4 losses, 0 ties\n\nESPN network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE"
+          ],
+          "title": "Pittsburgh Steelers at Jacksonville Jaguars 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The season leaders list gives DK Metcalf 529 receiving yards, 43 receptions, and three touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/steelers-at-jaguars-2026-reg-14",
+          "excerpts": [
+            "Jacksonville Jaguars\n\nJAGUARS\n\nJacksonville Jaguars\n\nJACKSONVILLE\n\nJAGUARS\n\n8-4\n\n8 wins, 4 losses, 0 ties\n\nESPN network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE"
+          ],
+          "title": "Pittsburgh Steelers at Jacksonville Jaguars 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "The season leaders list gives Trevor Lawrence 2,992 passing yards, 22 touchdowns, and 10 interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/steelers-at-jaguars-2026-reg-14",
+          "excerpts": [
+            "Jacksonville Jaguars\n\nJAGUARS\n\nJacksonville Jaguars\n\nJACKSONVILLE\n\nJAGUARS\n\n8-4\n\n8 wins, 4 losses, 0 ties\n\nESPN network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE"
+          ],
+          "title": "Pittsburgh Steelers at Jacksonville Jaguars 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.3",
+      "reasoning": "The season leaders list gives Parker Washington 748 receiving yards, 44 receptions, and six touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/steelers-at-jaguars-2026-reg-14",
+          "excerpts": [
+            "Jacksonville Jaguars\n\nJAGUARS\n\nJacksonville Jaguars\n\nJACKSONVILLE\n\nJAGUARS\n\n8-4\n\n8 wins, 4 losses, 0 ties\n\nESPN network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE"
+          ],
+          "title": "Pittsburgh Steelers at Jacksonville Jaguars 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Trevor Lawrence has 2,992 passing yards and 22 TDs this season. Watch his precise passes! His Jacksonville Jaguars play the Pittsburgh Steelers in Jacksonville on Monday. Pittsburgh is tied for the AFC North lead, while Jacksonville leads the AFC South. Both teams are 8-4.",
+    "big_words": [
+      {
+        "word": "precise",
+        "definition": "Very careful and exact.",
+        "example": "Hana wrote each letter in a precise way on her spelling test."
+      }
+    ],
+    "opener": "Start with the star player to watch and his numbers this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1118,
+        "output": 261
+      }
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "run_id": "trun_415f3f698c1f435b82b07ceb2bff1722",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 36.9,
+  "input": {
+    "player": "Marcus Mariota",
+    "team": "Washington Commanders",
+    "position": "Quarterback",
+    "season": 2026
+  },
+  "content": {
+    "college": "Oregon",
+    "fun_facts": [
+      "Marcus Mariota grew up in Hawaii and won state titles as a standout athlete at Honolulu\u2019s Saint Louis School.",
+      "He became Oregon\u2019s first freshman starting quarterback in nearly two decades.",
+      "Marcus Mariota was the first Hawaii native to win the Heisman Trophy, earning it in 2014.",
+      "In 2014, he threw for 4,454 yards and 42 touchdowns.",
+      "He led Oregon to the first College Football Playoff National Championship Game."
+    ],
+    "draft": "2015, round 1, pick 2"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The Commanders\u2019 announcement says Marcus Mariota played collegiately at Oregon for four seasons.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/commanders-sign-qb-marcus-mariota",
+          "excerpts": [
+            "He also had 242 rushes for 1,077 yards and 11 touchdowns.\n\nMariota played collegiately at Oregon for four seasons (2011-14) where he completed 66.8 percent of his passes for 10,796 yards and 105 touchdowns."
+          ],
+          "title": "Commanders sign QB Marcus Mariota"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages state that Mariota was raised in Hawaii, won state titles at Saint Louis School, was Oregon\u2019s first freshman starter in nearly two decades, became the first Hawaii native to win the Heisman, posted 4,454 passing yards and 42 passing touchdowns in 2014, and led Oregon to the first College Football Playoff National Championship Game.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/for-mariota-arrival-in-washington-comes-with-cool-connection-ability-to-share-experiences",
+          "excerpts": [
+            "Born and raised in Hawaii and half Samoan, the quarterback learned early on the value of being humble, an \"us\" over \"me\" mentality and pride in where he comes from and what he represents.\n\nFew in Washington grasp this reality and understand many of Mariota's deep-seated values quite as well as the quarterback's new position coach Tavita Pritchard."
+          ],
+          "title": "For Mariota, arrival in Washington comes with cool connection, ability to share experiences"
+        },
+        {
+          "url": "https://www.commanders.com/news/five-things-to-know-about-marcus-mariota",
+          "excerpts": [
+            "He's one of the most decorated Oregon quarterbacks in school history.**\n\nMariota arrived at Oregon after being a star athlete in Honolulu, winning state titles with Saint Louis School and being recognized as one of the best players in the state. After redshirting his first year, he was the first freshman to start for the Ducks in nearly two decades.",
+            "Mariota continued to improve from there, throwing for 3,665 yards and 31 touchdowns with just four interceptions in the 2013 regular season, despite partially tearing his MCL. The Ducks collected another double-digit winning season and another bowl win, defeating Texas in the Alamo Bowl with 386 yards passing yards from Mariota.\n\nThe 2014 season was a masterclass by Mariota, as he took the Ducks to the College Football National Championship game after winning the Heisman Trophy for completing 68.3% of his passes for 4,454 yards and 42 touchdowns compared to just four interceptions."
+          ],
+          "title": "Five things to know about Marcus Mariota"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/12025046/marcus-mariota-oregon-ducks-wins-heisman-trophy",
+          "excerpts": [
+            "Mariota, the first Hawaii native to win the Heisman, has accounted for a Pac-12-record 53 touchdowns (38 passing, 14 rushing and one receiving)"
+          ],
+          "title": "Marcus Mariota wins Heisman Trophy - ESPN"
+        },
+        {
+          "url": "https://www.commanders.com/news/commanders-re-sign-qb-marcus-mariota",
+          "excerpts": [
+            "He was voted the 2014 Heisman Trophy winner and led Oregon to an appearance in the first ever College Football Playoff National Championship Game.\n\nMariota, a Honolulu Hi."
+          ],
+          "title": "Commanders re-sign QB Marcus Mariota"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The Commanders\u2019 announcement identifies Mariota as a first-round pick, second overall, in 2015.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/commanders-re-sign-qb-marcus-mariota",
+          "excerpts": [
+            "[](https://www.commanders.com/tickets/season-tickets/)\n\nAdvertising\n\n# News | Washington Commanders - Commanders.com\n\n# Commanders re-sign QB Marcus Mariota\n\nMar 13, 2025 at 04:34 PM\n\n* \n* \n* \n*\n\nThe Washington Commanders announced today that they have re-signed quarterback Marcus Mariota. Full terms of the deal were not disclosed.\n\nMariota (6-4, 223) is a nine-year NFL veteran who entered the league with the Tennessee Titans as a first-round draft pick (2nd overall) in 2015. In his career, Mariota has appeared in 93 games with 74 starts and recorded 1,361 completions on 2,162 attempts for 16,184 passing yards with 97 touchdowns and 55 interceptions."
+          ],
+          "title": "Commanders re-sign QB Marcus Mariota"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The Commanders\u2019 biography says Mariota was born and raised in Hawaii and describes his Honolulu athletic background and state titles at Saint Louis School.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/for-mariota-arrival-in-washington-comes-with-cool-connection-ability-to-share-experiences",
+          "excerpts": [
+            "Born and raised in Hawaii and half Samoan, the quarterback learned early on the value of being humble, an \"us\" over \"me\" mentality and pride in where he comes from and what he represents.\n\nFew in Washington grasp this reality and understand many of Mariota's deep-seated values quite as well as the quarterback's new position coach Tavita Pritchard."
+          ],
+          "title": "For Mariota, arrival in Washington comes with cool connection, ability to share experiences"
+        },
+        {
+          "url": "https://www.commanders.com/news/five-things-to-know-about-marcus-mariota",
+          "excerpts": [
+            "He's one of the most decorated Oregon quarterbacks in school history.**\n\nMariota arrived at Oregon after being a star athlete in Honolulu, winning state titles with Saint Louis School and being recognized as one of the best players in the state. After redshirting his first year, he was the first freshman to start for the Ducks in nearly two decades."
+          ],
+          "title": "Five things to know about Marcus Mariota"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The biography says that after redshirting, Mariota became the Ducks\u2019 first freshman starter in nearly two decades.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/five-things-to-know-about-marcus-mariota",
+          "excerpts": [
+            "He's one of the most decorated Oregon quarterbacks in school history.**\n\nMariota arrived at Oregon after being a star athlete in Honolulu, winning state titles with Saint Louis School and being recognized as one of the best players in the state. After redshirting his first year, he was the first freshman to start for the Ducks in nearly two decades."
+          ],
+          "title": "Five things to know about Marcus Mariota"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The passage identifies Mariota as the first Hawaii native to win the Heisman Trophy; the award year is stated as 2014 in the accompanying Heisman coverage.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/12025046/marcus-mariota-oregon-ducks-wins-heisman-trophy",
+          "excerpts": [
+            "Mariota, the first Hawaii native to win the Heisman, has accounted for a Pac-12-record 53 touchdowns (38 passing, 14 rushing and one receiving)"
+          ],
+          "title": "Marcus Mariota wins Heisman Trophy - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The passage gives Mariota\u2019s 2014 passing totals as 4,454 yards and 42 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/five-things-to-know-about-marcus-mariota",
+          "excerpts": [
+            "Mariota continued to improve from there, throwing for 3,665 yards and 31 touchdowns with just four interceptions in the 2013 regular season, despite partially tearing his MCL. The Ducks collected another double-digit winning season and another bowl win, defeating Texas in the Alamo Bowl with 386 yards passing yards from Mariota.\n\nThe 2014 season was a masterclass by Mariota, as he took the Ducks to the College Football National Championship game after winning the Heisman Trophy for completing 68.3% of his passes for 4,454 yards and 42 touchdowns compared to just four interceptions."
+          ],
+          "title": "Five things to know about Marcus Mariota"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The Commanders\u2019 announcement says Mariota led Oregon to an appearance in the first College Football Playoff National Championship Game.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/commanders-re-sign-qb-marcus-mariota",
+          "excerpts": [
+            "He was voted the 2014 Heisman Trophy winner and led Oregon to an appearance in the first ever College Football Playoff National Championship Game.\n\nMariota, a Honolulu Hi."
+          ],
+          "title": "Commanders re-sign QB Marcus Mariota"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts"
+    ],
+    "off_allowlist_citations": []
+  }
+}

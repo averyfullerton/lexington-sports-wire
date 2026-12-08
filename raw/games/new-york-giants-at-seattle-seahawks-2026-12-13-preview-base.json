@@ -1,0 +1,314 @@
+{
+  "run_id": "trun_1714e31eeb204d32950e80405eff56a5",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 165.2,
+  "input": {
+    "away_team": "New York Giants",
+    "home_team": "Seattle Seahawks",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "7-4-1",
+    "away_team": "New York Giants",
+    "storyline": "The Week 14 game pairs the NFC East-leading Giants with the Seahawks, who are second in the NFC West. Both teams enter after Week 13 results that changed their records.",
+    "matchup_notes": [
+      "The Giants lost 33-23 to the San Francisco 49ers in Week 13.",
+      "Seattle beat Dallas 36-10 on December 7 and enters at 7-5.",
+      "The Giants lead the NFC East, while Seattle is second in the NFC West."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "1,594 passing yards, 6 TD, 5 INT",
+        "team": "New York Giants",
+        "name": "J.J. McCarthy"
+      },
+      {
+        "stat_line": "1,377 receiving yards, 88 receptions, 11 TD",
+        "team": "Seattle Seahawks",
+        "name": "Jaxon Smith-Njigba"
+      }
+    ],
+    "home_record": "7-5",
+    "home_team": "Seattle Seahawks",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The Giants team listing gives their record as 7-4-1.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/new-york-giants",
+          "excerpts": [
+            "# New York Giants News, Scores, Stats, Schedule | NFL.com\n\nNew York Giants\n\n1st NFC East\n\n7 - 4 - 1"
+          ],
+          "title": "New York Giants News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The team listing identifies the away club as the New York Giants.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/new-york-giants",
+          "excerpts": [
+            "# New York Giants News, Scores, Stats, Schedule | NFL.com\n\nNew York Giants\n\n1st NFC East\n\n7 - 4 - 1"
+          ],
+          "title": "New York Giants News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The Giants listing places New York first in the NFC East, and the Seahawks listing places Seattle second in the NFC West. Those standings make the teams' division positions relevant context for their Week 14 meeting.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/new-york-giants/",
+          "excerpts": [
+            "# New York Giants News, Scores, Stats, Schedule | NFL.com\n\nNew York Giants\n\n1st NFC East\n\n7 - 4 - 1\n\n[Buy Gear](https://www.nflshop.com/new-york-giants/t-35509091+z-9322851-3483277076?_s=bm-nflcom-team-page-buy-gear-052220-Giants)\n\n* [Official Website](https://www.giants.com/)"
+          ],
+          "title": "New York Giants News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/seattle-seahawks/",
+          "excerpts": [
+            "# Seattle Seahawks News, Scores, Stats, Schedule | NFL.com\n\nSeattle Seahawks\n\n2nd NFC West\n\n7 - 5 - 0"
+          ],
+          "title": "Seattle Seahawks News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The Week 13 results list records San Francisco's 33-23 win over New York and Seattle's 36-10 win over Dallas; the current team listings give the updated standings and records.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Green Bay Packers 33, New Orleans Saints 20\n* San Francisco 49ers 33, New York Giants 23\n* Tampa Bay Buccaneers 20, Los Angeles Chargers 12\n* Tennessee Titans 27, Washington Commanders 20\n\n**Late Window**"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "### Monday Night Football\n\n* [Cowboys 10, Seahawks 36, FINAL, Monday, December 7th](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13)\n  \n  Final\n  \n  Dallas Cowboys Team Logo COWBOYS 5-8\n  \n  Hidden Score\n  \n  Seattle Seahawks Team Logo SEAHAWKS 7-5\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13)\n\n### Teams on Bye\n\nBAL Baltimore Ravens\n\n4-8 4 wins, 8 losses, 0 ties\n\nIND Indianapolis Colts\n\n3-9 3 wins, 9 losses, 0 ties\n\nLV Las Vegas Raiders\n\n5-7 5 wins, 7 losses, 0 ties\n\nNYJ New York Jets\n\n4-8 4 wins, 8 losses, 0 ties\n\n[](https://www.nfl.com/schedules/2026/by-week/week-12) WEEK 13 [](https://www.nfl.com/schedules/2026/by-week/week-14)\n\n2026 TBD Games\n\nIn Week 16, two of the four designated matchups will be played on Saturday at 4:30 PM ET and 8:00 PM ET on NFL Network, with the"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        },
+        {
+          "url": "https://www.nfl.com/teams/new-york-giants/",
+          "excerpts": [
+            "# New York Giants News, Scores, Stats, Schedule | NFL.com\n\nNew York Giants\n\n1st NFC East\n\n7 - 4 - 1\n\n[Buy Gear](https://www.nflshop.com/new-york-giants/t-35509091+z-9322851-3483277076?_s=bm-nflcom-team-page-buy-gear-052220-Giants)\n\n* [Official Website](https://www.giants.com/)"
+          ],
+          "title": "New York Giants News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/seattle-seahawks/",
+          "excerpts": [
+            "# Seattle Seahawks News, Scores, Stats, Schedule | NFL.com\n\nSeattle Seahawks\n\n2nd NFC West\n\n7 - 5 - 0"
+          ],
+          "title": "Seattle Seahawks News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The game-center and player-stat summaries list J.J. McCarthy's passing production, including 1,594 yards, six touchdowns, and five interceptions. The Seahawks player leader listing gives Jaxon Smith-Njigba 1,377 receiving yards, 88 catches, and 11 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/giants-at-seahawks-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nNew York Giants\n\nNYG\n\nNew York Giants\n\nGIANTS\n\nNew York Giants\n\nNEW YORK\n\nGIANTS\n\n7-4-1\n\n7 wins, 4 losses, 1 tie\n\nSeattle Seahawks\n\nSEA\n\nSeattle Seahawks\n\nSEAHAWKS\n\nSeattle Seahawks\n\nSEATTLE\n\nSEAHAWKS\n\n6-5\n\n6 wins, 5 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nNew York Giants\n\nSeattle Seahawks\n\nNew York Giants, POINTS PER GAME, 23.6, ranked 13th.\n\n23\\.6\n\n13TH\n\nPOINTS PER GAME\n\nSeattle Seahawks, POINTS PER GAME, 21.8, ranked 20th.\n\n21\\.8\n\n20TH\n\nNew York Giants, YARDS PER GAME, 330.8, ranked 15th.\n\n330\\.8\n\n15TH\n\nYARDS PER GAME\n\nSeattle Seahawks, YARDS PER GAME, 326.2, ranked 17th.\n\n326\\.2\n\n17TH"
+          ],
+          "title": "New York Giants at Seattle Seahawks 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants",
+          "excerpts": [
+            "[## Passing Yards J.J. McCarthy ### J.J. McCarthy QB #18 1,594 TD 6 QBR 58\\.6](https://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy)"
+          ],
+          "title": "New York Giants Scores, Stats and Highlights - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/sea",
+          "excerpts": [
+            "[## Receiving Yards headshot fallback image ### Jaxon Smith-Njigba WR #11 1,377 REC 88 TD 11](https://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba)\n\n[Full Team Statistics](https://www.espn.com/nfl/team/stats/_/name/sea)\n\n### 2026 Team Stats\n\nPassing Yards\n\n204\\.8\n\n21 st\n\nRushing Yards\n\n122\\.2\n\n10 th\n\nPoints For\n\n23\\.0\n\n16 th\n\nPoints Against\n\n17\\.1\n\n3 rd\n\n[Full Team Stats](https://www.espn.com/nfl/stats/team)\n\n### 2026 Draft Picks\n\n|RD(PK) |PLAYER |POS |SCHOOL |"
+          ],
+          "title": "Seattle Seahawks Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The Seahawks team listing gives their record as 7-5-0, displayed as 7-5.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/seattle-seahawks/",
+          "excerpts": [
+            "# Seattle Seahawks News, Scores, Stats, Schedule | NFL.com\n\nSeattle Seahawks\n\n2nd NFC West\n\n7 - 5 - 0"
+          ],
+          "title": "Seattle Seahawks News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The team listing identifies the home club as the Seattle Seahawks.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/seattle-seahawks/",
+          "excerpts": [
+            "# Seattle Seahawks News, Scores, Stats, Schedule | NFL.com\n\nSeattle Seahawks\n\n2nd NFC West\n\n7 - 5 - 0"
+          ],
+          "title": "Seattle Seahawks News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists Giants at Seahawks for Sunday, December 13, at 4:25 PM, after the Seahawks' completed December 7 game. As of December 8, the Week 14 matchup was still scheduled for the future.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/seattle-seahawks",
+          "excerpts": [
+            "* [Cowboys 10, Seahawks 36, FINAL, Monday, December 7th](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13)\n  \n  Final\n  \n  Dallas Cowboys Team Logo COWBOYS 5-8\n  \n  Hidden Score\n  \n  Seattle Seahawks Team Logo SEAHAWKS 7-5\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13)\n\n### Week 14\n\n* [Giants at Seahawks, Sunday, December 13th, 4:25 PM, FOX](https://www.nfl.com/games/giants-at-seahawks-2026-reg-14)"
+          ],
+          "title": "NFL 2026 Seattle Seahawks Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Week 13 results list records San Francisco's 33-23 win over the Giants.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Green Bay Packers 33, New Orleans Saints 20\n* San Francisco 49ers 33, New York Giants 23\n* Tampa Bay Buccaneers 20, Los Angeles Chargers 12\n* Tennessee Titans 27, Washington Commanders 20\n\n**Late Window**"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Week 13 schedule gives Seattle's 36-10 final over Dallas, and the Seahawks team page shows the updated 7-5 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "### Monday Night Football\n\n* [Cowboys 10, Seahawks 36, FINAL, Monday, December 7th](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13)\n  \n  Final\n  \n  Dallas Cowboys Team Logo COWBOYS 5-8\n  \n  Hidden Score\n  \n  Seattle Seahawks Team Logo SEAHAWKS 7-5\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13)\n\n### Teams on Bye\n\nBAL Baltimore Ravens\n\n4-8 4 wins, 8 losses, 0 ties\n\nIND Indianapolis Colts\n\n3-9 3 wins, 9 losses, 0 ties\n\nLV Las Vegas Raiders\n\n5-7 5 wins, 7 losses, 0 ties\n\nNYJ New York Jets\n\n4-8 4 wins, 8 losses, 0 ties\n\n[](https://www.nfl.com/schedules/2026/by-week/week-12) WEEK 13 [](https://www.nfl.com/schedules/2026/by-week/week-14)\n\n2026 TBD Games\n\nIn Week 16, two of the four designated matchups will be played on Saturday at 4:30 PM ET and 8:00 PM ET on NFL Network, with the"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        },
+        {
+          "url": "https://www.nfl.com/teams/seattle-seahawks/",
+          "excerpts": [
+            "#### PREVIOUS GAME - Mon December 7, 2026\n\nFINAL \\-- DAL Cowboys (5-8) \\-- SEA Seahawks (7-5)\n\n|Week |Date |Game |Time |\n| --- | --- | --- | --- |\n|REG 14 |12/13 |vs Giants |4:25 PM EST |\n|REG 15 |12/19 |@ Eagles |5:00 PM EST |\n|REG 16 |12/25 |vs Rams |8:15 PM EST |\n\n[Full Schedule](https://www.seahawks.com/schedule)\n\n### Team Info\n\n* Head Coach\n  \n  Mike Macdonald\n* Stadium"
+          ],
+          "title": "Seattle Seahawks News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Giants listing identifies New York as first in the NFC East, while the Seahawks listing identifies Seattle as second in the NFC West.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/new-york-giants/",
+          "excerpts": [
+            "# New York Giants News, Scores, Stats, Schedule | NFL.com\n\nNew York Giants\n\n1st NFC East\n\n7 - 4 - 1\n\n[Buy Gear](https://www.nflshop.com/new-york-giants/t-35509091+z-9322851-3483277076?_s=bm-nflcom-team-page-buy-gear-052220-Giants)\n\n* [Official Website](https://www.giants.com/)"
+          ],
+          "title": "New York Giants News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/seattle-seahawks/",
+          "excerpts": [
+            "# Seattle Seahawks News, Scores, Stats, Schedule | NFL.com\n\nSeattle Seahawks\n\n2nd NFC West\n\n7 - 5 - 0"
+          ],
+          "title": "Seattle Seahawks News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The game-center and player summaries identify J.J. McCarthy and report 1,594 passing yards, six touchdown passes, and five interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/giants-at-seahawks-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nNew York Giants\n\nNYG\n\nNew York Giants\n\nGIANTS\n\nNew York Giants\n\nNEW YORK\n\nGIANTS\n\n7-4-1\n\n7 wins, 4 losses, 1 tie\n\nSeattle Seahawks\n\nSEA\n\nSeattle Seahawks\n\nSEAHAWKS\n\nSeattle Seahawks\n\nSEATTLE\n\nSEAHAWKS\n\n6-5\n\n6 wins, 5 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nNew York Giants\n\nSeattle Seahawks\n\nNew York Giants, POINTS PER GAME, 23.6, ranked 13th.\n\n23\\.6\n\n13TH\n\nPOINTS PER GAME\n\nSeattle Seahawks, POINTS PER GAME, 21.8, ranked 20th.\n\n21\\.8\n\n20TH\n\nNew York Giants, YARDS PER GAME, 330.8, ranked 15th.\n\n330\\.8\n\n15TH\n\nYARDS PER GAME\n\nSeattle Seahawks, YARDS PER GAME, 326.2, ranked 17th.\n\n326\\.2\n\n17TH"
+          ],
+          "title": "New York Giants at Seattle Seahawks 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/nyg/new-york-giants",
+          "excerpts": [
+            "[## Passing Yards J.J. McCarthy ### J.J. McCarthy QB #18 1,594 TD 6 QBR 58\\.6](https://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy)"
+          ],
+          "title": "New York Giants Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The Seahawks receiving leader listing reports Jaxon Smith-Njigba's season totals of 88 receptions, 1,377 yards, and 11 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/sea",
+          "excerpts": [
+            "[## Receiving Yards headshot fallback image ### Jaxon Smith-Njigba WR #11 1,377 REC 88 TD 11](https://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba)\n\n[Full Team Statistics](https://www.espn.com/nfl/team/stats/_/name/sea)\n\n### 2026 Team Stats\n\nPassing Yards\n\n204\\.8\n\n21 st\n\nRushing Yards\n\n122\\.2\n\n10 th\n\nPoints For\n\n23\\.0\n\n16 th\n\nPoints Against\n\n17\\.1\n\n3 rd\n\n[Full Team Stats](https://www.espn.com/nfl/stats/team)\n\n### 2026 Draft Picks\n\n|RD(PK) |PLAYER |POS |SCHOOL |"
+          ],
+          "title": "Seattle Seahawks Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Seattle beat Dallas 36-10 last week. Now the 7-5 Seahawks host the 7-4-1 New York Giants in Seattle. The Giants lead the NFC East, while Seattle is second in the NFC West. Watch Jaxon Smith-Njigba\u2019s dazzling catches: 88 for 1,377 yards and 11 TDs!",
+    "big_words": [
+      {
+        "word": "dazzling",
+        "definition": "So amazing that it catches your eye.",
+        "example": "Sofia made a dazzling kick in her soccer game at recess."
+      }
+    ],
+    "opener": "Start with one team's streak or last game.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1021,
+        "output": 248
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Drake London",
+  "espn_id": "4426502",
+  "team": "Atlanta Falcons",
+  "team_abbr": "ATL",
+  "number": "5",
+  "position": "Wide Receiver",
+  "position_abbr": "WR",
+  "college": "USC",
+  "experience": 5,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "Drake knew how to use his backyard basketball hoop when he was just one.",
+    "Drake caught 23 touchdowns in his last two high school football seasons.",
+    "Drake said basketball was his favorite sport when he was in college."
+  ],
+  "stats": {
+    "kind": "receiving",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Catches",
+      "Yards",
+      "TDs",
+      "Longest"
+    ],
+    "rows": [
+      [
+        "2022",
+        "ATL",
+        "17",
+        "72",
+        "866",
+        "4",
+        "40"
+      ],
+      [
+        "2023",
+        "ATL",
+        "16",
+        "69",
+        "905",
+        "2",
+        "45"
+      ],
+      [
+        "2024",
+        "ATL",
+        "17",
+        "100",
+        "1,271",
+        "9",
+        "39"
+      ],
+      [
+        "2025",
+        "ATL",
+        "12",
+        "68",
+        "919",
+        "7",
+        "43"
+      ],
+      [
+        "2026",
+        "ATL",
+        "12",
+        "64",
+        "997",
+        "2",
+        "68"
+      ]
+    ]
+  }
+}

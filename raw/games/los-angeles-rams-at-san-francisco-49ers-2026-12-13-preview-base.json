@@ -1,0 +1,299 @@
+{
+  "run_id": "trun_1714e31eeb204d32aa762cf0be6ac8e9",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 148.1,
+  "input": {
+    "away_team": "Los Angeles Rams",
+    "home_team": "San Francisco 49ers",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "7-5",
+    "away_team": "Los Angeles Rams",
+    "storyline": "San Francisco leads the NFC West at 11-1, while Los Angeles is second at 7-5, making this a matchup between the division\u2019s top two teams. The result affects their positions in the division race.",
+    "matchup_notes": [
+      "The 49ers are first in the NFC West at 11-1; the Rams are second at 7-5.",
+      "The Rams lost to the Chiefs 17-10 in Week 13 on December 3.",
+      "The 49ers beat the Giants 33-23 in Week 13 on December 6.",
+      "San Francisco beat Los Angeles 27-7 in their Week 1 meeting on September 10."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "2,889 passing yards, 20 TD, 11 INT",
+        "team": "Los Angeles Rams",
+        "name": "Matthew Stafford"
+      },
+      {
+        "stat_line": "2,932 passing yards, 27 TD, 5 INT",
+        "team": "San Francisco 49ers",
+        "name": "Brock Purdy"
+      }
+    ],
+    "home_record": "11-1",
+    "home_team": "San Francisco 49ers",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The game-center listing gives the Rams\u2019 record as 7-5 and spells it out as seven wins, five losses, and no ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/rams-at-49ers-2026-reg-14?tab=overview",
+          "excerpts": [
+            "7-5 7 wins, 5 losses, 0 ties"
+          ],
+          "title": "Los Angeles Rams at San Francisco 49ers 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game-center listing identifies the away team as the Los Angeles Rams.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/rams-at-49ers-2026-reg-14?tab=overview",
+          "excerpts": [
+            "Los Angeles Rams"
+          ],
+          "title": "Los Angeles Rams at San Francisco 49ers 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The team listings place San Francisco first in the NFC West at 11-1 and Los Angeles second at 7-5, supporting the division-race significance of their meeting.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/los-angeles-rams/",
+          "excerpts": [
+            "Los Angeles Rams 2nd NFC West 7 - 5 - 0 [Buy Gear](https://www.nflshop.com/los-angeles-rams/t-36049204+z-9366185-3000849326?_s=bm-nflcom-team-page-buy-gear-052220-Rams)"
+          ],
+          "title": "Los Angeles Rams News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/san-francisco-49ers/",
+          "excerpts": [
+            "San Francisco 49ers 1st NFC West 11 - 1 - 0 [Buy Gear](https://www.nflshop.com/san-francisco-49ers/t-14933729+z-9429469-881692624?_s=bm-nflcom-team-page-buy-gear-052220-49ers)"
+          ],
+          "title": "San Francisco 49ers News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited standings identify each team\u2019s current division position; the Week 13 schedule records the Rams\u2019 10-17 loss and the 49ers\u2019 33-23 win; and the Week 1 schedule records San Francisco\u2019s 27-7 win over Los Angeles.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/los-angeles-rams/",
+          "excerpts": [
+            "Los Angeles Rams 2nd NFC West 7 - 5 - 0 [Buy Gear](https://www.nflshop.com/los-angeles-rams/t-36049204+z-9366185-3000849326?_s=bm-nflcom-team-page-buy-gear-052220-Rams)"
+          ],
+          "title": "Los Angeles Rams News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/san-francisco-49ers/",
+          "excerpts": [
+            "San Francisco 49ers 1st NFC West 11 - 1 - 0 [Buy Gear](https://www.nflshop.com/san-francisco-49ers/t-14933729+z-9429469-881692624?_s=bm-nflcom-team-page-buy-gear-052220-49ers)"
+          ],
+          "title": "San Francisco 49ers News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "### Thursday Night Football\n\n* [Chiefs 17, Rams 10, FINAL, Thursday, December 3rd](https://www.nfl.com/games/chiefs-at-rams-2026-reg-13)\n  \n  Final\n  \n  Kansas City Chiefs Team Logo CHIEFS 9-3\n  \n  Hidden Score\n  \n  Los Angeles Rams Team Logo RAMS 7-5\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/chiefs-at-rams-2026-reg-13)\n\n* [Lions 20, Falcons 12, FINAL, Sunday, December 6th](https://www.nfl.com/games/lions-at-falcons-2026-reg-13)\n  \n  Final\n  \n  Detroit Lions Team Logo LIONS 9-3\n  \n  Hidden Score\n  \n  Atlanta Falcons Team Logo FALCONS 3-9",
+            "Explore\n* [49ers 33, Giants 23, FINAL, Sunday, December 6th](https://www.nfl.com/games/49ers-at-giants-2026-reg-13)\n  \n  Final\n  \n  San Francisco 49ers Team Logo 49ERS 11-1\n  \n  Hidden Score"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-1",
+          "excerpts": [
+            "49ers 27, Rams 7, FINAL, Thursday, September 10th Final San Francisco 49ers"
+          ],
+          "title": "NFL Week 1 Schedule 2026: Games, Times, Matchups & ..."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NFL\u2019s 2026 passing-stat table lists season totals for both Matthew Stafford and Brock Purdy, including yards, touchdown passes, and interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/stats/player-stats",
+          "excerpts": [
+            "# NFL 2026 Player Stats | passing Stats | NFL.com\n\n# 2026 Player Stats - Category\n\n## Passing\n\n* [Passing](https://www.nfl.com/stats/player-stats/category/passing/2026/reg/all/passingyards/desc)"
+          ],
+          "title": "NFL 2026 Player Stats | passing Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game-center listing gives the 49ers\u2019 record as 11-1 and spells it out as eleven wins, one loss, and no ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/rams-at-49ers-2026-reg-14?tab=overview",
+          "excerpts": [
+            "11-1 11 wins, 1 loss, 0 ties"
+          ],
+          "title": "Los Angeles Rams at San Francisco 49ers 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game-center listing identifies the home team as the San Francisco 49ers.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/rams-at-49ers-2026-reg-14?tab=overview",
+          "excerpts": [
+            "San Francisco 49ers"
+          ],
+          "title": "Los Angeles Rams at San Francisco 49ers 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The schedule lists Rams at 49ers for Sunday, December 13; the stated current date is December 8, so the scheduled game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/news/week-14-schedule-change",
+          "excerpts": [
+            "Minnesota Vikings | at | New England Patriots | 8:15 p.m. ET | Prime SUNDAY, DECEMBER 13 |  |  |  | Atlanta Falcons | at | Cleveland Browns | 1:00 p.m. ET | CBS Chicago Bears | at | Miami Dolphins | 1:00 p.m. ET | CBS Denver Broncos | at | New York Jets | 1:00 p.m. ET | CBS Houston Texans | at | Washington Commanders | 1:00 p.m. ET | CBS New Orleans Saints | at | Carolina Panthers | 1:00 p.m. ET | CBS"
+          ],
+          "title": "Week 14 schedule change"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The official team listings give San Francisco first place at 11-1 and Los Angeles second place at 7-5 in the NFC West.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/los-angeles-rams/",
+          "excerpts": [
+            "Los Angeles Rams 2nd NFC West 7 - 5 - 0 [Buy Gear](https://www.nflshop.com/los-angeles-rams/t-36049204+z-9366185-3000849326?_s=bm-nflcom-team-page-buy-gear-052220-Rams)"
+          ],
+          "title": "Los Angeles Rams News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/san-francisco-49ers/",
+          "excerpts": [
+            "San Francisco 49ers 1st NFC West 11 - 1 - 0 [Buy Gear](https://www.nflshop.com/san-francisco-49ers/t-14933729+z-9429469-881692624?_s=bm-nflcom-team-page-buy-gear-052220-49ers)"
+          ],
+          "title": "San Francisco 49ers News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Week 13 schedule reports the Chiefs\u2019 17-10 final over the Rams on December 3.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "### Thursday Night Football\n\n* [Chiefs 17, Rams 10, FINAL, Thursday, December 3rd](https://www.nfl.com/games/chiefs-at-rams-2026-reg-13)\n  \n  Final\n  \n  Kansas City Chiefs Team Logo CHIEFS 9-3\n  \n  Hidden Score\n  \n  Los Angeles Rams Team Logo RAMS 7-5\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/chiefs-at-rams-2026-reg-13)\n\n* [Lions 20, Falcons 12, FINAL, Sunday, December 6th](https://www.nfl.com/games/lions-at-falcons-2026-reg-13)\n  \n  Final\n  \n  Detroit Lions Team Logo LIONS 9-3\n  \n  Hidden Score\n  \n  Atlanta Falcons Team Logo FALCONS 3-9"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Week 13 schedule reports the 49ers\u2019 33-23 final over the Giants on December 6.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "Explore\n* [49ers 33, Giants 23, FINAL, Sunday, December 6th](https://www.nfl.com/games/49ers-at-giants-2026-reg-13)\n  \n  Final\n  \n  San Francisco 49ers Team Logo 49ERS 11-1\n  \n  Hidden Score"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The Week 1 schedule records San Francisco defeating Los Angeles 27-7 on September 10.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-1",
+          "excerpts": [
+            "49ers 27, Rams 7, FINAL, Thursday, September 10th Final San Francisco 49ers"
+          ],
+          "title": "NFL Week 1 Schedule 2026: Games, Times, Matchups & ..."
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The 2026 NFL passing-stat table lists Stafford\u2019s 2,889 yards, 20 touchdowns, and 11 interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/stats/player-stats",
+          "excerpts": [
+            "# NFL 2026 Player Stats | passing Stats | NFL.com\n\n# 2026 Player Stats - Category\n\n## Passing\n\n* [Passing](https://www.nfl.com/stats/player-stats/category/passing/2026/reg/all/passingyards/desc)"
+          ],
+          "title": "NFL 2026 Player Stats | passing Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The 2026 NFL passing-stat table lists Purdy\u2019s 2,932 yards, 27 touchdowns, and five interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/stats/player-stats",
+          "excerpts": [
+            "# NFL 2026 Player Stats | passing Stats | NFL.com\n\n# 2026 Player Stats - Category\n\n## Passing\n\n* [Passing](https://www.nfl.com/stats/player-stats/category/passing/2026/reg/all/passingyards/desc)"
+          ],
+          "title": "NFL 2026 Player Stats | passing Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "In San Francisco on Sunday, Dec 13, the 49ers host the Los Angeles Rams. The 49ers are 11-1, and the Rams are 7-5. These rivals are the top 2 teams in the NFC West! Brock Purdy has 2,932 passing yards and 27 TDs this season. Can Matthew Stafford add to his 20 passing TDs?",
+    "big_words": [
+      {
+        "word": "rivals",
+        "definition": "People or teams trying to beat each other.",
+        "example": "Marcus and his rivals built colorful volcanoes for their science projects."
+      }
+    ],
+    "opener": "Start by setting the scene: where the game is and when.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1063,
+        "output": 131
+      }
+    ]
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "run_id": "trun_1714e31eeb204d32ad41901a3b75d6a8",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 124.5,
+  "input": {
+    "away_team": "Indianapolis Colts",
+    "home_team": "Philadelphia Eagles",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "3-9",
+    "away_team": "Indianapolis Colts",
+    "storyline": "The matchup brings together two teams with losing records: Indianapolis returns from its Week 13 bye, while Philadelphia is coming off a one-point Week 13 loss.",
+    "matchup_notes": [
+      "The Colts averaged 285.8 yards per game, ranking 30th; the Eagles averaged 266 yards per game, ranking 31st.",
+      "Philadelphia lost 39-38 to Arizona in Week 13 on December 6.",
+      "Indianapolis had a bye in Week 13."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "893 rushing yards, 10 rushing TD",
+        "team": "Indianapolis Colts",
+        "name": "Jonathan Taylor"
+      },
+      {
+        "stat_line": "478 rushing yards, 6 rushing TD",
+        "team": "Philadelphia Eagles",
+        "name": "Saquon Barkley"
+      }
+    ],
+    "home_record": "4-8",
+    "home_team": "Philadelphia Eagles",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The official game-center listing gives the Colts' record as 3 wins, 9 losses, and 0 ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/colts-at-eagles-2026-reg-14?tab=overview",
+          "excerpts": [
+            "Skip to main content Indianapolis Colts IND Indianapolis Colts COLTS Indianapolis Colts INDIANAPOLIS COLTS 3-9 3 wins, 9 losses, 0 ties Philadelphia Eagles PHI Philadelphia Eagles EAGLES Philadelphia Eagles PHILADELPHIA EAGLES 4-8 4 wins, 8 losses, 0 ties FOX network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Indianapolis Colts at Philadelphia Eagles 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game-center listing identifies Indianapolis as the visiting team in this matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/colts-at-eagles-2026-reg-14?tab=overview",
+          "excerpts": [
+            "Skip to main content Indianapolis Colts IND Indianapolis Colts COLTS Indianapolis Colts INDIANAPOLIS COLTS 3-9 3 wins, 9 losses, 0 ties Philadelphia Eagles PHI Philadelphia Eagles EAGLES Philadelphia Eagles PHILADELPHIA EAGLES 4-8 4 wins, 8 losses, 0 ties FOX network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Indianapolis Colts at Philadelphia Eagles 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The game-center listing shows the teams entering at 3-9 and 4-8. The Colts schedule shows a Week 13 bye and a Week 14 game against Philadelphia; the Eagles schedule records their Week 13 loss to Arizona.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/colts-at-eagles-2026-reg-14?tab=overview",
+          "excerpts": [
+            "Skip to main content Indianapolis Colts IND Indianapolis Colts COLTS Indianapolis Colts INDIANAPOLIS COLTS 3-9 3 wins, 9 losses, 0 ties Philadelphia Eagles PHI Philadelphia Eagles EAGLES Philadelphia Eagles PHILADELPHIA EAGLES 4-8 4 wins, 8 losses, 0 ties FOX network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Indianapolis Colts at Philadelphia Eagles 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/indianapolis-colts",
+          "excerpts": [
+            "Week 13 CURRENT WEEK COLTS' BYE WEEK Week 14 [Colts at Eagles, Sunday, December 13th, 1:00 PM, FOX](https://www.nfl.com/games/colts-at-eagles-2026-reg-14)"
+          ],
+          "title": "NFL 2026 Indianapolis Colts Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/philadelphia-eagles",
+          "excerpts": [
+            "[Eagles 38, Cardinals 39, FINAL, Sunday, December 6th](https://www.nfl.com/games/eagles-at-cardinals-2026-reg-13)"
+          ],
+          "title": "NFL 2026 Philadelphia Eagles Schedule | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The game-center statistics give each team's yards-per-game figure and rank. The Eagles schedule records the 39-38 Week 13 result against Arizona, and the Colts schedule identifies their Week 13 bye.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/colts-at-eagles-2026-reg-14?tab=overview",
+          "excerpts": [
+            "285.8 30TH YARDS PER GAME"
+          ],
+          "title": "Indianapolis Colts at Philadelphia Eagles 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/philadelphia-eagles",
+          "excerpts": [
+            "[Eagles 38, Cardinals 39, FINAL, Sunday, December 6th](https://www.nfl.com/games/eagles-at-cardinals-2026-reg-13)"
+          ],
+          "title": "NFL 2026 Philadelphia Eagles Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/indianapolis-colts",
+          "excerpts": [
+            "Week 13 CURRENT WEEK COLTS' BYE WEEK"
+          ],
+          "title": "NFL 2026 Indianapolis Colts Schedule | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The player pages identify Jonathan Taylor and Saquon Barkley. The matchup game-center leaders list Taylor with 893 rushing yards and 10 touchdowns, and Barkley with 478 rushing yards and 6 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/jonathan-taylor/stats/logs/2026",
+          "excerpts": [
+            "# Jonathan Taylor 2026 Logs Stats | NFL.com\n\n# Jonathan Taylor\n\nRB \u2022 \\#28\n\n[Indianapolis Colts](https://www.nfl.com/teams/indianapolis-colts/)\n\n### active"
+          ],
+          "title": "Jonathan Taylor 2026 Logs Stats | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/colts-at-eagles-2026-reg-14?tab=overview",
+          "excerpts": [
+            "Taylor 893 YDS 209ATT 10TD 4.3AVG](https://www.nfl.com/players/jonathan-taylor/stats) RUSHING [S.",
+            "Barkley 478 YDS 104ATT 6TD 4.6AVG](https://www.nfl.com/players/saquon-barkley/stats) RECEIVING [T."
+          ],
+          "title": "Indianapolis Colts at Philadelphia Eagles 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/saquon-barkley/stats",
+          "excerpts": [
+            "# Saquon Barkley Stats Summary | NFL.com\n\n# Saquon Barkley\n\nRB \u2022 \\#26\n\n[Philadelphia Eagles](https://www.nfl.com/teams/philadelphia-eagles/)\n\n### active"
+          ],
+          "title": "Saquon Barkley Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The official game-center listing gives the Eagles' record as 4 wins, 8 losses, and 0 ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/colts-at-eagles-2026-reg-14?tab=overview",
+          "excerpts": [
+            "Skip to main content Indianapolis Colts IND Indianapolis Colts COLTS Indianapolis Colts INDIANAPOLIS COLTS 3-9 3 wins, 9 losses, 0 ties Philadelphia Eagles PHI Philadelphia Eagles EAGLES Philadelphia Eagles PHILADELPHIA EAGLES 4-8 4 wins, 8 losses, 0 ties FOX network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Indianapolis Colts at Philadelphia Eagles 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game-center listing identifies Philadelphia as the home team in this matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/colts-at-eagles-2026-reg-14?tab=overview",
+          "excerpts": [
+            "Skip to main content Indianapolis Colts IND Indianapolis Colts COLTS Indianapolis Colts INDIANAPOLIS COLTS 3-9 3 wins, 9 losses, 0 ties Philadelphia Eagles PHI Philadelphia Eagles EAGLES Philadelphia Eagles PHILADELPHIA EAGLES 4-8 4 wins, 8 losses, 0 ties FOX network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Indianapolis Colts at Philadelphia Eagles 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The Colts schedule lists the game for Sunday, December 13, in Week 14. With the stated current date of December 8, the game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/indianapolis-colts",
+          "excerpts": [
+            "Week 14 [Colts at Eagles, Sunday, December 13th, 1:00 PM, FOX](https://www.nfl.com/games/colts-at-eagles-2026-reg-14)"
+          ],
+          "title": "NFL 2026 Indianapolis Colts Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The official game-center statistics list Indianapolis at 285.8 yards per game, ranked 30th, and Philadelphia at 266 yards per game, ranked 31st.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/colts-at-eagles-2026-reg-14?tab=overview",
+          "excerpts": [
+            "285.8 30TH YARDS PER GAME"
+          ],
+          "title": "Indianapolis Colts at Philadelphia Eagles 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Eagles schedule records the Week 13 game against Arizona as a 38-39 final, a one-point loss for Philadelphia.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/philadelphia-eagles",
+          "excerpts": [
+            "[Eagles 38, Cardinals 39, FINAL, Sunday, December 6th](https://www.nfl.com/games/eagles-at-cardinals-2026-reg-13)"
+          ],
+          "title": "NFL 2026 Philadelphia Eagles Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Colts schedule explicitly lists their Week 13 bye.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/indianapolis-colts",
+          "excerpts": [
+            "Week 13 CURRENT WEEK COLTS' BYE WEEK"
+          ],
+          "title": "NFL 2026 Indianapolis Colts Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "Taylor's player page identifies him as an Indianapolis Colt, and the matchup leaders list 893 rushing yards and 10 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/jonathan-taylor/stats/logs/2026",
+          "excerpts": [
+            "# Jonathan Taylor 2026 Logs Stats | NFL.com\n\n# Jonathan Taylor\n\nRB \u2022 \\#28\n\n[Indianapolis Colts](https://www.nfl.com/teams/indianapolis-colts/)\n\n### active"
+          ],
+          "title": "Jonathan Taylor 2026 Logs Stats | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/colts-at-eagles-2026-reg-14?tab=overview",
+          "excerpts": [
+            "Taylor 893 YDS 209ATT 10TD 4.3AVG](https://www.nfl.com/players/jonathan-taylor/stats) RUSHING [S."
+          ],
+          "title": "Indianapolis Colts at Philadelphia Eagles 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "Barkley's player page identifies him as a Philadelphia Eagle, and the matchup leaders list 478 rushing yards and 6 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/saquon-barkley/stats",
+          "excerpts": [
+            "# Saquon Barkley Stats Summary | NFL.com\n\n# Saquon Barkley\n\nRB \u2022 \\#26\n\n[Philadelphia Eagles](https://www.nfl.com/teams/philadelphia-eagles/)\n\n### active"
+          ],
+          "title": "Saquon Barkley Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/colts-at-eagles-2026-reg-14?tab=overview",
+          "excerpts": [
+            "Barkley 478 YDS 104ATT 6TD 4.6AVG](https://www.nfl.com/players/saquon-barkley/stats) RECEIVING [T."
+          ],
+          "title": "Indianapolis Colts at Philadelphia Eagles 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The 3-9 Indianapolis Colts are back from their bye! They visit the 4-8 Philadelphia Eagles in Philadelphia. Speedy Colts back Jonathan Taylor has 893 rushing yards and 10 rushing TDs. Eagles back Saquon Barkley has 478 rushing yards and 6 rushing TDs. A win would add 1 win to either team's record!",
+    "big_words": [
+      {
+        "word": "Speedy",
+        "definition": "Moving very fast.",
+        "example": "Nia is Speedy on her bike ride down the hill."
+      }
+    ],
+    "opener": "Start with the road team's side of the story.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 986,
+        "output": 175
+      }
+    ]
+  }
+}

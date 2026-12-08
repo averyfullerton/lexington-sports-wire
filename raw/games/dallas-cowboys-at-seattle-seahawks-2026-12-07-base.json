@@ -1,0 +1,565 @@
+{
+  "run_id": "trun_64eebd575c49450592399ac06899bd20",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 210.1,
+  "input": {
+    "away_team": "Dallas Cowboys",
+    "home_team": "Seattle Seahawks",
+    "game_date": "2026-12-07",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Dallas Cowboys",
+    "key_plays": [
+      "Q1 13:32: CeeDee Lamb 67-yard touchdown reception from Dak Prescott.",
+      "Q1 10:28: Zach Charbonnet 2-yard rushing touchdown tied the game at 7.",
+      "Q1 0:06: AJ Barner scored on a 1-yard run to put Seattle ahead 14-10.",
+      "Q2 10:12: Zach Charbonnet scored his second 2-yard rushing touchdown, extending Seattle\u2019s lead to 21-10.",
+      "Q2 4:09: AJ Barner scored his second 1-yard rushing touchdown; Seattle led 27-10."
+    ],
+    "away_score": 10,
+    "storyline": "Seattle\u2019s four first-half rushing touchdowns tied the franchise record for most rushing touchdowns in a half. Zach Charbonnet and AJ Barner each scored twice on the ground.",
+    "top_performers": [
+      {
+        "stat_line": "23 carries, 111 yards, 2 rushing TD",
+        "team": "Seattle Seahawks",
+        "name": "Zach Charbonnet"
+      },
+      {
+        "stat_line": "14 carries, 87 yards",
+        "team": "Seattle Seahawks",
+        "name": "Emanuel Wilson"
+      },
+      {
+        "stat_line": "3 carries, 2 yards, 2 rushing TD",
+        "team": "Seattle Seahawks",
+        "name": "AJ Barner"
+      },
+      {
+        "stat_line": "5 receptions, 99 yards, 1 TD",
+        "team": "Dallas Cowboys",
+        "name": "CeeDee Lamb"
+      },
+      {
+        "stat_line": "10 of 14, 137 yards, 0 TD, 0 INT",
+        "team": "Seattle Seahawks",
+        "name": "Sam Darnold"
+      }
+    ],
+    "home_record_after": "7-5",
+    "tough_day": [
+      {
+        "stat_line": "3 turnovers (2 interceptions, 1 lost fumble)",
+        "team": "Dallas Cowboys",
+        "name": "Dak Prescott"
+      },
+      {
+        "stat_line": "2 receptions, 32 yards (season lows)",
+        "team": "Seattle Seahawks",
+        "name": "Jaxon Smith-Njigba"
+      }
+    ],
+    "away_record_after": "5-8",
+    "home_team": "Seattle Seahawks",
+    "home_score": 36
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary identifies the visitor and home teams, gives the quarter-by-quarter totals, and labels the final score. That establishes this matchup was completed.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Dallas Cowboys 10 0 0 0 0 10 HOME: Seattle Seahawks 14 16 0 6 0 36 **1 2 3 4 OT Total",
+            "10 36 **FINAL SCORE"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game summary names Dallas as the visitor in the Dallas Cowboys at Seattle Seahawks matchup.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Dallas Cowboys at Seattle Seahawks** Start Time: 5:16 PM PST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring summary gives the sequence, quarter, time, play description and score for the listed touchdowns. The recap supplies the players\u2019 full names where the scoring summary uses initials.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Cowboys C.Lamb 67 yd. pass from D.Prescott (B.Aubrey kick) (3-74, 1:28) 7 0 1 13:32",
+            "Seahawks Z.Charbonnet 2 yd. run (J.Myers kick) (5-30, 3:04) 7 7 1 10:28",
+            "Seahawks A.Barner 1 yd. run (J.Myers kick) (9-79, 4:49) 10 14 1 0:06",
+            "Seahawks Z.Charbonnet 2 yd. run (J.Myers kick) (6-65, 3:17) 10 21 2 10:12",
+            "Seahawks A.Barner 1 yd. run (kick failed, wl) (9-32, 4:34) 10 27 2 4:09"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Zach Charbonnet](http://www.espn.com/nfl/player/_/id/4426385/zach-charbonnet) rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback [Dak Prescott](http://www.espn.com/nfl/player/_/id/2577417/dak-prescott) as the Seahawks routed",
+            "Tight end [AJ Barner](http://www.espn.com/nfl/player/_/id/4576297/aj-barner) added [two rushing TDs](https://x.com/NFL/status/2130126233006743594) on tush push plays for the Seahawks (7-5), who took advantage of the Cowboys' woeful defense to keep pace in the race for an NFC playoff spot. [Seattle](https://apnews.com/hub/seattle-seahawks) finished with 208 yards rushing and had four TDs on the ground for the first time since Nov.",
+            "Prescott threw a 67-yard touchdown pass to [CeeDee Lamb](http://www.espn.com/nfl/player/_/id/4241389/ceedee-lamb) on Dallas' first possession, but little went right for the [Cowboys](https://apnews.com/hub/dallas-cowboys) (5-8) after that as their prolific QB was intercepted twice and"
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The game summary lists Dallas as the visitor with 10 points and marks the completed final score as 10-36.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Dallas Cowboys 10 0 0 0 0 10 HOME: Seattle Seahawks 14 16 0 6 0 36 **1 2 3 4 OT Total",
+            "10 36 **FINAL SCORE"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The NFL account states Seattle\u2019s first-half rushing scores tied its franchise record for rushing touchdowns in a half. The recap names Barner and says Seattle finished with four rushing touchdowns; the official scoring summary shows Charbonnet and Barner each scored twice.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/cowboys-seahawks-on-monday-night-football-what-we-learned-from-seattle-s-36-10-win-over-dallas",
+          "excerpts": [
+            "All of those rushing touchdowns took place in the first half, also tying a franchise record for the most rushing TDs in any half of play."
+          ],
+          "title": "Cowboys-Seahawks on 'Monday Night Football': What We Learned from Seattle's 36-10 win over Dallas | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "Tight end [AJ Barner](http://www.espn.com/nfl/player/_/id/4576297/aj-barner) added [two rushing TDs](https://x.com/NFL/status/2130126233006743594) on tush push plays for the Seahawks (7-5), who took advantage of the Cowboys' woeful defense to keep pace in the race for an NFC playoff spot. [Seattle](https://apnews.com/hub/seattle-seahawks) finished with 208 yards rushing and had four TDs on the ground for the first time since Nov."
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official game summary provides the rushing, receiving and passing box-score figures. The ESPN box score lays out Lamb\u2019s receiving line and Darnold\u2019s passing line; the NFL recap gives the full names of Charbonnet, Wilson and Barner.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** J.Williams 32 2.3 0 14 8 Z.Charbonnet 111 4.8 2 23 34",
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** J.Williams 32 2.3 0 14 8 Z.Charbonnet 111 4.8 2 23 34 D.Prescott 21 5.3 0 4 10 E.Wilson 87 6.2 0 14 31",
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** J.Williams 32 2.3 0 14 8 Z.Charbonnet 111 4.8 2 23 34 D.Prescott 21 5.3 0 4 10 E.Wilson 87 6.2 0 14 31 K.Miller 18 2.6 0 7 8 S.Darnold 8 8.0 0 1 8 H.Luepke 4 4.0 0 1 4 A.Barner 2 0.7 2 3 **1**",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** C.Lamb 99 19.8 1 5 9 J.Smith-Njigba 32 16.0 0 2 3 24 **67**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/news/cowboys-seahawks-on-monday-night-football-what-we-learned-from-seattle-s-36-10-win-over-dallas",
+          "excerpts": [
+            "He had 111 yards and two touchdowns on 23 carries, with a 47.8% rushing success rate. Wilson pitched in more frequently as the game got out of hand with 87 yards on 14 carries",
+            "Wilson pitched in more frequently as the game got out of hand with 87 yards on 14 carries"
+          ],
+          "title": "Cowboys-Seahawks on 'Monday Night Football': What We Learned from Seattle's 36-10 win over Dallas | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "Tight end [AJ Barner](http://www.espn.com/nfl/player/_/id/4576297/aj-barner) added [two rushing TDs](https://x.com/NFL/status/2130126233006743594) on tush push plays for the Seahawks (7-5), who took advantage of the Cowboys' woeful defense to keep pace in the race for an NFC playoff spot. [Seattle](https://apnews.com/hub/seattle-seahawks) finished with 208 yards rushing and had four TDs on the ground for the first time since Nov."
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108",
+          "excerpts": [
+            "Dallas Receiving |  | | [CeeDee Lamb](https://www.espn.com/nfl/player/_/id/4241389/ceedee-lamb) #88 | | [George Pickens](https://www.espn.com/nfl/player/_/id/4426354/george-pickens) #3 | | [Luke Schoonmaker](https://www.espn.com/nfl/player/_/id/4372096/luke-schoonmaker) #86 | ... | REC | YDS | TD | LONG | TGTS | | 5 | 99 | 1 | 67 | 7",
+            "Seattle Passing |  | | [Sam Darnold](https://www.espn.com/nfl/player/_/id/3912547/sam-darnold) #14 | | team | | C/ATT | YDS | TD | INT | SACKS | | 10/14 | 137 | 0 | 0 | 1-9"
+          ],
+          "title": "Cowboys vs. Seahawks (Dec 7, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame standings list Seattle at 7 wins and 5 losses, with no ties.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "| NFC West | W | L | T | PCT | PF | PA | | [San Francisco](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) | 11 | 1 | 0 | .917 | 369 | 246 | | [Seattle](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) | 7 | 5 | 0 | .583 | 276 | 205 |"
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The play-by-play records Prescott\u2019s fumble and two interceptions; the recap identifies him by full name and describes three turnovers. The recap also reports Smith-Njigba\u2019s season-low two catches for 32 yards.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "FUMBLES (D.Fowler), RECOVERED by SEA-B.Murphy at DAL 32.",
+            "(13:39) (Shotgun) D.Prescott pass short left intended for C.Lamb INTERCEPTED by D.Witherspoon at SEA 0.",
+            "(6:27) (No Huddle, Shotgun) D.Prescott pass short right intended for C.Lamb INTERCEPTED by U.Nwosu [J.Love] at SEA 32."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Zach Charbonnet](http://www.espn.com/nfl/player/_/id/4426385/zach-charbonnet) rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback [Dak Prescott](http://www.espn.com/nfl/player/_/id/2577417/dak-prescott) as the Seahawks routed",
+            "NFL receiving leader [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) of Seattle also had a quiet night, finishing with season lows of two catches for 32 yards."
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame standings list Dallas at 5 wins and 8 losses, with no ties.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "| [Dallas](https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys) | 5 | 8 | 0 | .385 | 385 | 387"
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary names Seattle as the home team in the Dallas Cowboys at Seattle Seahawks matchup.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Dallas Cowboys at Seattle Seahawks** Start Time: 5:16 PM PST"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The game summary lists Seattle as the home team with 36 points and marks the completed final score as 10-36.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Dallas Cowboys 10 0 0 0 0 10 HOME: Seattle Seahawks 14 16 0 6 0 36 **1 2 3 4 OT Total",
+            "10 36 **FINAL SCORE"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records Lamb\u2019s 67-yard touchdown reception from Prescott at 13:32 of the first quarter; the recap spells out both players\u2019 names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Cowboys C.Lamb 67 yd. pass from D.Prescott (B.Aubrey kick) (3-74, 1:28) 7 0 1 13:32"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "Prescott threw a 67-yard touchdown pass to [CeeDee Lamb](http://www.espn.com/nfl/player/_/id/4241389/ceedee-lamb) on Dallas' first possession, but little went right for the [Cowboys](https://apnews.com/hub/dallas-cowboys) (5-8) after that as their prolific QB was intercepted twice and"
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records Charbonnet\u2019s 2-yard touchdown at 10:28 of the first quarter. The recap identifies him as Zach Charbonnet and says the score tied the game at 7.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Seahawks Z.Charbonnet 2 yd. run (J.Myers kick) (5-30, 3:04) 7 7 1 10:28"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Zach Charbonnet](http://www.espn.com/nfl/player/_/id/4426385/zach-charbonnet) rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback [Dak Prescott](http://www.espn.com/nfl/player/_/id/2577417/dak-prescott) as the Seahawks routed",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) 's 68-yard kickoff return set up the Seahawks at the Dallas 30 on their first possession, and Charbonnet scored from 2 yards out to tie the game at 7-all."
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records Barner\u2019s 1-yard touchdown at 0:06 of the first quarter. The recap identifies the scorer as AJ Barner.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Seahawks A.Barner 1 yd. run (J.Myers kick) (9-79, 4:49) 10 14 1 0:06"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "Tight end [AJ Barner](http://www.espn.com/nfl/player/_/id/4576297/aj-barner) added [two rushing TDs](https://x.com/NFL/status/2130126233006743594) on tush push plays for the Seahawks (7-5), who took advantage of the Cowboys' woeful defense to keep pace in the race for an NFC playoff spot. [Seattle](https://apnews.com/hub/seattle-seahawks) finished with 208 yards rushing and had four TDs on the ground for the first time since Nov."
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records Charbonnet\u2019s second 2-yard touchdown at 10:12 of the second quarter; the recap supplies his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Seahawks Z.Charbonnet 2 yd. run (J.Myers kick) (6-65, 3:17) 10 21 2 10:12"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Zach Charbonnet](http://www.espn.com/nfl/player/_/id/4426385/zach-charbonnet) rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback [Dak Prescott](http://www.espn.com/nfl/player/_/id/2577417/dak-prescott) as the Seahawks routed"
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary records Barner\u2019s second 1-yard touchdown at 4:09 of the second quarter; the recap identifies him as AJ Barner.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Seahawks A.Barner 1 yd. run (kick failed, wl) (9-32, 4:34) 10 27 2 4:09"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "Tight end [AJ Barner](http://www.espn.com/nfl/player/_/id/4576297/aj-barner) added [two rushing TDs](https://x.com/NFL/status/2130126233006743594) on tush push plays for the Seahawks (7-5), who took advantage of the Cowboys' woeful defense to keep pace in the race for an NFC playoff spot. [Seattle](https://apnews.com/hub/seattle-seahawks) finished with 208 yards rushing and had four TDs on the ground for the first time since Nov."
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The official rushing table reports Charbonnet\u2019s 23 attempts, 111 yards and two touchdowns. The recap identifies him as Zach Charbonnet.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** J.Williams 32 2.3 0 14 8 Z.Charbonnet 111 4.8 2 23 34"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/news/cowboys-seahawks-on-monday-night-football-what-we-learned-from-seattle-s-36-10-win-over-dallas",
+          "excerpts": [
+            "He had 111 yards and two touchdowns on 23 carries, with a 47.8% rushing success rate."
+          ],
+          "title": "Cowboys-Seahawks on 'Monday Night Football': What We Learned from Seattle's 36-10 win over Dallas | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Zach Charbonnet](http://www.espn.com/nfl/player/_/id/4426385/zach-charbonnet) rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback [Dak Prescott](http://www.espn.com/nfl/player/_/id/2577417/dak-prescott) as the Seahawks routed"
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The official rushing table gives Wilson 14 carries for 87 yards, and the NFL account names him as Emanuel Wilson.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** J.Williams 32 2.3 0 14 8 Z.Charbonnet 111 4.8 2 23 34 D.Prescott 21 5.3 0 4 10 E.Wilson 87 6.2 0 14 31"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/news/cowboys-seahawks-on-monday-night-football-what-we-learned-from-seattle-s-36-10-win-over-dallas",
+          "excerpts": [
+            "Wilson pitched in more frequently as the game got out of hand with 87 yards on 14 carries"
+          ],
+          "title": "Cowboys-Seahawks on 'Monday Night Football': What We Learned from Seattle's 36-10 win over Dallas | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The official rushing table lists Barner with three carries, two yards and two touchdowns; the recap identifies him as AJ Barner.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** J.Williams 32 2.3 0 14 8 Z.Charbonnet 111 4.8 2 23 34 D.Prescott 21 5.3 0 4 10 E.Wilson 87 6.2 0 14 31 K.Miller 18 2.6 0 7 8 S.Darnold 8 8.0 0 1 8 H.Luepke 4 4.0 0 1 4 A.Barner 2 0.7 2 3 **1**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "Tight end [AJ Barner](http://www.espn.com/nfl/player/_/id/4576297/aj-barner) added [two rushing TDs](https://x.com/NFL/status/2130126233006743594) on tush push plays for the Seahawks (7-5), who took advantage of the Cowboys' woeful defense to keep pace in the race for an NFC playoff spot. [Seattle](https://apnews.com/hub/seattle-seahawks) finished with 208 yards rushing and had four TDs on the ground for the first time since Nov."
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The box score lists CeeDee Lamb with five catches, 99 yards and one touchdown; the recap also names him in the account of Dallas\u2019s opening touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108",
+          "excerpts": [
+            "Dallas Receiving |  | | [CeeDee Lamb](https://www.espn.com/nfl/player/_/id/4241389/ceedee-lamb) #88 | | [George Pickens](https://www.espn.com/nfl/player/_/id/4426354/george-pickens) #3 | | [Luke Schoonmaker](https://www.espn.com/nfl/player/_/id/4372096/luke-schoonmaker) #86 | ... | REC | YDS | TD | LONG | TGTS | | 5 | 99 | 1 | 67 | 7"
+          ],
+          "title": "Cowboys vs. Seahawks (Dec 7, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "Prescott threw a 67-yard touchdown pass to [CeeDee Lamb](http://www.espn.com/nfl/player/_/id/4241389/ceedee-lamb) on Dallas' first possession, but little went right for the [Cowboys](https://apnews.com/hub/dallas-cowboys) (5-8) after that as their prolific QB was intercepted twice and"
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The box score identifies Sam Darnold and records 10 completions on 14 attempts for 137 yards, with no touchdowns or interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873108",
+          "excerpts": [
+            "Seattle Passing |  | | [Sam Darnold](https://www.espn.com/nfl/player/_/id/3912547/sam-darnold) #14 | | team | | C/ATT | YDS | TD | INT | SACKS | | 10/14 | 137 | 0 | 0 | 1-9"
+          ],
+          "title": "Cowboys vs. Seahawks (Dec 7, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The play-by-play shows Prescott lost a fumble and threw two interceptions; the recap identifies the quarterback as Dak Prescott and notes the three turnovers.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796703035/gamecenter/ac207eae-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "FUMBLES (D.Fowler), RECOVERED by SEA-B.Murphy at DAL 32.",
+            "(13:39) (Shotgun) D.Prescott pass short left intended for C.Lamb INTERCEPTED by D.Witherspoon at SEA 0.",
+            "(6:27) (No Huddle, Shotgun) D.Prescott pass short right intended for C.Lamb INTERCEPTED by U.Nwosu [J.Love] at SEA 32."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Zach Charbonnet](http://www.espn.com/nfl/player/_/id/4426385/zach-charbonnet) rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback [Dak Prescott](http://www.espn.com/nfl/player/_/id/2577417/dak-prescott) as the Seahawks routed"
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The recap names Jaxon Smith-Njigba and states he finished with season lows of two catches for 32 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873108",
+          "excerpts": [
+            "NFL receiving leader [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) of Seattle also had a quiet night, finishing with season lows of two catches for 32 yards."
+          ],
+          "title": "Seahawks 36-10 Cowboys (Dec 7, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The final numbers shone in Seattle: Seahawks 36, Cowboys 10. Dak Prescott zipped a 67-yard touchdown pass to CeeDee Lamb. Then Seattle found its rhythm! Zach Charbonnet and AJ Barner each ran for 2 first-half touchdowns. Their 4 rushing scores tied a team record. Seattle moved to 7-5, while Dallas fell to 5-8!",
+    "big_words": [
+      {
+        "word": "rhythm",
+        "definition": "A steady flow or pattern.",
+        "example": "Nia clapped to the rhythm of the music at her birthday party."
+      }
+    ],
+    "opener": "Start with the final score, told in a fresh way (not 'X beat Y').",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1274,
+        "output": 131
+      },
+      {
+        "input": 1425,
+        "output": 130
+      }
+    ]
+  }
+}

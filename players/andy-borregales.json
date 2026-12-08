@@ -1,0 +1,51 @@
+{
+  "name": "Andy Borregales",
+  "espn_id": "4569923",
+  "team": "New England Patriots",
+  "team_abbr": "NE",
+  "number": "8",
+  "position": "Place Kicker",
+  "position_abbr": "PK",
+  "college": "Miami",
+  "experience": 2,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "Andy set a Miami school scoring record with 404 points.",
+    "Andy kicked a 56-yard field goal against Virginia Tech as the first half ended.",
+    "He won AFC Special Teams Player of the Week after making four field goals."
+  ],
+  "stats": {
+    "kind": "kicking",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Field goals",
+      "FG %",
+      "Longest",
+      "Points"
+    ],
+    "rows": [
+      [
+        "2025",
+        "NE",
+        "17",
+        "27-32",
+        "84.4",
+        "59",
+        "134"
+      ],
+      [
+        "2026",
+        "NE",
+        "12",
+        "15-18",
+        "83.3",
+        "54",
+        "76"
+      ]
+    ]
+  }
+}

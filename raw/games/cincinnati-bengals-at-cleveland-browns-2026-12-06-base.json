@@ -1,0 +1,431 @@
+{
+  "run_id": "trun_64eebd575c494505a6c5cf81cf56f7e2",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 126.1,
+  "input": {
+    "away_team": "Cincinnati Bengals",
+    "home_team": "Cleveland Browns",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Cincinnati Bengals",
+    "key_plays": [
+      "Q1 13:10: Dylan Sampson 17-yard rushing touchdown for the Browns",
+      "Q1 9:33: Samaje Perine 4-yard rushing touchdown for the Bengals",
+      "Q1 7:56: Shedeur Sanders 66-yard touchdown pass to KC Concepcion",
+      "Q3 10:48: Shedeur Sanders 3-yard touchdown pass to Jerry Jeudy",
+      "Q4 5:59: Denzel Ward intercepted Joe Burrow and returned it 34 yards"
+    ],
+    "away_score": 10,
+    "storyline": "In his second start of the season and first as Cleveland\u2019s full-time QB1, Shedeur Sanders threw two touchdown passes. The Browns sacked Joe Burrow five times, and 13 Cleveland players recorded a pressure\u2014the team\u2019s most in a game since 2018; Cleveland finished 7-5 and Cincinnati 8-4.",
+    "top_performers": [
+      {
+        "stat_line": "14 of 21, 209 yards, 2 TD, 0 INT; 11 carries, 75 rushing yards",
+        "team": "Cleveland Browns",
+        "name": "Shedeur Sanders"
+      },
+      {
+        "stat_line": "12 receptions, 172 yards",
+        "team": "Cincinnati Bengals",
+        "name": "Ja\u2019Marr Chase"
+      },
+      {
+        "stat_line": "3 receptions, 84 yards, 1 TD",
+        "team": "Cleveland Browns",
+        "name": "KC Concepcion"
+      }
+    ],
+    "home_record_after": "7-5",
+    "tough_day": [
+      {
+        "stat_line": "24 of 46, 306 yards, 0 TD, 1 INT; sacked 5 times",
+        "team": "Cincinnati Bengals",
+        "name": "Joe Burrow"
+      }
+    ],
+    "away_record_after": "8-4",
+    "home_team": "Cleveland Browns",
+    "home_score": 27
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary identifies the visitor and home teams and gives a completed final score by quarter, establishing that this game was played to a final result.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Cincinnati Bengals 7 3 0 0 0 10 HOME: Cleveland Browns 14 0 10 3 0 27 **1 2 3 4 OT Total**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game summary names Cincinnati Bengals as one of the teams in the December 6 game; the scoring table identifies them as the visitor.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Date: Sunday, 12/6/2026 **Cleveland Browns Cincinnati Bengals**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official game summary lists the first four plays as scoring plays with quarter and time. Its fourth-quarter play-by-play records Ward\u2019s interception of Burrow and the 34-yard return.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Browns D.Sampson 17 yd. run (A.Szmyt kick) (1-17, 0:05) 0 7 1 13:10",
+            "Bengals S.Perine 4 yd. run (E.McPherson kick) (7-68, 3:37) 7 7 1 9:33",
+            "Browns K.Concepcion 66 yd. pass from S.Sanders (A.Szmyt kick) (3-66, 1:37) 7 14 1 7:56",
+            "Browns J.Jeudy 3 yd. pass from S.Sanders (A.Szmyt kick) (7-65, 4:12) 10 21 3 10:48",
+            "(5:59) (No Huddle, Shotgun) J.Burrow pass deep right intended for J.Chase INTERCEPTED by D.Ward at CLV 26. D.Ward pushed ob at CIN 40 for 34 yards (D.Meyers)."
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official final score table lists Cincinnati as the visitor and shows its total as 10.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Cincinnati Bengals 7 3 0 0 0 10"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap identifies Sanders\u2019s two touchdown passes and the five sacks of Burrow; the NFL account describes Sanders\u2019s second start and first as the full-time QB1. The pressure statistic and the teams\u2019 postgame records are also stated in the cited passages.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "1. **Shedeur passes first test.** In [Shedeur Sanders](https://amp.nfl.com/players/shedeur-sanders/ \"Shedeur Sanders\") ' second start this season and first as the Browns' full-time QB1, the second-year passer looked like he'd made miles of progress in just a week's time.",
+            "**Next Gen Stats Insight for [Bengals-Browns](https://pro.nfl.com/games/game/ac015cdc-4feb-11f1-abca-2c54536568a9?campaign=nfl-nfl-ca-ia-edi-3007501) (via NFL Pro):** The Browns had 13 different players to record a pressure against the Bengals in Week 13, their most in a game since 2018.\n\n**NFL Research:** The Browns' 17-point victory over the Bengals was their largest margin of victory",
+            "Back to top\n\nSCORE\n\n10\n\n[Cincinnati Bengals](https://amp.nfl.com/teams/cincinnati-bengals/ \"Cincinnati Bengals\")\n\n8-4\n\nSCORE\n\n27\n\n[Cleveland Browns](https://amp.nfl.com/teams/cleveland-browns/ \"Cleveland Browns\")\n\n7-5"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873097",
+          "excerpts": [
+            "Shedeur Sanders throws 2 TD passes and Browns sack Joe Burrow 5 times in 27-10 win over Bengals"
+          ],
+          "title": "Browns 27-10 Bengals (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official game statistics give Sanders\u2019s passing and rushing figures, Chase\u2019s reception and yardage totals, and Concepcion\u2019s receptions, yards, and touchdown. The game highlight names Concepcion as KC Concepcion.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/shedeur-sanders/stats/logs/2026/",
+          "excerpts": [
+            "# Shedeur Sanders 2026 Logs Stats | NFL.com\n\n# Shedeur Sanders\n\nQB \u2022 \\#2\n\n[Cleveland Browns](https://www.nfl.com/teams/cleveland-browns/)\n\n### active",
+            "Season Preseason Regular season Post season\n\n### Regular Season\n\n|WK |Game Date |OPP |RESULT |COMP |ATT |YDS |AVG |TD |INT |SCK |SCKY |RATE |ATT |YDS |AVG |TD |FUM |LOST |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|13 |12/06/2026 |Bengals |W 27 - 10 |14 |21 |209 |10 |2 |0 |2 |12 |130\\.8 |11 |75 |6\\.8 |0 |1 |1 |\n|12 |11/29/2026 |Raiders |L 13 - 16 |0 |1 |0 |0 |0 |0 |0 |0 |39\\.6 | | | | | | |\n|10 |11/15/2026 |Texans |W 27 - 24 | | | | | | | | | | | | | | | |\n|9 |11/08/2026 |@Saints |L 22 - 23 |19 |31 |297 |9\\.6 |2 |0 |5 |37 |114\\.6 |10 |28 |2\\.8 |0 | | |"
+          ],
+          "title": "Shedeur Sanders 2026 Logs Stats | NFL.com"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "C.Brown 26 6.5 0 4 13 S.Sanders 75 6.8 0 11 27 T.Brooks 18 3.6 0 5 6 Q.Judkins 57 4.8 0 12 23 S.Perine 17 2.4 1 7 7 D.Sampson 25 6.3 1 4 **17** J.Burrow 0 0.0 0 1 0 R.Sanders 13 3.3 0 4 12 17 61 3.6 13 1 Total 31 170 5.5 27 1 Total **PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Burrow 306 0 46 24 5/32 1 64.2 S.Sanders 209 2 21 14 2/12 0 130.9 **66** 38",
+            "J.Chase 172 14.3 0 12 23 H.Fannin 61 12.2 0 5 9 23 38",
+            "C.Brown 37 9.3 0 4 5 K.Concepcion 84 28.0 1 3 3 **66** 19"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873097/bengals-browns",
+          "excerpts": [
+            "## Shedeur Sanders finds KC Concepcion for a 66-yard Browns TD\n* 0:16\n  \n  ## Samaje Perine plows across the goal line for a Bengals TD\n\n[## Shedeur Sanders throws 2 TD passes and Browns sack Joe Burrow 5 times in 27-10 win over Bengals \u2014 If the Cleveland Browns were hoping to cheer up Deshaun Watson with a get-well-soon gift, Sunday's 27-10 victory over the Cincinnati Bengals was a good start. Dec 7, 2026, 01:16 am - AP](https://www.espn.com/nfl/recap/_/gameId/401873097)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nTouchdown\n\n13:10 - 1st\n\n0\n\nCIN\n\n7\n\nCLE"
+          ],
+          "title": "Browns 27-10 Bengals (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame NFL summary lists Cleveland with a 7-5 record.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Back to top\n\nSCORE\n\n10\n\n[Cincinnati Bengals](https://amp.nfl.com/teams/cincinnati-bengals/ \"Cincinnati Bengals\")\n\n8-4\n\nSCORE\n\n27\n\n[Cleveland Browns](https://amp.nfl.com/teams/cleveland-browns/ \"Cleveland Browns\")\n\n7-5"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The NFL player log and official game summary identify Burrow\u2019s 24 completions on 46 attempts, 306 passing yards, no touchdowns, one interception, and five sacks for 32 yards lost.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/joe-burrow/stats/logs/",
+          "excerpts": [
+            "# Joe Burrow Logs Stats | NFL.com\n\n# Joe Burrow\n\nQB \u2022 \\#9\n\n[Cincinnati Bengals](https://www.nfl.com/teams/cincinnati-bengals/)\n\n### active\n\n* [Info](https://www.nfl.com/players/joe-burrow/)",
+            "* [Situational](https://www.nfl.com/players/joe-burrow/stats/situational/)\n\nYear 2026 2025 2024 2023 2022 2021 2020\n\nSeason Preseason Regular season Post season\n\n### Regular Season\n\n|WK |Game Date |OPP |RESULT |COMP |ATT |YDS |AVG |TD |INT |SCK |SCKY |RATE |ATT |YDS |AVG |TD |FUM |LOST |",
+            "|13 |12/06/2026 |@Browns |L 10 - 27 |24 |46 |306 |6\\.6 |0 |1 |5 |32 |64\\.2 |1 |0 |0 |0 | | |\n|12 |11/29/2026 |Saints |W 19 - 9 |11 |19 |141 |7\\.4 |1 |0 |2 |6 |98\\.8 |8 |35 |4\\.4 |1 | | |\n|11 |11/23/2026 |@Commanders |L 20 - 22 |28 |40 |300 |7\\.5 |2 |0 |3 |19 |108\\.3 |2 |\\-1 |\\-0.5 |0 | | |\n|10 |11/15/2026 |Steelers |W 38 - 18 |35 |44 |409 |9\\.3 |4 |0 |1 |3 |135\\.7 |1 |8 |8 |0 | | |\n|9 |11/08/2026 |@Falcons |W 34 - 17 |24 |29 |271 |9\\.3 |3 |0 |2 |6 |140\\.1 |3 |7 |2\\.3 |1 | | |"
+          ],
+          "title": "Joe Burrow Logs Stats | NFL.com"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Burrow 306 0 46 24 5/32 1 64.2 S.Sanders 209 2 21 14 2/12 0 130.9 **66** 38"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame NFL summary lists Cincinnati at 8-4 and Cleveland at 7-5; Cincinnati\u2019s listed record is therefore 8-4 after the game.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Back to top\n\nSCORE\n\n10\n\n[Cincinnati Bengals](https://amp.nfl.com/teams/cincinnati-bengals/ \"Cincinnati Bengals\")\n\n8-4\n\nSCORE\n\n27\n\n[Cleveland Browns](https://amp.nfl.com/teams/cleveland-browns/ \"Cleveland Browns\")\n\n7-5"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary names Cleveland Browns as the home team in the game\u2019s venue and scoring information.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Date: Sunday, 12/6/2026 **Cleveland Browns Cincinnati Bengals**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official final score table lists Cleveland as the home team and shows its total as 27.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Cleveland Browns 14 0 10 3 0 27"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The official scoring table records Sampson\u2019s 17-yard rushing touchdown in the first quarter at 13:10.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Browns D.Sampson 17 yd. run (A.Szmyt kick) (1-17, 0:05) 0 7 1 13:10"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The official scoring table records Perine\u2019s 4-yard rushing touchdown in the first quarter at 9:33.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bengals S.Perine 4 yd. run (E.McPherson kick) (7-68, 3:37) 7 7 1 9:33"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The official scoring table records Sanders\u2019s 66-yard touchdown pass to Concepcion in the first quarter at 7:56.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Browns K.Concepcion 66 yd. pass from S.Sanders (A.Szmyt kick) (3-66, 1:37) 7 14 1 7:56"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The official scoring table records Sanders\u2019s 3-yard touchdown pass to Jeudy in the third quarter at 10:48.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Browns J.Jeudy 3 yd. pass from S.Sanders (A.Szmyt kick) (7-65, 4:12) 10 21 3 10:48"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The fourth-quarter play-by-play states that Ward intercepted Burrow at 5:59 and returned the ball 34 yards.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(5:59) (No Huddle, Shotgun) J.Burrow pass deep right intended for J.Chase INTERCEPTED by D.Ward at CLV 26. D.Ward pushed ob at CIN 40 for 34 yards (D.Meyers)."
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "Sanders\u2019s game log and the official game summary support his passing line and 75 rushing yards on 11 carries.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/shedeur-sanders/stats/logs/2026/",
+          "excerpts": [
+            "# Shedeur Sanders 2026 Logs Stats | NFL.com\n\n# Shedeur Sanders\n\nQB \u2022 \\#2\n\n[Cleveland Browns](https://www.nfl.com/teams/cleveland-browns/)\n\n### active",
+            "Season Preseason Regular season Post season\n\n### Regular Season\n\n|WK |Game Date |OPP |RESULT |COMP |ATT |YDS |AVG |TD |INT |SCK |SCKY |RATE |ATT |YDS |AVG |TD |FUM |LOST |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|13 |12/06/2026 |Bengals |W 27 - 10 |14 |21 |209 |10 |2 |0 |2 |12 |130\\.8 |11 |75 |6\\.8 |0 |1 |1 |\n|12 |11/29/2026 |Raiders |L 13 - 16 |0 |1 |0 |0 |0 |0 |0 |0 |39\\.6 | | | | | | |\n|10 |11/15/2026 |Texans |W 27 - 24 | | | | | | | | | | | | | | | |\n|9 |11/08/2026 |@Saints |L 22 - 23 |19 |31 |297 |9\\.6 |2 |0 |5 |37 |114\\.6 |10 |28 |2\\.8 |0 | | |"
+          ],
+          "title": "Shedeur Sanders 2026 Logs Stats | NFL.com"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "C.Brown 26 6.5 0 4 13 S.Sanders 75 6.8 0 11 27 T.Brooks 18 3.6 0 5 6 Q.Judkins 57 4.8 0 12 23 S.Perine 17 2.4 1 7 7 D.Sampson 25 6.3 1 4 **17** J.Burrow 0 0.0 0 1 0 R.Sanders 13 3.3 0 4 12 17 61 3.6 13 1 Total 31 170 5.5 27 1 Total **PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Burrow 306 0 46 24 5/32 1 64.2 S.Sanders 209 2 21 14 2/12 0 130.9 **66** 38"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The official receiving statistics list Chase with 12 receptions for 172 yards.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "J.Chase 172 14.3 0 12 23 H.Fannin 61 12.2 0 5 9 23 38"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The game highlight identifies the receiver as KC Concepcion, and the official receiving statistics show three catches, 84 yards, and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873097/bengals-browns",
+          "excerpts": [
+            "## Shedeur Sanders finds KC Concepcion for a 66-yard Browns TD\n* 0:16\n  \n  ## Samaje Perine plows across the goal line for a Bengals TD\n\n[## Shedeur Sanders throws 2 TD passes and Browns sack Joe Burrow 5 times in 27-10 win over Bengals \u2014 If the Cleveland Browns were hoping to cheer up Deshaun Watson with a get-well-soon gift, Sunday's 27-10 victory over the Cincinnati Bengals was a good start. Dec 7, 2026, 01:16 am - AP](https://www.espn.com/nfl/recap/_/gameId/401873097)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nTouchdown\n\n13:10 - 1st\n\n0\n\nCIN\n\n7\n\nCLE"
+          ],
+          "title": "Browns 27-10 Bengals (Dec 6, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "C.Brown 37 9.3 0 4 5 K.Concepcion 84 28.0 1 3 3 **66** 19"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The official game summary records Burrow\u2019s 24-of-46 passing line, 306 yards, zero touchdown passes, one interception, and five sacks.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/joe-burrow/stats/logs/",
+          "excerpts": [
+            "# Joe Burrow Logs Stats | NFL.com\n\n# Joe Burrow\n\nQB \u2022 \\#9\n\n[Cincinnati Bengals](https://www.nfl.com/teams/cincinnati-bengals/)\n\n### active\n\n* [Info](https://www.nfl.com/players/joe-burrow/)",
+            "* [Situational](https://www.nfl.com/players/joe-burrow/stats/situational/)\n\nYear 2026 2025 2024 2023 2022 2021 2020\n\nSeason Preseason Regular season Post season\n\n### Regular Season\n\n|WK |Game Date |OPP |RESULT |COMP |ATT |YDS |AVG |TD |INT |SCK |SCKY |RATE |ATT |YDS |AVG |TD |FUM |LOST |",
+            "|13 |12/06/2026 |@Browns |L 10 - 27 |24 |46 |306 |6\\.6 |0 |1 |5 |32 |64\\.2 |1 |0 |0 |0 | | |\n|12 |11/29/2026 |Saints |W 19 - 9 |11 |19 |141 |7\\.4 |1 |0 |2 |6 |98\\.8 |8 |35 |4\\.4 |1 | | |\n|11 |11/23/2026 |@Commanders |L 20 - 22 |28 |40 |300 |7\\.5 |2 |0 |3 |19 |108\\.3 |2 |\\-1 |\\-0.5 |0 | | |\n|10 |11/15/2026 |Steelers |W 38 - 18 |35 |44 |409 |9\\.3 |4 |0 |1 |3 |135\\.7 |1 |8 |8 |0 | | |\n|9 |11/08/2026 |@Falcons |W 34 - 17 |24 |29 |271 |9\\.3 |3 |0 |2 |6 |140\\.1 |3 |7 |2\\.3 |1 | | |"
+          ],
+          "title": "Joe Burrow Logs Stats | NFL.com"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796592360/gamecenter/ac015cdc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Burrow 306 0 46 24 5/32 1 64.2 S.Sanders 209 2 21 14 2/12 0 130.9 **66** 38"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "storyline",
+      "top_performers",
+      "top_performers.1"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "In Cleveland, the Browns faced the Bengals with a chance to gain ground. Dylan Sampson ran 17 yards for a Browns touchdown. The Bengals tied it, but Shedeur Sanders zipped a 66-yard touchdown pass to KC Concepcion! Sanders later threw another touchdown pass to Jerry Jeudy. Denzel Ward snagged a pass from Joe Burrow and ran it back 34 yards. The Browns made a statement with a 27-10 win, moving to 7-5 while the Bengals fell to 8-4.",
+    "big_words": [
+      {
+        "word": "statement",
+        "definition": "An action that shows what someone can do.",
+        "example": "Sofia made a statement at the talent show with her dazzling dance."
+      }
+    ],
+    "opener": "Start by setting the scene with drama: where the game was and what was at stake.",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1170,
+        "output": 146
+      },
+      {
+        "input": 1337,
+        "output": 155
+      }
+    ]
+  }
+}

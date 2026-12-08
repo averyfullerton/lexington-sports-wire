@@ -1,0 +1,418 @@
+{
+  "run_id": "trun_64eebd575c494505b76a9bc1bdef4878",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 188.7,
+  "input": {
+    "away_team": "San Francisco 49ers",
+    "home_team": "New York Giants",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "San Francisco 49ers",
+    "key_plays": [
+      "Q1 9:21: Brock Purdy 1-yard TD pass to Luke Farrell (extra point failed).",
+      "Q1 4:39: Jameis Winston 1-yard rushing TD for the Giants.",
+      "Q2 0:08: Brock Purdy 4-yard TD pass to George Kittle put the 49ers ahead 20-16.",
+      "Q4 8:09: J.J. McCarthy 7-yard TD pass to Isaiah Likely brought the Giants within three, 26-23.",
+      "Q4 3:39: Brock Purdy 5-yard TD pass to Keenan Allen extended the 49ers\u2019 lead to 33-23."
+    ],
+    "away_score": 33,
+    "storyline": "The win moved San Francisco to 11-1 and to the verge of clinching a playoff spot. Brock Purdy threw four touchdown passes.",
+    "top_performers": [
+      {
+        "stat_line": "25/34, 308 yards, 4 TD, 0 INT",
+        "team": "San Francisco 49ers",
+        "name": "Brock Purdy"
+      },
+      {
+        "stat_line": "7 receptions, 99 yards, 1 TD",
+        "team": "San Francisco 49ers",
+        "name": "Keenan Allen"
+      },
+      {
+        "stat_line": "3 receptions, 58 yards, 1 TD",
+        "team": "San Francisco 49ers",
+        "name": "George Kittle"
+      }
+    ],
+    "home_record_after": "7-4-1",
+    "tough_day": [
+      {
+        "stat_line": "19/34, 238 yards, 1 TD, 2 INT",
+        "team": "New York Giants",
+        "name": "J.J. McCarthy"
+      }
+    ],
+    "away_record_after": "11-1",
+    "home_team": "New York Giants",
+    "home_score": 23
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary records a final score for the 49ers\u2013Giants game, confirming that it was played to completion.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "33 23 **FINAL SCORE"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game summary identifies San Francisco as the visitor, establishing it as the away team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: San Francisco 49ers 6 14 3 10 0 33"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring summary lists the scoring plays, scorers, quarter and time, including the 49ers\u2019 first touchdown, the Giants\u2019 rushing score, the late second-quarter Kittle touchdown, Likely\u2019s fourth-quarter score, and Allen\u2019s final touchdown.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Giants D.Zvada 31 yd. Field Goal (7-60, 3:02) 0 3 1 11:58 49ers L.Farrell 1 yd. pass from B.Purdy (kick failed, wr) (5-73, 2:37) 6 3 1 9:21 Giants J.Winston 1 yd. run (D.Zvada kick) (5-32, 3:00) 6 10 1 4:39 49ers C.McCaffrey 4 yd. pass from B.Purdy (E.Pineiro kick) (11-82, 4:55) 13 10 2 10:14 Giants D.Singletary 5 yd. pass from J.McCarthy (kick failed, wl) (13-74, 8:08) 13 16 2 2:06 49ers G.Kittle 4 yd. pass from B.Purdy (E.Pineiro kick) (7-65, 1:58) 20 16 2 0:08 49ers E.Pineiro 21 yd. Field Goal (9-62, 3:49) 23 16 3 4:04 49ers E.Pineiro 33 yd. Field Goal (9-51, 5:52) 26 16 4 11:31 Giants I.Likely 7 yd. pass from J.McCarthy (D.Zvada kick) (6-71, 3:22) 26 23 4 8:09 **National Football League Game Summary** **National Football League Game Summary** Paid Attendance: 83,308 Time: 3:05 49ers K.Allen 5 yd. pass from B.Purdy (E.Pineiro kick) (9-79, 4:30) 33 23 4 3:39"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final-score line gives San Francisco 33 points and New York 23.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "33 23 **FINAL SCORE"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states that the win put the 49ers near clinching a playoff spot, and its headline reports that Purdy threw four touchdown passes in the 33-23 victory.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873095",
+          "excerpts": [
+            "touchdown passes as he and the 49ers beat the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) 33-23 on Sunday, moving to the [verge of clinching a playoff spot](https://apnews.com/article/49ers-giants-preview-901d2ef3925f89449909f47a31adb830) .",
+            "Now a father of 2 girls, Brock Purdy throws 4 TD passes as the 49ers pull away from the Giants 33-23"
+          ],
+          "title": "49ers 33-23 Giants (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box-score evidence gives Purdy\u2019s passing line, Allen\u2019s seven catches for 99 yards and a touchdown, and Kittle\u2019s three catches for 58 yards and a touchdown. The accompanying game coverage supplies Allen\u2019s and Kittle\u2019s full names.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873095",
+          "excerpts": [
+            "[Brock Purdy](https://www.espn.com/nfl/player/_/id/4361741/brock-purdy) #13 | | team | | C/ATT | YDS | AVG | TD | INT | SACKS | QBR | RTG | | 25/34 | 308 | 9.1 | 4 | 0 | 3-11 | 88.8 | 140.3 |"
+          ],
+          "title": "49ers 33-23 Giants (Dec 6, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** K.Allen 99 14.1 1 7 7",
+            "PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** K.Allen 99 14.1 1 7 7 I.Likely 57 8.1 1 7 11 19 26 C.McCaffrey 43 8.6 1 5 8 D.Mooney 106 35.3 0 3 5"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/video/_/gameId/401873095",
+          "excerpts": [
+            "* [Team Stats](https://www.espn.com/nfl/matchup/_/gameId/401873095)\n\n* [Videos](https://www.espn.com/nfl/video/_/gameId/401873095)\n\n0:52\n\n## San Francisco 49ers vs. New York Giants: Game Highlights\n\n0:30\n\n## 49ers pick off J.J. McCarthy to secure win\n\n0:25\n\n## Brock Purdy connects with Keenan Allen to extend 49ers' lead\n\n0:44\n\n## Giants' thrilling trick play sets up Isaiah Likely's TD\n\n0:18"
+          ],
+          "title": "49ers 33-23 Giants (Dec 6, 2026) Video Highlights - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873095",
+          "excerpts": [
+            "## Giants' thrilling trick play sets up Isaiah Likely's TD\n* 0:18\n  \n  ## George Kittle's TD restores 49ers lead at end of first half"
+          ],
+          "title": "49ers 33-23 Giants (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The Week 13 game listing shows the New York Giants at 7-4-1 after the game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Back to top\n\nLoading...\n\nHighlights from the Week 13 matchup between the San Francisco 49ers and the New York Giants during the 2026 NFL season.\n\nSCORE\n\n33\n\n[San Francisco 49ers 11-1](https://www.nfl.com/teams/san-francisco-49ers)\n\nSCORE\n\n23\n\n[New York Giants 7-4-1](https://www.nfl.com/teams/new-york-giants)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The box-score line records the Giants quarterback at 19 completions on 34 attempts, 238 yards, one touchdown and two interceptions; game coverage identifies him as J.J. McCarthy.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "B.Purdy 308 4 34 25 3/11 0 140.3 J.McCarthy 238 2 34 19 1/12 2 72.9 57 48"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game?gameId=401873095",
+          "excerpts": [
+            "## 49ers pick off J.J. McCarthy to secure win\n* 0:25\n  \n  ## Brock Purdy connects with Keenan Allen to extend 49ers' lead\n* 0:44\n  \n  ## Giants' thrilling trick play sets up Isaiah Likely's TD"
+          ],
+          "title": "49ers 33-23 Giants (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The Week 13 game listing reports the 49ers\u2019 record as 11-1; the same listing gives the Giants\u2019 7-4-1 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Back to top\n\nLoading...\n\nHighlights from the Week 13 matchup between the San Francisco 49ers and the New York Giants during the 2026 NFL season.\n\nSCORE\n\n33\n\n[San Francisco 49ers 11-1](https://www.nfl.com/teams/san-francisco-49ers)\n\nSCORE\n\n23\n\n[New York Giants 7-4-1](https://www.nfl.com/teams/new-york-giants)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary identifies New York as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: New York Giants 10 6 0 7 0 23"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final-score line gives New York 23 points and San Francisco 33.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "33 23 **FINAL SCORE"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records Farrell\u2019s first-quarter one-yard receiving touchdown from Purdy at 9:21.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "49ers L.Farrell 1 yd. pass from B.Purdy (kick failed, wr) (5-73, 2:37) 6 3 1 9:21"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records Winston\u2019s first-quarter one-yard rushing touchdown at 4:39.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Giants J.Winston 1 yd. run (D.Zvada kick) (5-32, 3:00) 6 10 1 4:39"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records Kittle\u2019s four-yard touchdown catch from Purdy with eight seconds left in the second quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "49ers G.Kittle 4 yd. pass from B.Purdy (E.Pineiro kick) (7-65, 1:58) 20 16 2 0:08"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records Likely\u2019s seven-yard fourth-quarter touchdown catch at 8:09, making the score 26-23.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Giants I.Likely 7 yd. pass from J.McCarthy (D.Zvada kick) (6-71, 3:22) 26 23 4 8:09"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary records Allen\u2019s five-yard fourth-quarter touchdown catch at 3:39, bringing the score to 33-23.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "49ers K.Allen 5 yd. pass from B.Purdy (E.Pineiro kick) (9-79, 4:30) 33 23 4 3:39"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The box score names Brock Purdy and records 25 completions on 34 attempts, 308 yards, four touchdowns and no interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873095",
+          "excerpts": [
+            "[Brock Purdy](https://www.espn.com/nfl/player/_/id/4361741/brock-purdy) #13 | | team | | C/ATT | YDS | AVG | TD | INT | SACKS | QBR | RTG | | 25/34 | 308 | 9.1 | 4 | 0 | 3-11 | 88.8 | 140.3 |"
+          ],
+          "title": "49ers 33-23 Giants (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The receiving table records K. Allen\u2019s seven catches, 99 yards and one touchdown; game coverage spells out his name as Keenan Allen.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** K.Allen 99 14.1 1 7 7"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/video/_/gameId/401873095",
+          "excerpts": [
+            "* [Team Stats](https://www.espn.com/nfl/matchup/_/gameId/401873095)\n\n* [Videos](https://www.espn.com/nfl/video/_/gameId/401873095)\n\n0:52\n\n## San Francisco 49ers vs. New York Giants: Game Highlights\n\n0:30\n\n## 49ers pick off J.J. McCarthy to secure win\n\n0:25\n\n## Brock Purdy connects with Keenan Allen to extend 49ers' lead\n\n0:44\n\n## Giants' thrilling trick play sets up Isaiah Likely's TD\n\n0:18"
+          ],
+          "title": "49ers 33-23 Giants (Dec 6, 2026) Video Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The receiving table records G. Kittle\u2019s three catches, 58 yards and one touchdown; game coverage identifies him as George Kittle.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** K.Allen 99 14.1 1 7 7 I.Likely 57 8.1 1 7 11 19 26 C.McCaffrey 43 8.6 1 5 8 D.Mooney 106 35.3 0 3 5"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873095",
+          "excerpts": [
+            "## Giants' thrilling trick play sets up Isaiah Likely's TD\n* 0:18\n  \n  ## George Kittle's TD restores 49ers lead at end of first half"
+          ],
+          "title": "49ers 33-23 Giants (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The box score records the Giants quarterback\u2019s 19-of-34 passing, 238 yards, one touchdown and two interceptions; game coverage names him J.J. McCarthy.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796591580/gamecenter/ac016348-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "B.Purdy 308 4 34 25 3/11 0 140.3 J.McCarthy 238 2 34 19 1/12 2 72.9 57 48"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game?gameId=401873095",
+          "excerpts": [
+            "## 49ers pick off J.J. McCarthy to secure win\n* 0:25\n  \n  ## Brock Purdy connects with Keenan Allen to extend 49ers' lead\n* 0:44\n  \n  ## Giants' thrilling trick play sets up Isaiah Likely's TD"
+          ],
+          "title": "49ers 33-23 Giants (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "storyline",
+      "top_performers",
+      "top_performers.1",
+      "top_performers.2",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The Giants kept it close in New York, but the 49ers pulled away. Jameis Winston ran in a touchdown for the Giants. Brock Purdy zipped a pass to George Kittle for a 20-16 lead. The Giants cut the lead to 3 when J.J. McCarthy found Isaiah Likely! Then Purdy hit Keenan Allen for another touchdown. The 49ers won 33-23, with Purdy throwing 4 touchdown passes! San Francisco moved to 11-1 and stood on the verge of a playoff spot.",
+    "big_words": [
+      {
+        "word": "verge",
+        "definition": "The point just before something happens.",
+        "example": "Diego was on the verge of finishing his library book."
+      }
+    ],
+    "opener": "Start with the losing team's side of the story, then turn to the winners.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1163,
+        "output": 159
+      }
+    ]
+  }
+}

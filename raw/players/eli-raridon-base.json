@@ -1,0 +1,184 @@
+{
+  "run_id": "trun_415f3f698c1f435b863d2811b58f1cab",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 101.3,
+  "input": {
+    "player": "Eli Raridon",
+    "team": "New England Patriots",
+    "position": "Tight End",
+    "season": 2026
+  },
+  "content": {
+    "college": "Notre Dame",
+    "fun_facts": [
+      "Eli Raridon is from West Des Moines, Iowa.",
+      "He spent four seasons at Notre Dame and finished with 48 catches for 623 yards and three touchdowns.",
+      "In his 2025 college season, Eli Raridon caught 32 passes for 482 yards, averaging 15.1 yards per catch.",
+      "Football was a family tradition at Notre Dame: his father played there as an offensive lineman and long-snapper, and his grandfather was a Fighting Irish strength coach.",
+      "By Dec. 6, 2026, Eli Raridon led rookie tight ends in receiving yards. His ESPN profile listed 300 yards and two touchdowns."
+    ],
+    "draft": "2026, round 3, pick 95"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The Patriots roster lists Eli Raridon and identifies Notre Dame as his college.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/patriots/v7s9hhhfsiohgz1ac4dp.pdf",
+          "excerpts": [
+            "82 Raridon, Eli TE 6-6 245 2/12/04 R Notre Dame West Des Moines, Iowa\n\n**\\# NAME POS HT WT BORN YR COLLEGE H.S. HOMETOWN**"
+          ],
+          "title": "2026 New England Patriots Roster"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited roster gives West Des Moines as his hometown; ESPN reports his four Notre Dame seasons and career receiving totals, his 2025 season statistics, and the Notre Dame football roles of his father and grandfather. ESPN also reports that he led rookie tight ends in receiving yards by Dec. 6, 2026, while his profile lists 300 yards and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/patriots/v7s9hhhfsiohgz1ac4dp.pdf",
+          "excerpts": [
+            "82 Raridon, Eli TE 6-6 245 2/12/04 R Notre Dame West Des Moines, Iowa\n\n**\\# NAME POS HT WT BORN YR COLLEGE H.S. HOMETOWN**"
+          ],
+          "title": "2026 New England Patriots Roster"
+        },
+        {
+          "url": "https://www.espn.com/nfl/player/_/id/4831959/eli-raridon",
+          "excerpts": [
+            "Raridon is a tall, blocking tight end who was barely targeted (5% share) and totaled a 48-623-3 receiving line during four seasons at Notre Dame.",
+            "2026: Rd 3, Pk 95 (NE)\n* Status\n  \n  Active\n\n## 2026 regular season stats\n\n* REC\n  \n  20\n  \n  YDS\n  \n  300\n  \n  TD\n  \n  2\n  \n  AVG\n  \n  15\\.0"
+          ],
+          "title": "Eli Raridon - New England Patriots Tight End - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/4831959/eli-raridon",
+          "excerpts": [
+            "Skip to main content Skip to navigation\n\nNotre Dame Fighting Irish Eli Raridon\n\n# Eli Raridon\n\nNotre Dame Fighting Irish\n\n* [Notre Dame Fighting Irish](https://www.espn.com/college-football/team/_/id/87/notre-dame-fighting-irish)\n* \\#9\n* Tight End\n\n* Class\n  \n  Senior\n* HT/WT\n  \n  6' 7\", 251 lbs\n* Birthplace\n  \n  Des Moines, IA\n* Status\n  \n  Active\n\n## 2025 season stats\n\n* REC\n  \n  32\n  \n  150+\n* YDS\n  \n  482\n  \n  150+\n* TD\n  \n  0\n  \n  150+\n* AVG\n  \n  15\\.1\n  \n  96th\n\n* [Overview](https://www.espn.com/college-football/player/_/id/4831959/eli-raridon)\n\n* [News](https://www.espn.com/college-football/player/news/_/id/4831959/eli-raridon)"
+          ],
+          "title": "Eli Raridon - Notre Dame Fighting Irish Tight End - ESPN"
+        },
+        {
+          "url": "http://insider.espn.com/nfl/story/_/id/48713940/does-new-england-patriots-rookie-te-eli-raridon-untapped-potential",
+          "excerpts": [
+            "Eli Raridon played four seasons at Notre Dame before being drafted by the Patriots last month. AP Photo/Michael Conroy\n\nA couple of things to note about Raridon:\n\nHe overcame a torn right ACL twice, once as a senior in high school and again in his first season at Notre Dame.\n\nThe Des Moines, Iowa, native has notable football bloodlines. His father, Scott Jr., was an offensive lineman and long-snapper at Notre Dame from 2002 to 2005, and his grandfather Scott Sr. was a strength coach for the Fighting Irish under Lou Holtz.\n\nRaridon married his high school girlfriend, Anna, in 2025.\n\n\"It starts with who he is as a person and his family,\" Denbrock said of Raridon's maturity."
+          ],
+          "title": "Does Patriots' rookie TE Eli Raridon have untapped potential? - ESPN"
+        },
+        {
+          "url": "https://africa.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging",
+          "excerpts": [
+            "-- Quick-hit thoughts and notes around the [New England Patriots](https://africa.espn.com/nfl/team/_/name/ne/new-england-patriots) and NFL:\n\n**1\\. Raridon's season:** The Patriots selected [Eli Raridon](https://www.espn.com/nfl/player/_/id/4831959/eli-raridon) with the No. 95 pick in the 2026 NFL draft. He was the ninth tight end taken off the board. Now, he's No. 1 among rookie tight ends in receiving yardage.\n\nRaridon's rapid growth since the Patriots tabbed him late in the third round has been among the silver linings in the team's 6-5 season, and he'll likely need to play a pivotal role in Sunday's home"
+          ],
+          "title": "Patriots rookie tight end Eli Raridon is emerging on offense - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL draft announcement identifies Eli Raridon as New England\u2019s Round 3 selection at No. 95 overall in the 2026 draft.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/videos/patriots-select-eli-raridon-with-no-95-pick-in-2026-draft",
+          "excerpts": [
+            "Advertising\n\n## Draft\n\n# Patriots select Eli Raridon with No. 95 pick in 2026 draft\n\nFormer New England Patriots wide receiver Deion Branch announces New England's selection of Notre Dame Fighting Irish tight end Eli Raridon in Round 3 of the 2026 NFL Draft with the No. 95 overall pick.\n\n[NOW PLAYING video ### 2026 Draft Letters First round prospects from the 2026 NFL Draft watch video letters from their loved ones after being drafted.](https://www.nfl.com/videos/2026-draft-letters \"2026 Draft Letters\")"
+          ],
+          "title": "New England Patriots select tight end Eli Raridon with No. 95 pick in 2026 NFL Draft"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The Patriots roster gives West Des Moines, Iowa, as Eli Raridon\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/patriots/v7s9hhhfsiohgz1ac4dp.pdf",
+          "excerpts": [
+            "82 Raridon, Eli TE 6-6 245 2/12/04 R Notre Dame West Des Moines, Iowa\n\n**\\# NAME POS HT WT BORN YR COLLEGE H.S. HOMETOWN**"
+          ],
+          "title": "2026 New England Patriots Roster"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The passage states that he played four seasons at Notre Dame and gives his career receiving line as 48 catches, 623 yards, and three touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/_/id/4831959/eli-raridon",
+          "excerpts": [
+            "Raridon is a tall, blocking tight end who was barely targeted (5% share) and totaled a 48-623-3 receiving line during four seasons at Notre Dame."
+          ],
+          "title": "Eli Raridon - New England Patriots Tight End - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The 2025 season statistics list 32 receptions, 482 receiving yards, and a 15.1-yard average per catch.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/4831959/eli-raridon",
+          "excerpts": [
+            "Skip to main content Skip to navigation\n\nNotre Dame Fighting Irish Eli Raridon\n\n# Eli Raridon\n\nNotre Dame Fighting Irish\n\n* [Notre Dame Fighting Irish](https://www.espn.com/college-football/team/_/id/87/notre-dame-fighting-irish)\n* \\#9\n* Tight End\n\n* Class\n  \n  Senior\n* HT/WT\n  \n  6' 7\", 251 lbs\n* Birthplace\n  \n  Des Moines, IA\n* Status\n  \n  Active\n\n## 2025 season stats\n\n* REC\n  \n  32\n  \n  150+\n* YDS\n  \n  482\n  \n  150+\n* TD\n  \n  0\n  \n  150+\n* AVG\n  \n  15\\.1\n  \n  96th\n\n* [Overview](https://www.espn.com/college-football/player/_/id/4831959/eli-raridon)\n\n* [News](https://www.espn.com/college-football/player/news/_/id/4831959/eli-raridon)"
+          ],
+          "title": "Eli Raridon - Notre Dame Fighting Irish Tight End - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The passage says his father played at Notre Dame as an offensive lineman and long-snapper, and his grandfather was a Fighting Irish strength coach.",
+      "citations": [
+        {
+          "url": "http://insider.espn.com/nfl/story/_/id/48713940/does-new-england-patriots-rookie-te-eli-raridon-untapped-potential",
+          "excerpts": [
+            "Eli Raridon played four seasons at Notre Dame before being drafted by the Patriots last month. AP Photo/Michael Conroy\n\nA couple of things to note about Raridon:\n\nHe overcame a torn right ACL twice, once as a senior in high school and again in his first season at Notre Dame.\n\nThe Des Moines, Iowa, native has notable football bloodlines. His father, Scott Jr., was an offensive lineman and long-snapper at Notre Dame from 2002 to 2005, and his grandfather Scott Sr. was a strength coach for the Fighting Irish under Lou Holtz.\n\nRaridon married his high school girlfriend, Anna, in 2025.\n\n\"It starts with who he is as a person and his family,\" Denbrock said of Raridon's maturity."
+          ],
+          "title": "Does Patriots' rookie TE Eli Raridon have untapped potential? - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The Dec. 6 report ranks him first among rookie tight ends in receiving yardage; his profile lists 300 receiving yards and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging",
+          "excerpts": [
+            "-- Quick-hit thoughts and notes around the [New England Patriots](https://africa.espn.com/nfl/team/_/name/ne/new-england-patriots) and NFL:\n\n**1\\. Raridon's season:** The Patriots selected [Eli Raridon](https://www.espn.com/nfl/player/_/id/4831959/eli-raridon) with the No. 95 pick in the 2026 NFL draft. He was the ninth tight end taken off the board. Now, he's No. 1 among rookie tight ends in receiving yardage.\n\nRaridon's rapid growth since the Patriots tabbed him late in the third round has been among the silver linings in the team's 6-5 season, and he'll likely need to play a pivotal role in Sunday's home"
+          ],
+          "title": "Patriots rookie tight end Eli Raridon is emerging on offense - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/player/_/id/4831959/eli-raridon",
+          "excerpts": [
+            "2026: Rd 3, Pk 95 (NE)\n* Status\n  \n  Active\n\n## 2026 regular season stats\n\n* REC\n  \n  20\n  \n  YDS\n  \n  300\n  \n  TD\n  \n  2\n  \n  AVG\n  \n  15\\.0"
+          ],
+          "title": "Eli Raridon - New England Patriots Tight End - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

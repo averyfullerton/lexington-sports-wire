@@ -1,0 +1,187 @@
+{
+  "run_id": "trun_415f3f698c1f435b943de2d7007ca065",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 50.9,
+  "input": {
+    "player": "Matthew Golden",
+    "team": "Green Bay Packers",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "college": "Texas",
+    "fun_facts": [
+      "Matthew Golden is from Houston and attended Klein Cain High School.",
+      "He was a four-star recruit out of Klein Cain.",
+      "Across three college seasons, Matthew Golden caught 134 passes for 1,975 yards and 22 touchdowns.",
+      "In his 2024 season at Texas, he had 58 catches for 987 yards and nine touchdowns.",
+      "Matthew Golden ran the 40-yard dash in 4.29 seconds at the 2025 NFL Scouting Combine\u2014the fastest time among that year's wide receivers.",
+      "In a College Football Playoff quarterfinal against Arizona State, Matthew Golden had 149 receiving yards and a touchdown."
+    ],
+    "draft": "2025, round 1, pick 23"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The college-season listing shows Matthew Golden played for Houston in 2022 and 2023, then Texas in 2024. His player biography also identifies Texas as his college, supporting Texas as his last college.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/stats/_/id/4701936/type/college-football",
+          "excerpts": [
+            "NCAA - Football National Football League\n\nReceiving\n\n|season |Team |\n| --- | --- |\n|2022 |HOU [HOU](https://www.espn.com/college-football/team/_/id/248/houston-cougars) |\n|2023 |HOU [HOU](https://www.espn.com/college-football/team/_/id/248/houston-cougars) |\n|2024 |TEX [TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns) |\n|Career | |\n\n|REC |YDS |AVG |TD |LNG |"
+          ],
+          "title": "Matthew Golden Career Stats - NCAAF - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4701936/matthew-golden",
+          "excerpts": [
+            "* [Game Log](https://www.espn.com/nfl/player/gamelog/_/id/4701936/matthew-golden)\n\n### Biography\n\nTeam [Green Bay Packers](https://www.espn.com/nfl/team/_/name/gb/green-bay-packers)\n\nPosition Wide Receiver\n\nHT/WT 5' 11\", 191 lbs\n\nBirthdate 8/1/2003 (23)\n\nCollege [Texas](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\nDraft Info 2025: Rd 1, Pk 23 (GB)\n\nStatus QUESTIONABLE\n\nExperience 2nd Season\n\nBirthplace Houston, TX\n\n### Career History\n\n[Green Bay Packers 2025-CURRENT (2 Seasons)](https://www.espn.com/nfl/team/_/name/gb/green-bay-packers)"
+          ],
+          "title": "Matthew Golden Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages give Matthew Golden's Houston birthplace and Klein Cain school, identify him as a four-star recruit, report his three-season college totals and his 2024 Texas production, state his 4.29-second combine time as the fastest among that year's receivers, and describe his 149-yard, one-touchdown CFP quarterfinal performance against Arizona State.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/244206/matthew-golden",
+          "excerpts": [
+            "# Matthew Golden\n\n* \n\n6-0, 190 | Class of 2022\n\n* Hometown [Houston, Texas](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/50/hometown/5509/class/2022)\n* School [Klein Cain High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2022/highschool/32017)\n* Position [Wide Receiver](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/position/WR/class/2022)"
+          ],
+          "title": "Matthew Golden Wide Receiver Recruiting Profile - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/44843701/nfl-draft-matthew-golden-packers-first-1st-round-wr-02",
+          "excerpts": [
+            "Though Golden is barely above the Packers' desired height of 5-foot-11 for an outside receiver, his speed and production at Houston and Texas proved that his height was not an issue. In three college seasons, Golden caught 134 passes for 1,975 yards and 22 touchdowns. In his lone season at Texas in 2024, he had 58 catches for 987 yards and nine touchdowns."
+          ],
+          "title": "NFL draft: Matthew Golden is Packers' first 1st-round WR since '02 - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/2025-nfl-combine-stock-up-stock-down-day-3",
+          "excerpts": [
+            "After a strong finish to his career with the Longhorns, Golden continued to build momentum in Indianapolis, running a blistering 4.29-second 40 -- the best time of any combine receiver this year -- and 1.49-second 10-yard split at 5-foot-11, 191 pounds. He did not participate in the jumps or position drills on Saturday, but the game film will speak for itself."
+          ],
+          "title": "2025 NFL combine stock up/stock down, Day 3: Matthew Golden makes first-round case | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/43400691/texas-wide-receiver-matthew-golden-entering-nfl-draft",
+          "excerpts": [
+            "and 149 receiving yards and a touchdown against [Arizona State](https://www.espn.com/college-football/team/_/id/9/arizona-state-sun-devils) in the College Football Playoff quarterfinals."
+          ],
+          "title": "Texas wide receiver Matthew Golden entering NFL draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL draft tracker identifies the tracker as the 2025 draft and lists Matthew Golden for Green Bay at Round 1, Pick 23.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/draft/tracker/2025/teams/green-bay-packers",
+          "excerpts": [
+            "Skip to main content\n\n# DRAFT TRACKER 2025\n\n2025\n\n2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026\n\n[Rounds](https://www.nfl.com/draft/tracker/2025/rounds/1) [Prospects](https://www.nfl.com/draft/tracker/2025/prospects) [Teams](https://www.nfl.com/draft/tracker/2025/teams)\n\n### GREEN BAY PACKERS",
+            "-- by Dan Parr\n\n**2026 SEASON RECORD**\n\n6-5 4th in NFC North\n\n## Team Draft Picks\n\nRND\n\nPICK\n\nPLAYER\n\nRND 1\n\nPICK 23\n\nPLAYER MATTHEW GOLDEN\n\nWR TEXAS JR Junior\n\nRND 2\n\nPICK 22\n\n(54)\n\nPLAYER ANTHONY BELTON\n\nOT N.C. STATE SR Senior\n\nRND 3\n\nPICK 23\n\n(87)\n\nPLAYER SAVION WILLIAMS\n\nWR TCU SR Senior\n\nRND 4\n\nPICK 22\n\n(124)\n\nPLAYER BARRYN SORRELL\n\nEDGE TEXAS SR Senior\n\nRND 5\n\nPICK 23\n\n(159)\n\nPLAYER COLLIN OLIVER\n\nEDGE OKLAHOMA STATE SR Senior"
+          ],
+          "title": "Green Bay Packers 2025 Draft Picks | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The profile gives Houston as Matthew Golden's hometown and Klein Cain High School as his school.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/244206/matthew-golden",
+          "excerpts": [
+            "# Matthew Golden\n\n* \n\n6-0, 190 | Class of 2022\n\n* Hometown [Houston, Texas](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/50/hometown/5509/class/2022)\n* School [Klein Cain High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2022/highschool/32017)\n* Position [Wide Receiver](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/position/WR/class/2022)"
+          ],
+          "title": "Matthew Golden Wide Receiver Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The passage describes Matthew Golden as a four-star recruit from Klein Cain High School.",
+      "citations": [],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The passage reports Matthew Golden's three-season college totals: 134 catches, 1,975 receiving yards, and 22 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/44843701/nfl-draft-matthew-golden-packers-first-1st-round-wr-02",
+          "excerpts": [
+            "Though Golden is barely above the Packers' desired height of 5-foot-11 for an outside receiver, his speed and production at Houston and Texas proved that his height was not an issue. In three college seasons, Golden caught 134 passes for 1,975 yards and 22 touchdowns. In his lone season at Texas in 2024, he had 58 catches for 987 yards and nine touchdowns."
+          ],
+          "title": "NFL draft: Matthew Golden is Packers' first 1st-round WR since '02 - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The passage states that in his lone Texas season in 2024, Matthew Golden recorded 58 catches, 987 yards, and nine touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/44843701/nfl-draft-matthew-golden-packers-first-1st-round-wr-02",
+          "excerpts": [
+            "Though Golden is barely above the Packers' desired height of 5-foot-11 for an outside receiver, his speed and production at Houston and Texas proved that his height was not an issue. In three college seasons, Golden caught 134 passes for 1,975 yards and 22 touchdowns. In his lone season at Texas in 2024, he had 58 catches for 987 yards and nine touchdowns."
+          ],
+          "title": "NFL draft: Matthew Golden is Packers' first 1st-round WR since '02 - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The passage states that Matthew Golden ran a 4.29-second 40-yard dash, the best time among wide receivers at that year's combine.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2025-nfl-combine-stock-up-stock-down-day-3",
+          "excerpts": [
+            "After a strong finish to his career with the Longhorns, Golden continued to build momentum in Indianapolis, running a blistering 4.29-second 40 -- the best time of any combine receiver this year -- and 1.49-second 10-yard split at 5-foot-11, 191 pounds. He did not participate in the jumps or position drills on Saturday, but the game film will speak for itself."
+          ],
+          "title": "2025 NFL combine stock up/stock down, Day 3: Matthew Golden makes first-round case | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.5",
+      "reasoning": "The passage reports Matthew Golden had 149 receiving yards and a touchdown against Arizona State in the College Football Playoff quarterfinals.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/43400691/texas-wide-receiver-matthew-golden-entering-nfl-draft",
+          "excerpts": [
+            "and 149 receiving yards and a touchdown against [Arizona State](https://www.espn.com/college-football/team/_/id/9/arizona-state-sun-devils) in the College Football Playoff quarterfinals."
+          ],
+          "title": "Texas wide receiver Matthew Golden entering NFL draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "fun_facts.5"
+    ],
+    "off_allowlist_citations": []
+  }
+}

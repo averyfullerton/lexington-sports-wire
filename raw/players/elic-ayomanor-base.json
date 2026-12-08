@@ -1,0 +1,203 @@
+{
+  "run_id": "trun_415f3f698c1f435bad1a62e50c44fb78",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 70.1,
+  "input": {
+    "player": "Elic Ayomanor",
+    "team": "Tennessee Titans",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "college": "Stanford",
+    "fun_facts": [
+      "Elic Ayomanor was born in Medicine Hat, Alberta, Canada, and lived in Kincaid, a town with fewer than 200 people.",
+      "In high school, Elic Ayomanor ran the 100m, 200m and 4x100m; in 2019, he ranked No. 8 nationally in Canada\u2019s U18 200m.",
+      "Elic Ayomanor\u2019s breakout game against Colorado featured 294 receiving yards, a Stanford single-game record, as Stanford completed the biggest comeback in school history.",
+      "Elic Ayomanor was assigned jersey No. 13 at Stanford and initially didn\u2019t like it\u2014until his breakout game on Oct. 13, 2023.",
+      "Elic Ayomanor won the Jon Cornish Trophy, awarded to the top Canadian college football player.",
+      "Elic Ayomanor majored in computer science at Stanford, collects cleats and notebooks, and says he keeps notes on everything."
+    ],
+    "draft": "2025, round 4, pick 136"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The Titans\u2019 draft questionnaire lists Stanford as the college Elic Ayomanor attended.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/titans/dbvq7ouqm51othjwowlt",
+          "excerpts": [
+            "**College(s) attended:** Stanford (2022-24)"
+          ],
+          "title": "TITANS 2025 DRAFTEE QUESTIONNAIRE"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited Titans questionnaire and biography give Ayomanor\u2019s birthplace, childhood residence, high-school track events, jersey-number story, college major and collecting habits. The Titans biography and ESPN account describe his Stanford-record 294-yard game and Stanford\u2019s comeback; ESPN also identifies the Jon Cornish Trophy as an award for the top Canadian college football player.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/titans/dbvq7ouqm51othjwowlt",
+          "excerpts": [
+            "**Birthplace:** Medicine Hat, Alberta, Canada",
+            "**Other sports played in high school:** Ran track (100m, 200m, 4x100m)",
+            "**Significance of jersey number:** Was assigned 13 and originally did not like it until he had a breakout game on Friday, Oct. 13, 2023, setting the school record with 294 yards against Colorado.",
+            "**College major:** Computer Science",
+            "**What is something you collect?** \u201cMy cleats and notebooks. I keep notes on everything."
+          ],
+          "title": "TITANS 2025 DRAFTEE QUESTIONNAIRE"
+        },
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/titans/mfndwvbffngykesduqbw",
+          "excerpts": [
+            "As a rookie, Ayomanor started in 14 games and recorded 41 receptions for 515 yards with four touchdowns. **TITANS TIDBITS:** \u2022 Ayomanor was born in Medicine Hat, Alberta, Canada. He lived in Kincaid, a town of less than 200 people. \u2022 Ayomanor was a computer science major at Stanford.",
+            "\u2022 Also lettered in track and field and was ranked No. 8 nationally in U18 Canada in the 200m in 2019. \u2022 Follow Ayomanor on X and Instagram at @elicayomanor. \u2022 Son of Pamela Weiterman."
+          ],
+          "title": "UPdated BiOS"
+        },
+        {
+          "url": "https://www.espn.com/nfl/draft2025/story/_/id/44418464/2025-nfl-draft-elic-ayomanor-canada-journey-stanford-travis-hunter",
+          "excerpts": [
+            "Stanford prevailed 46-43 in the second overtime, completing the largest comeback in team history. Ayomanor's final stat line: 13 receptions, 294 yards, three touchdowns. He set a Stanford single-game receiving yards record and came within 51 yards of the Pac-12 mark.",
+            "He received the Jon Cornish Trophy, given to the top Canadian college football player."
+          ],
+          "title": "NFL draft: Inside Elic Ayomanor's viral night, journey from Canada - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The Titans\u2019 official roster document states that Elic Ayomanor was selected in the fourth round, 136th overall, of the 2025 NFL Draft.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/saints/uwbutnlznrhg9my9vzo4.pdf",
+          "excerpts": [
+            "**6-2, 206, Rookie, Stanford** **_Click for complete bio_**\n\nWide receiver **Elic Ayomanor** was selected by\n\nthe Titans in the fourth round (136th overall) of the 2025 NFL Draft."
+          ],
+          "title": "TITANS HOST SAINTS IN 2025 HOME FINALE"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The Titans questionnaire names Medicine Hat, Alberta, Canada, as his birthplace; the Titans biography says he lived in Kincaid, a town of fewer than 200 people.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/titans/dbvq7ouqm51othjwowlt",
+          "excerpts": [
+            "**Birthplace:** Medicine Hat, Alberta, Canada"
+          ],
+          "title": "TITANS 2025 DRAFTEE QUESTIONNAIRE"
+        },
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/titans/mfndwvbffngykesduqbw",
+          "excerpts": [
+            "As a rookie, Ayomanor started in 14 games and recorded 41 receptions for 515 yards with four touchdowns. **TITANS TIDBITS:** \u2022 Ayomanor was born in Medicine Hat, Alberta, Canada. He lived in Kincaid, a town of less than 200 people. \u2022 Ayomanor was a computer science major at Stanford."
+          ],
+          "title": "UPdated BiOS"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The questionnaire lists the three track events he ran in high school, and the Titans biography gives his No. 8 national ranking in Canada\u2019s U18 200m in 2019.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/titans/dbvq7ouqm51othjwowlt",
+          "excerpts": [
+            "**Other sports played in high school:** Ran track (100m, 200m, 4x100m)"
+          ],
+          "title": "TITANS 2025 DRAFTEE QUESTIONNAIRE"
+        },
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/titans/mfndwvbffngykesduqbw",
+          "excerpts": [
+            "\u2022 Also lettered in track and field and was ranked No. 8 nationally in U18 Canada in the 200m in 2019. \u2022 Follow Ayomanor on X and Instagram at @elicayomanor. \u2022 Son of Pamela Weiterman."
+          ],
+          "title": "UPdated BiOS"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The questionnaire connects his Oct. 13, 2023 breakout game against Colorado and its 294 yards to his change of heart about jersey No. 13. ESPN describes Stanford completing its biggest comeback in school history and confirms the Stanford single-game receiving-yard record.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/titans/dbvq7ouqm51othjwowlt",
+          "excerpts": [
+            "**Significance of jersey number:** Was assigned 13 and originally did not like it until he had a breakout game on Friday, Oct. 13, 2023, setting the school record with 294 yards against Colorado."
+          ],
+          "title": "TITANS 2025 DRAFTEE QUESTIONNAIRE"
+        },
+        {
+          "url": "https://www.espn.com/nfl/draft2025/story/_/id/44418464/2025-nfl-draft-elic-ayomanor-canada-journey-stanford-travis-hunter",
+          "excerpts": [
+            "Stanford prevailed 46-43 in the second overtime, completing the largest comeback in team history. Ayomanor's final stat line: 13 receptions, 294 yards, three touchdowns. He set a Stanford single-game receiving yards record and came within 51 yards of the Pac-12 mark."
+          ],
+          "title": "NFL draft: Inside Elic Ayomanor's viral night, journey from Canada - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The questionnaire says he was assigned No. 13, initially did not like it, and changed his mind after his Oct. 13, 2023 breakout game.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/titans/dbvq7ouqm51othjwowlt",
+          "excerpts": [
+            "**Significance of jersey number:** Was assigned 13 and originally did not like it until he had a breakout game on Friday, Oct. 13, 2023, setting the school record with 294 yards against Colorado."
+          ],
+          "title": "TITANS 2025 DRAFTEE QUESTIONNAIRE"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The account states that Ayomanor received the Jon Cornish Trophy and describes it as recognizing the top Canadian college football player.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/draft2025/story/_/id/44418464/2025-nfl-draft-elic-ayomanor-canada-journey-stanford-travis-hunter",
+          "excerpts": [
+            "He received the Jon Cornish Trophy, given to the top Canadian college football player."
+          ],
+          "title": "NFL draft: Inside Elic Ayomanor's viral night, journey from Canada - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.5",
+      "reasoning": "The questionnaire identifies computer science as his Stanford major and says he collects cleats and notebooks and keeps notes on everything.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/titans/dbvq7ouqm51othjwowlt",
+          "excerpts": [
+            "**College major:** Computer Science",
+            "**What is something you collect?** \u201cMy cleats and notebooks. I keep notes on everything."
+          ],
+          "title": "TITANS 2025 DRAFTEE QUESTIONNAIRE"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.2",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

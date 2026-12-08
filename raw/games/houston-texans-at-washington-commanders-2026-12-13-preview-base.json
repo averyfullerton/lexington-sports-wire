@@ -1,0 +1,337 @@
+{
+  "run_id": "trun_1714e31eeb204d329a0dd473cb2dab2a",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 108.0,
+  "input": {
+    "away_team": "Houston Texans",
+    "home_team": "Washington Commanders",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "5-7",
+    "away_team": "Houston Texans",
+    "storyline": "Both teams enter as second-place division clubs: Houston is 5-7 in the AFC South, while Washington is 5-6-1 in the NFC East. Each is coming off a Week 13 loss\u2014Houston fell 13-10 at Pittsburgh, and Washington lost 27-20 at Tennessee.",
+    "matchup_notes": [
+      "Houston is 5-7 and second in the AFC South.",
+      "Washington is 5-6-1 and second in the NFC East.",
+      "Houston lost 13-10 at Pittsburgh in Week 13.",
+      "Washington lost 27-20 at Tennessee in Week 13.",
+      "Jacory Croskey-Merritt scored a rushing touchdown in four straight games through Week 13, including his sixth of the season against Tennessee."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "3,240 passing yards, 25 TD, 5 INT",
+        "team": "Houston Texans",
+        "name": "C.J. Stroud"
+      },
+      {
+        "stat_line": "352 rushing yards, 6 TD",
+        "team": "Washington Commanders",
+        "name": "Jacory Croskey-Merritt"
+      }
+    ],
+    "home_record": "5-6-1",
+    "home_team": "Washington Commanders",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The NFL game-center listing gives Houston a record of five wins, seven losses, and no ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/texans-at-commanders-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nHouston Texans\n\nHOU\n\nHouston Texans\n\nTEXANS\n\nHouston Texans\n\nHOUSTON\n\nTEXANS\n\n5-7\n\n5 wins, 7 losses, 0 ties\n\nWashington Commanders\n\nWAS\n\nWashington Commanders\n\nCOMMANDERS\n\nWashington Commanders\n\nWASHINGTON\n\nCOMMANDERS\n\n5-6-1\n\n5 wins, 6 losses, 1 tie\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nHouston Texans\n\nWashington Commanders"
+          ],
+          "title": "Houston Texans at Washington Commanders 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game-center listing identifies Houston Texans as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/texans-at-commanders-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nHouston Texans\n\nHOU\n\nHouston Texans\n\nTEXANS\n\nHouston Texans\n\nHOUSTON\n\nTEXANS\n\n5-7\n\n5 wins, 7 losses, 0 ties\n\nWashington Commanders\n\nWAS\n\nWashington Commanders\n\nCOMMANDERS\n\nWashington Commanders\n\nWASHINGTON\n\nCOMMANDERS\n\n5-6-1\n\n5 wins, 6 losses, 1 tie\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nHouston Texans\n\nWashington Commanders"
+          ],
+          "title": "Houston Texans at Washington Commanders 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The NFL standings identify Houston and Washington as second in their respective divisions, and the game-center record listing gives their records. The Week 13 final scores show losses for both teams: Washington 20-27 and Houston 10-13.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/texans-at-commanders-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nHouston Texans\n\nHOU\n\nHouston Texans\n\nTEXANS\n\nHouston Texans\n\nHOUSTON\n\nTEXANS\n\n5-7\n\n5 wins, 7 losses, 0 ties\n\nWashington Commanders\n\nWAS\n\nWashington Commanders\n\nCOMMANDERS\n\nWashington Commanders\n\nWASHINGTON\n\nCOMMANDERS\n\n5-6-1\n\n5 wins, 6 losses, 1 tie\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nHouston Texans\n\nWashington Commanders"
+          ],
+          "title": "Houston Texans at Washington Commanders 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/teams/houston-texans",
+          "excerpts": [
+            "# Houston Texans News, Scores, Stats, Schedule | NFL.com\n\nHouston Texans\n\n2nd AFC South\n\n5 - 7 - 0"
+          ],
+          "title": "Houston Texans News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/washington-commanders",
+          "excerpts": [
+            "# Washington Commanders News, Scores, Stats, Schedule | NFL.com\n\nWashington Commanders\n\n2nd NFC East\n\n5 - 6 - 1\n\n[Buy Gear](https://store.washingtonfootball.com/)"
+          ],
+          "title": "Washington Commanders News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "* [Commanders 20, Titans 27, FINAL, Sunday, December 6th](https://www.nfl.com/games/commanders-at-titans-2026-reg-13)\n  \n  Final\n  \n  Washington Commanders Team Logo COMMANDERS 5-6-1",
+            "* [Texans 10, Steelers 13, FINAL, Sunday, December 6th](https://www.nfl.com/games/texans-at-steelers-2026-reg-13)\n  \n  Final\n  \n  Houston Texans Team Logo TEXANS 5-7\n  \n  Hidden Score"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited standings give each team's division position and record. The Week 13 results list the Texans' and Commanders' final scores, and the Commanders' stats recap says Croskey-Merritt scored his sixth rushing touchdown of the season and had scored in four consecutive games.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/houston-texans",
+          "excerpts": [
+            "# Houston Texans News, Scores, Stats, Schedule | NFL.com\n\nHouston Texans\n\n2nd AFC South\n\n5 - 7 - 0"
+          ],
+          "title": "Houston Texans News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/washington-commanders",
+          "excerpts": [
+            "# Washington Commanders News, Scores, Stats, Schedule | NFL.com\n\nWashington Commanders\n\n2nd NFC East\n\n5 - 6 - 1\n\n[Buy Gear](https://store.washingtonfootball.com/)"
+          ],
+          "title": "Washington Commanders News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "* [Texans 10, Steelers 13, FINAL, Sunday, December 6th](https://www.nfl.com/games/texans-at-steelers-2026-reg-13)\n  \n  Final\n  \n  Houston Texans Team Logo TEXANS 5-7\n  \n  Hidden Score",
+            "* [Commanders 20, Titans 27, FINAL, Sunday, December 6th](https://www.nfl.com/games/commanders-at-titans-2026-reg-13)\n  \n  Final\n  \n  Washington Commanders Team Logo COMMANDERS 5-6-1"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        },
+        {
+          "url": "https://www.commanders.com/news/commanders-titans-stats-snaps-2026",
+          "excerpts": [
+            "* **WR Treylon Burks** caught two passes for 76 yards, the second most receiving yards he has had in a game this year.\n* **RB Jacory Croskey-Merritt** rushed for 45 yards and one touchdown.\n* **Croskey-Merritt** rushed for his sixth touchdown of the season in the third quarter. He has rushed for a touchdown in four consecutive games for the first time in his career."
+          ],
+          "title": "Commanders-Titans Stats & Snaps"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NFL player-stats page identifies C.J. Stroud and lists his 2026 passing totals. The Commanders' rushing table lists Jacory Croskey-Merritt's 2026 rushing yards and touchdowns.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/players/c-j-stroud/stats/",
+          "excerpts": [
+            "# C.J. Stroud Stats Summary | NFL.com\n\n# C.J. Stroud\n\nQB \u2022 \\#7\n\n[Houston Texans](https://amp.nfl.com/teams/houston-texans/)\n\n### active\n\n* [Info](https://amp.nfl.com/players/c-j-stroud/)",
+            "|3 |@Colts |L 17 - 19 |16 |27 |167 |6\\.2 |1 |0 |3 |14 |89\\.6 |2 |10 |5 |0 | | |\n|4 |Cowboys |L 30 - 34 |21 |31 |347 |11\\.2 |2 |0 |2 |12 |126\\.7 |2 |12 |6 |0 | | |\n|5 |@Titans |W 26 - 3 |26 |34 |261 |7\\.7 |1 |0 |2 |11 |107\\.6 |6 |5 |0\\.8 |1 |1 |0 |",
+            "|9 |@Chargers |W 44 - 22 |21 |35 |384 |11 |5 |1 |1 |10 |125\\.5 |2 |20 |10 |0 | | |\n|10 |@Browns |L 24 - 27 |20 |38 |211 |5\\.6 |3 |1 |1 |9 |84\\.4 |3 |20 |6\\.7 |0 | | |",
+            "|13 |@Steelers |L 10 - 13 |25 |39 |238 |6\\.1 |1 |1 |1 |9 |78\\.8 |2 |3 |1\\.5 |0 | | |\n\n## Career Stats\n\n### QB Career",
+            "|2026 |Houston Texans |12 |12 |273 |428 |3240 |7\\.6 |25 |5 |27 |164 |101\\.4 |36 |177 |4\\.9 |1 |4 |2 |\n|TOTAL | |58 |58 |1201 |1882 |14116 |7\\.5 |87 |30 |140 |1092 |95\\.3 |175 |786 |4\\.5 |5 |20 |10 |"
+          ],
+          "title": "C.J. Stroud Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.commanders.com/team/stats",
+          "excerpts": [
+            "### Rushing\n\n|Player |ATT |YDS |YDS/ATT |LNG |TD |\n| --- | --- | --- | --- | --- | --- |\n|[](https://www.commanders.com/team/players-roster/jacory-croskey-merritt/) [Jacory Croskey-Merritt](https://www.commanders.com/team/players-roster/jacory-croskey-merritt/) |106 |352 |3\\.3 |33 |6 |"
+          ],
+          "title": "Washington Football Team Stats | Washington Football Team - WashingtonFootball.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The NFL game-center listing gives Washington a record of five wins, six losses, and one tie.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/texans-at-commanders-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nHouston Texans\n\nHOU\n\nHouston Texans\n\nTEXANS\n\nHouston Texans\n\nHOUSTON\n\nTEXANS\n\n5-7\n\n5 wins, 7 losses, 0 ties\n\nWashington Commanders\n\nWAS\n\nWashington Commanders\n\nCOMMANDERS\n\nWashington Commanders\n\nWASHINGTON\n\nCOMMANDERS\n\n5-6-1\n\n5 wins, 6 losses, 1 tie\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nHouston Texans\n\nWashington Commanders"
+          ],
+          "title": "Houston Texans at Washington Commanders 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game-center listing identifies Washington Commanders as the home team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/texans-at-commanders-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nHouston Texans\n\nHOU\n\nHouston Texans\n\nTEXANS\n\nHouston Texans\n\nHOUSTON\n\nTEXANS\n\n5-7\n\n5 wins, 7 losses, 0 ties\n\nWashington Commanders\n\nWAS\n\nWashington Commanders\n\nCOMMANDERS\n\nWashington Commanders\n\nWASHINGTON\n\nCOMMANDERS\n\n5-6-1\n\n5 wins, 6 losses, 1 tie\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nHouston Texans\n\nWashington Commanders"
+          ],
+          "title": "Houston Texans at Washington Commanders 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The official schedule lists the Texans game for Sunday, December 13 at Northwest Stadium. With the specified current date of December 8, that scheduled date is still ahead.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/schedule/",
+          "excerpts": [
+            "[](https://www.commanders.com/tickets/)\n\nAdvertising\n\n# Schedule\n\n## Schedule\n\nPresented By\n\n[Need Help? Click here to chat](https://secure.livechatinc.com/licence/1158561/v2/open_chat.cgi?groups=0)\n\nWeek 14\n\n**vs. Texans**  \n\ud83d\uddd3 Sunday, December 13  \n\u23f0 1:00 PM  \n**\ud83d\udccd HOME:** Northwest Stadium"
+          ],
+          "title": "Commanders 2026 Schedule: NFL Season Schedule"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The NFL team listing identifies Houston as second in the AFC South with a 5-7 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/houston-texans",
+          "excerpts": [
+            "# Houston Texans News, Scores, Stats, Schedule | NFL.com\n\nHouston Texans\n\n2nd AFC South\n\n5 - 7 - 0"
+          ],
+          "title": "Houston Texans News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The NFL team listing identifies Washington as second in the NFC East with a 5-6-1 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/washington-commanders",
+          "excerpts": [
+            "# Washington Commanders News, Scores, Stats, Schedule | NFL.com\n\nWashington Commanders\n\n2nd NFC East\n\n5 - 6 - 1\n\n[Buy Gear](https://store.washingtonfootball.com/)"
+          ],
+          "title": "Washington Commanders News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Week 13 schedule result lists Houston's final score as 10 against Pittsburgh's 13.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "* [Texans 10, Steelers 13, FINAL, Sunday, December 6th](https://www.nfl.com/games/texans-at-steelers-2026-reg-13)\n  \n  Final\n  \n  Houston Texans Team Logo TEXANS 5-7\n  \n  Hidden Score"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The Week 13 schedule result lists Washington's final score as 20 against Tennessee's 27.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "* [Commanders 20, Titans 27, FINAL, Sunday, December 6th](https://www.nfl.com/games/commanders-at-titans-2026-reg-13)\n  \n  Final\n  \n  Washington Commanders Team Logo COMMANDERS 5-6-1"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.4",
+      "reasoning": "The Commanders' recap states that Croskey-Merritt scored his sixth rushing touchdown of the season and had a rushing touchdown in four consecutive games.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/commanders-titans-stats-snaps-2026",
+          "excerpts": [
+            "* **WR Treylon Burks** caught two passes for 76 yards, the second most receiving yards he has had in a game this year.\n* **RB Jacory Croskey-Merritt** rushed for 45 yards and one touchdown.\n* **Croskey-Merritt** rushed for his sixth touchdown of the season in the third quarter. He has rushed for a touchdown in four consecutive games for the first time in his career."
+          ],
+          "title": "Commanders-Titans Stats & Snaps"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The NFL player page names C.J. Stroud and its 2026 passing row lists 3,240 yards, 25 touchdowns, and five interceptions.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/players/c-j-stroud/stats/",
+          "excerpts": [
+            "# C.J. Stroud Stats Summary | NFL.com\n\n# C.J. Stroud\n\nQB \u2022 \\#7\n\n[Houston Texans](https://amp.nfl.com/teams/houston-texans/)\n\n### active\n\n* [Info](https://amp.nfl.com/players/c-j-stroud/)",
+            "|3 |@Colts |L 17 - 19 |16 |27 |167 |6\\.2 |1 |0 |3 |14 |89\\.6 |2 |10 |5 |0 | | |\n|4 |Cowboys |L 30 - 34 |21 |31 |347 |11\\.2 |2 |0 |2 |12 |126\\.7 |2 |12 |6 |0 | | |\n|5 |@Titans |W 26 - 3 |26 |34 |261 |7\\.7 |1 |0 |2 |11 |107\\.6 |6 |5 |0\\.8 |1 |1 |0 |",
+            "|9 |@Chargers |W 44 - 22 |21 |35 |384 |11 |5 |1 |1 |10 |125\\.5 |2 |20 |10 |0 | | |\n|10 |@Browns |L 24 - 27 |20 |38 |211 |5\\.6 |3 |1 |1 |9 |84\\.4 |3 |20 |6\\.7 |0 | | |",
+            "|13 |@Steelers |L 10 - 13 |25 |39 |238 |6\\.1 |1 |1 |1 |9 |78\\.8 |2 |3 |1\\.5 |0 | | |\n\n## Career Stats\n\n### QB Career",
+            "|2026 |Houston Texans |12 |12 |273 |428 |3240 |7\\.6 |25 |5 |27 |164 |101\\.4 |36 |177 |4\\.9 |1 |4 |2 |\n|TOTAL | |58 |58 |1201 |1882 |14116 |7\\.5 |87 |30 |140 |1092 |95\\.3 |175 |786 |4\\.5 |5 |20 |10 |"
+          ],
+          "title": "C.J. Stroud Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The Commanders' 2026 rushing table lists Jacory Croskey-Merritt with 352 rushing yards and six touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/team/stats",
+          "excerpts": [
+            "### Rushing\n\n|Player |ATT |YDS |YDS/ATT |LNG |TD |\n| --- | --- | --- | --- | --- | --- |\n|[](https://www.commanders.com/team/players-roster/jacory-croskey-merritt/) [Jacory Croskey-Merritt](https://www.commanders.com/team/players-roster/jacory-croskey-merritt/) |106 |352 |3\\.3 |33 |6 |"
+          ],
+          "title": "Washington Football Team Stats | Washington Football Team - WashingtonFootball.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "C.J. Stroud has 3,240 passing yards and 25 touchdowns this season! His 5-7 Houston Texans visit the 5-6-1 Washington Commanders in Washington. Both teams are in second place in their divisions. Watch Jacory Croskey-Merritt, who dashes for Washington: he has 352 rushing yards and 6 touchdowns. He has scored a rushing touchdown in 4 straight games.",
+    "big_words": [
+      {
+        "word": "dashes",
+        "definition": "Runs very fast.",
+        "example": "Omar dashes to see the lions at the zoo."
+      }
+    ],
+    "opener": "Start with the star player to watch and his numbers this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1072,
+        "output": 253
+      }
+    ]
+  }
+}

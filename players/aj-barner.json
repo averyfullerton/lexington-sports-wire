@@ -1,0 +1,60 @@
+{
+  "name": "AJ Barner",
+  "espn_id": "4576297",
+  "team": "Seattle Seahawks",
+  "team_abbr": "SEA",
+  "number": "88",
+  "position": "Tight End",
+  "position_abbr": "TE",
+  "college": "Michigan",
+  "experience": 3,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "AJ played quarterback in his first two years of high school.",
+    "AJ caught 22 passes as Michigan won a college national championship.",
+    "AJ scored on a Seahawks play fans called the Barnyard."
+  ],
+  "stats": {
+    "kind": "receiving",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Catches",
+      "Yards",
+      "TDs",
+      "Longest"
+    ],
+    "rows": [
+      [
+        "2024",
+        "SEA",
+        "17",
+        "30",
+        "245",
+        "4",
+        "20"
+      ],
+      [
+        "2025",
+        "SEA",
+        "17",
+        "52",
+        "519",
+        "6",
+        "61"
+      ],
+      [
+        "2026",
+        "SEA",
+        "12",
+        "31",
+        "279",
+        "1",
+        "34"
+      ]
+    ]
+  }
+}

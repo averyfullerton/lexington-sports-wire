@@ -1,0 +1,342 @@
+{
+  "run_id": "trun_1714e31eeb204d328500778959d9acce",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 218.4,
+  "input": {
+    "away_team": "Tampa Bay Buccaneers",
+    "home_team": "Baltimore Ravens",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "4-8",
+    "away_team": "Tampa Bay Buccaneers",
+    "storyline": "Both teams enter at 4-8, and Tampa Bay\u2019s Week 13 win kept it in position to pursue the NFC South if Carolina falters. The NFL described the Week 14 game in Baltimore as a \u201closer-leaves-home\u201d matchup.",
+    "matchup_notes": [
+      "Both teams enter the game at 4-8.",
+      "Tampa Bay beat the Chargers 20-12 in Week 13, ending a three-game losing streak.",
+      "Baltimore had a Week 13 bye after losing 26-23 in overtime to Houston in Week 12.",
+      "The Ravens\u2019 loss to Houston extended their losing streak to seven games."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "1,666 passing yards, 7 TD, 7 INT",
+        "team": "Tampa Bay Buccaneers",
+        "name": "Baker Mayfield"
+      },
+      {
+        "stat_line": "1,122 rushing yards, 10 rushing TD; 184 receiving yards, 2 receiving TD",
+        "team": "Tampa Bay Buccaneers",
+        "name": "Bucky Irving"
+      },
+      {
+        "stat_line": "876 rushing yards, 11 rushing TD",
+        "team": "Baltimore Ravens",
+        "name": "Derrick Henry"
+      }
+    ],
+    "home_record": "4-8",
+    "home_team": "Baltimore Ravens",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The game center lists Tampa Bay with four wins, eight losses, and no ties before the matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nTampa Bay Buccaneers\n\nTB\n\nTampa Bay Buccaneers\n\nBUCCANEERS\n\nTampa Bay Buccaneers\n\nTAMPA BAY\n\nBUCCANEERS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nBaltimore Ravens\n\nBAL\n\nBaltimore Ravens\n\nRAVENS\n\nBaltimore Ravens\n\nBALTIMORE\n\nRAVENS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nTampa Bay Buccaneers\n\nBaltimore Ravens\n\nTampa Bay Buccaneers, POINTS PER GAME, 21.9, ranked 19th.\n\n21\\.9\n\n19TH\n\nPOINTS PER GAME\n\nBaltimore Ravens, POINTS PER GAME, 22.1, ranked 17th.\n\n22\\.1\n\n17TH"
+          ],
+          "title": "Tampa Bay Buccaneers at Baltimore Ravens 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game center identifies the visiting team as the Tampa Bay Buccaneers.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nTampa Bay Buccaneers\n\nTB\n\nTampa Bay Buccaneers\n\nBUCCANEERS\n\nTampa Bay Buccaneers\n\nTAMPA BAY\n\nBUCCANEERS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nBaltimore Ravens\n\nBAL\n\nBaltimore Ravens\n\nRAVENS\n\nBaltimore Ravens\n\nBALTIMORE\n\nRAVENS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nTampa Bay Buccaneers\n\nBaltimore Ravens\n\nTampa Bay Buccaneers, POINTS PER GAME, 21.9, ranked 19th.\n\n21\\.9\n\n19TH\n\nPOINTS PER GAME\n\nBaltimore Ravens, POINTS PER GAME, 22.1, ranked 17th.\n\n22\\.1\n\n17TH"
+          ],
+          "title": "Tampa Bay Buccaneers at Baltimore Ravens 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The game center shows both teams at 4-8. The NFL recap says Tampa Bay remained in position to pursue the NFC South if Carolina stumbled and called the Baltimore matchup a \u201closer-leaves-home\u201d game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nTampa Bay Buccaneers\n\nTB\n\nTampa Bay Buccaneers\n\nBUCCANEERS\n\nTampa Bay Buccaneers\n\nTAMPA BAY\n\nBUCCANEERS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nBaltimore Ravens\n\nBAL\n\nBaltimore Ravens\n\nRAVENS\n\nBaltimore Ravens\n\nBALTIMORE\n\nRAVENS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nTampa Bay Buccaneers\n\nBaltimore Ravens\n\nTampa Bay Buccaneers, POINTS PER GAME, 21.9, ranked 19th.\n\n21\\.9\n\n19TH\n\nPOINTS PER GAME\n\nBaltimore Ravens, POINTS PER GAME, 22.1, ranked 17th.\n\n22\\.1\n\n17TH"
+          ],
+          "title": "Tampa Bay Buccaneers at Baltimore Ravens 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "_Jeremy Bergman's takeaways:_\n\n1. **Bucs still sailing.** Six days removed from a Monday night defeat that nearly sank their playoff hopes, Tampa Bay rebounded with a much-needed win over the lowly Chargers. The victory snapped a three-game losing streak for the Buccaneers and kept them, at 4-8, in position for a run at the NFC South if the rival Panthers stumble down the stretch.",
+            "A loser-leaves-home game in Baltimore awaits them in Week 14.\n2. **Bolts eliminated in latest eyesore.** Put this lethargic L.A. outfit out of its misery."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited passages give the teams\u2019 records, Tampa Bay\u2019s Week 13 result and streak change, Baltimore\u2019s bye and preceding overtime loss, and the Ravens\u2019 seven-game losing streak.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nTampa Bay Buccaneers\n\nTB\n\nTampa Bay Buccaneers\n\nBUCCANEERS\n\nTampa Bay Buccaneers\n\nTAMPA BAY\n\nBUCCANEERS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nBaltimore Ravens\n\nBAL\n\nBaltimore Ravens\n\nRAVENS\n\nBaltimore Ravens\n\nBALTIMORE\n\nRAVENS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nTampa Bay Buccaneers\n\nBaltimore Ravens\n\nTampa Bay Buccaneers, POINTS PER GAME, 21.9, ranked 19th.\n\n21\\.9\n\n19TH\n\nPOINTS PER GAME\n\nBaltimore Ravens, POINTS PER GAME, 22.1, ranked 17th.\n\n22\\.1\n\n17TH"
+          ],
+          "title": "Tampa Bay Buccaneers at Baltimore Ravens 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Highlights from the Week 13 matchup between the Los Angeles Chargers and the Tampa Bay Buccaneers during the 2026 NFL season.\n\nSCORE\n\n12\n\n[Los Angeles Chargers 1-11](https://www.nfl.com/teams/los-angeles-chargers)\n\nSCORE\n\n20\n\n[Tampa Bay Buccaneers 4-8](https://www.nfl.com/teams/tampa-bay-buccaneers)",
+            "The victory snapped a three-game losing streak for the Buccaneers and kept them, at 4-8, in position for a run at the NFC South if the rival Panthers stumble down the stretch."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/baltimore-ravens",
+          "excerpts": [
+            "* [Ravens 23, Texans 26, FINAL, Sunday, November 29th](https://www.nfl.com/games/ravens-at-texans-2026-reg-12)\n  \n  Final\n  \n  Baltimore Ravens Team Logo RAVENS 4-8\n  \n  Hidden Score\n  \n  Houston Texans Team Logo TEXANS 5-6\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/ravens-at-texans-2026-reg-12)\n\n### Week 13\n\nCURRENT WEEK\n\n* RAVENS' BYE WEEK\n\n### Week 14\n\n* [Buccaneers at Ravens, Sunday, December 13th, 1:00 PM, FOX](https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14)\n  \n  LOCAL\n  \n  Tampa Bay Buccaneers Team Logo BUCCANEERS\n  \n  Baltimore Ravens Team Logo RAVENS\n  \n* * *"
+          ],
+          "title": "NFL 2026 Baltimore Ravens Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Cincinnati Bengals 19, New Orleans Saints 9\n* Houston Texans 26, Baltimore Ravens 23 (OT)\n* New York Giants 34, Indianapolis Colts 30\n* New York Jets 23, Miami Dolphins 12"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://amp.nfl.com/news/after-another-collapse-the-ravens-have-no-choice-but-to-start-building-toward-next-season",
+          "excerpts": [
+            "Minter said the players will be in the building Monday and then head home for the bye week. The coaches will go back to work, seeking answers for a seven-game losing streak, the second longest in franchise history. The Ravens lost nine straight games in 2007.\n\nIn terms of sheer heartbreak, however, this season stands alone."
+          ],
+          "title": "After another collapse, the Ravens have no choice but to start building toward next season"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The 2026 statistical lines list Baker Mayfield\u2019s passing totals, Bucky Irving\u2019s rushing and receiving totals, and Derrick Henry\u2019s rushing totals for the season to date.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/baker-mayfield/stats",
+          "excerpts": [
+            "|2026 |Tampa Bay Buccaneers |9 |9 |156 |248 |1666 |6\\.7 |7 |7 |28 |160 |80\\.1 |32 |156 |4\\.9 |2 |7 |3 |"
+          ],
+          "title": "Baker Mayfield Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://amp.nfl.com/players/bucky-irving/stats",
+          "excerpts": [
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|2024 |Tampa Bay Buccaneers |17 |3 |207 |1122 |5\\.4 |8 |47 |392 |8\\.3 |42 |0 |2 |1 |\n|2025 |Tampa Bay Buccaneers |10 |9 |173 |588 |3\\.4 |1 |30 |277 |9\\.2 |72 |3 |1 |1 |\n|2026 |Tampa Bay Buccaneers |12 |12 |230 |1122 |4\\.9 |10 |30 |184 |6\\.1 |22 |2 |5 |2 |"
+          ],
+          "title": "Bucky Irving Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/derrick-henry/stats",
+          "excerpts": [
+            "|2026 |Baltimore Ravens |12 |12 |218 |876 |4 |11 |22 |105 |4\\.8 |20 |1 |2 |2 |\n|TOTAL | |165 |134 |2880 |13894 |4\\.8 |133 |211 |1906 |9\\.1 |75 |6 |26 |15 |"
+          ],
+          "title": "Derrick Henry Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game center lists Baltimore with four wins, eight losses, and no ties before the matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nTampa Bay Buccaneers\n\nTB\n\nTampa Bay Buccaneers\n\nBUCCANEERS\n\nTampa Bay Buccaneers\n\nTAMPA BAY\n\nBUCCANEERS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nBaltimore Ravens\n\nBAL\n\nBaltimore Ravens\n\nRAVENS\n\nBaltimore Ravens\n\nBALTIMORE\n\nRAVENS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nTampa Bay Buccaneers\n\nBaltimore Ravens\n\nTampa Bay Buccaneers, POINTS PER GAME, 21.9, ranked 19th.\n\n21\\.9\n\n19TH\n\nPOINTS PER GAME\n\nBaltimore Ravens, POINTS PER GAME, 22.1, ranked 17th.\n\n22\\.1\n\n17TH"
+          ],
+          "title": "Tampa Bay Buccaneers at Baltimore Ravens 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game center identifies the home team as the Baltimore Ravens.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nTampa Bay Buccaneers\n\nTB\n\nTampa Bay Buccaneers\n\nBUCCANEERS\n\nTampa Bay Buccaneers\n\nTAMPA BAY\n\nBUCCANEERS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nBaltimore Ravens\n\nBAL\n\nBaltimore Ravens\n\nRAVENS\n\nBaltimore Ravens\n\nBALTIMORE\n\nRAVENS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nTampa Bay Buccaneers\n\nBaltimore Ravens\n\nTampa Bay Buccaneers, POINTS PER GAME, 21.9, ranked 19th.\n\n21\\.9\n\n19TH\n\nPOINTS PER GAME\n\nBaltimore Ravens, POINTS PER GAME, 22.1, ranked 17th.\n\n22\\.1\n\n17TH"
+          ],
+          "title": "Tampa Bay Buccaneers at Baltimore Ravens 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The schedule lists the game for Sunday, December 13, after the supplied current date of December 8, 2026, so it had not yet been played.",
+      "citations": [
+        {
+          "url": "http://www.nfl.com/schedules/2026/by-week/week-14",
+          "excerpts": [
+            "=Gillette+Stadium&cid=PMO_GLB0003VDI_GLE00095QP_GLF000HKFF&deviceType=desktop-web&view=list#/1/)\n\n* [Buccaneers at Ravens, Sunday, December 13th, 1:00 PM, FOX](http://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14)\n  \n  LOCAL\n  \n  Tampa Bay Buccaneers Team Logo BUCCANEERS\n  \n  Baltimore Ravens Team Logo RAVENS\n  \n* * *"
+          ],
+          "title": "NFL Week 14 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The game center lists both teams at 4-8 before the scheduled game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nTampa Bay Buccaneers\n\nTB\n\nTampa Bay Buccaneers\n\nBUCCANEERS\n\nTampa Bay Buccaneers\n\nTAMPA BAY\n\nBUCCANEERS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nBaltimore Ravens\n\nBAL\n\nBaltimore Ravens\n\nRAVENS\n\nBaltimore Ravens\n\nBALTIMORE\n\nRAVENS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nFOX network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nTampa Bay Buccaneers\n\nBaltimore Ravens\n\nTampa Bay Buccaneers, POINTS PER GAME, 21.9, ranked 19th.\n\n21\\.9\n\n19TH\n\nPOINTS PER GAME\n\nBaltimore Ravens, POINTS PER GAME, 22.1, ranked 17th.\n\n22\\.1\n\n17TH"
+          ],
+          "title": "Tampa Bay Buccaneers at Baltimore Ravens 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The recap records Tampa Bay\u2019s 20-12 Week 13 win over the Chargers and says the victory snapped the Buccaneers\u2019 three-game losing streak.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Highlights from the Week 13 matchup between the Los Angeles Chargers and the Tampa Bay Buccaneers during the 2026 NFL season.\n\nSCORE\n\n12\n\n[Los Angeles Chargers 1-11](https://www.nfl.com/teams/los-angeles-chargers)\n\nSCORE\n\n20\n\n[Tampa Bay Buccaneers 4-8](https://www.nfl.com/teams/tampa-bay-buccaneers)",
+            "The victory snapped a three-game losing streak for the Buccaneers and kept them, at 4-8, in position for a run at the NFC South if the rival Panthers stumble down the stretch."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Ravens schedule records a Week 13 bye after the Houston game, and the Week 12 results list that game as a 26-23 overtime loss.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/baltimore-ravens",
+          "excerpts": [
+            "* [Ravens 23, Texans 26, FINAL, Sunday, November 29th](https://www.nfl.com/games/ravens-at-texans-2026-reg-12)\n  \n  Final\n  \n  Baltimore Ravens Team Logo RAVENS 4-8\n  \n  Hidden Score\n  \n  Houston Texans Team Logo TEXANS 5-6\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/ravens-at-texans-2026-reg-12)\n\n### Week 13\n\nCURRENT WEEK\n\n* RAVENS' BYE WEEK\n\n### Week 14\n\n* [Buccaneers at Ravens, Sunday, December 13th, 1:00 PM, FOX](https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14)\n  \n  LOCAL\n  \n  Tampa Bay Buccaneers Team Logo BUCCANEERS\n  \n  Baltimore Ravens Team Logo RAVENS\n  \n* * *"
+          ],
+          "title": "NFL 2026 Baltimore Ravens Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Cincinnati Bengals 19, New Orleans Saints 9\n* Houston Texans 26, Baltimore Ravens 23 (OT)\n* New York Giants 34, Indianapolis Colts 30\n* New York Jets 23, Miami Dolphins 12"
+          ],
+          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The NFL account states the Ravens entered their bye week seeking answers for a seven-game losing streak.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/news/after-another-collapse-the-ravens-have-no-choice-but-to-start-building-toward-next-season",
+          "excerpts": [
+            "Minter said the players will be in the building Monday and then head home for the bye week. The coaches will go back to work, seeking answers for a seven-game losing streak, the second longest in franchise history. The Ravens lost nine straight games in 2007.\n\nIn terms of sheer heartbreak, however, this season stands alone."
+          ],
+          "title": "After another collapse, the Ravens have no choice but to start building toward next season"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The 2026 season line gives Mayfield 1,666 passing yards, seven passing touchdowns, and seven interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/baker-mayfield/stats",
+          "excerpts": [
+            "|2026 |Tampa Bay Buccaneers |9 |9 |156 |248 |1666 |6\\.7 |7 |7 |28 |160 |80\\.1 |32 |156 |4\\.9 |2 |7 |3 |"
+          ],
+          "title": "Baker Mayfield Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The 2026 season line gives Irving 1,122 rushing yards and 10 rushing touchdowns, plus 184 receiving yards and two receiving touchdowns.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/players/bucky-irving/stats",
+          "excerpts": [
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|2024 |Tampa Bay Buccaneers |17 |3 |207 |1122 |5\\.4 |8 |47 |392 |8\\.3 |42 |0 |2 |1 |\n|2025 |Tampa Bay Buccaneers |10 |9 |173 |588 |3\\.4 |1 |30 |277 |9\\.2 |72 |3 |1 |1 |\n|2026 |Tampa Bay Buccaneers |12 |12 |230 |1122 |4\\.9 |10 |30 |184 |6\\.1 |22 |2 |5 |2 |"
+          ],
+          "title": "Bucky Irving Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "Henry\u2019s 2026 season line lists 876 rushing yards and 11 rushing touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/derrick-henry/stats",
+          "excerpts": [
+            "|2026 |Baltimore Ravens |12 |12 |218 |876 |4 |11 |22 |105 |4\\.8 |20 |1 |2 |2 |\n|TOTAL | |165 |134 |2880 |13894 |4\\.8 |133 |211 |1906 |9\\.1 |75 |6 |26 |15 |"
+          ],
+          "title": "Derrick Henry Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Can Tampa Bay keep its NFC South hopes alive? The 4-8 Buccaneers meet the 4-8 Baltimore Ravens. Watch Bucky Irving, who has 1,122 rushing yards and 10 rushing TDs! Ravens back Derrick Henry has 876 rushing yards and 11 rushing TDs. Tampa Bay can still claim the NFC South if Carolina falters. The game kicks off Sunday, Dec 13, in Baltimore.",
+    "big_words": [
+      {
+        "word": "claim",
+        "definition": "To take or say something is yours.",
+        "example": "Leo picked a cozy spot to claim for his tent on the camping trip."
+      }
+    ],
+    "opener": "Start with a short question a fan might ask about this game.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1105,
+        "output": 226
+      }
+    ]
+  }
+}

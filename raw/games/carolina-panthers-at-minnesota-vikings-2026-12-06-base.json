@@ -1,0 +1,481 @@
+{
+  "run_id": "trun_64eebd575c49450586b3ecba8a256aaf",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 75.6,
+  "input": {
+    "away_team": "Carolina Panthers",
+    "home_team": "Minnesota Vikings",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Carolina Panthers",
+    "key_plays": [
+      "Q1 2:38: Kirk Cousins 64-yard touchdown pass to Justin Jefferson.",
+      "Q2 12:09: Jordan Mason's 1-yard touchdown run extended Minnesota's lead to 17-0.",
+      "Q3 2:38: Kirk Cousins threw a 23-yard touchdown pass to Aaron Jones.",
+      "Q4 13:29: Bryce Young connected with Tetairoa McMillan for a 15-yard touchdown, then completed the two-point conversion to cut the lead to 27-11.",
+      "Q4 6:34: Bryce Young threw a 6-yard touchdown pass to Darren Waller; Carolina's two-point try failed."
+    ],
+    "away_score": 17,
+    "storyline": "Minnesota improved to 9-3 behind Justin Jefferson's career-high 13 catches for 219 yards. Carolina, which entered as the NFC South leader on a three-game winning streak, fell to 6-6 as that streak ended.",
+    "top_performers": [
+      {
+        "stat_line": "13 receptions, 219 yards, 1 TD",
+        "team": "Minnesota Vikings",
+        "name": "Justin Jefferson"
+      },
+      {
+        "stat_line": "28 of 42, 382 yards, 2 TD, 1 INT",
+        "team": "Minnesota Vikings",
+        "name": "Kirk Cousins"
+      },
+      {
+        "stat_line": "23 of 38, 255 yards, 2 TD, 0 INT",
+        "team": "Carolina Panthers",
+        "name": "Bryce Young"
+      },
+      {
+        "stat_line": "14 carries, 55 yards, 1 TD",
+        "team": "Minnesota Vikings",
+        "name": "Jordan Mason"
+      },
+      {
+        "stat_line": "11 carries, 56 yards; 2 receptions, 32 yards, 1 receiving TD",
+        "team": "Minnesota Vikings",
+        "name": "Aaron Jones"
+      }
+    ],
+    "home_record_after": "9-3",
+    "tough_day": [
+      {
+        "stat_line": "285 total yards; 2-for-10 on third down; 0 points in the first half",
+        "team": "Carolina Panthers",
+        "name": "Carolina Panthers offense"
+      }
+    ],
+    "away_record_after": "6-6",
+    "home_team": "Minnesota Vikings",
+    "home_score": 30
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL game summary lists the Panthers' and Vikings' quarter-by-quarter totals and final scores, establishing that this matchup reached a completed result.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Carolina Panthers 0 0 3 14 0 17 HOME: Minnesota Vikings 10 10 7 3 0 30 **1 2 3 4 OT Total**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game summary identifies Carolina Panthers as the visiting team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Carolina Panthers 0 0 3 14 0 17"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The NFL scoring summary gives the scoring descriptions, quarter, and time for the touchdowns, including the Jefferson, Mason, Jones, McMillan, and Waller scores.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home** Vikings W.Reichard 41 yd. Field Goal (9-61, 5:28) 0 3 1 9:32 Vikings J.Jefferson 64 yd. pass from K.Cousins (W.Reichard kick) (7-91, 4:05) 0 10 1 2:38 Vikings J.Mason 1 yd. run (W.Reichard kick) (9-92, 3:57) 0 17 2 12:09 Vikings W.Reichard 45 yd. Field Goal (13-64, 4:23) 0 20 2 0:00 Panthers R.Fitzgerald 28 yd. Field Goal (8-55, 3:17) 3 20 3 11:43 Vikings A.Jones 23 yd. pass from K.Cousins (W.Reichard kick) (9-82, 5:13) 3 27 3 2:38 Panthers T.McMillan 15 yd. pass from B.Young (B.Young-T.McMillan pass) (11-79, 4:09) 11 27 4 13:29 Vikings W.Reichard 31 yd. Field Goal (11-59, 4:15) 11 30 4 9:14 Panthers D.Waller 6 yd. pass from B.Young (pass failed) (8-76, 2:40) 17 30 4 6:34"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official game summary lists Carolina's scoring by period and a total of 17.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Carolina Panthers 0 0 3 14 0 17"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap says Jefferson had a career-best 13 catches for 219 yards, Minnesota improved to 9-3, and Carolina's three-game winning streak ended with the Panthers at 6-6.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873106",
+          "excerpts": [
+            "Jefferson jump-started a breakthrough game for an underperforming unit with a career-high 13 catches for 219 yards, and the Vikings cruised to a 30-17 victory over the [](https://apnews.com/hub/carolina-panthers) [Carolina ... \u201cI was definitely telling everybody this week, \u2018I\u2019m feeling like myself again,'\u201d Jefferson said. Jefferson had a 64-yard catch-and-run for a touchdown in the first quarter to cap a 91-yard drive and send Cousins and the Vikings (9-3) surging into the stretch run of the regular season. ... [Bryce Young](http://www.espn.com/nfl/player/_/id/4685720/bryce-young) saved 232 of his 255 passing yards for the second half, when touchdown passes to [Tetairoa McMillan](http://www.espn.com/nfl/player/_/id/4685472/tetairoa-mcmillan) and [Darren Waller](http://www.espn.com/nfl/player/_/id/2576925/darren-waller) gave the Panthers (6-6) some life,",
+            "Cousins went 28 for 42 for 382 yards, two scores and one interception near midfield that the Panthers merely turned into their fourth punt on four lifeless first-half possessions. ... [Jordan Mason](http://www.espn.com/nfl/player/_/id/4360569/jordan-mason) had 14 carries for 55 yards and a touchdown, and Aaron Jones totaled 88 yards on 13 touches, including a 23-yard score on a third-and-long catch over the middle he ended with a dive into the end zone. ... Three straight kneel-downs by Cousins to drain the clock pushed the Vikings under the 500-yard mark, and Jefferson\u2019s ill-fated attempt to run for more room on a well-covered screen in the fourth quarter cost him his career-best yardage total with a 5-yard loss. ... \u201cWe always want him as our best player to have a big impact on the game,\u201d O\u2019Connell said. \u201cWhen you have a day like that on offense, you\u2019re thinking he probably did.\u201d Vikings sweep the South"
+          ],
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The NFL individual statistics provide passing, rushing, and receiving figures for both teams. The recap gives the players' full names and highlights Jefferson's receiving total and Jones's scoring contribution.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "C.Hubbard 51 4.6 0 11 8 A.Jones 56 5.1 0 11 15 J.Brooks 4 2.0 0 2 3 J.Mason 55 3.9 1 14 20 T.Felton 22 22.0 0 1 22 K.Cousins 4 0.7 0 6 4 13 55 4.2 8 0 Total 32 137 4.3 22 1 Total **PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** B.Young 255 2 38 23 3/25 0 98.0 K.Cousins 382 2 42 28 2/20 1 101.5 **64** 43 42 382 2 28 2/20 1 101.5 23 255 2 38 3/25 0 98.0 Total Total 64 43 **PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR** T.McMillan 94 18.8 1 5 10 J.Jefferson 219 16.8 1 13 19 **64** 43 C.Hubbard 41 10.3 0 4 6 T.Hockenson 68 17.0 0 4 4 24 21 T.Tremble 40 10.0 0 4 5 J.Addison 21 5.3 0 4 5 10 15 D.Waller 31 10.3 1 3 3 T.Felton 33 11.0 0 3 3 18 17 M.Evans 27 13.5 0 2 2 A.Jones 32 16.0 1 2 3 **23** 23"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873106",
+          "excerpts": [
+            "Jefferson jump-started a breakthrough game for an underperforming unit with a career-high 13 catches for 219 yards, and the Vikings cruised to a 30-17 victory over the [](https://apnews.com/hub/carolina-panthers) [Carolina ... \u201cI was definitely telling everybody this week, \u2018I\u2019m feeling like myself again,'\u201d Jefferson said. Jefferson had a 64-yard catch-and-run for a touchdown in the first quarter to cap a 91-yard drive and send Cousins and the Vikings (9-3) surging into the stretch run of the regular season. ... [Bryce Young](http://www.espn.com/nfl/player/_/id/4685720/bryce-young) saved 232 of his 255 passing yards for the second half, when touchdown passes to [Tetairoa McMillan](http://www.espn.com/nfl/player/_/id/4685472/tetairoa-mcmillan) and [Darren Waller](http://www.espn.com/nfl/player/_/id/2576925/darren-waller) gave the Panthers (6-6) some life, but the NFC South leaders doomed their three-game winning streak with a 20-0 halftime deficit against a team they could face again in the wild-card round of the playoffs. ... Cousins went 28 for 42 for 382 yards, two scores and one interception near midfield that the Panthers merely turned into their fourth punt on four lifeless first-half possessions. ... [Jordan Mason](http://www.espn.com/nfl/player/_/id/4360569/jordan-mason) had 14 carries for 55 yards and a touchdown, and Aaron Jones totaled 88 yards on 13 touches, including a 23-yard score on a third-and-long catch"
+          ],
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final-score display lists Minnesota at 9-3 after the game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game?gameId=401873106",
+          "excerpts": [
+            "6-6 , 4-3 Away\n\n17\n\n6-6 , 4-3 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Panthers](https://www.espn.com/nfl/team/_/name/car/carolina-panthers) CAR |0 |0 |3 |14 |17 |\n|[Vikings](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings) MIN |10 |10 |7 |3 |30 |\n\n[](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings)\n\n[Minnesota Vikings Vikings MIN](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings)\n\n9-3 , 5-1 Home\n\n30\n\n9-3 , 5-1 Home\n\n# Carolina Panthers @ Minnesota Vikings\n\n* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873106/panthers-vikings)"
+          ],
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The team statistics show Carolina had 285 total yards and converted 2 of 10 third downs; the official score by quarter shows the Panthers scored zero in the first half.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Panthers Vikings** 19 28 **TOTAL FIRST DOWNS** 4 10 By Rushing 15 17 By Passing 0 1 By Penalty 2-10-20.0% 8-15-53.3% **THIRD DOWN EFFICIENCY** 1-2-50.0% 1-1-100.0% **FOURTH DOWN EFFICIENCY** 285 499 **TOTAL NET YARDS**",
+            "VISITOR: Carolina Panthers 0 0 3 14 0 17 HOME: Minnesota Vikings 10 10 7 3 0 30 **1 2 3 4 OT Total**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final-score display lists Carolina at 6-6 after the game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game?gameId=401873106",
+          "excerpts": [
+            "6-6 , 4-3 Away\n\n17\n\n6-6 , 4-3 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Panthers](https://www.espn.com/nfl/team/_/name/car/carolina-panthers) CAR |0 |0 |3 |14 |17 |\n|[Vikings](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings) MIN |10 |10 |7 |3 |30 |\n\n[](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings)\n\n[Minnesota Vikings Vikings MIN](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings)\n\n9-3 , 5-1 Home\n\n30\n\n9-3 , 5-1 Home\n\n# Carolina Panthers @ Minnesota Vikings\n\n* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873106/panthers-vikings)"
+          ],
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game summary identifies Minnesota Vikings as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Minnesota Vikings 10 10 7 3 0 30"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official game summary lists Minnesota's scoring by period and a total of 30.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Minnesota Vikings 10 10 7 3 0 30"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records Jefferson's 64-yard touchdown reception in the first quarter; the recap identifies the receiver and passer by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Vikings J.Jefferson 64 yd. pass from K.Cousins (W.Reichard kick) (7-91, 4:05) 0 10 1 2:38"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873106",
+          "excerpts": [
+            "Jefferson had a 64-yard catch-and-run for a touchdown in the first quarter to cap a 91-yard drive and send Cousins and the Vikings (9-3) surging into the stretch run of the regular season."
+          ],
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records Mason's 1-yard touchdown run in the second quarter, and the recap supplies his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Vikings J.Mason 1 yd. run (W.Reichard kick) (9-92, 3:57) 0 17 2 12:09"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873106",
+          "excerpts": [
+            "Jordan Mason](http://www.espn.com/nfl/player/_/id/4360569/jordan-mason) had 14 carries for 55 yards and a touchdown, and Aaron Jones totaled 88 yards on 13 touches, including a 23-yard score on a third-and-long catch"
+          ],
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records the Vikings' 23-yard touchdown pass to Jones in the third quarter; the recap names Aaron Jones and describes his receiving score.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Vikings A.Jones 23 yd. pass from K.Cousins (W.Reichard kick) (9-82, 5:13) 3 27 3 2:38"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873106",
+          "excerpts": [
+            "Jordan Mason](http://www.espn.com/nfl/player/_/id/4360569/jordan-mason) had 14 carries for 55 yards and a touchdown, and Aaron Jones totaled 88 yards on 13 touches, including a 23-yard score on a third-and-long catch"
+          ],
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary and play-by-play record McMillan's 15-yard touchdown and successful two-point conversion; the recap identifies Young and McMillan by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Panthers T.McMillan 15 yd. pass from B.Young (B.Young-T.McMillan pass) (11-79, 4:09) 11 27 4 13:29",
+            "**(13:34) (No Huddle, Shotgun) B.Young pass short left to T.McMillan for 15 yards, TOUCHDOWN.** 1-10-MIN 15 P14 TWO-POINT CONVERSION ATTEMPT. B.Young pass to T.McMillan is complete. ATTEMPT SUCCEEDS. Timeout at 13:29."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873106",
+          "excerpts": [
+            "Bryce Young](http://www.espn.com/nfl/player/_/id/4685720/bryce-young) saved 232 of his 255 passing yards for the second half, when touchdown passes to [Tetairoa McMillan](http://www.espn.com/nfl/player/_/id/4685472/tetairoa-mcmillan) and [Darren Waller](http://www.espn.com/nfl/player/_/id/2576925/darren-waller) gave the Panthers (6-6) some life,"
+          ],
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary and play-by-play record the six-yard touchdown pass to Waller and the failed two-point attempt; the recap supplies the players' full names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Panthers D.Waller 6 yd. pass from B.Young (pass failed) (8-76, 2:40) 17 30 4 6:34",
+            "**(6:38) (Shotgun) B.Young pass short middle to D.Waller for 6 yards, TOUCHDOWN [J.Golday].** 2-6-MIN 6 P18 TWO-POINT CONVERSION ATTEMPT. B.Young pass to D.Waller is incomplete. ATTEMPT FAILS. Timeout #1 by MIN at 06:34."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873106",
+          "excerpts": [
+            "Bryce Young](http://www.espn.com/nfl/player/_/id/4685720/bryce-young) saved 232 of his 255 passing yards for the second half, when touchdown passes to [Tetairoa McMillan](http://www.espn.com/nfl/player/_/id/4685472/tetairoa-mcmillan) and [Darren Waller](http://www.espn.com/nfl/player/_/id/2576925/darren-waller) gave the Panthers (6-6) some life,"
+          ],
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The individual-statistics table records Jefferson's 13 receptions, 219 yards, and one touchdown; the recap confirms those totals and his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "T.McMillan 94 18.8 1 5 10 J.Jefferson 219 16.8 1 13 19 **64** 43"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873106",
+          "excerpts": [
+            "Jefferson jump-started a breakthrough game for an underperforming unit with a career-high 13 catches for 219 yards"
+          ],
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The passing statistics list Cousins with 28 completions on 42 attempts, 382 yards, two touchdowns, and one interception; the recap identifies him as Cousins.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "B.Young 255 2 38 23 3/25 0 98.0 K.Cousins 382 2 42 28 2/20 1 101.5 **64** 43"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873106",
+          "excerpts": [
+            "Cousins went 28 for 42 for 382 yards, two scores and one interception"
+          ],
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The passing statistics list Young with 23 completions on 38 attempts, 255 yards, two touchdowns, and no interceptions; the recap gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "B.Young 255 2 38 23 3/25 0 98.0 K.Cousins 382 2 42 28 2/20 1 101.5 **64** 43"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873106",
+          "excerpts": [
+            "Bryce Young](http://www.espn.com/nfl/player/_/id/4685720/bryce-young) saved 232 of his 255 passing yards for the second half, when touchdown passes to [Tetairoa McMillan](http://www.espn.com/nfl/player/_/id/4685472/tetairoa-mcmillan) and [Darren Waller](http://www.espn.com/nfl/player/_/id/2576925/darren-waller) gave the Panthers (6-6) some life,"
+          ],
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The rushing statistics list Mason with 14 carries, 55 yards, and one touchdown; the recap spells out his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "J.Brooks 4 2.0 0 2 3 J.Mason 55 3.9 1 14 20"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873106",
+          "excerpts": [
+            "Jordan Mason](http://www.espn.com/nfl/player/_/id/4360569/jordan-mason) had 14 carries for 55 yards and a touchdown, and Aaron Jones totaled 88 yards on 13 touches, including a 23-yard score on a third-and-long catch"
+          ],
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The rushing and receiving statistics show Jones had 56 rushing yards and 32 receiving yards with a receiving touchdown; the recap states that his total was 88 yards on 13 touches and identifies him by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "C.Hubbard 51 4.6 0 11 8 A.Jones 56 5.1 0 11 15",
+            "M.Evans 27 13.5 0 2 2 A.Jones 32 16.0 1 2 3 **23** 23"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873106",
+          "excerpts": [
+            "Jordan Mason](http://www.espn.com/nfl/player/_/id/4360569/jordan-mason) had 14 carries for 55 yards and a touchdown, and Aaron Jones totaled 88 yards on 13 touches, including a 23-yard score on a third-and-long catch"
+          ],
+          "title": "Vikings 30-17 Panthers (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The team-statistics table shows Carolina's 285 total yards and 2-for-10 third-down efficiency, while the quarter-by-quarter score shows zero first-half points.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac017212-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Panthers Vikings** 19 28 **TOTAL FIRST DOWNS** 4 10 By Rushing 15 17 By Passing 0 1 By Penalty 2-10-20.0% 8-15-53.3% **THIRD DOWN EFFICIENCY** 1-2-50.0% 1-1-100.0% **FOURTH DOWN EFFICIENCY** 285 499 **TOTAL NET YARDS**",
+            "VISITOR: Carolina Panthers 0 0 3 14 0 17 HOME: Minnesota Vikings 10 10 7 3 0 30 **1 2 3 4 OT Total**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "219 yards for Justin Jefferson lit up Minnesota! He snagged 13 passes, a career high, as the Vikings beat the Panthers 30-17. Kirk Cousins zipped a 64-yard touchdown pass to Jefferson. Jordan Mason rumbled in to make it 17-0. Bryce Young led a determined Carolina push with 2 touchdown passes. But Minnesota held on and moved to 9-3, while Carolina fell to 6-6.",
+    "big_words": [
+      {
+        "word": "determined",
+        "definition": "Trying hard and not giving up.",
+        "example": "Mateo was determined to make his science project volcano bubble."
+      }
+    ],
+    "opener": "Start with a striking number from the facts (yards, points, a streak, a record).",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1270,
+        "output": 136
+      }
+    ]
+  }
+}

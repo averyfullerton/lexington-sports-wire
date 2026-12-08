@@ -1,0 +1,451 @@
+{
+  "run_id": "trun_bd5aff7f279040eab4eacb4db5d46d6b",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 177.4,
+  "input": {
+    "away_team": "Texas Tech Red Raiders",
+    "home_team": "Utah Utes",
+    "game_date": "2026-12-04",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Texas Tech Red Raiders",
+    "key_plays": [
+      "Q2: John Curry returned an interception 27 yards for a touchdown, giving Texas Tech a 17-7 lead.",
+      "Q3 1:48: Kenny Johnson caught Thomas Castellanos\u2019 29-yard touchdown pass to extend Texas Tech\u2019s lead to 33-14.",
+      "Q3 1:15: Braden Pegan caught a 25-yard touchdown pass from Devon Dampier, cutting the deficit to 33-21.",
+      "Q4 8:15: Devon Dampier ran for a 1-yard touchdown, bringing Utah within 33-28.",
+      "Q4 0:03: Devon Dampier threw a 5-yard touchdown pass to Wayshawn Parker; Utah\u2019s two-point conversion failed, leaving the final at 34-33."
+    ],
+    "away_score": 33,
+    "storyline": "Utah rallied from a 19-point deficit to win the Big 12 Championship, preserving its undefeated season and finishing 13-0. It was Utah\u2019s first Big 12 title and the seventh different champion in seven seasons.",
+    "top_performers": [
+      {
+        "stat_line": "23/40, 401 yards, 4 TD, 1 INT",
+        "team": "Utah Utes",
+        "name": "Devon Dampier"
+      },
+      {
+        "stat_line": "10 receptions, 244 yards, 2 TD",
+        "team": "Utah Utes",
+        "name": "Braden Pegan"
+      },
+      {
+        "stat_line": "17/33, 206 yards, 3 TD, 0 INT; 17 carries, 77 yards",
+        "team": "Texas Tech Red Raiders",
+        "name": "Thomas Castellanos"
+      }
+    ],
+    "home_record_after": "13-0",
+    "tough_day": [
+      {
+        "stat_line": "Three three-and-outs on its three fourth-quarter drives; minus-2 yards in the quarter",
+        "team": "Texas Tech Red Raiders",
+        "name": "Texas Tech offense"
+      }
+    ],
+    "away_record_after": "11-2",
+    "home_team": "Utah Utes",
+    "home_score": 34
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The scorecard marks the Texas Tech\u2013Utah matchup final and displays the completed score, establishing that the game was played to a final score.",
+      "citations": [
+        {
+          "url": "https://espndeportes.espn.com/futbol-americano/colegial/juego/_/juegoId/401869533/texas-tech-utah",
+          "excerpts": [
+            "31\n\nF\n\n[Full Scoreboard \u00bb](http://espndeportes.espn.com/futbol-americano/colegial/resultados)\n\n9\n\nTexas Tech Red Raiders Texas Tech TTU\n\n11-2\n\n33\n\n11-2\n\nF\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|Texas Tech TTU |10 |10 |13 |0 |33 |\n|Utah UTAH |0 |14 |7 |13 |34 |\n\n2\n\nUtah Utes Utah UTAH\n\n13-0\n\n34\n\n13-0\n\n# Utah Utes vs Texas Tech Red Raiders"
+          ],
+          "title": "Utah 34-33 Texas Tech (4 de Dic., 2026) Resultado Final - ESPN DEPORTES"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The final scorecard identifies Texas Tech Red Raiders as one of the teams in the matchup.",
+      "citations": [
+        {
+          "url": "https://espndeportes.espn.com/futbol-americano/colegial/juego/_/juegoId/401869533/texas-tech-utah",
+          "excerpts": [
+            "31\n\nF\n\n[Full Scoreboard \u00bb](http://espndeportes.espn.com/futbol-americano/colegial/resultados)\n\n9\n\nTexas Tech Red Raiders Texas Tech TTU\n\n11-2\n\n33\n\n11-2\n\nF\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|Texas Tech TTU |10 |10 |13 |0 |33 |\n|Utah UTAH |0 |14 |7 |13 |34 |\n\n2\n\nUtah Utes Utah UTAH\n\n13-0\n\n34\n\n13-0\n\n# Utah Utes vs Texas Tech Red Raiders"
+          ],
+          "title": "Utah 34-33 Texas Tech (4 de Dic., 2026) Resultado Final - ESPN DEPORTES"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The game coverage identifies Curry\u2019s interception return, the third-quarter Texas Tech and Utah touchdown sequence, Dampier\u2019s fourth-quarter rushing score, and the final Parker touchdown pass with the failed conversion.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/college-football/recap/_/gameId/401869533",
+          "excerpts": [
+            "Texas Tech got its Big 12-record sixth interception return for a touchdown this season when linebacker [John Curry](http://www.espn.com/college-football/player/_/id/4908551/john-curry) went 27 yards for a 17-7 lead after defensive end [Adam Trick](http://www.espn.com/college-football/player/_/id/4819260/adam-trick) deflected Dampier\u2019s pass at the line."
+          ],
+          "title": "Utah 34-33 Texas Tech (5 Dec, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401869533",
+          "excerpts": [
+            "Castellanos threw TDs to running back J\u2019Koby Williams (22 yards) and [Kenny Johnson](http://www.espn.com/college-football/player/_/id/2982052/kenny-johnson) (29) in the third quarter to put Red Raiders up 33-14."
+          ],
+          "title": "Utah 34-33 Texas Tech (Dec 4, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah",
+          "excerpts": [
+            "Stone Harrington 49 Yd Field Goal\n\n12 plays, 45 yards, 4:46\n\n3rd Quarter\n\nTouchdown\n\n10:10 - 3rd\n\n26\n\nTTU\n\n14\n\nUTAH\n\nJ'Koby Williams 22 Yd pass from Thomas Castellanos (Two-Point Run Conversion Failed)\n\n4 plays, 45 yards, 1:35\n\nTouchdown\n\n1:48 - 3rd\n\n33\n\nTTU\n\n14\n\nUTAH\n\nKenny Johnson 29 Yd pass from Thomas Castellanos (Stone Harrington Kick)\n\n9 plays, 72 yards, 3:43\n\nTouchdown\n\n1:15 - 3rd\n\n33\n\nTTU"
+          ],
+          "title": "Utah 34-33 Texas Tech (Dec 4, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401869533",
+          "excerpts": [
+            "J'Koby Williams 22 Yd pass from Thomas Castellanos (Two-Point Run Conversion Failed)\n\n4 plays, 45 yards, 1:35\n\nTouchdown\n\n1:48 - 3rd\n\n33\n\nTTU\n\n14\n\nUTAH\n\nKenny Johnson 29 Yd pass from Thomas Castellanos (Stone Harrington Kick)\n\n9 plays, 72 yards, 3:43\n\nTouchdown\n\n1:15 - 3rd\n\n33\n\nTTU\n\n21\n\nUTAH\n\nBraden Pegan 25 Yd pass from Devon Dampier (Dillon Curtis Kick)\n\n2 plays, 75 yards, 0:33\n\n4th Quarter\n\nTouchdown\n\n8:15 - 4th\n\n33\n\nTTU\n\n28\n\nUTAH\n\nDevon Dampier 1 Yd Run (Dillon Curtis Kick)"
+          ],
+          "title": "Utah 34-33 Texas Tech (Dec 4, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401869533",
+          "excerpts": [
+            "Utah cut it to 33-28 on Dampier\u2019s 1-yard keeper with 8:15 left, part of an 87-yard, eight-play drive when Pegan had back-to-back catches of 21 and 38 yards."
+          ],
+          "title": "Utah 34-33 Texas Tech (Dec 4, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://africa.espn.com/college-football/playbyplay/_/gameId/401869533",
+          "excerpts": [
+            "(0:09 - 4th) Timeout Utah, clock 00:09\n\n5-yd Touchdown Pass\n\n0:03 - 4th\n\nWayshawn Parker 5 Yd pass from Devon Dampier (Two-Point Run Conversion Failed)\n\n3rd & Goal at TTU 5\n\nEnd of Game"
+          ],
+          "title": "Utah 34-33 Texas Tech (5 Dec, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final scorecard lists Texas Tech with 33 points.",
+      "citations": [
+        {
+          "url": "https://espndeportes.espn.com/futbol-americano/colegial/juego/_/juegoId/401869533/texas-tech-utah",
+          "excerpts": [
+            "31\n\nF\n\n[Full Scoreboard \u00bb](http://espndeportes.espn.com/futbol-americano/colegial/resultados)\n\n9\n\nTexas Tech Red Raiders Texas Tech TTU\n\n11-2\n\n33\n\n11-2\n\nF\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|Texas Tech TTU |10 |10 |13 |0 |33 |\n|Utah UTAH |0 |14 |7 |13 |34 |\n\n2\n\nUtah Utes Utah UTAH\n\n13-0\n\n34\n\n13-0\n\n# Utah Utes vs Texas Tech Red Raiders"
+          ],
+          "title": "Utah 34-33 Texas Tech (4 de Dic., 2026) Resultado Final - ESPN DEPORTES"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap describes Utah\u2019s rally from 33-14, says it preserved the undefeated season, and reports that Utah became the seventh different Big 12 champion in seven seasons; game coverage identifies the win as Utah\u2019s first Big 12 title.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50690581/utah-preserves-perfect-season-wins-big-12-title-texas-tech",
+          "excerpts": [
+            "Dampier rallied the Utes from a 33-14 deficit and needed nearly every second on the clock to do it, finding [Wayshawn Parker](https://www.espn.com/college-football/player/_/id/5173431/wayshawn-parker) for the go-ahead touchdown with three seconds remaining to seal a 34-33 win. It was the largest comeback in Big 12 championship game history and preserved Utah's undefeated season."
+          ],
+          "title": "Utah preserves perfect season, wins Big 12 title over Texas Tech - ESPN"
+        },
+        {
+          "url": "https://africa.espn.com/college-football/recap/_/gameId/401869533",
+          "excerpts": [
+            "The Utes, the seventh school to win the Big 12 in seven seasons, went 69 yards on 13 plays, including a 25-yard run by Dampier and a fourth-and-8 conversion, to make the 25th and final Big 12 championship game a classic."
+          ],
+          "title": "Utah 34-33 Texas Tech (5 Dec, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401869533",
+          "excerpts": [
+            "# Utah, Devon Dampier rally for 34-33 win over Texas Tech on TD with 2 seconds left for Big 12 title\n\n* * *"
+          ],
+          "title": "Utah 34-33 Texas Tech (Dec 4, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The game-specific player statistics show Dampier\u2019s 401 passing yards and four touchdown passes, Pegan\u2019s 244 receiving yards and two touchdowns, and Castellanos\u2019 passing and rushing production.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5105849/devon-dampier",
+          "excerpts": [
+            "|Sat 12/5 |vs 9 [TTU](https://www.espn.com/college-football/team/_/id/2641/texas-tech-red-raiders \"Team - Texas Tech Red Raiders\") |[W 34-33](https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah) |23 |40 |401 |57\\.5 |10\\.0 |4 |1 |50 |7 |169\\.7 |79\\.8 |\n|Edward Jones Big 12 Championship | | | | | | | | | |"
+          ],
+          "title": "Devon Dampier - Utah Utes Quarterback - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/4869422/braden-pegan",
+          "excerpts": [
+            "[9 Texas Tech 11-2 33 Final 2 Utah 13-0 34](https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah \"Game Summary\")\n\n## YDS/R\n\n* 24\\.4\n\n## Rec. Yards\n\n* 244\n\n## Receptions\n\n* 10\n\n## Receiving Touchdowns\n\n* 2"
+          ],
+          "title": "Braden Pegan - Utah Utes Wide Receiver - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/gamelog/_/id/4773919/thomas-castellanos",
+          "excerpts": [
+            "|Sat 12/5 |vs 2 [UTAH](https://www.espn.com/college-football/team/_/id/254/utah-utes \"Team - Utah Utes\") |[L 34-33](https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah) |17 |33 |206 |51\\.5 |3 |0 |43 |3 |134\\.0 |83\\.2 |17 |77 |4\\.5 |0 |37 |"
+          ],
+          "title": "Thomas Castellanos 2026 Stats per Game - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The game record information lists Utah at 13-0 after the championship game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401869533",
+          "excerpts": [
+            "(11-2)\n\n(11-2, 4-1 Away)\n\no56.5\n\n\\-110\n\n\\+1.5\n\n\\-112\n\no62.5\n\n\\-108\n\n\\+100\n\n[Utah Utes UTAH UTAH](https://www.espn.com/college-football/team/_/id/254/utah-utes)\n\n(13-0)\n\n(13-0, 7-0 Home)\n\n\\-2.5\n\n\\-110\n\n\\-1.5\n\n\\-108\n\nu62.5\n\n\\-112\n\n\\-120\n\n[See More Odds](https://sportsbook.draftkings.com/)\n\n## Game Information\n\n#### 1:00 AM, December 5, 2026\n\n#### AT&T Stadium\n\nArlington, TX\n\n#### Attendance: 63,416"
+          ],
+          "title": "Utah 34-33 Texas Tech (Dec 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The report says Texas Tech went three-and-out on all three fourth-quarter drives and finished the quarter with minus-two yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50690422/texas-tech-confident-top-8-cfp-seed-awaits-loss-utah",
+          "excerpts": [
+            "I hope the committee definitely looks at that and looks at the entire year, body of work.\"\n\nTexas Tech went three-and-out on all three of its fourth-quarter drives and finished with minus-two yards in the quarter."
+          ],
+          "title": "Texas Tech confident top-8 CFP seed awaits after loss to Utah - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The game record information lists Texas Tech at 11-2 after the championship game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401869533",
+          "excerpts": [
+            "(11-2)\n\n(11-2, 4-1 Away)\n\no56.5\n\n\\-110\n\n\\+1.5\n\n\\-112\n\no62.5\n\n\\-108\n\n\\+100\n\n[Utah Utes UTAH UTAH](https://www.espn.com/college-football/team/_/id/254/utah-utes)\n\n(13-0)\n\n(13-0, 7-0 Home)\n\n\\-2.5\n\n\\-110\n\n\\-1.5\n\n\\-108\n\nu62.5\n\n\\-112\n\n\\-120\n\n[See More Odds](https://sportsbook.draftkings.com/)\n\n## Game Information\n\n#### 1:00 AM, December 5, 2026\n\n#### AT&T Stadium\n\nArlington, TX\n\n#### Attendance: 63,416"
+          ],
+          "title": "Utah 34-33 Texas Tech (Dec 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The scorecard names the home-listed opponent as the Utah Utes.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah",
+          "excerpts": [
+            "[Utah Utes Utah UTAH](https://www.espn.com/college-football/team/_/id/254/utah-utes)\n\n13-0\n\n34\n\n13-0\n\n# Utah Utes vs Texas Tech Red Raiders"
+          ],
+          "title": "Utah 34-33 Texas Tech (Dec 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final scorecard lists Utah with 34 points.",
+      "citations": [
+        {
+          "url": "https://espndeportes.espn.com/futbol-americano/colegial/juego/_/juegoId/401869533/texas-tech-utah",
+          "excerpts": [
+            "31\n\nF\n\n[Full Scoreboard \u00bb](http://espndeportes.espn.com/futbol-americano/colegial/resultados)\n\n9\n\nTexas Tech Red Raiders Texas Tech TTU\n\n11-2\n\n33\n\n11-2\n\nF\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|Texas Tech TTU |10 |10 |13 |0 |33 |\n|Utah UTAH |0 |14 |7 |13 |34 |\n\n2\n\nUtah Utes Utah UTAH\n\n13-0\n\n34\n\n13-0\n\n# Utah Utes vs Texas Tech Red Raiders"
+          ],
+          "title": "Utah 34-33 Texas Tech (4 de Dic., 2026) Resultado Final - ESPN DEPORTES"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The recap states Curry returned the interception 27 yards for a touchdown and that Texas Tech led 17-7.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/college-football/recap/_/gameId/401869533",
+          "excerpts": [
+            "Texas Tech got its Big 12-record sixth interception return for a touchdown this season when linebacker [John Curry](http://www.espn.com/college-football/player/_/id/4908551/john-curry) went 27 yards for a 17-7 lead after defensive end [Adam Trick](http://www.espn.com/college-football/player/_/id/4819260/adam-trick) deflected Dampier\u2019s pass at the line."
+          ],
+          "title": "Utah 34-33 Texas Tech (5 Dec, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The recap identifies Johnson\u2019s 29-yard third-quarter touchdown catch as part of Texas Tech\u2019s scoring to reach a 33-14 lead; the game scoring sequence gives the 1:48 time.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401869533",
+          "excerpts": [
+            "Castellanos threw TDs to running back J\u2019Koby Williams (22 yards) and [Kenny Johnson](http://www.espn.com/college-football/player/_/id/2982052/kenny-johnson) (29) in the third quarter to put Red Raiders up 33-14."
+          ],
+          "title": "Utah 34-33 Texas Tech (Dec 4, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah",
+          "excerpts": [
+            "Stone Harrington 49 Yd Field Goal\n\n12 plays, 45 yards, 4:46\n\n3rd Quarter\n\nTouchdown\n\n10:10 - 3rd\n\n26\n\nTTU\n\n14\n\nUTAH\n\nJ'Koby Williams 22 Yd pass from Thomas Castellanos (Two-Point Run Conversion Failed)\n\n4 plays, 45 yards, 1:35\n\nTouchdown\n\n1:48 - 3rd\n\n33\n\nTTU\n\n14\n\nUTAH\n\nKenny Johnson 29 Yd pass from Thomas Castellanos (Stone Harrington Kick)\n\n9 plays, 72 yards, 3:43\n\nTouchdown\n\n1:15 - 3rd\n\n33\n\nTTU"
+          ],
+          "title": "Utah 34-33 Texas Tech (Dec 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring sequence lists Pegan\u2019s 25-yard touchdown reception at 1:15 of the third quarter, making the score 33-21.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401869533",
+          "excerpts": [
+            "J'Koby Williams 22 Yd pass from Thomas Castellanos (Two-Point Run Conversion Failed)\n\n4 plays, 45 yards, 1:35\n\nTouchdown\n\n1:48 - 3rd\n\n33\n\nTTU\n\n14\n\nUTAH\n\nKenny Johnson 29 Yd pass from Thomas Castellanos (Stone Harrington Kick)\n\n9 plays, 72 yards, 3:43\n\nTouchdown\n\n1:15 - 3rd\n\n33\n\nTTU\n\n21\n\nUTAH\n\nBraden Pegan 25 Yd pass from Devon Dampier (Dillon Curtis Kick)\n\n2 plays, 75 yards, 0:33\n\n4th Quarter\n\nTouchdown\n\n8:15 - 4th\n\n33\n\nTTU\n\n28\n\nUTAH\n\nDevon Dampier 1 Yd Run (Dillon Curtis Kick)"
+          ],
+          "title": "Utah 34-33 Texas Tech (Dec 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The recap states that Dampier\u2019s 1-yard keeper with 8:15 remaining cut Texas Tech\u2019s lead to 33-28.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401869533",
+          "excerpts": [
+            "Utah cut it to 33-28 on Dampier\u2019s 1-yard keeper with 8:15 left, part of an 87-yard, eight-play drive when Pegan had back-to-back catches of 21 and 38 yards."
+          ],
+          "title": "Utah 34-33 Texas Tech (Dec 4, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play records Parker\u2019s 5-yard touchdown catch at 0:03 of the fourth quarter and the failed two-point run conversion.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/college-football/playbyplay/_/gameId/401869533",
+          "excerpts": [
+            "(0:09 - 4th) Timeout Utah, clock 00:09\n\n5-yd Touchdown Pass\n\n0:03 - 4th\n\nWayshawn Parker 5 Yd pass from Devon Dampier (Two-Point Run Conversion Failed)\n\n3rd & Goal at TTU 5\n\nEnd of Game"
+          ],
+          "title": "Utah 34-33 Texas Tech (5 Dec, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "Dampier\u2019s game line lists 23 completions in 40 attempts for 401 yards, four touchdowns, and one interception.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/5105849/devon-dampier",
+          "excerpts": [
+            "|Sat 12/5 |vs 9 [TTU](https://www.espn.com/college-football/team/_/id/2641/texas-tech-red-raiders \"Team - Texas Tech Red Raiders\") |[W 34-33](https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah) |23 |40 |401 |57\\.5 |10\\.0 |4 |1 |50 |7 |169\\.7 |79\\.8 |\n|Edward Jones Big 12 Championship | | | | | | | | | |"
+          ],
+          "title": "Devon Dampier - Utah Utes Quarterback - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "Pegan\u2019s game statistics list 10 receptions for 244 yards and two receiving touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/4869422/braden-pegan",
+          "excerpts": [
+            "[9 Texas Tech 11-2 33 Final 2 Utah 13-0 34](https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah \"Game Summary\")\n\n## YDS/R\n\n* 24\\.4\n\n## Rec. Yards\n\n* 244\n\n## Receptions\n\n* 10\n\n## Receiving Touchdowns\n\n* 2"
+          ],
+          "title": "Braden Pegan - Utah Utes Wide Receiver - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "Castellanos\u2019 game line lists 17 completions in 33 attempts for 206 yards and three touchdowns, plus 17 carries for 77 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/gamelog/_/id/4773919/thomas-castellanos",
+          "excerpts": [
+            "|Sat 12/5 |vs 2 [UTAH](https://www.espn.com/college-football/team/_/id/254/utah-utes \"Team - Utah Utes\") |[L 34-33](https://www.espn.com/college-football/game/_/gameId/401869533/texas-tech-utah) |17 |33 |206 |51\\.5 |3 |0 |43 |3 |134\\.0 |83\\.2 |17 |77 |4\\.5 |0 |37 |"
+          ],
+          "title": "Thomas Castellanos 2026 Stats per Game - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The report gives the offense\u2019s three fourth-quarter three-and-outs and minus-two-yard total for the quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50690422/texas-tech-confident-top-8-cfp-seed-awaits-loss-utah",
+          "excerpts": [
+            "I hope the committee definitely looks at that and looks at the entire year, body of work.\"\n\nTexas Tech went three-and-out on all three of its fourth-quarter drives and finished with minus-two yards in the quarter."
+          ],
+          "title": "Texas Tech confident top-8 CFP seed awaits after loss to Utah - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_score",
+      "away_team",
+      "game_was_played",
+      "home_record_after",
+      "home_score",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Devon Dampier zips a 5-yard touchdown pass to Wayshawn Parker with 3 seconds left! No. 2 Utah tops No. 9 Texas Tech 34-33 in Arlington. Earlier, John Curry ran a pick-six 27 yards for Texas Tech. Utah trailed by 19 points, but Dampier sparked a comeback. He tossed a touchdown to Braden Pegan and ran for another. Utah's last touchdown sealed its first Big 12 title! The Utes stayed unbeaten and finished 13-0.",
+    "big_words": [
+      {
+        "word": "comeback",
+        "definition": "A win after being behind.",
+        "example": "Sofia made a comeback on her science project after her first model fell apart."
+      }
+    ],
+    "opener": "Start with the single biggest play, told as action, as if it is happening now.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1330,
+        "output": 158
+      }
+    ]
+  }
+}

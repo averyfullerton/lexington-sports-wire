@@ -1,0 +1,420 @@
+{
+  "run_id": "trun_64eebd575c4945058aeb352780d3eb9a",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 89.2,
+  "input": {
+    "away_team": "Los Angeles Chargers",
+    "home_team": "Tampa Bay Buccaneers",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Los Angeles Chargers",
+    "key_plays": [
+      "Q2 0:35: Bucky Irving caught a 16-yard touchdown pass from Baker Mayfield.",
+      "Q4 6:53: Baker Mayfield scored on a 1-yard rushing touchdown.",
+      "Q4 2:26: Bucky Irving ran 17 yards to the Chargers\u2019 34-yard line, helping seal the Buccaneers\u2019 win."
+    ],
+    "away_score": 12,
+    "storyline": "Tampa Bay snapped a three-game losing streak and improved to 4-8, keeping its NFC South hopes alive if the Panthers stumbled. The Chargers fell to 1-11 and were eliminated from postseason contention.",
+    "top_performers": [
+      {
+        "stat_line": "19 of 27, 234 yards, 1 pass TD, 0 INT; 7 carries, 20 yards, 1 rush TD",
+        "team": "Tampa Bay Buccaneers",
+        "name": "Baker Mayfield"
+      },
+      {
+        "stat_line": "30 carries, 85 yards; 3 receptions, 33 yards, 1 TD",
+        "team": "Tampa Bay Buccaneers",
+        "name": "Bucky Irving"
+      },
+      {
+        "stat_line": "6 receptions, 112 yards, 0 TD",
+        "team": "Los Angeles Chargers",
+        "name": "Ladd McConkey"
+      }
+    ],
+    "home_record_after": "4-8",
+    "tough_day": [
+      {
+        "stat_line": "17 of 28, 189 yards, 0 TD, 2 INT",
+        "team": "Los Angeles Chargers",
+        "name": "Justin Herbert"
+      }
+    ],
+    "away_record_after": "1-11",
+    "home_team": "Tampa Bay Buccaneers",
+    "home_score": 20
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary identifies the visitor and home teams, gives the final quarter-by-quarter totals, and lists the game date as Sunday, December 6, 2026.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac01664b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Los Angeles Chargers 3 0 3 6 0 12 HOME: Tampa Bay Buccaneers 3 10 0 7 0 20 **1 2 3 4 OT Total** Replay Official: Thompson, Bryant (0) **Game Day Weather** **Field Goals (made ( ) & missed)** **Scoring Plays** Paid Attendance: 60,742 Time: 2:56 Date: Sunday, 12/6/2026"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game summary labels Los Angeles as the visitor.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac01664b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Los Angeles Chargers 3 0 3 6 0 12"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official play-by-play records Irving\u2019s second-quarter touchdown reception, Mayfield\u2019s fourth-quarter rushing touchdown, and Irving\u2019s 17-yard run late in the game. The NFL recap identifies Irving by his full name and describes the late run as icing the win.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac01664b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Buccaneers B.Irving 16 yd. pass from B.Mayfield (C.McLaughlin kick) (10-65, 4:30) 3 13 2 0:35",
+            "(6:53) B.Mayfield up the middle for 1 yard, TOUCHDOWN.** 4-1-LAC 1 R20",
+            "(2:26) B.Irving left tackle to LAC 34 for 17 yards (T.Still)."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Mayfield led a second TD drive in the fourth quarter, and then it was finally Irving's time to shine, icing the one-score win with [a 17-yard run](https://www.nfl.com/videos/bucky-irving-makes-17-yard-sprint-through-chargers-defenders) right before the two-minute warning.",
+            "**NFL Research:** Bucky Irving led the Buccaneers with 30 carries for 85 rushing yards."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official game summary lists the Chargers as the visitor and gives their final total as 12.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac01664b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Los Angeles Chargers 3 0 3 6 0 12"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap says Tampa Bay\u2019s win snapped a three-game losing streak and left the 4-8 Buccaneers in the NFC South race if the Panthers stumbled. It also says the Chargers\u2019 11th loss, together with Cleveland\u2019s win, eliminated Los Angeles from postseason contention.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "SCORE 12 [Los Angeles Chargers 1-11](https://www.nfl.com/teams/los-angeles-chargers) SCORE 20 [Tampa Bay Buccaneers 4-8](https://www.nfl.com/teams/tampa-bay-buccaneers) **REWATCH:** [Chargers-Buccaneers on NFL+ Premium](https://www.nfl.com/plus/replays/2026/reg13/?campaign=nfl-nfl-ca-it-nu-3007807) [FULL BOX SCORE](https://www.nfl.com/games/chargers-at-buccaneers-2026-reg-13) _Jeremy Bergman's takeaways:_ **Bucs still sailing.** Six days removed from a Monday night defeat that nearly sank their playoff hopes, Tampa Bay rebounded with a much-needed win over the lowly Chargers. The victory snapped a three-game losing streak for the Buccaneers and kept them, at 4-8, in position for a run at the NFC South if the rival Panthers stumble down the stretch. ... The march killed the first half of the fourth quarter and resulted in [a fourth-and-goal TD](https://www.nfl.com/videos/baker-mayfield-channels-drew-brees-with-quick-leap-td-at-the-goal-line-on-fourth-down) , ending any hope of a Chargers comeback. ... The Chargers, once again \"led\" by a body-swapped [Justin Herbert](https://www.nfl.com/players/justin-herbert) , played not to lose on Sunday, kicking four field goals, including two in the second half from 34 yards or closer, but never sniffing the end zone. Los Angeles earned its 11th loss of the season, which coupled with the Browns' upset win over Cincinnati, mercifully eliminated the Chargers from postseason contention."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official statistical summary gives Mayfield\u2019s passing and rushing figures, Irving\u2019s rushing and receiving figures, and McConkey\u2019s receiving figures. The accompanying NFL and game recap text supplies the players\u2019 full names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac01664b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "J.Herbert 14 4.7 0 3 10 B.Mayfield 20 2.9 1 7 16 K.Mitchell 3 1.0 0 3 4 T.Johnson -9 -4.5 0 2 1 22 66 3.0 13 0 Total 39 96 2.5 17 1 Total **PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT** J.Herbert 189 0 28 17 2/10 2 51.0 B.Mayfield 234 1 27 19 0/0 1 93.8 25 34",
+            "O.Hampton 49 3.1 0 16 13 B.Irving 85 2.8 0 30 17",
+            "L.McConkey 112 18.7 0 6 9 E.Egbuka 57 11.4 0 5 7 25 34"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**NFL Research:** Bucky Irving led the Buccaneers with 30 carries for 85 rushing yards.",
+            "The few positives from this latest loss: [Ladd McConkey](https://www.nfl.com/players/ladd-mcconkey) became the first Bolts WR to go over 100 receiving yards this season (sad but true); [Khalil Mack](https://www.nfl.com/players/khalil-mack) showed up with some key pressures and"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers",
+          "excerpts": [
+            "[## Baker Mayfield throws for a TD, runs for another to pace Buccaneers' 20-12 win over Chargers \u2014 The Tampa Bay Buccaneers didn't save their season on Sunday, but they were encouraged by the way they played in beating the sputtering Los Angeles Chargers. Dec 6, 2026, 11:23 pm - AP](https://www.espn.com/nfl/recap/_/gameId/401873101)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nField Goal\n\n8:15 - 1st\n\n0\n\nLAC\n\n3\n\nTB\n\nChase McLaughlin 49 Yd Field Goal\n\n12 plays, 41 yards, 6:45\n\nField Goal\n\n3:55 - 1st\n\n3\n\nLAC\n\n3\n\nTB\n\nCameron Dicker 41 Yd Field Goal"
+          ],
+          "title": "Buccaneers 20-12 Chargers (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame score summary lists Tampa Bay at 4-8.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "SCORE 12 [Los Angeles Chargers 1-11](https://www.nfl.com/teams/los-angeles-chargers) SCORE 20 [Tampa Bay Buccaneers 4-8](https://www.nfl.com/teams/tampa-bay-buccaneers) **REWATCH:** [Chargers-Buccaneers on NFL+ Premium](https://www.nfl.com/plus/replays/2026/reg13/?campaign=nfl-nfl-ca-it-nu-3007807) [FULL BOX SCORE](https://www.nfl.com/games/chargers-at-buccaneers-2026-reg-13) _Jeremy Bergman's takeaways:_"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The box score identifies Herbert and records 17 completions on 28 attempts, 189 yards, no touchdowns, and two interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873101",
+          "excerpts": [
+            "| [Justin Herbert](https://www.espn.com/nfl/player/_/id/4038941/justin-herbert) #10 | | team | | C/ATT | YDS | TD | INT | SACKS | | 17/28 | 189 | 0 | 2 | 2-10 |"
+          ],
+          "title": "Buccaneers 20-12 Chargers (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame score summary lists the Chargers at 1-11.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "SCORE 12 [Los Angeles Chargers 1-11](https://www.nfl.com/teams/los-angeles-chargers) SCORE 20 [Tampa Bay Buccaneers 4-8](https://www.nfl.com/teams/tampa-bay-buccaneers) **REWATCH:** [Chargers-Buccaneers on NFL+ Premium](https://www.nfl.com/plus/replays/2026/reg13/?campaign=nfl-nfl-ca-it-nu-3007807) [FULL BOX SCORE](https://www.nfl.com/games/chargers-at-buccaneers-2026-reg-13) _Jeremy Bergman's takeaways:_"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary labels Tampa Bay as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac01664b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Tampa Bay Buccaneers 3 10 0 7 0 20"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official game summary lists Tampa Bay as the home team and gives its final total as 20.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac01664b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Tampa Bay Buccaneers 3 10 0 7 0 20"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The official scoring summary records a 16-yard Irving touchdown reception from Mayfield in the second quarter; the recap material gives the players\u2019 full names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac01664b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Buccaneers B.Irving 16 yd. pass from B.Mayfield (C.McLaughlin kick) (10-65, 4:30) 3 13 2 0:35"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**NFL Research:** Bucky Irving led the Buccaneers with 30 carries for 85 rushing yards."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers",
+          "excerpts": [
+            "[## Baker Mayfield throws for a TD, runs for another to pace Buccaneers' 20-12 win over Chargers \u2014 The Tampa Bay Buccaneers didn't save their season on Sunday, but they were encouraged by the way they played in beating the sputtering Los Angeles Chargers. Dec 6, 2026, 11:23 pm - AP](https://www.espn.com/nfl/recap/_/gameId/401873101)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nField Goal\n\n8:15 - 1st\n\n0\n\nLAC\n\n3\n\nTB\n\nChase McLaughlin 49 Yd Field Goal\n\n12 plays, 41 yards, 6:45\n\nField Goal\n\n3:55 - 1st\n\n3\n\nLAC\n\n3\n\nTB\n\nCameron Dicker 41 Yd Field Goal"
+          ],
+          "title": "Buccaneers 20-12 Chargers (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The official play-by-play records Mayfield\u2019s 1-yard rushing touchdown at 6:53 of the fourth quarter, and the recap gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac01664b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(6:53) B.Mayfield up the middle for 1 yard, TOUCHDOWN.** 4-1-LAC 1 R20"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers",
+          "excerpts": [
+            "[## Baker Mayfield throws for a TD, runs for another to pace Buccaneers' 20-12 win over Chargers \u2014 The Tampa Bay Buccaneers didn't save their season on Sunday, but they were encouraged by the way they played in beating the sputtering Los Angeles Chargers. Dec 6, 2026, 11:23 pm - AP](https://www.espn.com/nfl/recap/_/gameId/401873101)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nField Goal\n\n8:15 - 1st\n\n0\n\nLAC\n\n3\n\nTB\n\nChase McLaughlin 49 Yd Field Goal\n\n12 plays, 41 yards, 6:45\n\nField Goal\n\n3:55 - 1st\n\n3\n\nLAC\n\n3\n\nTB\n\nCameron Dicker 41 Yd Field Goal"
+          ],
+          "title": "Buccaneers 20-12 Chargers (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The play-by-play records a 17-yard Irving run at 2:26 of the fourth quarter, and the NFL recap identifies the run as the play that iced the win.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac01664b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(2:26) B.Irving left tackle to LAC 34 for 17 yards (T.Still)."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Mayfield led a second TD drive in the fourth quarter, and then it was finally Irving's time to shine, icing the one-score win with [a 17-yard run](https://www.nfl.com/videos/bucky-irving-makes-17-yard-sprint-through-chargers-defenders) right before the two-minute warning.",
+            "**NFL Research:** Bucky Irving led the Buccaneers with 30 carries for 85 rushing yards."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The official statistics list Mayfield\u2019s 19 completions on 27 attempts for 234 yards, one passing touchdown, and no interceptions, plus seven rushes for 20 yards and a rushing touchdown. The recap identifies him by his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac01664b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "J.Herbert 189 0 28 17 2/10 2 51.0 B.Mayfield 234 1 27 19 0/0 1 93.8 25 34",
+            "J.Herbert 14 4.7 0 3 10 B.Mayfield 20 2.9 1 7 16"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers",
+          "excerpts": [
+            "[## Baker Mayfield throws for a TD, runs for another to pace Buccaneers' 20-12 win over Chargers \u2014 The Tampa Bay Buccaneers didn't save their season on Sunday, but they were encouraged by the way they played in beating the sputtering Los Angeles Chargers. Dec 6, 2026, 11:23 pm - AP](https://www.espn.com/nfl/recap/_/gameId/401873101)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nField Goal\n\n8:15 - 1st\n\n0\n\nLAC\n\n3\n\nTB\n\nChase McLaughlin 49 Yd Field Goal\n\n12 plays, 41 yards, 6:45\n\nField Goal\n\n3:55 - 1st\n\n3\n\nLAC\n\n3\n\nTB\n\nCameron Dicker 41 Yd Field Goal"
+          ],
+          "title": "Buccaneers 20-12 Chargers (Dec 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The official statistics list Irving with 30 carries for 85 yards, three receptions for 33 yards, and one receiving touchdown. The NFL recap identifies him by his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac01664b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "O.Hampton 49 3.1 0 16 13 B.Irving 85 2.8 0 30 17",
+            "T.Harris 9 4.5 0 2 3 B.Irving 33 11.0 1 3 3 **16** 6"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**NFL Research:** Bucky Irving led the Buccaneers with 30 carries for 85 rushing yards."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The official game statistics record six receptions for 112 yards, and the recap names the receiver as Ladd McConkey.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644130/gamecenter/ac01664b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "L.McConkey 112 18.7 0 6 9 E.Egbuka 57 11.4 0 5 7 25 34"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "The few positives from this latest loss: [Ladd McConkey](https://www.nfl.com/players/ladd-mcconkey) became the first Bolts WR to go over 100 receiving yards this season (sad but true); [Khalil Mack](https://www.nfl.com/players/khalil-mack) showed up with some key pressures and"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The box score directly reports Herbert\u2019s 17-of-28 passing line, 189 yards, no touchdowns, and two interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873101",
+          "excerpts": [
+            "| [Justin Herbert](https://www.espn.com/nfl/player/_/id/4038941/justin-herbert) #10 | | team | | C/ATT | YDS | TD | INT | SACKS | | 17/28 | 189 | 0 | 2 | 2-10 |"
+          ],
+          "title": "Buccaneers 20-12 Chargers (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Bucky Irving raced 17 yards to help seal the Buccaneers' victory! Tampa Bay beat the Chargers 20-12 in Tampa. Earlier, Irving caught a 16-yard touchdown pass from Baker Mayfield. Mayfield also ran 1 yard for a touchdown. The Bucs ended a 3-game losing streak and moved to 4-8. They still have hope in the NFC South if the Panthers stumble. The Chargers fell to 1-11 and are out of the playoffs.",
+    "big_words": [
+      {
+        "word": "victory",
+        "definition": "A win.",
+        "example": "Ava cheered her victory after riding her bike up the hill."
+      }
+    ],
+    "opener": "Start with how the game ended: the last big moment.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1125,
+        "output": 334
+      }
+    ]
+  }
+}

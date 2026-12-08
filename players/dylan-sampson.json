@@ -1,0 +1,51 @@
+{
+  "name": "Dylan Sampson",
+  "espn_id": "5081397",
+  "team": "Cleveland Browns",
+  "team_abbr": "CLE",
+  "number": "22",
+  "position": "Running Back",
+  "position_abbr": "RB",
+  "college": "Tennessee",
+  "experience": 2,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "In college, Dylan scored four rushing touchdowns in one half against Kent State.",
+    "In college, Dylan set Tennessee season records with 1,491 rushing yards and 22 rushing touchdowns.",
+    "In his first NFL game, he caught all eight passes thrown to him."
+  ],
+  "stats": {
+    "kind": "rushing",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Carries",
+      "Yards",
+      "Avg",
+      "TDs"
+    ],
+    "rows": [
+      [
+        "2025",
+        "CLE",
+        "15",
+        "65",
+        "175",
+        "2.7",
+        "0"
+      ],
+      [
+        "2026",
+        "CLE",
+        "7",
+        "26",
+        "115",
+        "4.4",
+        "1"
+      ]
+    ]
+  }
+}

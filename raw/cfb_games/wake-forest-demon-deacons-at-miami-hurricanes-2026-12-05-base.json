@@ -1,0 +1,457 @@
+{
+  "run_id": "trun_bd5aff7f279040ea8ef919dd0d1ab7c6",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 207.3,
+  "input": {
+    "away_team": "Wake Forest Demon Deacons",
+    "home_team": "Miami Hurricanes",
+    "game_date": "2026-12-05",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Wake Forest Demon Deacons",
+    "key_plays": [
+      "Q1 10:38: Deuce Lawrence 19-yard rushing touchdown gave Wake Forest a 7-0 lead.",
+      "Q2 8:42: Mark Fletcher Jr. ran 13 yards for a touchdown, putting Miami ahead 21-10.",
+      "Q4 12:56: Gio Lopez scored on a 12-yard run to tie the game 31-31.",
+      "Q4 1:49: Connor Calvert made a 45-yard field goal to put Wake Forest ahead 34-31.",
+      "Q4 0:16: Wake Forest sacked Darian Mensah on fourth down to seal the win."
+    ],
+    "away_score": 34,
+    "storyline": "Wake Forest won its first ACC championship since 2006 and secured a College Football Playoff berth; the final rankings placed it No. 4, earning a first-round bye. The victory was Wake Forest\u2019s 10th straight and avenged its only loss of the season, to Miami.",
+    "top_performers": [
+      {
+        "stat_line": "13/19, 206 passing yards, 2 pass TD, 1 INT; 16 carries, 82 rushing yards, 1 rush TD",
+        "team": "Wake Forest Demon Deacons",
+        "name": "Gio Lopez"
+      },
+      {
+        "stat_line": "16 receptions, 152 yards",
+        "team": "Miami Hurricanes",
+        "name": "Malachi Toney"
+      },
+      {
+        "stat_line": "28/32, 222 passing yards, 2 TD",
+        "team": "Miami Hurricanes",
+        "name": "Darian Mensah"
+      },
+      {
+        "stat_line": "16 carries, 64 yards, 2 TD",
+        "team": "Miami Hurricanes",
+        "name": "Mark Fletcher Jr."
+      },
+      {
+        "stat_line": "6 receptions, 77 yards, 1 TD",
+        "team": "Wake Forest Demon Deacons",
+        "name": "Carlos Hernandez"
+      }
+    ],
+    "home_record_after": "11-2",
+    "tough_day": [
+      {
+        "stat_line": "Fake field goal failed on fourth-and-5 from Wake Forest\u2019s 18 while the game was tied 31-31.",
+        "team": "Miami Hurricanes",
+        "name": "Miami special teams"
+      }
+    ],
+    "away_record_after": "12-1",
+    "home_team": "Miami Hurricanes",
+    "home_score": 31
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game listing gives the final score and labels the contest Final, establishing that this matchup was played to completion.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "[Wake Forest Demon Deacons Wake Forest WAKE](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons)\n\n12-1\n\n34\n\n12-1\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) WAKE |7 |10 |7 |10 |34 |",
+            "[Miami Hurricanes Miami MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes)\n\n11-2\n\n31\n\n11-2\n\n# Miami Hurricanes vs Wake Forest Demon Deacons"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The final-score listing identifies Wake Forest as the participating away team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "[Wake Forest Demon Deacons Wake Forest WAKE](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons)\n\n12-1\n\n34\n\n12-1\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) WAKE |7 |10 |7 |10 |34 |"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The scoring summary gives the times and outcomes of the touchdowns and Calvert\u2019s fourth-quarter field goal. The recap reports the late fourth-down sack with 16 seconds remaining.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401858318",
+          "excerpts": [
+            "Dec 5, 2026, 10:06 pm - AP](https://www.espn.com/college-football/recap/_/gameId/401858318)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nTouchdown\n\n10:38 - 1st\n\n7\n\nWAKE\n\n0\n\nMIA\n\nDeuce Lawrence 19 Yd Run (Connor Calvert Kick)\n\n5 plays, 30 yards, 2:12\n\nTouchdown\n\n6:20 - 1st\n\n7\n\nWAKE\n\n7\n\nMIA\n\nMark Fletcher Jr. 1 Yd Run (Jake Weinberg Kick)\n\n8 plays, 75 yards, 4:18\n\n2nd Quarter"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "Dec 5, 2026, 05:06 pm - AP](https://www.espn.com/college-football/recap/_/gameId/401858318) Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 10:38 - 1st 7 WAKE 0 MIA Deuce Lawrence 19 Yd Run (Connor Calvert Kick) 5 plays, 30 yards, 2:12 Touchdown 6:20 - 1st 7 WAKE 7 MIA Mark Fletcher Jr. 1 Yd Run (Jake Weinberg Kick) 8 plays, 75 yards, 4:18 2nd Quarter Field Goal 14:14 - 2nd 10 WAKE 7 MIA Connor Calvert 44 Yd Field Goal 15 plays, 57 yards, 7:03 Touchdown 9:00 - 2nd 10 WAKE 14 MIA Jordan Lyle 10 Yd pass from Darian Mensah (Jake Weinberg Kick) 11 plays, 75 yards, 5:14 Touchdown 8:42 - 2nd 10 WAKE 21 MIA Mark Fletcher Jr. 13 Yd Run (Jake Weinberg Kick) 1 play, 13 yards, 0:06 Touchdown 4:57 - 2nd 17 WAKE 21 MIA Carlos Hernandez 13 Yd pass from Gio Lopez (Connor Calvert Kick) 7 plays, 75 yards, 3:45 Field Goal 0:00 - 2nd 17 WAKE 24 MIA Jake Weinberg 38 Yd Field Goal 12 plays, 45 yards, 4:57 3rd Quarter Touchdown 10:57 - 3rd 24 WAKE 24 MIA Kamrean Johnson 37 Yd pass from Gio Lopez (Connor Calvert Kick) 8 plays, 75 yards, 4:03",
+            "3rd Quarter Touchdown 10:57 - 3rd 24 WAKE 24 MIA Kamrean Johnson 37 Yd pass from Gio Lopez (Connor Calvert Kick) 8 plays, 75 yards, 4:03"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title",
+          "excerpts": [
+            "6 [Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) has made it clear: The Demon Deacons are for real.\n\nWake rallied from down 21-10, sniffed out a fake field goal late, then sacked Miami QB [Darian Mensah](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah) on a fourth-down play with 16 seconds left to win the ACC championship and, potentially, secure a first-round bye in the playoff."
+          ],
+          "title": "Wake Forest battles back to upset Miami for ACC title - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final scoreboard lists Wake Forest with 34 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "[Wake Forest Demon Deacons Wake Forest WAKE](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons)\n\n12-1\n\n34\n\n12-1\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) WAKE |7 |10 |7 |10 |34 |"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap identifies the title as Wake Forest\u2019s first since 2006, says the win secured a CFP berth and extended its streak to 10 games, and notes it avenged its only loss. The CFP information states Wake Forest earned a first-round bye after winning the ACC championship.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title",
+          "excerpts": [
+            "6 [Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) has made it clear: The Demon Deacons are for real.\n\nWake rallied from down 21-10, sniffed out a fake field goal late, then sacked Miami QB [Darian Mensah](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah) on a fourth-down play with 16 seconds left to win the ACC championship and, potentially, secure a first-round bye in the playoff.",
+            "Saturday's ACC championship -- Wake's first since 2006 -- was easily the Deacons' most stressful of this recent run."
+          ],
+          "title": "Wake Forest battles back to upset Miami for ACC title - ESPN"
+        },
+        {
+          "url": "https://www.ncaa.com/news/football/article/2026-12-06/georgia-utah-notre-dame-and-wake-forest-lead-final-college-football-playoff-rankings",
+          "excerpts": [
+            "6, 2026. Georgia, Utah, Notre Dame and Wake Forest were the top four teams, all earning first-round byes.",
+            "## Final CFP selection committee top-25 rankings\n\n|RANK |SCHOOL |RECORD |PREVIOUS |\n| --- | --- | --- | --- |\n|1 |Georgia |12-1 |1 |\n|2 |Utah |13-0 |2 |\n|3 |Notre Dame |11-1 |4 |\n|4 |Wake Forest |12-1 |7 |\n|5 |Texas |10-3 |3 |\n|6 |Tennessee |10-2 |5 |\n|7 |Miami |11-2 |6 |\n|8 |BYU |10-2 |8 |\n|9 |Indiana |11-2 |11 |\n|10 |Texas Tech |11-2 |9 |\n|11 |Iowa |10-2 |10 |",
+            "|Big Ten |8 |UCLA, Oregon, Indiana, Iowa Southern California, Ohio State, Washington, Wisconsin |\n|Big 12 |5 |Utah, BYU, Texas Tech, Arizona, Houston |\n|ACC |2 |Miami (FL), Wake Forest |\n|Independent |1 |Notre Dame |\n\n### CFP top 12 analysis\n\n1.",
+            "**Notre Dame (11-1) | LW: 4 \u2014** Notre Dame moved up one spot after Texas lost\n4. **Wake Forest (12-1) | LW: 7 \u2014** Wake Forest rose into the top four and got a playoff bye after winning the ACC championship."
+          ],
+          "title": "Georgia, Utah, Notre Dame and Wake Forest lead final College Football Playoff rankings of 2026 | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858318",
+          "excerpts": [
+            "Gio Lopez and No. 7 Wake Forest battle back to beat No. 4 Miami 34-31 for ACC title, CFP berth",
+            "[Carlos Hernandez](http://www.espn.com/college-football/player/_/id/5153074/carlos-hernandez) added six catches for 77 yards and a touchdown and [Deuce Lawrence](http://www.espn.com/college-football/player/_/id/5382529/deuce-lawrence) ran for 50 yards and a score for Wake Forest (12-1, No."
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The game leaders and recap provide the listed passing, rushing, and receiving figures for each player, including Lopez\u2019s combined passing and rushing contribution and Toney\u2019s 16-catch game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "[WAKE](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) [MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) Passing Yards [206 G. Lopez QB 13/19, 2 TD, 1 INT 206](https://www.espn.com/college-football/player/_/id/4920227/gio-lopez) Passing Yards [222 D. Mensah QB 28/32, 2 TD 222](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah) Rushing Yards [82 G. Lopez QB 16 CAR, 1 TD 82](https://www.espn.com/college-football/player/_/id/4920227/gio-lopez) Rushing Yards [64 M.",
+            "[WAKE](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) [MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) Passing Yards [206 G. Lopez QB 13/19, 2 TD, 1 INT 206](https://www.espn.com/college-football/player/_/id/4920227/gio-lopez) Passing Yards [222 D. Mensah QB 28/32, 2 TD 222](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah)",
+            "Rushing Yards [64 M. Fletcher Jr. RB 16 CAR, 2 TD 64](https://www.espn.com/college-football/player/_/id/4870736/mark-fletcher-jr)"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858318",
+          "excerpts": [
+            "failed to win their first ACC title after leading by 11 in the first half.\n\nToney returned from a four-game absence and had 16 receptions for 152 yards for Miami (11-2, No. 6 CFP), which went unbeaten in ACC regular-season play. Toney's 16 catches stand as the most across any Power Four conference championship games in college football history.",
+            "[Carlos Hernandez](http://www.espn.com/college-football/player/_/id/5153074/carlos-hernandez) added six catches for 77 yards and a touchdown and [Deuce Lawrence](http://www.espn.com/college-football/player/_/id/5382529/deuce-lawrence) ran for 50 yards and a score for Wake Forest (12-1, No."
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final listing shows Miami with an 11-2 record after the game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "[Miami Hurricanes Miami MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes)\n\n11-2\n\n31\n\n11-2\n\n# Miami Hurricanes vs Wake Forest Demon Deacons"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The game recap states that Miami attempted the fake field goal from the Wake Forest 18 on fourth-and-5 with the score tied, and that Wake Forest sniffed out the attempt.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858318",
+          "excerpts": [
+            "With six minutes left and the game tied 31-31, Miami coach Mario Cristobal passed up a 35-yard field goal attempt, calling for a fake field goal on a fourth-and-5 at the 18."
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title",
+          "excerpts": [
+            "6 [Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) has made it clear: The Demon Deacons are for real.\n\nWake rallied from down 21-10, sniffed out a fake field goal late, then sacked Miami QB [Darian Mensah](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah) on a fourth-down play with 16 seconds left to win the ACC championship and, potentially, secure a first-round bye in the playoff."
+          ],
+          "title": "Wake Forest battles back to upset Miami for ACC title - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final listing shows Wake Forest with a 12-1 record after the game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "[Wake Forest Demon Deacons Wake Forest WAKE](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons)\n\n12-1\n\n34\n\n12-1\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) WAKE |7 |10 |7 |10 |34 |"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The final-score listing identifies Miami as the home team in this matchup.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "[Miami Hurricanes Miami MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes)\n\n11-2\n\n31\n\n11-2\n\n# Miami Hurricanes vs Wake Forest Demon Deacons"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final scoreboard lists Miami with 31 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "[Miami Hurricanes Miami MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes)\n\n11-2\n\n31\n\n11-2\n\n# Miami Hurricanes vs Wake Forest Demon Deacons"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records Lawrence\u2019s 19-yard rushing touchdown at 10:38 in the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401858318",
+          "excerpts": [
+            "Dec 5, 2026, 10:06 pm - AP](https://www.espn.com/college-football/recap/_/gameId/401858318)\n\nPlay-By-Play\n\nScoring Plays All Plays Key Plays\n\n1st Quarter\n\nTouchdown\n\n10:38 - 1st\n\n7\n\nWAKE\n\n0\n\nMIA\n\nDeuce Lawrence 19 Yd Run (Connor Calvert Kick)\n\n5 plays, 30 yards, 2:12\n\nTouchdown\n\n6:20 - 1st\n\n7\n\nWAKE\n\n7\n\nMIA\n\nMark Fletcher Jr. 1 Yd Run (Jake Weinberg Kick)\n\n8 plays, 75 yards, 4:18\n\n2nd Quarter"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary lists Fletcher\u2019s 13-yard touchdown run at 8:42 in the second quarter, with Miami taking a 21-10 lead.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "Dec 5, 2026, 05:06 pm - AP](https://www.espn.com/college-football/recap/_/gameId/401858318) Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 10:38 - 1st 7 WAKE 0 MIA Deuce Lawrence 19 Yd Run (Connor Calvert Kick) 5 plays, 30 yards, 2:12 Touchdown 6:20 - 1st 7 WAKE 7 MIA Mark Fletcher Jr. 1 Yd Run (Jake Weinberg Kick) 8 plays, 75 yards, 4:18 2nd Quarter Field Goal 14:14 - 2nd 10 WAKE 7 MIA Connor Calvert 44 Yd Field Goal 15 plays, 57 yards, 7:03 Touchdown 9:00 - 2nd 10 WAKE 14 MIA Jordan Lyle 10 Yd pass from Darian Mensah (Jake Weinberg Kick) 11 plays, 75 yards, 5:14 Touchdown 8:42 - 2nd 10 WAKE 21 MIA Mark Fletcher Jr. 13 Yd Run (Jake Weinberg Kick) 1 play, 13 yards, 0:06 Touchdown 4:57 - 2nd 17 WAKE 21 MIA Carlos Hernandez 13 Yd pass from Gio Lopez (Connor Calvert Kick) 7 plays, 75 yards, 3:45 Field Goal 0:00 - 2nd 17 WAKE 24 MIA Jake Weinberg 38 Yd Field Goal 12 plays, 45 yards, 4:57 3rd Quarter Touchdown 10:57 - 3rd 24 WAKE 24 MIA Kamrean Johnson 37 Yd pass from Gio Lopez (Connor Calvert Kick) 8 plays, 75 yards, 4:03"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The fourth-quarter scoring entry records Lopez\u2019s 12-yard touchdown run at 12:56, tying the game at 31.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "3rd Quarter Touchdown 10:57 - 3rd 24 WAKE 24 MIA Kamrean Johnson 37 Yd pass from Gio Lopez (Connor Calvert Kick) 8 plays, 75 yards, 4:03"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring entry records Calvert\u2019s 45-yard field goal at 1:49 in the fourth quarter, making the score 34-31.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "3rd Quarter Touchdown 10:57 - 3rd 24 WAKE 24 MIA Kamrean Johnson 37 Yd pass from Gio Lopez (Connor Calvert Kick) 8 plays, 75 yards, 4:03"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The recap states Wake Forest sacked Mensah on a fourth-down play with 16 seconds left to win the championship.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title",
+          "excerpts": [
+            "6 [Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) has made it clear: The Demon Deacons are for real.\n\nWake rallied from down 21-10, sniffed out a fake field goal late, then sacked Miami QB [Darian Mensah](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah) on a fourth-down play with 16 seconds left to win the ACC championship and, potentially, secure a first-round bye in the playoff."
+          ],
+          "title": "Wake Forest battles back to upset Miami for ACC title - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The game leaders list Lopez\u2019s 13-of-19 passing line with two passing touchdowns and an interception, as well as his 82 rushing yards and one rushing touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "[WAKE](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) [MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) Passing Yards [206 G. Lopez QB 13/19, 2 TD, 1 INT 206](https://www.espn.com/college-football/player/_/id/4920227/gio-lopez) Passing Yards [222 D. Mensah QB 28/32, 2 TD 222](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah) Rushing Yards [82 G. Lopez QB 16 CAR, 1 TD 82](https://www.espn.com/college-football/player/_/id/4920227/gio-lopez) Rushing Yards [64 M."
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The recap gives Toney 16 receptions for 152 yards and notes the catches set a conference-championship record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858318",
+          "excerpts": [
+            "failed to win their first ACC title after leading by 11 in the first half.\n\nToney returned from a four-game absence and had 16 receptions for 152 yards for Miami (11-2, No. 6 CFP), which went unbeaten in ACC regular-season play. Toney's 16 catches stand as the most across any Power Four conference championship games in college football history."
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The game leaders list Mensah\u2019s 28 completions on 32 attempts, 222 passing yards, and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "[WAKE](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) [MIA](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) Passing Yards [206 G. Lopez QB 13/19, 2 TD, 1 INT 206](https://www.espn.com/college-football/player/_/id/4920227/gio-lopez) Passing Yards [222 D. Mensah QB 28/32, 2 TD 222](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah)"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The game leaders list Fletcher\u2019s 16 carries, 64 rushing yards, and two rushing touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "excerpts": [
+            "Rushing Yards [64 M. Fletcher Jr. RB 16 CAR, 2 TD 64](https://www.espn.com/college-football/player/_/id/4870736/mark-fletcher-jr)"
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The recap reports Hernandez had six catches for 77 yards and a touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858318",
+          "excerpts": [
+            "[Carlos Hernandez](http://www.espn.com/college-football/player/_/id/5153074/carlos-hernandez) added six catches for 77 yards and a touchdown and [Deuce Lawrence](http://www.espn.com/college-football/player/_/id/5382529/deuce-lawrence) ran for 50 yards and a score for Wake Forest (12-1, No."
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The recap reports Miami\u2019s tied-game fake field-goal attempt on fourth-and-5 from the Wake Forest 18 and says Wake Forest sniffed it out.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858318",
+          "excerpts": [
+            "With six minutes left and the game tied 31-31, Miami coach Mario Cristobal passed up a 35-yard field goal attempt, calling for a fake field goal on a fourth-and-5 at the 18."
+          ],
+          "title": "Wake Forest 34-31 Miami (Dec 5, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50694783/wake-forest-battles-back-upset-miami-acc-title",
+          "excerpts": [
+            "6 [Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) has made it clear: The Demon Deacons are for real.\n\nWake rallied from down 21-10, sniffed out a fake field goal late, then sacked Miami QB [Darian Mensah](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah) on a fourth-down play with 16 seconds left to win the ACC championship and, potentially, secure a first-round bye in the playoff."
+          ],
+          "title": "Wake Forest battles back to upset Miami for ACC title - ESPN"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "45 yards stood between Connor Calvert and the lead in Charlotte. He nailed the field goal to put No. 7 Wake Forest ahead of No. 6 Miami! Gio Lopez had tied the game with a 12-yard touchdown run. Then Wake Forest sacked Darian Mensah on fourth down to seal the 34-31 win! It was Wake Forest's 10th straight win and its first ACC title since 2006. The victory sent Wake Forest to the College Football Playoff with a first-round bye.",
+    "big_words": [
+      {
+        "word": "victory",
+        "definition": "A win.",
+        "example": "Hana cheered after her victory in a camping trip race."
+      }
+    ],
+    "opener": "Start with a striking number from the facts (yards, points, a streak, a record).",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1391,
+        "output": 148
+      }
+    ]
+  }
+}

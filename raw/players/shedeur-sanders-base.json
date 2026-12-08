@@ -1,0 +1,173 @@
+{
+  "run_id": "trun_415f3f698c1f435bbd0d3ba645a4d217",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 87.0,
+  "input": {
+    "player": "Shedeur Sanders",
+    "team": "Cleveland Browns",
+    "position": "Quarterback",
+    "season": 2026
+  },
+  "content": {
+    "college": "Colorado",
+    "fun_facts": [
+      "In middle school, Shedeur Sanders tagged along with his older brother to workouts, where he got tips on playing quarterback.",
+      "Shedeur Sanders finished high school with 47 career wins\u2014among the 10 highest totals ever at the prep level.",
+      "At Jackson State, Shedeur Sanders went 23\u20133 in two seasons and led the Tigers to their first two Celebration Bowl appearances.",
+      "Shedeur Sanders set Colorado\u2019s single-season passing record with 4,134 yards.",
+      "In his Buffaloes debut at TCU, Shedeur Sanders set Colorado\u2019s single-game team passing record with 510 yards."
+    ],
+    "draft": "2025, round 5, pick 144"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The passage says he spent two seasons at Jackson State, then two with Colorado before entering the draft, establishing Colorado as his last college.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/48658766/shedeur-sanders-graduates-colorado-buffaloes-nfl-cleveland-browns-deion",
+          "excerpts": [
+            "He spent two seasons at [Jackson State](https://www.espn.com/college-football/team/_/id/2296/jackson-state-tigers) , then another two with the Buffaloes before declaring for the draft in 2025. Colorado [retired his number](https://www.espn.com/college-football/story/_/id/44719560/buffs-face-scrutiny-retiring-jerseys-sanders-hunter) in April 2025. The Browns selected him with the 144th pick and he appeared in eight games, throwing for 1,400 yards, seven touchdowns and 10 interceptions.\n\nIt's been a busy offseason for Shedeur."
+          ],
+          "title": "Shedeur Sanders graduates from Colorado, re-creates Deion photo - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages support the five facts: middle-school workouts and quarterback tips, his high-school win total, Jackson State\u2019s record and bowl appearances, Colorado\u2019s single-season passing mark, and his single-game passing record in his Colorado debut.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/47213384/cleveland-browns-shedeur-sanders-tennessee-titans-cam-ward-nfl-journeys-starting-quarterbacks",
+          "excerpts": [
+            "Colbert first connected with Shedeur Sanders through Sanders' older brother, Deion Sanders Jr., who was one of the trainer's teammates at SMU from 2014 to 2015. Shedeur was in middle school at the time and used to tag along with his older brother to their workouts, and Colbert would help give Shedeur tips about playing quarterback."
+          ],
+          "title": "Shedeur Sanders, Cam Ward and their NFL journeys to QB1 - ESPN"
+        },
+        {
+          "url": "https://www.ncaa.com/news/football/article/2026-02-03/shedeur-sanders-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "In total, Sanders finished with 47 career wins in high school, the 10th-most all-time at the prep level.\n\n**\ud83d\udc40 COLLEGE CAREERS OF NFL STARS \ud83c\udfc8**"
+          ],
+          "title": "Shedeur Sanders: College football career, stats, highlights, records | NCAA.com"
+        },
+        {
+          "url": "https://www.ncaa.com/news/football/article/2025-04-25/shedeur-sanders-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "At Jackson State Sanders went 23-3 across two years, leading the Tigers to their first two Celebration Bowl berths in program history, while going undefeated against FCS competition in the regular season.",
+            "In his final year, Sanders led Colorado to a nine-win season and a bowl game.\n\n## Records set by Shedeur Sanders\n\nHere are some of the notable records and statistical rankings set by Shedeur Sanders in college:\n\n* 1st in Colorado single-season passing yards (4,134)"
+          ],
+          "title": "Shedeur Sanders: College football career, stats, highlights, records | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/38644770/how-long-colorado-shedeur-sanders-take-sacks",
+          "excerpts": [
+            "He set Colorado's single-game team passing record (510 yards) in his Buffaloes debut at [TCU](https://www.espn.com/college-football/team/_/id/2628/tcu-horned-frogs) ."
+          ],
+          "title": "How long can Colorado's Shedeur Sanders take this many sacks? - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The passage states that Cleveland selected Shedeur Sanders with the 144th pick in the fifth round of the 2025 NFL draft.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/23975006/best-father-son-combos-sports",
+          "excerpts": [
+            "After a longer than expected wait, [Shedeur Sanders](https://www.espn.com/college-football/player/_/id/4432762/shedeur-sanders) is finally an NFL player after the [Cleveland Browns](https://www.espn.com/nfl/team/_/name/cle/cleveland-browns) traded up with the [Seattle Seahawks](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) to select him with the 144th pick in the fifth round in the 2025 NFL draft.\n\n## Editor's Picks"
+          ],
+          "title": "Sanders' NFL legacy continues after Shedeur drafted: Top father-son sports combos - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The passage says Shedeur Sanders was in middle school when he tagged along to his older brother\u2019s workouts, where he received quarterback tips.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/47213384/cleveland-browns-shedeur-sanders-tennessee-titans-cam-ward-nfl-journeys-starting-quarterbacks",
+          "excerpts": [
+            "Colbert first connected with Shedeur Sanders through Sanders' older brother, Deion Sanders Jr., who was one of the trainer's teammates at SMU from 2014 to 2015. Shedeur was in middle school at the time and used to tag along with his older brother to their workouts, and Colbert would help give Shedeur tips about playing quarterback."
+          ],
+          "title": "Shedeur Sanders, Cam Ward and their NFL journeys to QB1 - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The passage gives Sanders\u2019s high-school total as 47 career wins and calls it the 10th-most all-time at the prep level.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2026-02-03/shedeur-sanders-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "In total, Sanders finished with 47 career wins in high school, the 10th-most all-time at the prep level.\n\n**\ud83d\udc40 COLLEGE CAREERS OF NFL STARS \ud83c\udfc8**"
+          ],
+          "title": "Shedeur Sanders: College football career, stats, highlights, records | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The passage states that Sanders went 23\u20133 at Jackson State across two years and led the Tigers to their first two Celebration Bowl berths.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2025-04-25/shedeur-sanders-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "At Jackson State Sanders went 23-3 across two years, leading the Tigers to their first two Celebration Bowl berths in program history, while going undefeated against FCS competition in the regular season."
+          ],
+          "title": "Shedeur Sanders: College football career, stats, highlights, records | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The passage lists 4,134 as the Colorado single-season passing-yards record.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2025-04-25/shedeur-sanders-college-football-career-stats-highlights-records",
+          "excerpts": [
+            "In his final year, Sanders led Colorado to a nine-win season and a bowl game.\n\n## Records set by Shedeur Sanders\n\nHere are some of the notable records and statistical rankings set by Shedeur Sanders in college:\n\n* 1st in Colorado single-season passing yards (4,134)"
+          ],
+          "title": "Shedeur Sanders: College football career, stats, highlights, records | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The passage says Sanders set Colorado\u2019s single-game team passing record with 510 yards in his Buffaloes debut at TCU.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/38644770/how-long-colorado-shedeur-sanders-take-sacks",
+          "excerpts": [
+            "He set Colorado's single-game team passing record (510 yards) in his Buffaloes debut at [TCU](https://www.espn.com/college-football/team/_/id/2628/tcu-horned-frogs) ."
+          ],
+          "title": "How long can Colorado's Shedeur Sanders take this many sacks? - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "draft",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

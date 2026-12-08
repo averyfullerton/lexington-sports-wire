@@ -1,0 +1,173 @@
+{
+  "run_id": "trun_415f3f698c1f435b8f80fae55c418a22",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 33.6,
+  "input": {
+    "player": "Andy Borregales",
+    "team": "New England Patriots",
+    "position": "Place Kicker",
+    "season": 2026
+  },
+  "content": {
+    "college": "University of Miami (Miami)",
+    "fun_facts": [
+      "Andy Borregales was born in Miami, Florida.",
+      "He set a Miami school scoring record with 404 career points.",
+      "In 2024, he made 18 of 19 field-goal attempts and all 62 of his extra-point tries.",
+      "Against Virginia Tech, he kicked a 56-yard field goal as the first half ended; Miami went on to win 38\u201334.",
+      "He earned AFC Special Teams Player of the Week after making all four field-goal attempts in a game, including three from at least 40 yards."
+    ],
+    "draft": "2025, round 6, pick 182"
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "ESPN\u2019s player biography lists Miami as Andy Borregales\u2019s college; the Patriots roster also identifies Miami (Fla.) as his college.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4569923/andy-borregales",
+          "excerpts": [
+            "College [Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) Follow"
+          ],
+          "title": "Andy Borregales Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The sources state Borregales\u2019s birthplace, his Miami career scoring record, his 2024 kicking totals, his 56-yard kick in the Virginia Tech game, and his AFC Special Teams Player of the Week performance.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4569923/andy-borregales",
+          "excerpts": [
+            "Team [New England Patriots](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots) Position Place Kicker HT/WT 5' 11\", 202 lbs Birthdate 1/2/2003 (23) College [Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) Draft Info 2025: Rd 6, Pk 182 (NE) Status Active Experience 2nd Season Birthplace Miami, FL"
+          ],
+          "title": "Andy Borregales Biography - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401677097",
+          "excerpts": [
+            "Andy Borregales' field goal with 9:40 left gave Miami a 41-35 lead \u2014 giving him 11 points (five PATs, two field goals) on the day and 404 points in his career. That set a new Miami school record, one more than Michael Badgley."
+          ],
+          "title": "Iowa State 42-41 Miami (Dec 28, 2024) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/45592533/patriots-rookie-kicker-andy-borregales",
+          "excerpts": [
+            "Borregales capped off his four-year collegiate career by making 18 of 19 field goal attempts and all 62 of his PATs in 2024.",
+            "A pass interference penalty moved the Hurricanes closer, and Borregales drilled a 56-yarder as the half expired, critical points that ultimately helped Miami post a 38-34 win."
+          ],
+          "title": "Who is Patriots rookie kicker Andy Borregales? - ESPN"
+        },
+        {
+          "url": "https://media.nfl.com/football-information/2025/awards/week-12---afc-players-of-the-week",
+          "excerpts": [
+            "Made all four of his field goal attempts \u2013 41, 45, 19, and 52 \u2013 and was the only AFC kicker with three made field goals of 40-or-more yards. This is the first Special Teams Player of the Week award for Borregales, becoming the fifth Patriots rookie to earn the honor in the past 20 years (2006-25) and first since Marcus Jones (Week 11, 2022)."
+          ],
+          "title": "Week 12 - AFC Players of the Week"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "ESPN\u2019s player biography lists his draft information as 2025, round 6, pick 182.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4569923/andy-borregales",
+          "excerpts": [
+            "Draft Info 2025: Rd 6, Pk 182 (NE)"
+          ],
+          "title": "Andy Borregales Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The biography gives Miami, Florida as Borregales\u2019s birthplace.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4569923/andy-borregales",
+          "excerpts": [
+            "Team [New England Patriots](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots) Position Place Kicker HT/WT 5' 11\", 202 lbs Birthdate 1/2/2003 (23) College [Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) Draft Info 2025: Rd 6, Pk 182 (NE) Status Active Experience 2nd Season Birthplace Miami, FL"
+          ],
+          "title": "Andy Borregales Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The recap says his 404 career points set a new Miami school record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401677097",
+          "excerpts": [
+            "Andy Borregales' field goal with 9:40 left gave Miami a 41-35 lead \u2014 giving him 11 points (five PATs, two field goals) on the day and 404 points in his career. That set a new Miami school record, one more than Michael Badgley."
+          ],
+          "title": "Iowa State 42-41 Miami (Dec 28, 2024) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The report gives his 2024 totals as 18 made field goals in 19 attempts and all 62 extra points made.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/45592533/patriots-rookie-kicker-andy-borregales",
+          "excerpts": [
+            "Borregales capped off his four-year collegiate career by making 18 of 19 field goal attempts and all 62 of his PATs in 2024."
+          ],
+          "title": "Who is Patriots rookie kicker Andy Borregales? - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The report describes Borregales\u2019s 56-yard field goal as time expired in the half and says Miami won 38\u201334.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/45592533/patriots-rookie-kicker-andy-borregales",
+          "excerpts": [
+            "A pass interference penalty moved the Hurricanes closer, and Borregales drilled a 56-yarder as the half expired, critical points that ultimately helped Miami post a 38-34 win."
+          ],
+          "title": "Who is Patriots rookie kicker Andy Borregales? - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The NFL announcement says Borregales made all four field-goal attempts, including three from 40 or more yards, and identifies this as his first Special Teams Player of the Week award.",
+      "citations": [
+        {
+          "url": "https://media.nfl.com/football-information/2025/awards/week-12---afc-players-of-the-week",
+          "excerpts": [
+            "Made all four of his field goal attempts \u2013 41, 45, 19, and 52 \u2013 and was the only AFC kicker with three made field goals of 40-or-more yards. This is the first Special Teams Player of the Week award for Borregales, becoming the fifth Patriots rookie to earn the honor in the past 20 years (2006-25) and first since Marcus Jones (Week 11, 2022)."
+          ],
+          "title": "Week 12 - AFC Players of the Week"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "draft",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

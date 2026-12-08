@@ -1,0 +1,371 @@
+{
+  "run_id": "trun_1714e31eeb204d32ba1c25bbbbb5ceaf",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 198.5,
+  "input": {
+    "away_team": "Chicago Bears",
+    "home_team": "Miami Dolphins",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "10-2",
+    "away_team": "Chicago Bears",
+    "storyline": "Chicago enters atop the NFC North at 10-2, one game behind the 49ers for the NFC\u2019s No. 1 seed, and riding a seven-game winning streak. Miami is 1-11 after six consecutive losses.",
+    "matchup_notes": [
+      "Chicago leads the NFC North and is one game behind San Francisco for the NFC\u2019s No. 1 seed.",
+      "The Bears have won seven straight games entering Week 14.",
+      "Chicago beat Jacksonville 27-9 in Week 13.",
+      "Miami lost 41-10 to Denver in Week 13 and has lost six consecutive games."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "2,306 passing yards, 15 TD, 6 INT",
+        "team": "Chicago Bears",
+        "name": "Caleb Williams"
+      },
+      {
+        "stat_line": "789 receiving yards, 47 receptions, 5 TD",
+        "team": "Chicago Bears",
+        "name": "Rome Odunze"
+      },
+      {
+        "stat_line": "705 rushing yards, 4 TD",
+        "team": "Miami Dolphins",
+        "name": "Ollie Gordon II"
+      }
+    ],
+    "home_record": "1-11",
+    "home_team": "Miami Dolphins",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The game-center matchup listing gives Chicago\u2019s record as 10-2, with no ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bears-at-dolphins-2026-reg-14",
+          "excerpts": [
+            "Skip to main content Chicago Bears CHI Chicago Bears BEARS Chicago Bears CHICAGO BEARS 10-2 10 wins, 2 losses, 0 ties Miami Dolphins MIA Miami Dolphins DOLPHINS Miami Dolphins MIAMI DOLPHINS 1-11 1 win, 11 losses, 0 ties CBS network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Chicago Bears at Miami Dolphins 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The matchup listing identifies the visiting side as the Chicago Bears.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bears-at-dolphins-2026-reg-14",
+          "excerpts": [
+            "Skip to main content Chicago Bears CHI Chicago Bears BEARS Chicago Bears CHICAGO BEARS 10-2 10 wins, 2 losses, 0 ties Miami Dolphins MIA Miami Dolphins DOLPHINS Miami Dolphins MIAMI DOLPHINS 1-11 1 win, 11 losses, 0 ties CBS network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Chicago Bears at Miami Dolphins 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The NFL recap says Chicago had won seven in a row, was atop the NFC North and one game behind the 49ers for the conference\u2019s top seed. It also lists Miami at 1-11 after the 41-10 Denver loss and says the Dolphins had lost six straight.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "His crew has now won seven in a row heading into next week\u2019s trip to Miami, where the Bears will [face](https://www.nfl.com/games/bears-at-dolphins-2026-reg-14?tab=overview) a rebuilding Dolphins team that has won once all season.",
+            "For now, though, Chicago remains on top of the NFC North and one game behind the 49ers for the NFC\u2019s No. 1 seed.",
+            "SCORE 10 [Miami Dolphins 1-11](https://www.nfl.com/teams/miami-dolphins) SCORE 41 [Denver Broncos 9-3](https://www.nfl.com/teams/denver-broncos)",
+            "The Dolphins have lost six in a row now, though, with Sunday\u2019s defeat the most lopsided of their season."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited season recap and game report directly support the Bears\u2019 division and seed position, winning streak, Week 13 score, and Miami\u2019s Week 13 loss and six-game losing streak.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "His crew has now won seven in a row heading into next week\u2019s trip to Miami, where the Bears will [face](https://www.nfl.com/games/bears-at-dolphins-2026-reg-14?tab=overview) a rebuilding Dolphins team that has won once all season. Their biggest test yet will come after that game, with [Josh Allen](https://www.nfl.com/players/josh-allen) and the Bills awaiting them in Week 15. For now, though, Chicago remains on top of the NFC North and one game behind the 49ers for the NFC\u2019s No. 1 seed.",
+            "SCORE 10 [Miami Dolphins 1-11](https://www.nfl.com/teams/miami-dolphins) SCORE 41 [Denver Broncos 9-3](https://www.nfl.com/teams/denver-broncos)",
+            "The Dolphins have lost six in a row now, though, with Sunday\u2019s defeat the most lopsided of their season."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-13-bears-27-jaguars-9",
+          "excerpts": [
+            "**CHICAGO, Ill.** \u2013 Wet, tough and gritty.\n\nThe injury-depleted Jaguars were all three for a while Sunday afternoon \u2013 then a flurry of turnovers and explosive plays cost them heavily in a matchup of division leaders.\n\n[Trevor Lawrence](https://www.jaguars.com/team/players-roster/trevor-lawrence/ \"Trevor Lawrence\") ran for an early touchdown and a gutty defense turned in strong start \u2013 but a slew of giveaways and big plays defined a wet, overcast Sunday for the [AFC South-leading Jaguars in a 27-9 loss to the NFC North-leading Chicago Bears](https://www.jaguars.com/game-day/2026/reg-week13/jaguars-at-bears/) in front of 59,077 at Soldier Field."
+          ],
+          "title": "Game Report: Chicago Bears 27, Jacksonville Jaguars 9"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NFL matchup leaders give the Bears\u2019 and Dolphins\u2019 player statistics, while player-stat pages and team-leader listings identify the full player names. The figures shown are season totals entering the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/caleb-williams/stats/career",
+          "excerpts": [
+            "# Caleb Williams Career Stats | NFL.com\n\n# Caleb Williams\n\nQB \u2022 \\#18\n\n[Chicago Bears](https://www.nfl.com/teams/chicago-bears/)\n\n### active\n\n* [Info](https://www.nfl.com/players/caleb-williams/)"
+          ],
+          "title": "Caleb Williams Career Stats | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/bears-at-dolphins-2026-reg-14",
+          "excerpts": [
+            "Williams 2306 YDS 66.2%CMP 15TD 6INT](https://www.nfl.com/players/caleb-williams/stats) PASSING [M.",
+            "Willis 1396 YDS 58.2%CMP 6TD 6INT](https://www.nfl.com/players/malik-willis/stats) RUSHING [D.",
+            "Gordon 705 YDS 161ATT 4TD 4.4AVG](https://www.nfl.com/players/ollie-gordon-ii/stats) RECEIVING [R."
+          ],
+          "title": "Chicago Bears at Miami Dolphins 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/stats/player-stats/category/receiving/2026/REG/all/receivingreceptions/DESC?aftercursor=AAAAGQAAABlASgAAAAAAADFleUp6WldGeVkyaEJablJsY2lJNld6VXlMQ0l6TWpBd05HSTBPUzAxTkRNNExUZ3lPVEF0WldWbFpDMWpPV001WTJOaE5qSmxZekVpTERJd01qWmRmUT09",
+          "excerpts": [
+            "|[Rome Odunze](https://www.nfl.com/players/rome-odunze/) |47 |789 |5 |18 |4 |49 |34 |72\\.3 |1 |148 |71 |\n|[Tyler Warren](https://www.nfl.com/players/tyler-warren/) |47 |361 |2 |3 |0 |29 |18 |38\\.3 |0 |186 |70 |"
+          ],
+          "title": "2026 NFL receiving stats - Players | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/mia",
+          "excerpts": [
+            "|[Miami](https://www.espn.com/nfl/team/_/name/mia/miami-dolphins) |1 |10 |0 |.091 |169 |273 |\n\n[Full Standings](https://www.espn.com/nfl/standings)\n\n### 2026 Team Leaders\n\n* Offense\n* Defense\n\n[## Passing Yards Malik Willis ### Malik Willis QB #2 1,396 TD 6 QBR 52\\.3](https://www.espn.com/nfl/player/_/id/4242512/malik-willis)\n\n[## Rushing Yards Ollie Gordon II ### Ollie Gordon II RB #0 673 CAR 154 TD 4](https://www.espn.com/nfl/player/_/id/4711533/ollie-gordon-ii)"
+          ],
+          "title": "Miami Dolphins Scores, Stats and Highlights - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/players/ollie-gordon-ii/stats",
+          "excerpts": [
+            "# Ollie Gordon II Stats Summary | NFL.com\n\n# Ollie Gordon II\n\nRB\n\n[Miami Dolphins](https://www.nfl.com/teams/miami-dolphins/)\n\n### active\n\n* [Info](https://www.nfl.com/players/ollie-gordon-ii/)"
+          ],
+          "title": "Ollie Gordon II Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game-center matchup listing gives Miami\u2019s record as 1-11, with no ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bears-at-dolphins-2026-reg-14",
+          "excerpts": [
+            "Skip to main content Chicago Bears CHI Chicago Bears BEARS Chicago Bears CHICAGO BEARS 10-2 10 wins, 2 losses, 0 ties Miami Dolphins MIA Miami Dolphins DOLPHINS Miami Dolphins MIAMI DOLPHINS 1-11 1 win, 11 losses, 0 ties CBS network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Chicago Bears at Miami Dolphins 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The matchup listing identifies the home side as the Miami Dolphins.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bears-at-dolphins-2026-reg-14",
+          "excerpts": [
+            "Skip to main content Chicago Bears CHI Chicago Bears BEARS Chicago Bears CHICAGO BEARS 10-2 10 wins, 2 losses, 0 ties Miami Dolphins MIA Miami Dolphins DOLPHINS Miami Dolphins MIAMI DOLPHINS 1-11 1 win, 11 losses, 0 ties CBS network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Chicago Bears at Miami Dolphins 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The game listing gives the matchup date as December 13, 2026. That date is after the stated current date of December 8, so the game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.pro-football-reference.com/boxscores/202612130mia.htm",
+          "excerpts": [
+            "# Chicago Bears at Miami Dolphins - December 13th, 2026 - Hard Rock Stadium\n\n## NFL Scores \u2014 [Week 14](https://www.pro-football-reference.com/years/2026/week_14.htm)\n\n|[MIN](https://www.pro-football-reference.com/teams/min/2026.htm) | |[Preview](https://www.pro-football-reference.com/boxscores/202612100nwe.htm) |\n| --- | --- | --- |"
+          ],
+          "title": "Chicago Bears  at  Miami Dolphins - December 13th, 2026 - Hard Rock Stadium | Pro-Football-Reference.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The recap states that Chicago remained on top of the NFC North and one game behind the 49ers for the NFC\u2019s No. 1 seed.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "For now, though, Chicago remains on top of the NFC North and one game behind the 49ers for the NFC\u2019s No. 1 seed."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The recap says the Bears had won seven consecutive games heading into the trip to Miami.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "His crew has now won seven in a row heading into next week\u2019s trip to Miami, where the Bears will [face](https://www.nfl.com/games/bears-at-dolphins-2026-reg-14?tab=overview) a rebuilding Dolphins team that has won once all season."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Jaguars\u2019 game report records Chicago\u2019s 27-9 Week 13 win over Jacksonville.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-13-bears-27-jaguars-9",
+          "excerpts": [
+            "**CHICAGO, Ill.** \u2013 Wet, tough and gritty.\n\nThe injury-depleted Jaguars were all three for a while Sunday afternoon \u2013 then a flurry of turnovers and explosive plays cost them heavily in a matchup of division leaders.\n\n[Trevor Lawrence](https://www.jaguars.com/team/players-roster/trevor-lawrence/ \"Trevor Lawrence\") ran for an early touchdown and a gutty defense turned in strong start \u2013 but a slew of giveaways and big plays defined a wet, overcast Sunday for the [AFC South-leading Jaguars in a 27-9 loss to the NFC North-leading Chicago Bears](https://www.jaguars.com/game-day/2026/reg-week13/jaguars-at-bears/) in front of 59,077 at Soldier Field."
+          ],
+          "title": "Game Report: Chicago Bears 27, Jacksonville Jaguars 9"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The recap lists Miami\u2019s 10-41 result against Denver and states that the Dolphins had lost six in a row.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "SCORE 10 [Miami Dolphins 1-11](https://www.nfl.com/teams/miami-dolphins) SCORE 41 [Denver Broncos 9-3](https://www.nfl.com/teams/denver-broncos)",
+            "The Dolphins have lost six in a row now, though, with Sunday\u2019s defeat the most lopsided of their season."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The player page identifies Caleb Williams, and the matchup leaders list 2,306 passing yards, 15 touchdowns and 6 interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/caleb-williams/stats/career",
+          "excerpts": [
+            "# Caleb Williams Career Stats | NFL.com\n\n# Caleb Williams\n\nQB \u2022 \\#18\n\n[Chicago Bears](https://www.nfl.com/teams/chicago-bears/)\n\n### active\n\n* [Info](https://www.nfl.com/players/caleb-williams/)"
+          ],
+          "title": "Caleb Williams Career Stats | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/bears-at-dolphins-2026-reg-14",
+          "excerpts": [
+            "Williams 2306 YDS 66.2%CMP 15TD 6INT](https://www.nfl.com/players/caleb-williams/stats) PASSING [M."
+          ],
+          "title": "Chicago Bears at Miami Dolphins 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The receiving-stat row names Rome Odunze and lists 47 receptions, 789 yards and 5 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/stats/player-stats/category/receiving/2026/REG/all/receivingreceptions/DESC?aftercursor=AAAAGQAAABlASgAAAAAAADFleUp6WldGeVkyaEJablJsY2lJNld6VXlMQ0l6TWpBd05HSTBPUzAxTkRNNExUZ3lPVEF0WldWbFpDMWpPV001WTJOaE5qSmxZekVpTERJd01qWmRmUT09",
+          "excerpts": [
+            "|[Rome Odunze](https://www.nfl.com/players/rome-odunze/) |47 |789 |5 |18 |4 |49 |34 |72\\.3 |1 |148 |71 |\n|[Tyler Warren](https://www.nfl.com/players/tyler-warren/) |47 |361 |2 |3 |0 |29 |18 |38\\.3 |0 |186 |70 |"
+          ],
+          "title": "2026 NFL receiving stats - Players | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "The Dolphins team-leader listing names Malik Willis, and the matchup leaders list his 1,396 passing yards, 6 touchdowns and 6 interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/mia",
+          "excerpts": [
+            "|[Miami](https://www.espn.com/nfl/team/_/name/mia/miami-dolphins) |1 |10 |0 |.091 |169 |273 |\n\n[Full Standings](https://www.espn.com/nfl/standings)\n\n### 2026 Team Leaders\n\n* Offense\n* Defense\n\n[## Passing Yards Malik Willis ### Malik Willis QB #2 1,396 TD 6 QBR 52\\.3](https://www.espn.com/nfl/player/_/id/4242512/malik-willis)\n\n[## Rushing Yards Ollie Gordon II ### Ollie Gordon II RB #0 673 CAR 154 TD 4](https://www.espn.com/nfl/player/_/id/4711533/ollie-gordon-ii)"
+          ],
+          "title": "Miami Dolphins Scores, Stats and Highlights - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/games/bears-at-dolphins-2026-reg-14",
+          "excerpts": [
+            "Willis 1396 YDS 58.2%CMP 6TD 6INT](https://www.nfl.com/players/malik-willis/stats) RUSHING [D."
+          ],
+          "title": "Chicago Bears at Miami Dolphins 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.3",
+      "reasoning": "The player-stat page identifies Ollie Gordon II, and the matchup leaders list 705 rushing yards and 4 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/ollie-gordon-ii/stats",
+          "excerpts": [
+            "# Ollie Gordon II Stats Summary | NFL.com\n\n# Ollie Gordon II\n\nRB\n\n[Miami Dolphins](https://www.nfl.com/teams/miami-dolphins/)\n\n### active\n\n* [Info](https://www.nfl.com/players/ollie-gordon-ii/)"
+          ],
+          "title": "Ollie Gordon II Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/bears-at-dolphins-2026-reg-14",
+          "excerpts": [
+            "Gordon 705 YDS 161ATT 4TD 4.4AVG](https://www.nfl.com/players/ollie-gordon-ii/stats) RECEIVING [R."
+          ],
+          "title": "Chicago Bears at Miami Dolphins 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.2",
+      "players_to_watch.3"
+    ],
+    "off_allowlist_citations": []
+  },
+  "auto_corrections": [
+    {
+      "names": [],
+      "dropped_unavailable": [
+        "Malik Willis"
+      ]
+    }
+  ],
+  "recap": {
+    "paragraph": "In Miami on Sunday, Dec 13, the Dolphins host the Chicago Bears. The Bears are 10-2, and the Dolphins are 1-11. Chicago can chase the NFC\u2019s No. 1 seed! Bears QB Caleb Williams has 2,306 passing yards and 15 TDs. Can Dolphins RB Ollie Gordon II add to his 705 rushing yards?",
+    "big_words": [
+      {
+        "word": "chase",
+        "definition": "To run after something you want to catch.",
+        "example": "Zoe had to chase a rolling lemon at her lemonade stand."
+      }
+    ],
+    "opener": "Start by setting the scene: where the game is and when.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1060,
+        "output": 211
+      }
+    ]
+  }
+}

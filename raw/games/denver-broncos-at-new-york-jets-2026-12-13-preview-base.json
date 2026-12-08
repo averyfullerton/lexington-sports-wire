@@ -1,0 +1,301 @@
+{
+  "run_id": "trun_1714e31eeb204d32b072f8199e9927c2",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 178.3,
+  "input": {
+    "away_team": "Denver Broncos",
+    "home_team": "New York Jets",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "9-3",
+    "away_team": "Denver Broncos",
+    "storyline": "Denver enters 9-3 atop the AFC West, with Kansas City keeping pace, so the game has division-race significance. The Jets are 4-8 and third in the AFC East.",
+    "matchup_notes": [
+      "Denver is 9-3 and leads the AFC West; Kansas City is also 9-3.",
+      "The Jets are 4-8 and third in the AFC East.",
+      "Denver beat Miami 41-10 in Week 13.",
+      "The Jets had a Week 13 bye; their most recent game was a 23-12 win over Miami in Week 12."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "2,382 passing yards, 15 TD, 7 INT",
+        "team": "Denver Broncos",
+        "name": "Bo Nix"
+      },
+      {
+        "stat_line": "2,645 passing yards, 16 TD, 3 INT",
+        "team": "New York Jets",
+        "name": "Geno Smith"
+      }
+    ],
+    "home_record": "4-8",
+    "home_team": "New York Jets",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The game-center listing gives Denver\u2019s record as 9-3 before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/broncos-at-jets-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nDenver Broncos\n\nDEN\n\nDenver Broncos\n\nBRONCOS\n\nDenver Broncos\n\nDENVER\n\nBRONCOS\n\n9-3\n\n9 wins, 3 losses, 0 ties\n\nNew York Jets\n\nNYJ\n\nNew York Jets\n\nJETS\n\nNew York Jets\n\nNEW YORK\n\nJETS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nDenver Broncos\n\nNew York Jets\n\nDenver Broncos, POINTS PER GAME, 23.5, ranked 14th.\n\n23\\.5\n\n14TH\n\nPOINTS PER GAME\n\nNew York Jets, POINTS PER GAME, 20.3, ranked 22nd.\n\n20\\.3\n\n22ND\n\nDenver Broncos, YARDS PER GAME, 287.4, ranked 28th.\n\n287\\.4\n\n28TH\n\nYARDS PER GAME"
+          ],
+          "title": "Denver Broncos at New York Jets 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The Week 14 schedule lists the Denver Broncos as the visiting team against the New York Jets.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/week-14-schedule-change",
+          "excerpts": [
+            "**NEW YORK \u2014** The Week 14 matchup between the Chiefs and Bengals in Cincinnati moves to 1 p.m. ET on FOX.\n\nThe final Week 14 schedule is below.\n\nWEEK 14 SCHEDULE\n\nAll times Eastern\n\n|THURSDAY, DECEMBER 10 | | | | |\n| --- | --- | --- | --- | --- |\n|**Minnesota Vikings** |at |**New England Patriots** |8:15 p.m. ET |Prime |\n\n|SUNDAY, DECEMBER 13 | | | | |\n| --- | --- | --- | --- | --- |\n|**Atlanta Falcons** |at |**Cleveland Browns** |1:00 p.m. ET |CBS |\n|**Chicago Bears** |at |**Miami Dolphins** |1:00 p.m. ET |CBS |\n|**Denver Broncos** |at |**New York Jets** |1:00 p.m. ET |CBS |\n|**Houston Texans** |at |**Washington Commanders** |1:00 p.m. ET |CBS |\n|**New Orleans Saints** |at |**Carolina Panthers** |1:00 p.m. ET |CBS |\n|**Indianapolis Colts** |at |**Philadelphia Eagles** |1:00 p.m. ET |FOX |"
+          ],
+          "title": "Week 14 schedule change | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The NFL describes Denver as atop the AFC West with Kansas City keeping pace and identifies the 4-8 Jets as its next opponent. The Jets\u2019 team listing places them third in the AFC East.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "The Dolphins obliged. After a competitive first quarter, the Broncos took control of the game, scoring 38 points that went unanswered until the Dolphins found the end zone for the first and only time midway through the fourth quarter. At 9-3, the Broncos are atop the AFC West but can\u2019t afford to have any letdowns with the rival Chiefs keeping pace with them. Sean Payton\u2019s squad has [a 52% chance](https://www.nfl.com/standings/playoff-picture) to win the division, per Next Gen Stats. Denver now goes on the road for back-to-back games, starting with a matchup against the 4-8 Jets next week.\n2."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/new-york-jets/stats",
+          "excerpts": [
+            "# New York Jets 2026 Stats | NFL.com\n\nNew York Jets\n\n3rd AFC East\n\n4 - 8 - 0\n\n[Buy Gear](https://www.nflshop.com/new-york-jets/t-81932633+z-839015-3582935029?_s=bm-nflcom-team-page-buy-gear-052220-Jets)"
+          ],
+          "title": "New York Jets 2026 Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited standings show Denver and Kansas City at 9-3 and the Jets at 4-8 and third in the AFC East. The Week 13 recap gives Denver\u2019s 41-10 win over Miami; the Jets\u2019 schedule lists their Week 13 bye and their Week 12 win over Miami.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/den/denver-broncos",
+          "excerpts": [
+            "All got to see Nix have a 23-of-27 passing day with 258 yards and three touchdowns in the 41-10 win over the Miami Dolphins.\n\nJeff Legwold\n\nJeff Legwold\n\n1d\n\nBack to Top\n\n### 2026 AFC West Standings\n\n|Team |W |L |T |PCT |PF |PA |\n| --- | --- | --- | --- | --- | --- | --- |\n|[Denver](https://www.espn.com/nfl/team/_/name/den/denver-broncos) |9 |3 |0 |.750 |282 |247 |\n|[Kansas City](https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs) |9 |3 |0 |.750 |298 |186 |"
+          ],
+          "title": "Denver Broncos Scores, Stats and Highlights - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/teams/new-york-jets/stats",
+          "excerpts": [
+            "# New York Jets 2026 Stats | NFL.com\n\nNew York Jets\n\n3rd AFC East\n\n4 - 8 - 0\n\n[Buy Gear](https://www.nflshop.com/new-york-jets/t-81932633+z-839015-3582935029?_s=bm-nflcom-team-page-buy-gear-052220-Jets)"
+          ],
+          "title": "New York Jets 2026 Stats | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Highlights of the Week 13 matchup between the Miami Dolphins and Denver Broncos during the 2026 NFL season.\n\nSCORE\n\n10\n\n[Miami Dolphins 1-11](https://www.nfl.com/teams/miami-dolphins)\n\nSCORE\n\n41\n\n[Denver Broncos 9-3](https://www.nfl.com/teams/denver-broncos)\n\n**REWATCH:** [Dolphins-Broncos on NFL+ Premium](https://www.nfl.com/plus/replays/2026/reg13/?campaign=nfl-nfl-ca-it-nu-3007807)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/new-york-jets",
+          "excerpts": [
+            "[Watch Replay](https://www.nfl.com/games/jets-at-chargers-2026-reg-11)\n\n### Week 12\n\n* [Jets 23, Dolphins 12, FINAL, Sunday, November 29th](https://www.nfl.com/games/jets-at-dolphins-2026-reg-12)\n  \n  Final",
+            "[Watch Replay](https://www.nfl.com/games/jets-at-dolphins-2026-reg-12)\n\n### Week 13\n\nCURRENT WEEK\n\n* JETS' BYE WEEK\n\n### Week 14\n\n* [Broncos at Jets, Sunday, December 13th, 1:00 PM, CBS](https://www.nfl.com/games/broncos-at-jets-2026-reg-14)\n  \n  LOCAL\n  \n  Denver Broncos Team Logo BRONCOS\n  \n  New York Jets Team Logo JETS\n  \n* * *\n  \n  LOCAL"
+          ],
+          "title": "NFL 2026 New York Jets Schedule | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The 2026 season statistics list Bo Nix with 2,382 passing yards, 15 touchdowns and 7 interceptions, and Geno Smith with 2,645 passing yards, 16 touchdowns and 3 interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/_/id/4426338/bo-nix",
+          "excerpts": [
+            "## 2026 regular season stats\n\n* YDS\n  \n  2,382\n  \n  18th\n  \n  TD\n  \n  15\n  \n  Tied-17th\n  \n  INT\n  \n  7\n  \n  Tied-13th\n  \n  QBR\n  \n  50\\.8\n  \n  21st"
+          ],
+          "title": "Bo Nix - Denver Broncos Quarterback - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/stats/player-stats",
+          "excerpts": [
+            "|[Geno Smith](https://www.nfl.com/players/geno-smith/) |2645 |7\\.9 |335 |227 |67\\.8 |16 |3 |103\\.6 |110 |32\\.8 |32 |10 |60 |32 |255 |"
+          ],
+          "title": "NFL 2026 Player Stats | passing Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game-center listing gives the Jets\u2019 record as 4-8 before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/broncos-at-jets-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nDenver Broncos\n\nDEN\n\nDenver Broncos\n\nBRONCOS\n\nDenver Broncos\n\nDENVER\n\nBRONCOS\n\n9-3\n\n9 wins, 3 losses, 0 ties\n\nNew York Jets\n\nNYJ\n\nNew York Jets\n\nJETS\n\nNew York Jets\n\nNEW YORK\n\nJETS\n\n4-8\n\n4 wins, 8 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nDenver Broncos\n\nNew York Jets\n\nDenver Broncos, POINTS PER GAME, 23.5, ranked 14th.\n\n23\\.5\n\n14TH\n\nPOINTS PER GAME\n\nNew York Jets, POINTS PER GAME, 20.3, ranked 22nd.\n\n20\\.3\n\n22ND\n\nDenver Broncos, YARDS PER GAME, 287.4, ranked 28th.\n\n287\\.4\n\n28TH\n\nYARDS PER GAME"
+          ],
+          "title": "Denver Broncos at New York Jets 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The Week 14 schedule lists the New York Jets as the home team against Denver.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/week-14-schedule-change",
+          "excerpts": [
+            "**NEW YORK \u2014** The Week 14 matchup between the Chiefs and Bengals in Cincinnati moves to 1 p.m. ET on FOX.\n\nThe final Week 14 schedule is below.\n\nWEEK 14 SCHEDULE\n\nAll times Eastern\n\n|THURSDAY, DECEMBER 10 | | | | |\n| --- | --- | --- | --- | --- |\n|**Minnesota Vikings** |at |**New England Patriots** |8:15 p.m. ET |Prime |\n\n|SUNDAY, DECEMBER 13 | | | | |\n| --- | --- | --- | --- | --- |\n|**Atlanta Falcons** |at |**Cleveland Browns** |1:00 p.m. ET |CBS |\n|**Chicago Bears** |at |**Miami Dolphins** |1:00 p.m. ET |CBS |\n|**Denver Broncos** |at |**New York Jets** |1:00 p.m. ET |CBS |\n|**Houston Texans** |at |**Washington Commanders** |1:00 p.m. ET |CBS |\n|**New Orleans Saints** |at |**Carolina Panthers** |1:00 p.m. ET |CBS |\n|**Indianapolis Colts** |at |**Philadelphia Eagles** |1:00 p.m. ET |FOX |"
+          ],
+          "title": "Week 14 schedule change | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The schedule lists Denver at the Jets on December 13, 2026; the stated current date is December 8, so the game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/week-14-schedule-change",
+          "excerpts": [
+            "**NEW YORK \u2014** The Week 14 matchup between the Chiefs and Bengals in Cincinnati moves to 1 p.m. ET on FOX.\n\nThe final Week 14 schedule is below.\n\nWEEK 14 SCHEDULE\n\nAll times Eastern\n\n|THURSDAY, DECEMBER 10 | | | | |\n| --- | --- | --- | --- | --- |\n|**Minnesota Vikings** |at |**New England Patriots** |8:15 p.m. ET |Prime |\n\n|SUNDAY, DECEMBER 13 | | | | |\n| --- | --- | --- | --- | --- |\n|**Atlanta Falcons** |at |**Cleveland Browns** |1:00 p.m. ET |CBS |\n|**Chicago Bears** |at |**Miami Dolphins** |1:00 p.m. ET |CBS |\n|**Denver Broncos** |at |**New York Jets** |1:00 p.m. ET |CBS |\n|**Houston Texans** |at |**Washington Commanders** |1:00 p.m. ET |CBS |\n|**New Orleans Saints** |at |**Carolina Panthers** |1:00 p.m. ET |CBS |\n|**Indianapolis Colts** |at |**Philadelphia Eagles** |1:00 p.m. ET |FOX |"
+          ],
+          "title": "Week 14 schedule change | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The AFC West standings show both Denver and Kansas City with 9 wins and 3 losses, with Denver listed first.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/den/denver-broncos",
+          "excerpts": [
+            "All got to see Nix have a 23-of-27 passing day with 258 yards and three touchdowns in the 41-10 win over the Miami Dolphins.\n\nJeff Legwold\n\nJeff Legwold\n\n1d\n\nBack to Top\n\n### 2026 AFC West Standings\n\n|Team |W |L |T |PCT |PF |PA |\n| --- | --- | --- | --- | --- | --- | --- |\n|[Denver](https://www.espn.com/nfl/team/_/name/den/denver-broncos) |9 |3 |0 |.750 |282 |247 |\n|[Kansas City](https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs) |9 |3 |0 |.750 |298 |186 |"
+          ],
+          "title": "Denver Broncos Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Jets\u2019 team listing gives their record as 4-8 and their position as third in the AFC East.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/new-york-jets/stats",
+          "excerpts": [
+            "# New York Jets 2026 Stats | NFL.com\n\nNew York Jets\n\n3rd AFC East\n\n4 - 8 - 0\n\n[Buy Gear](https://www.nflshop.com/new-york-jets/t-81932633+z-839015-3582935029?_s=bm-nflcom-team-page-buy-gear-052220-Jets)"
+          ],
+          "title": "New York Jets 2026 Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Week 13 recap records Miami\u2019s score as 10 and Denver\u2019s as 41.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Highlights of the Week 13 matchup between the Miami Dolphins and Denver Broncos during the 2026 NFL season.\n\nSCORE\n\n10\n\n[Miami Dolphins 1-11](https://www.nfl.com/teams/miami-dolphins)\n\nSCORE\n\n41\n\n[Denver Broncos 9-3](https://www.nfl.com/teams/denver-broncos)\n\n**REWATCH:** [Dolphins-Broncos on NFL+ Premium](https://www.nfl.com/plus/replays/2026/reg13/?campaign=nfl-nfl-ca-it-nu-3007807)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The Jets\u2019 schedule identifies Week 13 as their bye and lists their Week 12 game against Miami as a 23-12 win.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/new-york-jets",
+          "excerpts": [
+            "[Watch Replay](https://www.nfl.com/games/jets-at-chargers-2026-reg-11)\n\n### Week 12\n\n* [Jets 23, Dolphins 12, FINAL, Sunday, November 29th](https://www.nfl.com/games/jets-at-dolphins-2026-reg-12)\n  \n  Final",
+            "[Watch Replay](https://www.nfl.com/games/jets-at-dolphins-2026-reg-12)\n\n### Week 13\n\nCURRENT WEEK\n\n* JETS' BYE WEEK\n\n### Week 14\n\n* [Broncos at Jets, Sunday, December 13th, 1:00 PM, CBS](https://www.nfl.com/games/broncos-at-jets-2026-reg-14)\n  \n  LOCAL\n  \n  Denver Broncos Team Logo BRONCOS\n  \n  New York Jets Team Logo JETS\n  \n* * *\n  \n  LOCAL"
+          ],
+          "title": "NFL 2026 New York Jets Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "Bo Nix\u2019s 2026 statistics give him 2,382 passing yards, 15 touchdown passes and 7 interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/_/id/4426338/bo-nix",
+          "excerpts": [
+            "## 2026 regular season stats\n\n* YDS\n  \n  2,382\n  \n  18th\n  \n  TD\n  \n  15\n  \n  Tied-17th\n  \n  INT\n  \n  7\n  \n  Tied-13th\n  \n  QBR\n  \n  50\\.8\n  \n  21st"
+          ],
+          "title": "Bo Nix - Denver Broncos Quarterback - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The 2026 passing statistics list Geno Smith with 2,645 yards, 16 touchdowns and 3 interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/stats/player-stats",
+          "excerpts": [
+            "|[Geno Smith](https://www.nfl.com/players/geno-smith/) |2645 |7\\.9 |335 |227 |67\\.8 |16 |3 |103\\.6 |110 |32\\.8 |32 |10 |60 |32 |255 |"
+          ],
+          "title": "NFL 2026 Player Stats | passing Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Denver beat Miami 41-10 in its last game. Now the 9-3 Broncos play the 4-8 New York Jets in New York. Denver leads a tight AFC West race; Kansas City is 9-3 too! Jets QB Geno Smith has 2,645 passing yards and 16 TDs. Watch Broncos QB Bo Nix throw: he has 2,382 passing yards!",
+    "big_words": [
+      {
+        "word": "tight",
+        "definition": "Very close, with little room between.",
+        "example": "Ethan held his dog close in a tight hug."
+      }
+    ],
+    "opener": "Start with one team's streak or last game.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1021,
+        "output": 341
+      }
+    ]
+  }
+}

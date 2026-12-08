@@ -1,0 +1,56 @@
+{
+  "name": "Ryan Wingo",
+  "espn_id": "5218633",
+  "team": "Texas Longhorns",
+  "team_abbr": "TEX",
+  "number": "1",
+  "position": "Wide Receiver",
+  "position_abbr": "WR",
+  "college": null,
+  "experience": null,
+  "class_year": "Junior",
+  "hometown": "St. Louis, MO",
+  "league": "cfb",
+  "fun_facts": [
+    "Ryan caught two touchdown passes in Texas\u2019s spring game as a college freshman.",
+    "Ryan caught a 75-yard touchdown pass from Arch Manning in 2024.",
+    "Ryan had 67 catches and five touchdowns in 2026."
+  ],
+  "stats": {
+    "kind": "receiving",
+    "columns": [
+      "Season",
+      "Team",
+      "Catches",
+      "Yards",
+      "TDs",
+      "Longest"
+    ],
+    "rows": [
+      [
+        "2024",
+        "TEX",
+        "29",
+        "472",
+        "2",
+        "75"
+      ],
+      [
+        "2025",
+        "TEX",
+        "54",
+        "834",
+        "7",
+        "75"
+      ],
+      [
+        "2026",
+        "TEX",
+        "67",
+        "789",
+        "5",
+        "50"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "run_id": "trun_bd5aff7f279040ea8081ed45f40b1bb5",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 200.2,
+  "input": {
+    "away_team": "Texas Longhorns",
+    "home_team": "Georgia Bulldogs",
+    "game_date": "2026-12-05",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Texas Longhorns",
+    "key_plays": [
+      "Q1 8:52: Sacovie White-Helton 56-yard punt-return TD (Peyton Woodring kick).",
+      "Q2 11:37: Gunner Stockton 4-yard rushing TD (Peyton Woodring kick).",
+      "Q2 10:51: Gunner Stockton 6-yard TD pass to Ethan Barbour (Peyton Woodring kick).",
+      "Q4 10:49: Arch Manning 20-yard TD pass to Ryan Wingo, bringing Texas within 24-17.",
+      "Q4 1:45: Dwight Phillips Jr. 9-yard rushing TD (Peyton Woodring kick)."
+    ],
+    "away_score": 17,
+    "storyline": "Georgia won the 35th and final SEC title game, completing its third straight SEC championship; the Bulldogs finished 12-1.",
+    "top_performers": [
+      {
+        "stat_line": "20/25, 255 passing yards, 1 TD, 0 INT; 10 carries, 43 rushing yards, 1 TD",
+        "team": "Georgia Bulldogs",
+        "name": "Gunner Stockton"
+      },
+      {
+        "stat_line": "8 receptions, 93 receiving yards, 1 TD",
+        "team": "Texas Longhorns",
+        "name": "Ryan Wingo"
+      },
+      {
+        "stat_line": "12 carries, 58 rushing yards, 1 TD",
+        "team": "Georgia Bulldogs",
+        "name": "Dwight Phillips Jr."
+      }
+    ],
+    "home_record_after": "12-1",
+    "tough_day": [
+      {
+        "stat_line": "20/36, 194 yards, 1 TD, 1 INT; 1 fumble lost",
+        "team": "Texas Longhorns",
+        "name": "Arch Manning"
+      }
+    ],
+    "away_record_after": "10-3",
+    "home_team": "Georgia Bulldogs",
+    "home_score": 34
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game listing shows a final score for Texas and Georgia, establishing that this matchup was played to completion.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia",
+          "excerpts": [
+            "10-3\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Texas](https://www.espn.com/college-football/team/_/id/251/texas-longhorns) TEX |3 |7 |0 |7 |17 |\n|[Georgia](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs) UGA |10 |14 |0 |10 |34 |\n\n[](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n1\n\n[Georgia Bulldogs Georgia UGA](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n12-1\n\n34\n\n12-1\n\n# Georgia Bulldogs vs Texas Longhorns"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The final-score listing identifies Texas as the visiting team and gives its full name as Texas Longhorns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401869545",
+          "excerpts": [
+            "[Texas Longhorns Texas TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n10-3\n\n17\n\n10-3\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Texas](https://www.espn.com/college-football/team/_/id/251/texas-longhorns) TEX |3 |7 |0 |7 |17 |\n|[Georgia](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs) UGA |10 |14 |0 |10 |34 |\n\n[](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n1\n\n[Georgia Bulldogs Georgia UGA](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n12-1\n\n34\n\n12-1\n\n# Georgia Bulldogs vs Texas Longhorns"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The game scoring chronology gives the early punt-return and second-quarter touchdowns; the recap identifies Texas's late touchdown pass, and the final scoring listing gives Phillips's fourth-quarter touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 8:52 - 1st 0 TEX 7 UGA Sacovie White-Helton 56 Yd Punt Return (Peyton Woodring Kick) 3 plays, 4 yards, 0:49 Field Goal 4:13 - 1st 0 TEX 10 UGA Peyton Woodring 47 Yd Field Goal 9 plays, 24 yards, 3:51 Field Goal 1:55 - 1st 3 TEX 10 UGA Gianni Spetic 40 Yd Field Goal 8 plays, 53 yards, 2:18 2nd Quarter Touchdown 11:37 - 2nd 3 TEX 17 UGA Gunner Stockton 4 Yd Run (Peyton Woodring Kick) 9 plays, 75 yards, 5:18 Touchdown 10:51 - 2nd 3 TEX 24 UGA Ethan Barbour 6 Yd pass from",
+            "1:45 - 4th\n\n17\n\nTEX\n\n34\n\nUGA\n\nDwight Phillips Jr. 9 Yd Run (Peyton Woodring Kick)\n\n7 plays, 32 yards, 1:53\n\n[Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401869545)"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://africa.espn.com/college-football/story/_/id/50697469/stockton-makes-heisman-case-leads-georgia-sec-three-peat",
+          "excerpts": [
+            "After taking a 24-3 lead in the first half, the Bulldogs had to hold off Texas' furious rally in the second half. The Longhorns got as close as 24-17 on quarterback [Arch Manning](https://www.espn.com/college-football/player/_/id/4870906/arch-manning) 's 20-yard touchdown pass to [Ryan Wingo](https://www.espn.com/college-football/player/_/id/5218633/ryan-wingo) with 10:49 to play."
+          ],
+          "title": "Stockton makes Heisman case, leads Georgia to SEC three-peat - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final score table lists Texas with 17 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401869545",
+          "excerpts": [
+            "[Texas Longhorns Texas TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n10-3\n\n17\n\n10-3\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Texas](https://www.espn.com/college-football/team/_/id/251/texas-longhorns) TEX |3 |7 |0 |7 |17 |\n|[Georgia](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs) UGA |10 |14 |0 |10 |34 |\n\n[](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n1\n\n[Georgia Bulldogs Georgia UGA](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n12-1\n\n34\n\n12-1\n\n# Georgia Bulldogs vs Texas Longhorns"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap says Georgia won the final SEC title game of that era, describes the Bulldogs' three consecutive titles, and reports their 12-1 record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401869545",
+          "excerpts": [
+            "By AP Dec 6, 2026, 11:17 am Facebook Facebook Messenger Twitter Email ATLANTA -- \u2014 Top-ranked Georgia harassed and then held off [Arch Manning](http://www.espn.com/college-football/player/_/id/4870906/arch-manning) and Texas en route to a 34-17 victory Saturday to seize a slice of college football history by winning the 35th and final Southeastern Conference title game. [Gunner Stockton](http://www.espn.com/college-football/player/_/id/4685578/gunner-stockton) threw for 255 yards, including 64 during a clutch fourth-quarter field-goal drive after Manning and company had trimmed a 21-point deficit to seven. That rally quieted a stadium packed mostly with Georgia fans on hand to see an era end with their team atop the conference for the third straight time. They got what they came for, shouting \u201cU-G-A, U-G-A\u201d as Kirby Smart\u2019s team wrapped up the win and joined Steve Spurrier\u2019s Florida 1990s teams, along with Nick Saban\u2019s from Alabama in the 2010s, as the league\u2019s three-peaters in the now-closed title-game era. Now, Georgia (12-1, No. 1 CFP) will see its status cemented as the top seed for the 12-team College Football Playoff, while the Longhorns (10-3, No. 3 CFP) wait to find out if their valiant comeback and five wins this season over ranked opponents will be enough to overcome three losses and keep them in position for one of the four first-round byes."
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The recap and box-score tables report Stockton's passing and rushing production, Wingo's receiving totals, and Phillips's rushing total and touchdown.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/college-football/story/_/id/50697469/stockton-makes-heisman-case-leads-georgia-sec-three-peat",
+          "excerpts": [
+            "Stockton once again delivered for the Bulldogs, completing 20 of 25 passes for 255 yards with one touchdown and running 10 times for 43 yards with one score while leading the Bulldogs to their third straight SEC title and fourth in five seasons."
+          ],
+          "title": "Stockton makes Heisman case, leads Georgia to SEC three-peat - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401869545",
+          "excerpts": [
+            "| [Ryan Wingo](https://www.espn.com/college-football/player/_/id/5218633/ryan-wingo) #1 | | [Emmett Mosley V](https://www.espn.com/college-football/player/_/id/5079613/emmett-mosley-v) #3 | | [Jermaine Bishop Jr.](https://www.espn.com/college-football/player/_/id/5161011/jermaine-bishop-jr) #4 | | [Raleek Brown](https://www.espn.com/college-football/player/_/id/4685268/raleek-brown) #0 | | [Cam Coleman](https://www.espn.com/college-football/player/_/id/5079376/cam-coleman) #8 | ... | REC | YDS | TD | LONG |  | | 8 | 93 | 1 | 35 |",
+            "| [Dwight Phillips Jr.](https://www.espn.com/college-football/player/_/id/5079561/dwight-phillips-jr) #20 | | [Gunner Stockton](https://www.espn.com/college-football/player/_/id/4685578/gunner-stockton) #14 | | [Bo Walker](https://www.espn.com/college-football/player/_/id/5172095/bo-walker) #24 | | [Craig Dandridge](https://www.espn.com/college-football/player/_/id/5263766/craig-dandridge) #81 | | [Chauncey Bowens](https://www.espn.com/college-football/player/_/id/5079335/chauncey-bowens) #5 | | [Isiah Canion](https://www.espn.com/college-football/player/_/id/5132253/isiah-canion) #6 | | [London Humphreys](https://www.espn.com/college-football/player/_/id/5078453/london-humphreys) #16 | | Team | | team | | CAR | YDS | TD | LONG | | 12 |"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The completed game listing shows Georgia at 12-1 after the win.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401869545",
+          "excerpts": [
+            "[](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n3\n\n[Texas Longhorns Texas TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n10-3\n\n17\n\n10-3\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Texas](https://www.espn.com/college-football/team/_/id/251/texas-longhorns) TEX |3 |7 |0 |7 |17 |\n|[Georgia](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs) UGA |10 |14 |0 |10 |34 |\n\n[](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n1\n\n[Georgia Bulldogs Georgia UGA](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n12-1\n\n34\n\n12-1\n\n# Georgia Bulldogs vs Texas Longhorns\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia)"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The box score lists Manning's passing line with an interception and records one fumble lost for him.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401869545",
+          "excerpts": [
+            "| [Arch Manning](https://www.espn.com/college-football/player/_/id/4870906/arch-manning) #16 | | [Raleek Brown](https://www.espn.com/college-football/player/_/id/4685268/raleek-brown) #0 | | team | | C/ATT | YDS | TD | INT |  | | 20/36 | 194 | 1 |",
+            "| [Arch Manning](https://www.espn.com/college-football/player/_/id/4870906/arch-manning) #16 | | Team | | [Bo Mascoe](https://www.espn.com/college-football/player/_/id/5078162/bo-mascoe) #5 | | team | | FUM | LOST | REC | | 1 | 1 | 0 |"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The completed game listing shows Texas at 10-3 after the loss.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401869545",
+          "excerpts": [
+            "[](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n3\n\n[Texas Longhorns Texas TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n10-3\n\n17\n\n10-3\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Texas](https://www.espn.com/college-football/team/_/id/251/texas-longhorns) TEX |3 |7 |0 |7 |17 |\n|[Georgia](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs) UGA |10 |14 |0 |10 |34 |\n\n[](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n1\n\n[Georgia Bulldogs Georgia UGA](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n12-1\n\n34\n\n12-1\n\n# Georgia Bulldogs vs Texas Longhorns\n\n* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia)"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The matchup listing names Georgia Bulldogs as the home-designated team against Texas.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401869545",
+          "excerpts": [
+            "[Texas Longhorns Texas TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n10-3\n\n17\n\n10-3\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Texas](https://www.espn.com/college-football/team/_/id/251/texas-longhorns) TEX |3 |7 |0 |7 |17 |\n|[Georgia](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs) UGA |10 |14 |0 |10 |34 |\n\n[](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n1\n\n[Georgia Bulldogs Georgia UGA](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n12-1\n\n34\n\n12-1\n\n# Georgia Bulldogs vs Texas Longhorns"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final score table lists Georgia with 34 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401869545",
+          "excerpts": [
+            "[Texas Longhorns Texas TEX](https://www.espn.com/college-football/team/_/id/251/texas-longhorns)\n\n10-3\n\n17\n\n10-3\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Texas](https://www.espn.com/college-football/team/_/id/251/texas-longhorns) TEX |3 |7 |0 |7 |17 |\n|[Georgia](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs) UGA |10 |14 |0 |10 |34 |\n\n[](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n1\n\n[Georgia Bulldogs Georgia UGA](https://www.espn.com/college-football/team/_/id/61/georgia-bulldogs)\n\n12-1\n\n34\n\n12-1\n\n# Georgia Bulldogs vs Texas Longhorns"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring-play listing gives White-Helton's 56-yard punt-return touchdown at 8:52 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 8:52 - 1st 0 TEX 7 UGA Sacovie White-Helton 56 Yd Punt Return (Peyton Woodring Kick) 3 plays, 4 yards, 0:49 Field Goal 4:13 - 1st 0 TEX 10 UGA Peyton Woodring 47 Yd Field Goal 9 plays, 24 yards, 3:51 Field Goal 1:55 - 1st 3 TEX 10 UGA Gianni Spetic 40 Yd Field Goal 8 plays, 53 yards, 2:18 2nd Quarter Touchdown 11:37 - 2nd 3 TEX 17 UGA Gunner Stockton 4 Yd Run (Peyton Woodring Kick) 9 plays, 75 yards, 5:18 Touchdown 10:51 - 2nd 3 TEX 24 UGA Ethan Barbour 6 Yd pass from"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring-play listing identifies Stockton's four-yard rushing touchdown at 11:37 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia",
+          "excerpts": [
+            "Play-By-Play Scoring Plays All Plays Key Plays 1st Quarter Touchdown 8:52 - 1st 0 TEX 7 UGA Sacovie White-Helton 56 Yd Punt Return (Peyton Woodring Kick) 3 plays, 4 yards, 0:49 Field Goal 4:13 - 1st 0 TEX 10 UGA Peyton Woodring 47 Yd Field Goal 9 plays, 24 yards, 3:51 Field Goal 1:55 - 1st 3 TEX 10 UGA Gianni Spetic 40 Yd Field Goal 8 plays, 53 yards, 2:18 2nd Quarter Touchdown 11:37 - 2nd 3 TEX 17 UGA Gunner Stockton 4 Yd Run (Peyton Woodring Kick) 9 plays, 75 yards, 5:18 Touchdown 10:51 - 2nd 3 TEX 24 UGA Ethan Barbour 6 Yd pass from"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The second-quarter play-by-play shows Stockton completing a six-yard touchdown pass to Barbour at 10:51.",
+      "citations": [
+        {
+          "url": "https://espn.com/college-football/playbyplay/_/gameId/401869545",
+          "excerpts": [
+            "All Plays Scoring Plays Key Plays\n\n2nd Quarter\n\nCurrent Drive\n\n1 play, 6 yards, 0:03\n\nIn Progress\n\n6-yd Touchdown Pass\n\n10:51 - 2nd\n\nLast Play\n\nShotgun #14 G.Stockton pass complete short middle to #9 E.Barbour caught at TEX00, for 6 yards to the TEX00 TOUCHDOWN, clock 10:51 #91 P.Woodring kick attempt good (H: #14 G.Stockton, LS: #51 W.Snellings)"
+          ],
+          "title": "Texas  vs. Georgia (Dec 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The recap identifies Manning's 20-yard touchdown pass to Wingo and states that it brought Texas within seven with 10:49 remaining.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/college-football/story/_/id/50697469/stockton-makes-heisman-case-leads-georgia-sec-three-peat",
+          "excerpts": [
+            "After taking a 24-3 lead in the first half, the Bulldogs had to hold off Texas' furious rally in the second half. The Longhorns got as close as 24-17 on quarterback [Arch Manning](https://www.espn.com/college-football/player/_/id/4870906/arch-manning) 's 20-yard touchdown pass to [Ryan Wingo](https://www.espn.com/college-football/player/_/id/5218633/ryan-wingo) with 10:49 to play."
+          ],
+          "title": "Stockton makes Heisman case, leads Georgia to SEC three-peat - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring listing gives Phillips's nine-yard touchdown run at 1:45 of the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401869545/texas-georgia",
+          "excerpts": [
+            "1:45 - 4th\n\n17\n\nTEX\n\n34\n\nUGA\n\nDwight Phillips Jr. 9 Yd Run (Peyton Woodring Kick)\n\n7 plays, 32 yards, 1:53\n\n[Full Play-By-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401869545)"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The recap reports Stockton's 20-for-25 passing for 255 yards and one touchdown, plus 10 carries for 43 yards and a rushing touchdown.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/college-football/story/_/id/50697469/stockton-makes-heisman-case-leads-georgia-sec-three-peat",
+          "excerpts": [
+            "Stockton once again delivered for the Bulldogs, completing 20 of 25 passes for 255 yards with one touchdown and running 10 times for 43 yards with one score while leading the Bulldogs to their third straight SEC title and fourth in five seasons."
+          ],
+          "title": "Stockton makes Heisman case, leads Georgia to SEC three-peat - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The box-score receiving table lists Wingo with eight catches, 93 yards, and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401869545",
+          "excerpts": [
+            "| [Ryan Wingo](https://www.espn.com/college-football/player/_/id/5218633/ryan-wingo) #1 | | [Emmett Mosley V](https://www.espn.com/college-football/player/_/id/5079613/emmett-mosley-v) #3 | | [Jermaine Bishop Jr.](https://www.espn.com/college-football/player/_/id/5161011/jermaine-bishop-jr) #4 | | [Raleek Brown](https://www.espn.com/college-football/player/_/id/4685268/raleek-brown) #0 | | [Cam Coleman](https://www.espn.com/college-football/player/_/id/5079376/cam-coleman) #8 | ... | REC | YDS | TD | LONG |  | | 8 | 93 | 1 | 35 |"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The box-score rushing table lists Phillips with 12 carries, 58 yards, and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401869545",
+          "excerpts": [
+            "| [Dwight Phillips Jr.](https://www.espn.com/college-football/player/_/id/5079561/dwight-phillips-jr) #20 | | [Gunner Stockton](https://www.espn.com/college-football/player/_/id/4685578/gunner-stockton) #14 | | [Bo Walker](https://www.espn.com/college-football/player/_/id/5172095/bo-walker) #24 | | [Craig Dandridge](https://www.espn.com/college-football/player/_/id/5263766/craig-dandridge) #81 | | [Chauncey Bowens](https://www.espn.com/college-football/player/_/id/5079335/chauncey-bowens) #5 | | [Isiah Canion](https://www.espn.com/college-football/player/_/id/5132253/isiah-canion) #6 | | [London Humphreys](https://www.espn.com/college-football/player/_/id/5078453/london-humphreys) #16 | | Team | | team | | CAR | YDS | TD | LONG | | 12 |"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The box score records Manning's 20-for-36, 194-yard passing performance with one touchdown and one interception, as well as one lost fumble.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401869545",
+          "excerpts": [
+            "| [Arch Manning](https://www.espn.com/college-football/player/_/id/4870906/arch-manning) #16 | | [Raleek Brown](https://www.espn.com/college-football/player/_/id/4685268/raleek-brown) #0 | | team | | C/ATT | YDS | TD | INT |  | | 20/36 | 194 | 1 |",
+            "| [Arch Manning](https://www.espn.com/college-football/player/_/id/4870906/arch-manning) #16 | | Team | | [Bo Mascoe](https://www.espn.com/college-football/player/_/id/5078162/bo-mascoe) #5 | | team | | FUM | LOST | REC | | 1 | 1 | 0 |"
+          ],
+          "title": "Georgia 34-17 Texas (Dec 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_score",
+      "away_team",
+      "game_was_played",
+      "home_record_after",
+      "home_score",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Gunner Stockton ran for 1 touchdown and threw for another as No. 1 Georgia beat No. 3 Texas 34-17 in Atlanta. First, Sacovie White-Helton raced 56 yards for a punt-return touchdown! Stockton then ran into the end zone and zipped a touchdown pass to Ethan Barbour. Texas got close when Arch Manning hit Ryan Wingo for a touchdown, making it 24-17. But Dwight Phillips Jr. dashed 9 yards for a Georgia touchdown! The win gave Georgia its third straight SEC championship and a 12-1 record.",
+    "big_words": [
+      {
+        "word": "championship",
+        "definition": "A title given to the winner of a big contest.",
+        "example": "Jamal built a block tower for the classroom building championship."
+      }
+    ],
+    "opener": "Start with the star player's name and what he did.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1268,
+        "output": 167
+      }
+    ]
+  }
+}

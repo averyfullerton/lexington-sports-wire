@@ -1,0 +1,51 @@
+{
+  "name": "Pat Bryant",
+  "espn_id": "4600981",
+  "team": "Denver Broncos",
+  "team_abbr": "DEN",
+  "number": "13",
+  "position": "Wide Receiver",
+  "position_abbr": "WR",
+  "college": "Illinois",
+  "experience": 2,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "Pat tied the Illinois record with 10 touchdown catches in a college season.",
+    "Pat scored a 4-yard overtime touchdown as Illinois beat Nebraska in college.",
+    "Pat caught a 40-yard touchdown pass against Rutgers with four seconds left in college."
+  ],
+  "stats": {
+    "kind": "receiving",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Catches",
+      "Yards",
+      "TDs",
+      "Longest"
+    ],
+    "rows": [
+      [
+        "2025",
+        "DEN",
+        "15",
+        "31",
+        "378",
+        "1",
+        "48"
+      ],
+      [
+        "2026",
+        "DEN",
+        "8",
+        "28",
+        "378",
+        "4",
+        "39"
+      ]
+    ]
+  }
+}

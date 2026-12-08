@@ -1,0 +1,69 @@
+{
+  "name": "Zach Charbonnet",
+  "espn_id": "4426385",
+  "team": "Seattle Seahawks",
+  "team_abbr": "SEA",
+  "number": "26",
+  "position": "Running Back",
+  "position_abbr": "RB",
+  "college": "UCLA",
+  "experience": 4,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "Zach set a Michigan freshman record with 11 rushing touchdowns in college.",
+    "Zach ran for 106 yards and scored three touchdowns in his first UCLA game in college.",
+    "Zach had 134 rushing yards, two rushing touchdowns, and 59 receiving yards in the NFL."
+  ],
+  "stats": {
+    "kind": "rushing",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Carries",
+      "Yards",
+      "Avg",
+      "TDs"
+    ],
+    "rows": [
+      [
+        "2023",
+        "SEA",
+        "16",
+        "108",
+        "462",
+        "4.3",
+        "1"
+      ],
+      [
+        "2024",
+        "SEA",
+        "17",
+        "135",
+        "569",
+        "4.2",
+        "8"
+      ],
+      [
+        "2025",
+        "SEA",
+        "16",
+        "184",
+        "730",
+        "4.0",
+        "12"
+      ],
+      [
+        "2026",
+        "SEA",
+        "5",
+        "80",
+        "363",
+        "4.5",
+        "2"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "run_id": "trun_1714e31eeb204d32b8b4e6ce3d1965ca",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 246.5,
+  "input": {
+    "away_team": "Minnesota Vikings",
+    "home_team": "New England Patriots",
+    "game_date": "2026-12-10",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "9-3",
+    "away_team": "Minnesota Vikings",
+    "storyline": "Minnesota enters at 9-3 and sixth in the NFC standings; New England is 7-5 and seventh in the AFC. Both are coming off Week 13 wins, making this cross-conference game relevant to their standings.",
+    "matchup_notes": [
+      "The Vikings beat Carolina 30-17 in Week 13; Justin Jefferson had 13 catches for 219 yards and a touchdown.",
+      "New England beat Buffalo 26-24 in Week 13 and completed its first season sweep of the Bills since 2019.",
+      "Minnesota was listed third in the NFC North, while New England was listed second in the AFC East."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "846 receiving yards, 68 receptions, 5 TD",
+        "team": "Minnesota Vikings",
+        "name": "Justin Jefferson"
+      },
+      {
+        "stat_line": "604 rushing yards, 5 rushing TD",
+        "team": "New England Patriots",
+        "name": "Rhamondre Stevenson"
+      }
+    ],
+    "home_record": "7-5",
+    "home_team": "New England Patriots",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The NFL game-center listing for this matchup gives Minnesota a 9-3 record before the game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/vikings-at-patriots-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nMinnesota Vikings\n\nMIN\n\nMinnesota Vikings\n\nVIKINGS\n\nMinnesota Vikings\n\nMINNESOTA\n\nVIKINGS\n\n9-3\n\n9 wins, 3 losses, 0 ties\n\nNew England Patriots\n\nNE\n\nNew England Patriots\n\nPATRIOTS\n\nNew England Patriots\n\nNEW ENGLAND\n\nPATRIOTS\n\n7-5\n\n7 wins, 5 losses, 0 ties\n\nPrime Video network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nMinnesota Vikings\n\nNew England Patriots\n\nMinnesota Vikings, POINTS PER GAME, 20.3, ranked 22nd.\n\n20\\.3\n\n22ND\n\nPOINTS PER GAME\n\nNew England Patriots, POINTS PER GAME, 23.5, ranked 14th.\n\n23\\.5\n\n14TH"
+          ],
+          "title": "Minnesota Vikings at New England Patriots 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The NFL game-center listing names the visiting team as the Minnesota Vikings.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/vikings-at-patriots-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nMinnesota Vikings\n\nMIN\n\nMinnesota Vikings\n\nVIKINGS\n\nMinnesota Vikings\n\nMINNESOTA\n\nVIKINGS\n\n9-3\n\n9 wins, 3 losses, 0 ties\n\nNew England Patriots\n\nNE\n\nNew England Patriots\n\nPATRIOTS\n\nNew England Patriots\n\nNEW ENGLAND\n\nPATRIOTS\n\n7-5\n\n7 wins, 5 losses, 0 ties\n\nPrime Video network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nMinnesota Vikings\n\nNew England Patriots\n\nMinnesota Vikings, POINTS PER GAME, 20.3, ranked 22nd.\n\n20\\.3\n\n22ND\n\nPOINTS PER GAME\n\nNew England Patriots, POINTS PER GAME, 23.5, ranked 14th.\n\n23\\.5\n\n14TH"
+          ],
+          "title": "Minnesota Vikings at New England Patriots 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The standings list Minnesota sixth in the NFC and New England seventh in the AFC, with records of 9-3 and 7-5. The Week 13 results list shows that both teams won their most recent games, supporting the standings relevance described.",
+      "citations": [
+        {
+          "url": "http://www.nfl.com/standings/conference/2026/REG",
+          "excerpts": [
+            "|[New England Patriots Patriots](http://www.nfl.com/teams/new-england-patriots/) |7 |5 |0 |7 |0\\.583 |282 |276 |6 |4 - 1 - 0 |3 - 4 - 0 |4 - 0 - 0 |1\\.000 |7 - 1 - 0 |0\\.875 |0 - 4 - 0 |2W |3 - 2 - 0 |\n|[Jacksonville Jaguars Jaguars](http://www.nfl.com/teams/jacksonville-jaguars/) |8 |4 |0 |3 |0\\.667 |333 |214 |119 |5 - 1 - 0 |3 - 3 - 0 |3 - 1 - 0 |0\\.750 |7 - 2 - 0 |0\\.778 |1 - 2 - 0 |1L |3 - 2 - 0 |",
+            "|[Minnesota Vikings Vikings](http://www.nfl.com/teams/minnesota-vikings/) |9 |3 |0 |6 |0\\.750 |244 |192 |52 |5 - 1 - 0 |4 - 2 - 0 |3 - 1 - 0 |0\\.750 |7 - 2 - 0 |0\\.778 |2 - 1 - 0 |2W |3 - 2 - 0 |"
+          ],
+          "title": "2026 NFL Conference Standings"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Green Bay Packers 33, New Orleans Saints 20\n* San Francisco 49ers 33, New York Giants 23\n* Tampa Bay Buccaneers 20, Los Angeles Chargers 12\n* Tennessee Titans 27, Washington Commanders 20\n\n**Late Window**\n\n* Arizona Cardinals 39, Philadelphia Eagles 38\n* Denver Broncos 41, Miami Dolphins 10\n* Minnesota Vikings 30, Carolina Panthers 17\n* New England Patriots 26, Buffalo Bills 24\n\n**Sunday Night**\n\n* Pittsburgh Steelers 13, Houston Texans 10\n\nSCORE\n\n20\n\n[Detroit Lions 9-3](https://www.nfl.com/teams/detroit-lions)\n\nSCORE\n\n12\n\n[Atlanta Falcons 3-9](https://www.nfl.com/teams/atlanta-falcons)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited Week 13 reporting gives the Vikings' win and Jefferson's receiving performance, while the results list and Patriots recap establish New England's win and season sweep. The team pages state each club's division position.",
+      "citations": [
+        {
+          "url": "http://www.nfl.com/news/nfl-week-13-sunday-aftermath-joe-brady-justin-jefferson-shedeur-sanders",
+          "excerpts": [
+            "In Sunday's [30-17 win](https://www.nfl.com/games/panthers-at-vikings-2026-reg-13) , he put up 219 yards and a score on 13 catches, dominating the Carolina"
+          ],
+          "title": "NFL Week 13 Sunday aftermath: Analyzing Joe Brady's 4th-down decision; Shedeur Sanders wows | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Arizona Cardinals 39, Philadelphia Eagles 38\n* Denver Broncos 41, Miami Dolphins 10\n* Minnesota Vikings 30, Carolina Panthers 17\n* New England Patriots 26, Buffalo Bills 24\n\n**Sunday Night**"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873105",
+          "excerpts": [
+            "New England (7-5) completed its first season sweep of AFC East-leading Buffalo (10-2) since 2019 and its 28th in the series."
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/teams/minnesota-vikings",
+          "excerpts": [
+            "# Minnesota Vikings News, Scores, Stats, Schedule | NFL.com\n\nMinnesota Vikings\n\n3rd NFC North\n\n9 - 3 - 0"
+          ],
+          "title": "Minnesota Vikings News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/new-england-patriots",
+          "excerpts": [
+            "# New England Patriots News, Scores, Stats, Schedule | NFL.com\n\nNew England Patriots\n\n2nd AFC East\n\n7 - 5 - 0"
+          ],
+          "title": "New England Patriots News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NFL matchup preview lists Justin Jefferson with 846 receiving yards, 68 receptions and five touchdowns, and Rhamondre Stevenson with 604 rushing yards and five rushing touchdowns. NFL player pages provide their full names and team affiliations.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/justin-jefferson/stats",
+          "excerpts": [
+            "# Justin Jefferson Stats Summary | NFL.com\n\n# Justin Jefferson\n\nWR \u2022 \\#18\n\n[Minnesota Vikings](https://www.nfl.com/teams/minnesota-vikings/)\n\n### active"
+          ],
+          "title": "Justin Jefferson Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/vikings-at-patriots-2026-reg-14",
+          "excerpts": [
+            "Minnesota Vikings, TOTAL TURNOVER DIFFERENTIAL, +8, ranked 2nd.\n\n\\+8\n\n2ND\n\nTOTAL TURNOVER DIFFERENTIAL\n\nNew England Patriots, TOTAL TURNOVER DIFFERENTIAL, -7, ranked 27th.\n\n\\-7\n\n27TH\n\n## TEAM LEADERS\n\nPASSING\n\n[K. Murray 1022 YDS 64\\.9%CMP 5TD 3INT](https://www.nfl.com/players/kyler-murray/stats)\n\nPASSING\n\n[D. Maye 2330 YDS 65\\.6%CMP 18TD 11INT](https://www.nfl.com/players/drake-maye/stats)\n\nRUSHING\n\n[A. Jones 647 YDS 154ATT 5TD 4\\.2AVG](https://www.nfl.com/players/aaron-jones/stats)\n\nRUSHING\n\n[R. Stevenson 604 YDS 143ATT 5TD 4\\.2AVG](https://www.nfl.com/players/rhamondre-stevenson/stats)\n\nRECEIVING\n\n[J. Jefferson 846 YDS 68REC 5TD 12\\.4AVG](https://www.nfl.com/players/justin-jefferson/stats)"
+          ],
+          "title": "Minnesota Vikings at New England Patriots 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/rhamondre-stevenson/stats",
+          "excerpts": [
+            "# Rhamondre Stevenson Stats Summary | NFL.com\n\n# Rhamondre Stevenson\n\nRB \u2022 \\#38\n\n[New England Patriots](https://www.nfl.com/teams/new-england-patriots/)\n\n### active"
+          ],
+          "title": "Rhamondre Stevenson Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The NFL game-center listing for this matchup gives New England a 7-5 record before the game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/vikings-at-patriots-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nMinnesota Vikings\n\nMIN\n\nMinnesota Vikings\n\nVIKINGS\n\nMinnesota Vikings\n\nMINNESOTA\n\nVIKINGS\n\n9-3\n\n9 wins, 3 losses, 0 ties\n\nNew England Patriots\n\nNE\n\nNew England Patriots\n\nPATRIOTS\n\nNew England Patriots\n\nNEW ENGLAND\n\nPATRIOTS\n\n7-5\n\n7 wins, 5 losses, 0 ties\n\nPrime Video network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nMinnesota Vikings\n\nNew England Patriots\n\nMinnesota Vikings, POINTS PER GAME, 20.3, ranked 22nd.\n\n20\\.3\n\n22ND\n\nPOINTS PER GAME\n\nNew England Patriots, POINTS PER GAME, 23.5, ranked 14th.\n\n23\\.5\n\n14TH"
+          ],
+          "title": "Minnesota Vikings at New England Patriots 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The NFL game-center listing identifies the home team as the New England Patriots.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/vikings-at-patriots-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nMinnesota Vikings\n\nMIN\n\nMinnesota Vikings\n\nVIKINGS\n\nMinnesota Vikings\n\nMINNESOTA\n\nVIKINGS\n\n9-3\n\n9 wins, 3 losses, 0 ties\n\nNew England Patriots\n\nNE\n\nNew England Patriots\n\nPATRIOTS\n\nNew England Patriots\n\nNEW ENGLAND\n\nPATRIOTS\n\n7-5\n\n7 wins, 5 losses, 0 ties\n\nPrime Video network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nMinnesota Vikings\n\nNew England Patriots\n\nMinnesota Vikings, POINTS PER GAME, 20.3, ranked 22nd.\n\n20\\.3\n\n22ND\n\nPOINTS PER GAME\n\nNew England Patriots, POINTS PER GAME, 23.5, ranked 14th.\n\n23\\.5\n\n14TH"
+          ],
+          "title": "Minnesota Vikings at New England Patriots 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists Minnesota at New England for Thursday, December 10. The supplied current date is December 8, so the scheduled game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/week-14-schedule-change",
+          "excerpts": [
+            "**NEW YORK \u2014** The Week 14 matchup between the Chiefs and Bengals in Cincinnati moves to 1 p.m. ET on FOX.\n\nThe final Week 14 schedule is below.\n\nWEEK 14 SCHEDULE\n\nAll times Eastern\n\n|THURSDAY, DECEMBER 10 | | | | |\n| --- | --- | --- | --- | --- |\n|**Minnesota Vikings** |at |**New England Patriots** |8:15 p.m. ET |Prime |\n\n|SUNDAY, DECEMBER 13 | | | | |\n| --- | --- | --- | --- | --- |\n|**Atlanta Falcons** |at |**Cleveland Browns** |1:00 p.m. ET |CBS |\n|**Chicago Bears** |at |**Miami Dolphins** |1:00 p.m. ET |CBS |\n|**Denver Broncos** |at |**New York Jets** |1:00 p.m. ET |CBS |\n|**Houston Texans** |at |**Washington Commanders** |1:00 p.m. ET |CBS |\n|**New Orleans Saints** |at |**Carolina Panthers** |1:00 p.m. ET |CBS |\n|**Indianapolis Colts** |at |**Philadelphia Eagles** |1:00 p.m. ET |FOX |\n|**Kansas City Chiefs** |at |**Cincinnati Bengals** |1:00 p.m. ET |FOX |\n|**Tampa Bay Buccaneers** |at |**Baltimore Ravens** |1:00 p.m. ET |FOX |"
+          ],
+          "title": "Week 14 schedule change | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Week 13 reporting states that Minnesota won 30-17 and that Jefferson had 13 catches for 219 yards and a touchdown.",
+      "citations": [
+        {
+          "url": "http://www.nfl.com/news/nfl-week-13-sunday-aftermath-joe-brady-justin-jefferson-shedeur-sanders",
+          "excerpts": [
+            "In Sunday's [30-17 win](https://www.nfl.com/games/panthers-at-vikings-2026-reg-13) , he put up 219 yards and a score on 13 catches, dominating the Carolina"
+          ],
+          "title": "NFL Week 13 Sunday aftermath: Analyzing Joe Brady's 4th-down decision; Shedeur Sanders wows | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Arizona Cardinals 39, Philadelphia Eagles 38\n* Denver Broncos 41, Miami Dolphins 10\n* Minnesota Vikings 30, Carolina Panthers 17\n* New England Patriots 26, Buffalo Bills 24\n\n**Sunday Night**"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Week 13 results list records New England's 26-24 win over Buffalo, and the recap says the Patriots completed their first season sweep of the Bills since 2019.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Arizona Cardinals 39, Philadelphia Eagles 38\n* Denver Broncos 41, Miami Dolphins 10\n* Minnesota Vikings 30, Carolina Panthers 17\n* New England Patriots 26, Buffalo Bills 24\n\n**Sunday Night**"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873105",
+          "excerpts": [
+            "New England (7-5) completed its first season sweep of AFC East-leading Buffalo (10-2) since 2019 and its 28th in the series."
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Vikings' team page lists them third in the NFC North, and the Patriots' team page lists them second in the AFC East.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/minnesota-vikings",
+          "excerpts": [
+            "# Minnesota Vikings News, Scores, Stats, Schedule | NFL.com\n\nMinnesota Vikings\n\n3rd NFC North\n\n9 - 3 - 0"
+          ],
+          "title": "Minnesota Vikings News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/new-england-patriots",
+          "excerpts": [
+            "# New England Patriots News, Scores, Stats, Schedule | NFL.com\n\nNew England Patriots\n\n2nd AFC East\n\n7 - 5 - 0"
+          ],
+          "title": "New England Patriots News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The player profile identifies Justin Jefferson and his team; the matchup preview lists his season totals as 846 receiving yards, 68 receptions and five touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/justin-jefferson/stats",
+          "excerpts": [
+            "# Justin Jefferson Stats Summary | NFL.com\n\n# Justin Jefferson\n\nWR \u2022 \\#18\n\n[Minnesota Vikings](https://www.nfl.com/teams/minnesota-vikings/)\n\n### active"
+          ],
+          "title": "Justin Jefferson Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/vikings-at-patriots-2026-reg-14",
+          "excerpts": [
+            "Minnesota Vikings, TOTAL TURNOVER DIFFERENTIAL, +8, ranked 2nd.\n\n\\+8\n\n2ND\n\nTOTAL TURNOVER DIFFERENTIAL\n\nNew England Patriots, TOTAL TURNOVER DIFFERENTIAL, -7, ranked 27th.\n\n\\-7\n\n27TH\n\n## TEAM LEADERS\n\nPASSING\n\n[K. Murray 1022 YDS 64\\.9%CMP 5TD 3INT](https://www.nfl.com/players/kyler-murray/stats)\n\nPASSING\n\n[D. Maye 2330 YDS 65\\.6%CMP 18TD 11INT](https://www.nfl.com/players/drake-maye/stats)\n\nRUSHING\n\n[A. Jones 647 YDS 154ATT 5TD 4\\.2AVG](https://www.nfl.com/players/aaron-jones/stats)\n\nRUSHING\n\n[R. Stevenson 604 YDS 143ATT 5TD 4\\.2AVG](https://www.nfl.com/players/rhamondre-stevenson/stats)\n\nRECEIVING\n\n[J. Jefferson 846 YDS 68REC 5TD 12\\.4AVG](https://www.nfl.com/players/justin-jefferson/stats)"
+          ],
+          "title": "Minnesota Vikings at New England Patriots 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The player profile identifies Rhamondre Stevenson and his team; the matchup preview lists his season totals as 604 rushing yards and five touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/rhamondre-stevenson/stats",
+          "excerpts": [
+            "# Rhamondre Stevenson Stats Summary | NFL.com\n\n# Rhamondre Stevenson\n\nRB \u2022 \\#38\n\n[New England Patriots](https://www.nfl.com/teams/new-england-patriots/)\n\n### active"
+          ],
+          "title": "Rhamondre Stevenson Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/vikings-at-patriots-2026-reg-14",
+          "excerpts": [
+            "Minnesota Vikings, TOTAL TURNOVER DIFFERENTIAL, +8, ranked 2nd.\n\n\\+8\n\n2ND\n\nTOTAL TURNOVER DIFFERENTIAL\n\nNew England Patriots, TOTAL TURNOVER DIFFERENTIAL, -7, ranked 27th.\n\n\\-7\n\n27TH\n\n## TEAM LEADERS\n\nPASSING\n\n[K. Murray 1022 YDS 64\\.9%CMP 5TD 3INT](https://www.nfl.com/players/kyler-murray/stats)\n\nPASSING\n\n[D. Maye 2330 YDS 65\\.6%CMP 18TD 11INT](https://www.nfl.com/players/drake-maye/stats)\n\nRUSHING\n\n[A. Jones 647 YDS 154ATT 5TD 4\\.2AVG](https://www.nfl.com/players/aaron-jones/stats)\n\nRUSHING\n\n[R. Stevenson 604 YDS 143ATT 5TD 4\\.2AVG](https://www.nfl.com/players/rhamondre-stevenson/stats)\n\nRECEIVING\n\n[J. Jefferson 846 YDS 68REC 5TD 12\\.4AVG](https://www.nfl.com/players/justin-jefferson/stats)"
+          ],
+          "title": "Minnesota Vikings at New England Patriots 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Justin Jefferson has 846 receiving yards and 5 TDs this season! His 9-3 Minnesota Vikings play the 7-5 New England Patriots on Thursday in New England. Both teams are eager to move up in the standings. Watch Patriots runner Rhamondre Stevenson, too! He has 604 rushing yards and 5 rushing TDs.",
+    "big_words": [
+      {
+        "word": "eager",
+        "definition": "Excited and ready to do something.",
+        "example": "Ava was eager to open her birthday party gifts."
+      }
+    ],
+    "opener": "Start with the star player to watch and his numbers this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1018,
+        "output": 170
+      }
+    ]
+  }
+}

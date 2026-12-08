@@ -1,0 +1,360 @@
+{
+  "run_id": "trun_1714e31eeb204d328580fba754555c14",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 151.8,
+  "input": {
+    "away_team": "Atlanta Falcons",
+    "home_team": "Cleveland Browns",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "3-9",
+    "away_team": "Atlanta Falcons",
+    "storyline": "Cleveland enters at 7-5 after a 27-10 win over AFC North rival Cincinnati, while Atlanta is 3-9 after a 20-12 loss to Detroit. Atlanta has ruled out Michael Penix Jr. for this game, with Andy Dalton in line to start.",
+    "matchup_notes": [
+      "Week 13 results: Atlanta lost 20-12 to Detroit; Cleveland beat Cincinnati 27-10.",
+      "Cleveland is 7-5 and third in the AFC North; Atlanta is 3-9 and third in the NFC South.",
+      "Atlanta ruled out quarterback Michael Penix Jr. for Week 14, with Andy Dalton in line to start.",
+      "Shedeur Sanders\u2019 second start of the season came in Cleveland\u2019s Week 13 win: 14-of-21 passing for 209 yards and two touchdowns, plus 75 rushing yards."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "1,120 rushing yards, 227 carries, 7 TD",
+        "team": "Atlanta Falcons",
+        "name": "Bijan Robinson"
+      },
+      {
+        "stat_line": "997 receiving yards, 64 receptions, 2 TD",
+        "team": "Atlanta Falcons",
+        "name": "Drake London"
+      },
+      {
+        "stat_line": "522 rushing yards, 150 carries, 4 TD",
+        "team": "Cleveland Browns",
+        "name": "Quinshon Judkins"
+      },
+      {
+        "stat_line": "657 receiving yards, 55 receptions, 4 TD",
+        "team": "Cleveland Browns",
+        "name": "Harold Fannin Jr."
+      }
+    ],
+    "home_record": "7-5",
+    "home_team": "Cleveland Browns",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The NFL game-center listing gives Atlanta\u2019s record as 3 wins, 9 losses, and 0 ties before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/falcons-at-browns-2026-reg-14?tab=overview",
+          "excerpts": [
+            "Skip to main content\n\nAtlanta Falcons\n\nATL\n\nAtlanta Falcons\n\nFALCONS\n\nAtlanta Falcons\n\nATLANTA\n\nFALCONS\n\n3-9\n\n3 wins, 9 losses, 0 ties\n\nCleveland Browns\n\nCLE\n\nCleveland Browns\n\nBROWNS\n\nCleveland Browns\n\nCLEVELAND\n\nBROWNS\n\n7-5\n\n7 wins, 5 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nAtlanta Falcons\n\nCleveland Browns"
+          ],
+          "title": "Atlanta Falcons at Cleveland Browns 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The NFL game-center listing names Atlanta Falcons as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/falcons-at-browns-2026-reg-14?tab=overview",
+          "excerpts": [
+            "Skip to main content\n\nAtlanta Falcons\n\nATL\n\nAtlanta Falcons\n\nFALCONS\n\nAtlanta Falcons\n\nATLANTA\n\nFALCONS\n\n3-9\n\n3 wins, 9 losses, 0 ties\n\nCleveland Browns\n\nCLE\n\nCleveland Browns\n\nBROWNS\n\nCleveland Browns\n\nCLEVELAND\n\nBROWNS\n\n7-5\n\n7 wins, 5 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nAtlanta Falcons\n\nCleveland Browns"
+          ],
+          "title": "Atlanta Falcons at Cleveland Browns 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The Week 13 results show Cleveland beat Cincinnati 27-10 and Atlanta lost 20-12 to Detroit. The Week 14 report says Penix was ruled out and Dalton was in line to start, establishing a current team storyline for the matchup.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Detroit Lions 20, Atlanta Falcons 12\n* Chicago Bears 27, Jacksonville Jaguars 9\n* Cleveland Browns 27, Cincinnati Bengals 10\n* Green Bay Packers 33, New Orleans Saints 20"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games"
+        },
+        {
+          "url": "https://www.nfl.com/news/falcons-rule-out-qb-michael-penix-jr-week-14-browns-dalton?remove_header",
+          "excerpts": [
+            "Falcons head coach Kevin Stefanski has ruled out the southpaw quarterback for their [Week 14 game](https://www.nfl.com/games/falcons-at-browns-2026-reg-14) at the Browns next Sunday.",
+            "[Andy Dalton](https://www.nfl.com/players/andy-dalton) is in line to start for Penix vs. Cleveland.\n\nPenix was replaced by Dalton on Sunday after he was sidelined in the first quarter of Atlanta' [20-12 loss](https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=recap) to Detroit. Dalton finished 23-of-40 passing for 253 yards, one touchdowns and two interceptions in his first appearance since signing with the Falcons in October."
+          ],
+          "title": "Falcons rule out QB Michael Penix Jr. (left shoulder) for Week 14 game vs. Browns | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The sources state the teams\u2019 Week 13 scores, division positions and records, Atlanta\u2019s quarterback availability and expected starter, and Sanders\u2019 passing and rushing performance in the Browns\u2019 win.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Detroit Lions 20, Atlanta Falcons 12\n* Chicago Bears 27, Jacksonville Jaguars 9\n* Cleveland Browns 27, Cincinnati Bengals 10\n* Green Bay Packers 33, New Orleans Saints 20"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games"
+        },
+        {
+          "url": "https://www.nfl.com/teams/cleveland-browns/",
+          "excerpts": [
+            "# Cleveland Browns News, Scores, Stats, Schedule | NFL.com\n\nCleveland Browns\n\n3rd AFC North\n\n7 - 5 - 0"
+          ],
+          "title": "Cleveland Browns News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/atlanta-falcons",
+          "excerpts": [
+            "# Atlanta Falcons News, Scores, Stats, Schedule | NFL.com\n\nAtlanta Falcons\n\n3rd NFC South\n\n3 - 9 - 0"
+          ],
+          "title": "Atlanta Falcons News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/falcons-rule-out-qb-michael-penix-jr-week-14-browns-dalton?remove_header",
+          "excerpts": [
+            "Falcons head coach Kevin Stefanski has ruled out the southpaw quarterback for their [Week 14 game](https://www.nfl.com/games/falcons-at-browns-2026-reg-14) at the Browns next Sunday.",
+            "[Andy Dalton](https://www.nfl.com/players/andy-dalton) is in line to start for Penix vs. Cleveland.\n\nPenix was replaced by Dalton on Sunday after he was sidelined in the first quarter of Atlanta' [20-12 loss](https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=recap) to Detroit. Dalton finished 23-of-40 passing for 253 yards, one touchdowns and two interceptions in his first appearance since signing with the Falcons in October."
+          ],
+          "title": "Falcons rule out QB Michael Penix Jr. (left shoulder) for Week 14 game vs. Browns | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/nfl-week-13-sunday-aftermath-joe-brady-justin-jefferson-shedeur-sanders?remove_header",
+          "excerpts": [
+            "Sanders completed 14 of 21 passes for 209 yards with two touchdowns against the Bengals and added 75 rushing yards on 11 carries in the [27-10 win](https://www.nfl.com/games/bengals-at-browns-2026-reg-13) . He became the first quarterback in Browns history with at least 70 rushing yards and two touchdown passes in a game, per NFL Research. Sanders is the third NFL quarterback in the last three seasons with 70 rushing yards, two touchdown passes and no interceptions in a game, joining [Lamar Jackson](https://www.nfl.com/players/lamar-jackson/) (three instances) and Josh Allen (two instances)."
+          ],
+          "title": "NFL Week 13 Sunday aftermath: Analyzing Joe Brady's 4th-down decision; Shedeur Sanders wows  | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The 2026 player-leader listings give Robinson\u2019s and London\u2019s Atlanta totals and Judkins\u2019 and Fannin\u2019s Cleveland totals shown in the answer.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons",
+          "excerpts": [
+            "* Offense\n* Defense\n\n[## Passing Yards Michael Penix Jr. ### Michael Penix Jr. QB #9 1,905 TD 10 QBR 44\\.0](https://www.espn.com/nfl/player/_/id/4360423/michael-penix-jr)\n\n[## Rushing Yards Bijan Robinson ### Bijan Robinson RB #7 1,120 CAR 227 TD 7](https://www.espn.com/nfl/player/_/id/4430807/bijan-robinson)\n\n[## Receiving Yards Drake London ### Drake London WR #5 997 REC 64 TD 2](https://www.espn.com/nfl/player/_/id/4426502/drake-london)\n\n[Full Team Statistics](https://www.espn.com/nfl/team/stats/_/name/atl)\n\n### 2026 Team Stats\n\nPassing Yards\n\n195\\.6\n\n24 th\n\nRushing Yards\n\n130\\.1\n\n7 th\n\nPoints For\n\n18\\.9\n\n30 th\n\nPoints Against\n\n25\\.5"
+          ],
+          "title": "Atlanta Falcons Scores, Stats and Highlights - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns",
+          "excerpts": [
+            "[## Rushing Yards Quinshon Judkins ### Quinshon Judkins RB #10 522 CAR 150 TD 4](https://www.espn.com/nfl/player/_/id/4685702/quinshon-judkins)\n\n[## Receiving Yards Harold Fannin Jr. ### Harold Fannin Jr. TE #44 657 REC 55 TD 4](https://www.espn.com/nfl/player/_/id/5083076/harold-fannin-jr)\n\n[Full Team Statistics](https://www.espn.com/nfl/team/stats/_/name/cle)\n\n### 2026 Team Stats\n\nPassing Yards\n\n218\\.3\n\n16 th\n\nRushing Yards\n\n101\\.8\n\n26 th\n\nPoints For\n\n19\\.0\n\nTied-28 th\n\nPoints Against"
+          ],
+          "title": "Cleveland Browns Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The NFL game-center listing gives Cleveland\u2019s record as 7 wins, 5 losses, and 0 ties before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/falcons-at-browns-2026-reg-14?tab=overview",
+          "excerpts": [
+            "Skip to main content\n\nAtlanta Falcons\n\nATL\n\nAtlanta Falcons\n\nFALCONS\n\nAtlanta Falcons\n\nATLANTA\n\nFALCONS\n\n3-9\n\n3 wins, 9 losses, 0 ties\n\nCleveland Browns\n\nCLE\n\nCleveland Browns\n\nBROWNS\n\nCleveland Browns\n\nCLEVELAND\n\nBROWNS\n\n7-5\n\n7 wins, 5 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nAtlanta Falcons\n\nCleveland Browns"
+          ],
+          "title": "Atlanta Falcons at Cleveland Browns 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The NFL game-center listing names Cleveland Browns as the home team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/falcons-at-browns-2026-reg-14?tab=overview",
+          "excerpts": [
+            "Skip to main content\n\nAtlanta Falcons\n\nATL\n\nAtlanta Falcons\n\nFALCONS\n\nAtlanta Falcons\n\nATLANTA\n\nFALCONS\n\n3-9\n\n3 wins, 9 losses, 0 ties\n\nCleveland Browns\n\nCLE\n\nCleveland Browns\n\nBROWNS\n\nCleveland Browns\n\nCLEVELAND\n\nBROWNS\n\n7-5\n\n7 wins, 5 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nAtlanta Falcons\n\nCleveland Browns"
+          ],
+          "title": "Atlanta Falcons at Cleveland Browns 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The schedule lists Atlanta at Cleveland for Sunday, December 13, 2026. With the stated current date of December 8, the game is still upcoming.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/news/week-14-schedule-change",
+          "excerpts": [
+            "Advertising\n\n# Week 14 schedule change\n\nPublished: Dec 01, 2026 at 01:50 PM\n\n* \n* \n* \n*\n\n**NEW YORK \u2014** The Week 14 matchup between the Chiefs and Bengals in Cincinnati moves to 1 p.m. ET on FOX.\n\nThe final Week 14 schedule is below.\n\nWEEK 14 SCHEDULE\n\nAll times Eastern\n\n|THURSDAY, DECEMBER 10 | | | | |\n| --- | --- | --- | --- | --- |\n|**Minnesota Vikings** |at |**New England Patriots** |8:15 p.m. ET |Prime |\n\n|SUNDAY, DECEMBER 13 | | | | |\n| --- | --- | --- | --- | --- |\n|**Atlanta Falcons** |at |**Cleveland Browns** |1:00 p.m. ET |CBS |\n|**Chicago Bears** |at |**Miami Dolphins** |1:00 p.m. ET |CBS |\n|**Denver Broncos** |at |**New York Jets** |1:00 p.m. ET |CBS |\n|**Houston Texans** |at |**Washington Commanders** |1:00 p.m. ET |CBS |\n|**New Orleans Saints** |at |**Carolina Panthers** |1:00 p.m. ET |CBS |\n|**Indianapolis Colts** |at |**Philadelphia Eagles** |1:00 p.m. ET |FOX |\n|**Kansas City Chiefs** |at |**Cincinnati Bengals** |1:00 p.m. ET |FOX |"
+          ],
+          "title": "Week 14 schedule change"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Week 13 results list Detroit\u2019s 20-12 win over Atlanta and Cleveland\u2019s 27-10 win over Cincinnati.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Detroit Lions 20, Atlanta Falcons 12\n* Chicago Bears 27, Jacksonville Jaguars 9\n* Cleveland Browns 27, Cincinnati Bengals 10\n* Green Bay Packers 33, New Orleans Saints 20"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The team listings identify Cleveland as third in the AFC North at 7-5 and Atlanta as third in the NFC South at 3-9.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/cleveland-browns/",
+          "excerpts": [
+            "# Cleveland Browns News, Scores, Stats, Schedule | NFL.com\n\nCleveland Browns\n\n3rd AFC North\n\n7 - 5 - 0"
+          ],
+          "title": "Cleveland Browns News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/atlanta-falcons",
+          "excerpts": [
+            "# Atlanta Falcons News, Scores, Stats, Schedule | NFL.com\n\nAtlanta Falcons\n\n3rd NFC South\n\n3 - 9 - 0"
+          ],
+          "title": "Atlanta Falcons News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The report says Penix was ruled out for the Week 14 game and Dalton was in line to start.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/falcons-rule-out-qb-michael-penix-jr-week-14-browns-dalton?remove_header",
+          "excerpts": [
+            "Falcons head coach Kevin Stefanski has ruled out the southpaw quarterback for their [Week 14 game](https://www.nfl.com/games/falcons-at-browns-2026-reg-14) at the Browns next Sunday.",
+            "[Andy Dalton](https://www.nfl.com/players/andy-dalton) is in line to start for Penix vs. Cleveland.\n\nPenix was replaced by Dalton on Sunday after he was sidelined in the first quarter of Atlanta' [20-12 loss](https://www.nfl.com/games/lions-at-falcons-2026-reg-13?tab=recap) to Detroit. Dalton finished 23-of-40 passing for 253 yards, one touchdowns and two interceptions in his first appearance since signing with the Falcons in October."
+          ],
+          "title": "Falcons rule out QB Michael Penix Jr. (left shoulder) for Week 14 game vs. Browns | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The report gives Sanders\u2019 Week 13 line as 14 completions on 21 attempts for 209 yards and two touchdown passes, plus 75 rushing yards on 11 carries.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/nfl-week-13-sunday-aftermath-joe-brady-justin-jefferson-shedeur-sanders?remove_header",
+          "excerpts": [
+            "Sanders completed 14 of 21 passes for 209 yards with two touchdowns against the Bengals and added 75 rushing yards on 11 carries in the [27-10 win](https://www.nfl.com/games/bengals-at-browns-2026-reg-13) . He became the first quarterback in Browns history with at least 70 rushing yards and two touchdown passes in a game, per NFL Research. Sanders is the third NFL quarterback in the last three seasons with 70 rushing yards, two touchdown passes and no interceptions in a game, joining [Lamar Jackson](https://www.nfl.com/players/lamar-jackson/) (three instances) and Josh Allen (two instances)."
+          ],
+          "title": "NFL Week 13 Sunday aftermath: Analyzing Joe Brady's 4th-down decision; Shedeur Sanders wows  | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The Falcons\u2019 2026 player leaders show Robinson with 1,120 rushing yards, 227 carries, and 7 TD.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons",
+          "excerpts": [
+            "* Offense\n* Defense\n\n[## Passing Yards Michael Penix Jr. ### Michael Penix Jr. QB #9 1,905 TD 10 QBR 44\\.0](https://www.espn.com/nfl/player/_/id/4360423/michael-penix-jr)\n\n[## Rushing Yards Bijan Robinson ### Bijan Robinson RB #7 1,120 CAR 227 TD 7](https://www.espn.com/nfl/player/_/id/4430807/bijan-robinson)\n\n[## Receiving Yards Drake London ### Drake London WR #5 997 REC 64 TD 2](https://www.espn.com/nfl/player/_/id/4426502/drake-london)\n\n[Full Team Statistics](https://www.espn.com/nfl/team/stats/_/name/atl)\n\n### 2026 Team Stats\n\nPassing Yards\n\n195\\.6\n\n24 th\n\nRushing Yards\n\n130\\.1\n\n7 th\n\nPoints For\n\n18\\.9\n\n30 th\n\nPoints Against\n\n25\\.5"
+          ],
+          "title": "Atlanta Falcons Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The Falcons\u2019 2026 player leaders show London with 997 receiving yards, 64 receptions, and 2 TD.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons",
+          "excerpts": [
+            "* Offense\n* Defense\n\n[## Passing Yards Michael Penix Jr. ### Michael Penix Jr. QB #9 1,905 TD 10 QBR 44\\.0](https://www.espn.com/nfl/player/_/id/4360423/michael-penix-jr)\n\n[## Rushing Yards Bijan Robinson ### Bijan Robinson RB #7 1,120 CAR 227 TD 7](https://www.espn.com/nfl/player/_/id/4430807/bijan-robinson)\n\n[## Receiving Yards Drake London ### Drake London WR #5 997 REC 64 TD 2](https://www.espn.com/nfl/player/_/id/4426502/drake-london)\n\n[Full Team Statistics](https://www.espn.com/nfl/team/stats/_/name/atl)\n\n### 2026 Team Stats\n\nPassing Yards\n\n195\\.6\n\n24 th\n\nRushing Yards\n\n130\\.1\n\n7 th\n\nPoints For\n\n18\\.9\n\n30 th\n\nPoints Against\n\n25\\.5"
+          ],
+          "title": "Atlanta Falcons Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "The Browns\u2019 2026 player leaders show Judkins with 522 rushing yards, 150 carries, and 4 TD.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns",
+          "excerpts": [
+            "[## Rushing Yards Quinshon Judkins ### Quinshon Judkins RB #10 522 CAR 150 TD 4](https://www.espn.com/nfl/player/_/id/4685702/quinshon-judkins)\n\n[## Receiving Yards Harold Fannin Jr. ### Harold Fannin Jr. TE #44 657 REC 55 TD 4](https://www.espn.com/nfl/player/_/id/5083076/harold-fannin-jr)\n\n[Full Team Statistics](https://www.espn.com/nfl/team/stats/_/name/cle)\n\n### 2026 Team Stats\n\nPassing Yards\n\n218\\.3\n\n16 th\n\nRushing Yards\n\n101\\.8\n\n26 th\n\nPoints For\n\n19\\.0\n\nTied-28 th\n\nPoints Against"
+          ],
+          "title": "Cleveland Browns Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.3",
+      "reasoning": "The Browns\u2019 2026 player leaders show Fannin with 657 receiving yards, 55 receptions, and 4 TD.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/cle/cleveland-browns",
+          "excerpts": [
+            "[## Rushing Yards Quinshon Judkins ### Quinshon Judkins RB #10 522 CAR 150 TD 4](https://www.espn.com/nfl/player/_/id/4685702/quinshon-judkins)\n\n[## Receiving Yards Harold Fannin Jr. ### Harold Fannin Jr. TE #44 657 REC 55 TD 4](https://www.espn.com/nfl/player/_/id/5083076/harold-fannin-jr)\n\n[Full Team Statistics](https://www.espn.com/nfl/team/stats/_/name/cle)\n\n### 2026 Team Stats\n\nPassing Yards\n\n218\\.3\n\n16 th\n\nRushing Yards\n\n101\\.8\n\n26 th\n\nPoints For\n\n19\\.0\n\nTied-28 th\n\nPoints Against"
+          ],
+          "title": "Cleveland Browns Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "game_was_played",
+      "matchup_notes",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "players_to_watch.2",
+      "players_to_watch.3",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Can the Falcons slow down the Browns? Atlanta is 3-9, and Cleveland is 7-5. Watch nimble Bijan Robinson, with 1,120 rushing yards and 7 TDs! Browns back Quinshon Judkins has 522 rushing yards and 4 TDs. Both teams are in third place in their divisions. Kickoff is Sunday, Dec 13, in Cleveland.",
+    "big_words": [
+      {
+        "word": "nimble",
+        "definition": "Quick and easy in movement.",
+        "example": "Lily's nimble fingers stack red blocks into a tall tower."
+      }
+    ],
+    "opener": "Start with a short question a fan might ask about this game.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1158,
+        "output": 323
+      }
+    ]
+  }
+}

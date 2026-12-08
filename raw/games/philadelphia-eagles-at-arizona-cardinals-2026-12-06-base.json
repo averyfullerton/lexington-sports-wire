@@ -1,0 +1,463 @@
+{
+  "run_id": "trun_64eebd575c49450588dc40127310e0f0",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 164.0,
+  "input": {
+    "away_team": "Philadelphia Eagles",
+    "home_team": "Arizona Cardinals",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Philadelphia Eagles",
+    "key_plays": [
+      "Q2 5:57: Jalen Carter returns an interception 17 yards for a touchdown.",
+      "Q4 3:29: Reggie Virgil catches a 91-yard touchdown pass from Kedon Slovis; Arizona\u2019s two-point attempt fails.",
+      "Q4 2:44: Mack Wilson Sr. intercepts Joe Milton III at the Philadelphia 24-yard line.",
+      "Q4 1:12: Chad Ryland makes a 32-yard field goal to put Arizona ahead, 39-38.",
+      "Q4 0:47: Mack Wilson Sr. intercepts Milton again, ending Philadelphia\u2019s final possession."
+    ],
+    "away_score": 38,
+    "storyline": "Arizona rallied from 35-20 down late in the third quarter to win 39-38, ending a 12-game home losing streak. Kedon Slovis threw for 309 yards and three touchdowns in his first NFL start.",
+    "top_performers": [
+      {
+        "stat_line": "309 passing yards, 3 TD, 1 INT",
+        "team": "Arizona Cardinals",
+        "name": "Kedon Slovis"
+      },
+      {
+        "stat_line": "29 carries, 141 rushing yards, 1 TD",
+        "team": "Arizona Cardinals",
+        "name": "Tyler Allgeier"
+      },
+      {
+        "stat_line": "114 receiving yards, 2 TD",
+        "team": "Arizona Cardinals",
+        "name": "Reggie Virgil"
+      },
+      {
+        "stat_line": "13 carries, 100 rushing yards, 2 TD",
+        "team": "Philadelphia Eagles",
+        "name": "Saquon Barkley"
+      }
+    ],
+    "home_record_after": "4-9",
+    "tough_day": [
+      {
+        "stat_line": "15 of 28, 155 passing yards, 2 TD, 2 INT",
+        "team": "Philadelphia Eagles",
+        "name": "Joe Milton III"
+      }
+    ],
+    "away_record_after": "4-8",
+    "home_team": "Arizona Cardinals",
+    "home_score": 39
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL game center labels the matchup Final and identifies it as Week 13, confirming the game was played to completion.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/eagles-at-cardinals-2026-reg-13",
+          "excerpts": [
+            "Final WEEK 13"
+          ],
+          "title": "Philadelphia Eagles at Arizona Cardinals 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game summary identifies Philadelphia Eagles as the visiting team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Philadelphia Eagles 7 21 7 3 0 38"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official game summary gives the scoring events and play-by-play times, including the Carter pick-six, Virgil touchdown, Wilson interceptions, and Ryland field goal. The recap supplies the players\u2019 full names and confirms the interceptions and scoring sequence.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Eagles J.Carter 17 yd. interception return (J.Elliott kick) 28 14 2 5:57",
+            "Cardinals R.Virgil 91 yd. pass from K.Slovis (pass failed) (1-91, 0:14) 38 36 4 3:29",
+            "(2:44) (Shotgun) J.Milton pass short left intended for D.Smith INTERCEPTED by Ma.Wilson at PHI 24.",
+            "Cardinals C.Ryland 32 yd. Field Goal (5-7, 1:28) 38 39 4 1:12",
+            "(:47) (Shotgun) J.Milton pass short middle intended for M.Lemon INTERCEPTED by Ma.Wilson [W.Nolen] at ARZ 49. Ma.Wilson to PHI 45 for 6 yards (E.Stowers)."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873104",
+          "excerpts": [
+            "[Chad Ryland](http://www.espn.com/nfl/player/_/id/4363538/chad-ryland) kicked a go-ahead 32-yard field goal, [Mack Wilson Sr](http://www.espn.com/nfl/player/_/id/4040983/mack-wilson-sr) . picked off two of Joe Milton's passes late in the fourth quarter and the Cardinals snapped a four-game losing streak with a stunning 39-38 come-from-behind victory over the [](https://apnews.com/hub/philadelphia-eagles) [Philadelphia Eagles](http://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles) on ... The Eagles (4-8) led 35-20 with 4:57 left in the third quarter, then [collapsed down the stretch](https://apnews.com/article/eagles-cardinals-6fdab7784d529251685a4e5e0e71f597) to deal a crushing blow to their already faint playoff hopes. The Cardinals (4-9) ended a 12-game home losing streak, which was one of the longest in NFL history. [Kedon Slovis](http://www.espn.com/nfl/player/_/id/4428512/kedon-slovis) threw for 309 yards, three touchdowns and an interception for Arizona in his first NFL start. He's the sixth non-replacement player QB since 1950 to throw for 300 or more yards with three TDs and win in his first career start. The Arizona win comes ahead of its bye week, giving the team extra time to savor an impressive comeback. ... Arizona cut it to 38-30 on Ryland's 35-yard field goal with 5:28 left and then made it 38-36 on [Reggie Virgil](http://www.espn.com/nfl/player/_/id/4869132/reggie-virgil) 's 91-yard touchdown, but the Cardinals failed on a pass on a 2-point conversion attempt that could have tied it. The Eagles had a chance to close out the game, but Wilson stepped in front of Milton's pass to give Arizona possession at the Philadelphia 24. Five plays later, Ryland connected for the go-ahead field goal with 1:12 remaining. Philadelphia had one final chance to win, but Wilson had another interception, setting off a long-awaited home celebration.",
+            "The Cardinals (4-9) ended a 12-game home losing streak, which was one of the longest in NFL history. [Kedon Slovis](http://www.espn.com/nfl/player/_/id/4428512/kedon-slovis) threw for 309 yards, three touchdowns and an interception for Arizona in his first NFL start. He's the sixth non-replacement player QB since 1950 to throw for 300 or more yards with three TDs and win in his first career start. The Arizona win comes ahead of its bye week, giving the team extra time to savor an impressive comeback. ... Arizona cut it to 38-30 on Ryland's 35-yard field goal with 5:28 left and then made it 38-36 on [Reggie Virgil](http://www.espn.com/nfl/player/_/id/4869132/reggie-virgil) 's 91-yard touchdown, but the Cardinals failed on a pass on a 2-point conversion attempt that could have tied it.",
+            "Philadelphia's [Saquon Barkley](http://www.espn.com/nfl/player/_/id/3929630/saquon-barkley) ran for 100 yards and two touchdowns. [Jalen Carter](http://www.espn.com/nfl/player/_/id/4685759/jalen-carter) had a 17-yard interception return for a TD."
+          ],
+          "title": "Cardinals 39-38 Eagles (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official game summary lists the Eagles\u2019 total as 38.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Philadelphia Eagles 7 21 7 3 0 38"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states that Philadelphia led 35-20 late in the third quarter, that Arizona ended its 12-game home losing streak, and that Slovis made his first NFL start while throwing for 309 yards and three touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873104",
+          "excerpts": [
+            "The Eagles (4-8) led 35-20 with 4:57 left in the third quarter, then [collapsed down the stretch](https://apnews.com/article/eagles-cardinals-6fdab7784d529251685a4e5e0e71f597) to deal a crushing blow to their already faint playoff hopes. The Cardinals (4-9) ended a 12-game home losing streak, which was one of the longest in NFL history. [Kedon Slovis](http://www.espn.com/nfl/player/_/id/4428512/kedon-slovis) threw for 309 yards, three touchdowns and an interception for Arizona in his first NFL start."
+          ],
+          "title": "Cardinals 39-38 Eagles (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The recap gives Slovis\u2019s passing totals, Allgeier\u2019s rushing production, Virgil\u2019s receiving yards and touchdowns, and Barkley\u2019s rushing totals. The official rushing table provides the carries for Allgeier and Barkley.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873104",
+          "excerpts": [
+            "The Cardinals (4-9) ended a 12-game home losing streak, which was one of the longest in NFL history. [Kedon Slovis](http://www.espn.com/nfl/player/_/id/4428512/kedon-slovis) threw for 309 yards, three touchdowns and an interception for Arizona in his first NFL start.",
+            "It had been 448 days since the Cardinals won at State Farm Stadium. \u201cIn those situations, when you have that lead, especially near the end in the fourth quarter, you can't give up explosives and you can't give up freebies with the ball,\" Eagles coach Nick Sirianni said. \u201cWe did both those things.\u201d [Tyler Allgeier](http://www.espn.com/nfl/player/_/id/4373626/tyler-allgeier) ran for 141 yards and a touchdown for Arizona.",
+            "Virgil had 114 yards receiving and caught two touchdown passes.",
+            "Philadelphia's [Saquon Barkley](http://www.espn.com/nfl/player/_/id/3929630/saquon-barkley) ran for 100 yards and two touchdowns. [Jalen Carter](http://www.espn.com/nfl/player/_/id/4685759/jalen-carter) had a 17-yard interception return for a TD."
+          ],
+          "title": "Cardinals 39-38 Eagles (Dec 6, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** S.Barkley 100 7.7 2 13 **40** T.Allgeier 141 4.9 1 29 12"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The Week 13 NFL recap lists Arizona at 4-9 alongside the final score, establishing the Cardinals\u2019 record after the game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Highlights from the Week 13 matchup between the Philadelphia Eagles and the Arizona Cardinals during the 2026 NFL season.\n\nSCORE\n\n38\n\n[Philadelphia Eagles 4-8](https://www.nfl.com/teams/philadelphia-eagles)\n\nSCORE\n\n39\n\n[Arizona Cardinals 4-9](https://www.nfl.com/teams/arizona-cardinals)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The NFL recap identifies Joe Milton III and gives his line as 15 of 28 for 155 passing yards, two touchdowns, and two interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Late collapse spoils big day from Barkley.** A week after Joe Milton III led the Eagles to their own comeback win, he gave victory away this time around. ... Milton's rough outing (15 of 28, 155 passing yards, two touchdowns, two interceptions) clouded [Saquon Barkley](https://www.nfl.com/players/saquon-barkley) 's best performance of the season."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The Week 13 NFL recap lists Philadelphia at 4-8 alongside the final score, establishing the Eagles\u2019 record after the game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Highlights from the Week 13 matchup between the Philadelphia Eagles and the Arizona Cardinals during the 2026 NFL season.\n\nSCORE\n\n38\n\n[Philadelphia Eagles 4-8](https://www.nfl.com/teams/philadelphia-eagles)\n\nSCORE\n\n39\n\n[Arizona Cardinals 4-9](https://www.nfl.com/teams/arizona-cardinals)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary identifies Arizona Cardinals as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Arizona Cardinals 14 3 10 12 0 39"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official game summary lists the Cardinals\u2019 total as 39.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Arizona Cardinals 14 3 10 12 0 39"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The official scoring summary records a 17-yard interception-return touchdown at 5:57 of the second quarter; the recap identifies the scorer as Jalen Carter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Eagles J.Carter 17 yd. interception return (J.Elliott kick) 28 14 2 5:57"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873104",
+          "excerpts": [
+            "Philadelphia's [Saquon Barkley](http://www.espn.com/nfl/player/_/id/3929630/saquon-barkley) ran for 100 yards and two touchdowns. [Jalen Carter](http://www.espn.com/nfl/player/_/id/4685759/jalen-carter) had a 17-yard interception return for a TD."
+          ],
+          "title": "Cardinals 39-38 Eagles (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The game summary records Virgil\u2019s 91-yard touchdown at 3:29 of the fourth quarter. The recap identifies Virgil and Slovis by full name and notes the failed two-point attempt.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Cardinals R.Virgil 91 yd. pass from K.Slovis (pass failed) (1-91, 0:14) 38 36 4 3:29"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873104",
+          "excerpts": [
+            "The Cardinals (4-9) ended a 12-game home losing streak, which was one of the longest in NFL history. [Kedon Slovis](http://www.espn.com/nfl/player/_/id/4428512/kedon-slovis) threw for 309 yards, three touchdowns and an interception for Arizona in his first NFL start. He's the sixth non-replacement player QB since 1950 to throw for 300 or more yards with three TDs and win in his first career start. The Arizona win comes ahead of its bye week, giving the team extra time to savor an impressive comeback. ... Arizona cut it to 38-30 on Ryland's 35-yard field goal with 5:28 left and then made it 38-36 on [Reggie Virgil](http://www.espn.com/nfl/player/_/id/4869132/reggie-virgil) 's 91-yard touchdown, but the Cardinals failed on a pass on a 2-point conversion attempt that could have tied it."
+          ],
+          "title": "Cardinals 39-38 Eagles (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The play-by-play records the interception at 2:44 at the Philadelphia 24, and the recap identifies Mack Wilson Sr. as one of the two-interception performers.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(2:44) (Shotgun) J.Milton pass short left intended for D.Smith INTERCEPTED by Ma.Wilson at PHI 24."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873104",
+          "excerpts": [
+            "[Chad Ryland](http://www.espn.com/nfl/player/_/id/4363538/chad-ryland) kicked a go-ahead 32-yard field goal, [Mack Wilson Sr](http://www.espn.com/nfl/player/_/id/4040983/mack-wilson-sr) . picked off two of Joe Milton's passes late in the fourth quarter and the Cardinals snapped a four-game losing streak with a stunning 39-38 come-from-behind victory over the [](https://apnews.com/hub/philadelphia-eagles) [Philadelphia Eagles](http://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles) on ... The Eagles (4-8) led 35-20 with 4:57 left in the third quarter, then [collapsed down the stretch](https://apnews.com/article/eagles-cardinals-6fdab7784d529251685a4e5e0e71f597) to deal a crushing blow to their already faint playoff hopes. The Cardinals (4-9) ended a 12-game home losing streak, which was one of the longest in NFL history. [Kedon Slovis](http://www.espn.com/nfl/player/_/id/4428512/kedon-slovis) threw for 309 yards, three touchdowns and an interception for Arizona in his first NFL start. He's the sixth non-replacement player QB since 1950 to throw for 300 or more yards with three TDs and win in his first career start. The Arizona win comes ahead of its bye week, giving the team extra time to savor an impressive comeback. ... Arizona cut it to 38-30 on Ryland's 35-yard field goal with 5:28 left and then made it 38-36 on [Reggie Virgil](http://www.espn.com/nfl/player/_/id/4869132/reggie-virgil) 's 91-yard touchdown, but the Cardinals failed on a pass on a 2-point conversion attempt that could have tied it. The Eagles had a chance to close out the game, but Wilson stepped in front of Milton's pass to give Arizona possession at the Philadelphia 24. Five plays later, Ryland connected for the go-ahead field goal with 1:12 remaining. Philadelphia had one final chance to win, but Wilson had another interception, setting off a long-awaited home celebration."
+          ],
+          "title": "Cardinals 39-38 Eagles (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The official scoring summary records Ryland\u2019s 32-yard field goal at 1:12, changing the score to 39-38; the recap identifies Ryland by full name and describes it as the go-ahead kick.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Cardinals C.Ryland 32 yd. Field Goal (5-7, 1:28) 38 39 4 1:12"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873104",
+          "excerpts": [
+            "[Chad Ryland](http://www.espn.com/nfl/player/_/id/4363538/chad-ryland) kicked a go-ahead 32-yard field goal, [Mack Wilson Sr](http://www.espn.com/nfl/player/_/id/4040983/mack-wilson-sr) . picked off two of Joe Milton's passes late in the fourth quarter and the Cardinals snapped a four-game losing streak with a stunning 39-38 come-from-behind victory over the [](https://apnews.com/hub/philadelphia-eagles) [Philadelphia Eagles](http://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles) on ... The Eagles (4-8) led 35-20 with 4:57 left in the third quarter, then [collapsed down the stretch](https://apnews.com/article/eagles-cardinals-6fdab7784d529251685a4e5e0e71f597) to deal a crushing blow to their already faint playoff hopes. The Cardinals (4-9) ended a 12-game home losing streak, which was one of the longest in NFL history. [Kedon Slovis](http://www.espn.com/nfl/player/_/id/4428512/kedon-slovis) threw for 309 yards, three touchdowns and an interception for Arizona in his first NFL start. He's the sixth non-replacement player QB since 1950 to throw for 300 or more yards with three TDs and win in his first career start. The Arizona win comes ahead of its bye week, giving the team extra time to savor an impressive comeback. ... Arizona cut it to 38-30 on Ryland's 35-yard field goal with 5:28 left and then made it 38-36 on [Reggie Virgil](http://www.espn.com/nfl/player/_/id/4869132/reggie-virgil) 's 91-yard touchdown, but the Cardinals failed on a pass on a 2-point conversion attempt that could have tied it. The Eagles had a chance to close out the game, but Wilson stepped in front of Milton's pass to give Arizona possession at the Philadelphia 24. Five plays later, Ryland connected for the go-ahead field goal with 1:12 remaining."
+          ],
+          "title": "Cardinals 39-38 Eagles (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play shows Wilson intercepting Milton with 47 seconds left, and the recap states Wilson intercepted two of Milton\u2019s late passes, ending the Eagles\u2019 comeback chance.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(:47) (Shotgun) J.Milton pass short middle intended for M.Lemon INTERCEPTED by Ma.Wilson [W.Nolen] at ARZ 49. Ma.Wilson to PHI 45 for 6 yards (E.Stowers)."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873104",
+          "excerpts": [
+            "[Chad Ryland](http://www.espn.com/nfl/player/_/id/4363538/chad-ryland) kicked a go-ahead 32-yard field goal, [Mack Wilson Sr](http://www.espn.com/nfl/player/_/id/4040983/mack-wilson-sr) . picked off two of Joe Milton's passes late in the fourth quarter and the Cardinals snapped a four-game losing streak with a stunning 39-38 come-from-behind victory over the [](https://apnews.com/hub/philadelphia-eagles) [Philadelphia Eagles](http://www.espn.com/nfl/team/_/name/phi/philadelphia-eagles) on ... The Eagles (4-8) led 35-20 with 4:57 left in the third quarter, then [collapsed down the stretch](https://apnews.com/article/eagles-cardinals-6fdab7784d529251685a4e5e0e71f597) to deal a crushing blow to their already faint playoff hopes. The Cardinals (4-9) ended a 12-game home losing streak, which was one of the longest in NFL history. [Kedon Slovis](http://www.espn.com/nfl/player/_/id/4428512/kedon-slovis) threw for 309 yards, three touchdowns and an interception for Arizona in his first NFL start. He's the sixth non-replacement player QB since 1950 to throw for 300 or more yards with three TDs and win in his first career start. The Arizona win comes ahead of its bye week, giving the team extra time to savor an impressive comeback. ... Arizona cut it to 38-30 on Ryland's 35-yard field goal with 5:28 left and then made it 38-36 on [Reggie Virgil](http://www.espn.com/nfl/player/_/id/4869132/reggie-virgil) 's 91-yard touchdown, but the Cardinals failed on a pass on a 2-point conversion attempt that could have tied it. The Eagles had a chance to close out the game, but Wilson stepped in front of Milton's pass to give Arizona possession at the Philadelphia 24. Five plays later, Ryland connected for the go-ahead field goal with 1:12 remaining. Philadelphia had one final chance to win, but Wilson had another interception, setting off a long-awaited home celebration."
+          ],
+          "title": "Cardinals 39-38 Eagles (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The recap gives Slovis\u2019s 309 passing yards, three touchdowns, and one interception, and identifies this as his first NFL start.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873104",
+          "excerpts": [
+            "The Cardinals (4-9) ended a 12-game home losing streak, which was one of the longest in NFL history. [Kedon Slovis](http://www.espn.com/nfl/player/_/id/4428512/kedon-slovis) threw for 309 yards, three touchdowns and an interception for Arizona in his first NFL start."
+          ],
+          "title": "Cardinals 39-38 Eagles (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The official rushing table lists Allgeier with 29 carries, 141 yards, and one touchdown; the recap identifies him by full name and confirms the yardage and touchdown.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** S.Barkley 100 7.7 2 13 **40** T.Allgeier 141 4.9 1 29 12"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873104",
+          "excerpts": [
+            "It had been 448 days since the Cardinals won at State Farm Stadium. \u201cIn those situations, when you have that lead, especially near the end in the fourth quarter, you can't give up explosives and you can't give up freebies with the ball,\" Eagles coach Nick Sirianni said. \u201cWe did both those things.\u201d [Tyler Allgeier](http://www.espn.com/nfl/player/_/id/4373626/tyler-allgeier) ran for 141 yards and a touchdown for Arizona."
+          ],
+          "title": "Cardinals 39-38 Eagles (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The recap states that Reggie Virgil had 114 receiving yards and caught two touchdown passes.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873104",
+          "excerpts": [
+            "Virgil had 114 yards receiving and caught two touchdown passes."
+          ],
+          "title": "Cardinals 39-38 Eagles (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The official rushing table lists Barkley with 13 carries, 100 yards, and two touchdowns; the recap confirms his full name, yardage, and two scores.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796602503/gamecenter/ac016c40-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG** S.Barkley 100 7.7 2 13 **40** T.Allgeier 141 4.9 1 29 12"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873104",
+          "excerpts": [
+            "Philadelphia's [Saquon Barkley](http://www.espn.com/nfl/player/_/id/3929630/saquon-barkley) ran for 100 yards and two touchdowns. [Jalen Carter](http://www.espn.com/nfl/player/_/id/4685759/jalen-carter) had a 17-yard interception return for a TD."
+          ],
+          "title": "Cardinals 39-38 Eagles (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The NFL recap gives Milton\u2019s completion total, passing yards, touchdowns, and interceptions, and identifies him as Joe Milton III.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "**Late collapse spoils big day from Barkley.** A week after Joe Milton III led the Eagles to their own comeback win, he gave victory away this time around. ... Milton's rough outing (15 of 28, 155 passing yards, two touchdowns, two interceptions) clouded [Saquon Barkley](https://www.nfl.com/players/saquon-barkley) 's best performance of the season."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "key_plays.2",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.1",
+      "top_performers.3"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Kedon Slovis threw 3 touchdowns in his first NFL start. His Cardinals trailed the Eagles 35-20 late in the third quarter in Arizona. Slovis zipped a 91-yard touchdown pass to Reggie Virgil! Mack Wilson Sr. snagged a pass from the Eagles. Chad Ryland then kicked a field goal to put Arizona ahead 39-38. Wilson grabbed another pass to seal the comeback! The Cardinals ended a run of 12 home losses and moved to 4-9.",
+    "big_words": [
+      {
+        "word": "comeback",
+        "definition": "A return to winning after being behind.",
+        "example": "Lily made a comeback when a hot afternoon brought more lemonade buyers."
+      }
+    ],
+    "opener": "Start with the star player's name and what he did.",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1194,
+        "output": 190
+      },
+      {
+        "input": 1405,
+        "output": 152
+      }
+    ]
+  }
+}

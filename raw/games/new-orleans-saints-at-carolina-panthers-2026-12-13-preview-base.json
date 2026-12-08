@@ -1,0 +1,338 @@
+{
+  "run_id": "trun_1714e31eeb204d328e100f7103d862f6",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 190.3,
+  "input": {
+    "away_team": "New Orleans Saints",
+    "home_team": "Carolina Panthers",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "3-9",
+    "away_team": "New Orleans Saints",
+    "storyline": "This NFC South rematch pits the division-leading Panthers (6-6) against the fourth-place Saints (3-9). Carolina won the teams\u2019 first 2026 meeting, 20-17, on Nov. 15.",
+    "matchup_notes": [
+      "Carolina is first in the NFC South at 6-6; New Orleans is fourth at 3-9.",
+      "In Week 13, New Orleans lost 33-20 to Green Bay, while Carolina fell 30-17 to Minnesota.",
+      "The Panthers won the teams\u2019 first 2026 meeting 20-17 on Nov. 15.",
+      "The Saints enter on a four-game losing streak."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "3,210 passing yards, 22 TD",
+        "team": "Carolina Panthers",
+        "name": "Bryce Young"
+      },
+      {
+        "stat_line": "1,004 receiving yards, 76 receptions, 2 TD",
+        "team": "New Orleans Saints",
+        "name": "Chris Olave"
+      }
+    ],
+    "home_record": "6-6",
+    "home_team": "Carolina Panthers",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The NFL team listing gives New Orleans a 3-9-0 record, equivalent to 3-9 before the game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/new-orleans-saints",
+          "excerpts": [
+            "# New Orleans Saints News, Scores, Stats, Schedule | NFL.com\n\nNew Orleans Saints\n\n4th NFC South\n\n3 - 9 - 0"
+          ],
+          "title": "New Orleans Saints News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The NFL game-center listing names New Orleans Saints as the visiting team.",
+      "citations": [
+        {
+          "url": "http://www.nfl.com/games/saints-at-panthers-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nNew Orleans Saints\n\nNO\n\nNew Orleans Saints\n\nSAINTS\n\nNew Orleans Saints\n\nNEW ORLEANS\n\nSAINTS\n\n3-8\n\n3 wins, 8 losses, 0 ties\n\nCarolina Panthers\n\nCAR\n\nCarolina Panthers\n\nPANTHERS\n\nCarolina Panthers\n\nCAROLINA\n\nPANTHERS\n\n6-5\n\n6 wins, 5 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nNew Orleans Saints\n\nCarolina Panthers\n\nNew Orleans Saints, POINTS PER GAME, 20.4, ranked 22nd.\n\n20\\.4\n\n22ND\n\nPOINTS PER GAME\n\nCarolina Panthers, POINTS PER GAME, 26.5, ranked 8th.\n\n26\\.5\n\n8TH\n\nNew Orleans Saints, YARDS PER GAME, 313.5, ranked 22nd.\n\n313\\.5\n\n22ND\n\nYARDS PER GAME\n\nCarolina Panthers, YARDS PER GAME, 368.5, ranked 8th.\n\n368\\.5\n\n8TH"
+          ],
+          "title": "New Orleans Saints at Carolina Panthers 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The team listings place Carolina first and New Orleans fourth in the NFC South with the stated records. Carolina\u2019s schedule records a 20-17 win at New Orleans on Nov. 15, supporting the rematch context.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/carolina-panthers",
+          "excerpts": [
+            "# Carolina Panthers News, Scores, Stats, Schedule | NFL.com\n\nCarolina Panthers\n\n1st NFC South\n\n6 - 6 - 0"
+          ],
+          "title": "Carolina Panthers News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/new-orleans-saints",
+          "excerpts": [
+            "# New Orleans Saints News, Scores, Stats, Schedule | NFL.com\n\nNew Orleans Saints\n\n4th NFC South\n\n3 - 9 - 0"
+          ],
+          "title": "New Orleans Saints News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/car",
+          "excerpts": [
+            "|10 |Sun, Nov 15 |@ [New Orleans](https://www.espn.com/nfl/team/_/name/no/new-orleans-saints) [New Orleans](https://www.espn.com/nfl/team/_/name/no/new-orleans-saints) |W [20-17](https://www.espn.com/nfl/game/_/gameId/401873055/panthers-saints) |4-5"
+          ],
+          "title": "Carolina Panthers 2026 Regular Season NFL Schedule - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The NFL team listings state the division positions and records. The Week 13 results list both losses, Carolina\u2019s schedule gives its earlier 20-17 win over New Orleans, and the standings mark the Saints\u2019 streak as four losses.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/carolina-panthers",
+          "excerpts": [
+            "# Carolina Panthers News, Scores, Stats, Schedule | NFL.com\n\nCarolina Panthers\n\n1st NFC South\n\n6 - 6 - 0"
+          ],
+          "title": "Carolina Panthers News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/new-orleans-saints",
+          "excerpts": [
+            "# New Orleans Saints News, Scores, Stats, Schedule | NFL.com\n\nNew Orleans Saints\n\n4th NFC South\n\n3 - 9 - 0"
+          ],
+          "title": "New Orleans Saints News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Detroit Lions 20, Atlanta Falcons 12\n* Chicago Bears 27, Jacksonville Jaguars 9\n* Cleveland Browns 27, Cincinnati Bengals 10\n* Green Bay Packers 33, New Orleans Saints 20\n* San Francisco 49ers 33, New York Giants 23\n* Tampa Bay Buccaneers 20, Los Angeles Chargers 12\n* Tennessee Titans 27, Washington Commanders 20\n\n**Late Window**\n\n* Arizona Cardinals 39, Philadelphia Eagles 38\n* Denver Broncos 41, Miami Dolphins 10\n* Minnesota Vikings 30, Carolina Panthers 17\n* New England Patriots 26, Buffalo Bills 24\n\n**Sunday Night**"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/car",
+          "excerpts": [
+            "|10 |Sun, Nov 15 |@ [New Orleans](https://www.espn.com/nfl/team/_/name/no/new-orleans-saints) [New Orleans](https://www.espn.com/nfl/team/_/name/no/new-orleans-saints) |W [20-17](https://www.espn.com/nfl/game/_/gameId/401873055/panthers-saints) |4-5"
+          ],
+          "title": "Carolina Panthers 2026 Regular Season NFL Schedule - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/standings/conference/2026/reg",
+          "excerpts": [
+            "|[New Orleans Saints Saints](https://www.nfl.com/teams/new-orleans-saints/) |3 |9 |0 |16 |0\\.250 |244 |309 |\\-65 |1 - 6 - 0 |2 - 3 - 0 |0 - 2 - 0 |0\\.000 |1 - 6 - 0 |0\\.143 |2 - 3 - 0 |4L |1 - 4 - 0 |\n|[Philadelphia Eagles Eagles](https://www.nfl.com/teams/philadelphia-eagles/) |4 |8 |0 |13 |0\\.333 |244 |314 |\\-70 |2 - 4 - 0 |2 - 4 - 0 |2 - 3 - 0 |0\\.400 |2 - 7 - 0 |0\\.222 |2 - 1 - 0 |1L |2 - 3 - 0 |"
+          ],
+          "title": "2026 NFL Conference Standings"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The Panthers\u2019 team-leader listing gives Bryce Young 3,210 passing yards and 22 touchdowns. The Saints\u2019 NFL game-center leader entry gives Olave 1,004 yards and 76 catches with two touchdowns; the player profile identifies him as Chris Olave.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers",
+          "excerpts": [
+            "[Full Standings](https://www.espn.com/nfl/standings)\n\n### 2026 Team Leaders\n\n* Offense\n* Defense\n\n[## Passing Yards headshot fallback image ### Bryce Young QB #9 3,210 TD 22 QBR 57\\.2](https://www.espn.com/nfl/player/_/id/4685720/bryce-young)\n\n[## Rushing Yards Chuba Hubbard ### Chuba Hubbard RB #30 1,080 CAR 224 TD 12](https://www.espn.com/nfl/player/_/id/4241416/chuba-hubbard)\n\n[## Receiving Yards Tetairoa McMillan ### Tetairoa McMillan WR #4 902 REC 66 TD 5](https://www.espn.com/nfl/player/_/id/4685472/tetairoa-mcmillan)\n\n[Full Team Statistics](https://www.espn.com/nfl/team/stats/_/name/car)\n\n### 2026 Team Stats\n\nPassing Yards"
+          ],
+          "title": "Carolina Panthers Scores, Stats and Highlights - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/games/buccaneers-at-saints-2026-reg-18?tab=overview",
+          "excerpts": [
+            "## TEAM LEADERS\n\nPASSING\n\n[B. Mayfield 1666 YDS 62\\.9%CMP 7TD 7INT](https://www.nfl.com/players/baker-mayfield/stats)\n\nPASSING\n\n[T. Shough 2633 YDS 64\\.8%CMP 17TD 9INT](https://www.nfl.com/players/tyler-shough/stats)\n\nRUSHING\n\n[M. Irving 1122 YDS 230ATT 10TD 4\\.9AVG](https://www.nfl.com/players/bucky-irving/stats)\n\nRUSHING\n\n[T. Etienne 383 YDS 84ATT 0TD 4\\.6AVG](https://www.nfl.com/players/travis-etienne/stats)\n\nRECEIVING\n\n[E. Egbuka 427 YDS 45REC 3TD 9\\.5AVG](https://www.nfl.com/players/emeka-egbuka/stats)\n\nRECEIVING\n\n[C. Olave 1004 YDS 76REC 2TD 13\\.2AVG](https://www.nfl.com/players/chris-olave/stats)\n\n## Injury Report"
+          ],
+          "title": "Tampa Bay Buccaneers at New Orleans Saints 2026 REG 18 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/player/gamelog/_/id/4361370/chris-olave",
+          "excerpts": [
+            "[Full Scoreboard \u00bb](https://www.espn.com/nfl/scoreboard)\n\n# Chris Olave\n\nNew Orleans Saints\n\n* [New Orleans Saints Saints](https://www.espn.com/nfl/team/_/name/no/new-orleans-saints)\n* \\#12\n* Wide Receiver WR\n\n* HT/WT\n  \n  6' 0\", 187 lbs\n* Birthdate\n  \n  6/27/2000 (26)\n* College\n  \n  [Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes)\n\nFollow\n\n* HT/WT"
+          ],
+          "title": "Chris Olave 2026 Stats per Game - NFL - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The NFL team listing gives Carolina a 6-6-0 record, equivalent to 6-6 before the game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/carolina-panthers",
+          "excerpts": [
+            "# Carolina Panthers News, Scores, Stats, Schedule | NFL.com\n\nCarolina Panthers\n\n1st NFC South\n\n6 - 6 - 0"
+          ],
+          "title": "Carolina Panthers News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The NFL game-center listing names Carolina Panthers as the home team.",
+      "citations": [
+        {
+          "url": "http://www.nfl.com/games/saints-at-panthers-2026-reg-14",
+          "excerpts": [
+            "Skip to main content\n\nNew Orleans Saints\n\nNO\n\nNew Orleans Saints\n\nSAINTS\n\nNew Orleans Saints\n\nNEW ORLEANS\n\nSAINTS\n\n3-8\n\n3 wins, 8 losses, 0 ties\n\nCarolina Panthers\n\nCAR\n\nCarolina Panthers\n\nPANTHERS\n\nCarolina Panthers\n\nCAROLINA\n\nPANTHERS\n\n6-5\n\n6 wins, 5 losses, 0 ties\n\nCBS network icon\n\nOVERVIEW STATS STREAMS\n\n## REGULAR SEASON AT A GLANCE\n\nNew Orleans Saints\n\nCarolina Panthers\n\nNew Orleans Saints, POINTS PER GAME, 20.4, ranked 22nd.\n\n20\\.4\n\n22ND\n\nPOINTS PER GAME\n\nCarolina Panthers, POINTS PER GAME, 26.5, ranked 8th.\n\n26\\.5\n\n8TH\n\nNew Orleans Saints, YARDS PER GAME, 313.5, ranked 22nd.\n\n313\\.5\n\n22ND\n\nYARDS PER GAME\n\nCarolina Panthers, YARDS PER GAME, 368.5, ranked 8th.\n\n368\\.5\n\n8TH"
+          ],
+          "title": "New Orleans Saints at Carolina Panthers 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists Saints at Panthers for Sunday, Dec. 13. That is after the stated current date of Dec. 8, so the game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/new-orleans-saints",
+          "excerpts": [
+            "### Week 14\n\n* [Saints at Panthers, Sunday, December 13th, 1:00 PM, CBS](https://www.nfl.com/games/saints-at-panthers-2026-reg-14)\n  \n  LOCAL\n  \n  New Orleans Saints Team Logo SAINTS\n  \n  Carolina Panthers Team Logo PANTHERS\n  \n* * *\n  \n  LOCAL"
+          ],
+          "title": "NFL 2026 New Orleans Saints Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The NFL team listings show Carolina first in the NFC South at 6-6 and New Orleans fourth at 3-9.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/carolina-panthers",
+          "excerpts": [
+            "# Carolina Panthers News, Scores, Stats, Schedule | NFL.com\n\nCarolina Panthers\n\n1st NFC South\n\n6 - 6 - 0"
+          ],
+          "title": "Carolina Panthers News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/new-orleans-saints",
+          "excerpts": [
+            "# New Orleans Saints News, Scores, Stats, Schedule | NFL.com\n\nNew Orleans Saints\n\n4th NFC South\n\n3 - 9 - 0"
+          ],
+          "title": "New Orleans Saints News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Week 13 results list Green Bay\u2019s 33-20 win over New Orleans and Minnesota\u2019s 30-17 win over Carolina.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "* Detroit Lions 20, Atlanta Falcons 12\n* Chicago Bears 27, Jacksonville Jaguars 9\n* Cleveland Browns 27, Cincinnati Bengals 10\n* Green Bay Packers 33, New Orleans Saints 20\n* San Francisco 49ers 33, New York Giants 23\n* Tampa Bay Buccaneers 20, Los Angeles Chargers 12\n* Tennessee Titans 27, Washington Commanders 20\n\n**Late Window**\n\n* Arizona Cardinals 39, Philadelphia Eagles 38\n* Denver Broncos 41, Miami Dolphins 10\n* Minnesota Vikings 30, Carolina Panthers 17\n* New England Patriots 26, Buffalo Bills 24\n\n**Sunday Night**"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "Carolina\u2019s schedule records a 20-17 win at New Orleans on Nov. 15.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/schedule/_/name/car",
+          "excerpts": [
+            "|10 |Sun, Nov 15 |@ [New Orleans](https://www.espn.com/nfl/team/_/name/no/new-orleans-saints) [New Orleans](https://www.espn.com/nfl/team/_/name/no/new-orleans-saints) |W [20-17](https://www.espn.com/nfl/game/_/gameId/401873055/panthers-saints) |4-5"
+          ],
+          "title": "Carolina Panthers 2026 Regular Season NFL Schedule - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The Saints\u2019 standings row marks their current streak as four losses.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/conference/2026/reg",
+          "excerpts": [
+            "|[New Orleans Saints Saints](https://www.nfl.com/teams/new-orleans-saints/) |3 |9 |0 |16 |0\\.250 |244 |309 |\\-65 |1 - 6 - 0 |2 - 3 - 0 |0 - 2 - 0 |0\\.000 |1 - 6 - 0 |0\\.143 |2 - 3 - 0 |4L |1 - 4 - 0 |\n|[Philadelphia Eagles Eagles](https://www.nfl.com/teams/philadelphia-eagles/) |4 |8 |0 |13 |0\\.333 |244 |314 |\\-70 |2 - 4 - 0 |2 - 4 - 0 |2 - 3 - 0 |0\\.400 |2 - 7 - 0 |0\\.222 |2 - 1 - 0 |1L |2 - 3 - 0 |"
+          ],
+          "title": "2026 NFL Conference Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The Panthers\u2019 2026 team-leader listing shows Bryce Young with 3,210 passing yards and 22 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers",
+          "excerpts": [
+            "[Full Standings](https://www.espn.com/nfl/standings)\n\n### 2026 Team Leaders\n\n* Offense\n* Defense\n\n[## Passing Yards headshot fallback image ### Bryce Young QB #9 3,210 TD 22 QBR 57\\.2](https://www.espn.com/nfl/player/_/id/4685720/bryce-young)\n\n[## Rushing Yards Chuba Hubbard ### Chuba Hubbard RB #30 1,080 CAR 224 TD 12](https://www.espn.com/nfl/player/_/id/4241416/chuba-hubbard)\n\n[## Receiving Yards Tetairoa McMillan ### Tetairoa McMillan WR #4 902 REC 66 TD 5](https://www.espn.com/nfl/player/_/id/4685472/tetairoa-mcmillan)\n\n[Full Team Statistics](https://www.espn.com/nfl/team/stats/_/name/car)\n\n### 2026 Team Stats\n\nPassing Yards"
+          ],
+          "title": "Carolina Panthers Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The NFL game-center leader entry lists Olave at 1,004 receiving yards, 76 receptions, and two touchdowns; the player profile identifies the receiver as Chris Olave.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/buccaneers-at-saints-2026-reg-18?tab=overview",
+          "excerpts": [
+            "## TEAM LEADERS\n\nPASSING\n\n[B. Mayfield 1666 YDS 62\\.9%CMP 7TD 7INT](https://www.nfl.com/players/baker-mayfield/stats)\n\nPASSING\n\n[T. Shough 2633 YDS 64\\.8%CMP 17TD 9INT](https://www.nfl.com/players/tyler-shough/stats)\n\nRUSHING\n\n[M. Irving 1122 YDS 230ATT 10TD 4\\.9AVG](https://www.nfl.com/players/bucky-irving/stats)\n\nRUSHING\n\n[T. Etienne 383 YDS 84ATT 0TD 4\\.6AVG](https://www.nfl.com/players/travis-etienne/stats)\n\nRECEIVING\n\n[E. Egbuka 427 YDS 45REC 3TD 9\\.5AVG](https://www.nfl.com/players/emeka-egbuka/stats)\n\nRECEIVING\n\n[C. Olave 1004 YDS 76REC 2TD 13\\.2AVG](https://www.nfl.com/players/chris-olave/stats)\n\n## Injury Report"
+          ],
+          "title": "Tampa Bay Buccaneers at New Orleans Saints 2026 REG 18 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/player/gamelog/_/id/4361370/chris-olave",
+          "excerpts": [
+            "[Full Scoreboard \u00bb](https://www.espn.com/nfl/scoreboard)\n\n# Chris Olave\n\nNew Orleans Saints\n\n* [New Orleans Saints Saints](https://www.espn.com/nfl/team/_/name/no/new-orleans-saints)\n* \\#12\n* Wide Receiver WR\n\n* HT/WT\n  \n  6' 0\", 187 lbs\n* Birthdate\n  \n  6/27/2000 (26)\n* College\n  \n  [Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes)\n\nFollow\n\n* HT/WT"
+          ],
+          "title": "Chris Olave 2026 Stats per Game - NFL - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "matchup_notes.2",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "First place in the NFC South is at stake! The 6-6 Carolina Panthers host the 3-9 New Orleans Saints in Carolina. The spotlight is on Bryce Young, who has 3,210 passing yards and 22 TDs. Saints receiver Chris Olave has 1,004 receiving yards and 2 TDs. Watch the matchup between Young and Olave.",
+    "big_words": [
+      {
+        "word": "spotlight",
+        "definition": "Special attention on someone or something.",
+        "example": "At her swimming lesson, Grace was in the spotlight as she floated by herself."
+      }
+    ],
+    "opener": "Start with what is at stake in the standings.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1050,
+        "output": 197
+      }
+    ]
+  }
+}

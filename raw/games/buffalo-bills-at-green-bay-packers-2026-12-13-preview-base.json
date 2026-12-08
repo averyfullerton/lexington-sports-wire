@@ -1,0 +1,365 @@
+{
+  "run_id": "trun_1714e31eeb204d32adedde8fd5167409",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 108.7,
+  "input": {
+    "away_team": "Buffalo Bills",
+    "home_team": "Green Bay Packers",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "10-2",
+    "away_team": "Buffalo Bills",
+    "storyline": "The Sunday Night Football matchup at Lambeau pairs the 10-2 Bills, leaders of the AFC East, with the 7-5 Packers, fourth in the NFC North. Buffalo is coming off a 26-24 division loss, while Green Bay enters after a 33-20 win.",
+    "matchup_notes": [
+      "Buffalo lost 26-24 at New England in Week 13, ending the seven-game winning streak it brought into the week.",
+      "Green Bay beat New Orleans 33-20 in Week 13, ending a two-game losing streak.",
+      "Entering Week 14, Buffalo was 10-2 and leading the AFC East; Green Bay was 7-5 and fourth in the NFC North.",
+      "The Bills averaged 29.2 points per game, third in the league; the Packers averaged 22.7, 17th."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "2,825 passing yards, 16 passing TD",
+        "team": "Buffalo Bills",
+        "name": "Josh Allen"
+      },
+      {
+        "stat_line": "3,380 passing yards, 24 passing TD",
+        "team": "Green Bay Packers",
+        "name": "Jordan Love"
+      }
+    ],
+    "home_record": "7-5",
+    "home_team": "Green Bay Packers",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The NFL game-center listing gives Buffalo\u2019s record as 10 wins, 2 losses, and 0 ties before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bills-at-packers-2026-reg-14",
+          "excerpts": [
+            "Skip to main content Buffalo Bills BUF Buffalo Bills BILLS Buffalo Bills BUFFALO BILLS 10-2 10 wins, 2 losses, 0 ties Green Bay Packers GB Green Bay Packers PACKERS Green Bay Packers GREEN BAY PACKERS 7-5 7 wins, 5 losses, 0 ties NBC network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Buffalo Bills at Green Bay Packers 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game-center listing identifies Buffalo as the visiting team in the Bills-Packers matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bills-at-packers-2026-reg-14",
+          "excerpts": [
+            "Skip to main content Buffalo Bills BUF Buffalo Bills BILLS Buffalo Bills BUFFALO BILLS 10-2 10 wins, 2 losses, 0 ties Green Bay Packers GB Green Bay Packers PACKERS Green Bay Packers GREEN BAY PACKERS 7-5 7 wins, 5 losses, 0 ties NBC network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Buffalo Bills at Green Bay Packers 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The game-center record and team standings identify Buffalo at 10-2 and Green Bay at 7-5, with their division positions shown on their team pages. The schedule lists the Bills at Packers for Sunday night, and the Week 13 results show Buffalo\u2019s loss and Green Bay\u2019s win.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bills-at-packers-2026-reg-14",
+          "excerpts": [
+            "Skip to main content Buffalo Bills BUF Buffalo Bills BILLS Buffalo Bills BUFFALO BILLS 10-2 10 wins, 2 losses, 0 ties Green Bay Packers GB Green Bay Packers PACKERS Green Bay Packers GREEN BAY PACKERS 7-5 7 wins, 5 losses, 0 ties NBC network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Buffalo Bills at Green Bay Packers 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/teams/buffalo-bills/",
+          "excerpts": [
+            "# Buffalo Bills News, Scores, Stats, Schedule | NFL.com\n\nBuffalo Bills\n\n1st AFC East\n\n10 - 2 - 0"
+          ],
+          "title": "Buffalo Bills News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/green-bay-packers",
+          "excerpts": [
+            "# Green Bay Packers News, Scores, Stats, Schedule | NFL.com\n\nGreen Bay Packers\n\n4th NFC North\n\n7 - 5 - 0"
+          ],
+          "title": "Green Bay Packers News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/week-14-schedule-change",
+          "excerpts": [
+            "|**New York Giants** |at |**Seattle Seahawks** |4:25 p.m. ET |FOX |\n|**Buffalo Bills** |at |**Green Bay Packers** |8:20 p.m. ET |NBC |\n\n|MONDAY, DECEMBER 14 | | | | |\n| --- | --- | --- | --- | --- |"
+          ],
+          "title": "Week 14 schedule change | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Green Bay Packers 33, New Orleans Saints 20",
+            "New England Patriots 26, Buffalo Bills 24"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited Week 13 coverage reports the Bills\u2019 26-24 loss and their seven-game winning run entering that week, and reports the Packers\u2019 33-20 win after two consecutive losses. The team pages show their current records and division positions; the game center lists each team\u2019s points-per-game average and rank.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "New England Patriots 26, Buffalo Bills 24",
+            "Green Bay Packers 33, New Orleans Saints 20",
+            "**Packers finally wake up.** Losers of two straight and on the outside of the playoff race looking in, Green Bay did not start off a winnable game in a way that inspired confidence."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://media.nfl.com/football-information/2026/weekly-preview---capsules-/week-13-nfl-preview---capsules-",
+          "excerpts": [
+            "+ Buffalo enters Week 13 on an NFL-best seven game win streak as **Joe Brady** looks to become the fourth head coach all-time to win 11 of his first 12 career games, joining **Jim Caldwell** (12 wins), **Steve Mariucci** (11) and **Red Miller** (11)."
+          ],
+          "title": "Week 13 NFL Preview & Capsules "
+        },
+        {
+          "url": "https://www.nfl.com/teams/buffalo-bills/",
+          "excerpts": [
+            "# Buffalo Bills News, Scores, Stats, Schedule | NFL.com\n\nBuffalo Bills\n\n1st AFC East\n\n10 - 2 - 0"
+          ],
+          "title": "Buffalo Bills News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/green-bay-packers",
+          "excerpts": [
+            "# Green Bay Packers News, Scores, Stats, Schedule | NFL.com\n\nGreen Bay Packers\n\n4th NFC North\n\n7 - 5 - 0"
+          ],
+          "title": "Green Bay Packers News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/bills-at-packers-2026-reg-14",
+          "excerpts": [
+            "Buffalo Bills, POINTS PER GAME, 29.2, ranked 3rd. 29.2 3RD POINTS PER GAME Green Bay Packers, POINTS PER GAME, 22.7, ranked 17th."
+          ],
+          "title": "Buffalo Bills at Green Bay Packers 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NFL player and matchup statistics identify Josh Allen with 2,825 passing yards and 16 passing touchdowns, and Jordan Love with 3,380 passing yards and 24 passing touchdowns. Both are listed as their team\u2019s passing leaders.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/josh-allen/stats",
+          "excerpts": [
+            "Josh Allen"
+          ],
+          "title": "Josh Allen Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/bills-at-packers-2026-reg-14",
+          "excerpts": [
+            "Allen 2825 YDS 62.7%CMP 16TD 12INT](https://www.nfl.com/players/josh-allen/stats) PASSING [J."
+          ],
+          "title": "Buffalo Bills at Green Bay Packers 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/stats/player-stats/category/passing/2026/reg/all/passingyards/desc",
+          "excerpts": [
+            "| [Jordan Love](https://www.nfl.com/players/jordan-love/) | 3380 | 7.9 | 428 | 268 | 62.6 | 24 | 10 | 96.1 | 141 | 32.9 | 52 | 14 | 81 | 28 | 188 |"
+          ],
+          "title": "2026 NFL passing stats - Players | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The NFL game-center listing gives Green Bay\u2019s record as 7 wins, 5 losses, and 0 ties before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bills-at-packers-2026-reg-14",
+          "excerpts": [
+            "Skip to main content Buffalo Bills BUF Buffalo Bills BILLS Buffalo Bills BUFFALO BILLS 10-2 10 wins, 2 losses, 0 ties Green Bay Packers GB Green Bay Packers PACKERS Green Bay Packers GREEN BAY PACKERS 7-5 7 wins, 5 losses, 0 ties NBC network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Buffalo Bills at Green Bay Packers 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game-center listing identifies Green Bay as the home team in the Bills-Packers matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bills-at-packers-2026-reg-14",
+          "excerpts": [
+            "Skip to main content Buffalo Bills BUF Buffalo Bills BILLS Buffalo Bills BUFFALO BILLS 10-2 10 wins, 2 losses, 0 ties Green Bay Packers GB Green Bay Packers PACKERS Green Bay Packers GREEN BAY PACKERS 7-5 7 wins, 5 losses, 0 ties NBC network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Buffalo Bills at Green Bay Packers 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists Buffalo at Green Bay for Sunday, December 13. That scheduled date is after the supplied current date of December 8, 2026, so the game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/week-14-schedule-change",
+          "excerpts": [
+            "|**New York Giants** |at |**Seattle Seahawks** |4:25 p.m. ET |FOX |\n|**Buffalo Bills** |at |**Green Bay Packers** |8:20 p.m. ET |NBC |\n\n|MONDAY, DECEMBER 14 | | | | |\n| --- | --- | --- | --- | --- |"
+          ],
+          "title": "Week 14 schedule change | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Week 13 result is listed as New England 26, Buffalo 24, and Buffalo is described as entering that week on a seven-game winning streak.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "New England Patriots 26, Buffalo Bills 24"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://media.nfl.com/football-information/2026/weekly-preview---capsules-/week-13-nfl-preview---capsules-",
+          "excerpts": [
+            "+ Buffalo enters Week 13 on an NFL-best seven game win streak as **Joe Brady** looks to become the fourth head coach all-time to win 11 of his first 12 career games, joining **Jim Caldwell** (12 wins), **Steve Mariucci** (11) and **Red Miller** (11)."
+          ],
+          "title": "Week 13 NFL Preview & Capsules "
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Week 13 result is listed as Green Bay 33, New Orleans 20; the recap says Green Bay entered the game after losing two straight.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Green Bay Packers 33, New Orleans Saints 20",
+            "**Packers finally wake up.** Losers of two straight and on the outside of the playoff race looking in, Green Bay did not start off a winnable game in a way that inspired confidence."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The team pages list Buffalo first in the AFC East at 10-2 and Green Bay fourth in the NFC North at 7-5.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/buffalo-bills/",
+          "excerpts": [
+            "# Buffalo Bills News, Scores, Stats, Schedule | NFL.com\n\nBuffalo Bills\n\n1st AFC East\n\n10 - 2 - 0"
+          ],
+          "title": "Buffalo Bills News, Scores, Stats, Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/teams/green-bay-packers",
+          "excerpts": [
+            "# Green Bay Packers News, Scores, Stats, Schedule | NFL.com\n\nGreen Bay Packers\n\n4th NFC North\n\n7 - 5 - 0"
+          ],
+          "title": "Green Bay Packers News, Scores, Stats, Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The game-center comparison lists Buffalo at 29.2 points per game and third, and Green Bay at 22.7 and 17th.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bills-at-packers-2026-reg-14",
+          "excerpts": [
+            "Buffalo Bills, POINTS PER GAME, 29.2, ranked 3rd. 29.2 3RD POINTS PER GAME Green Bay Packers, POINTS PER GAME, 22.7, ranked 17th."
+          ],
+          "title": "Buffalo Bills at Green Bay Packers 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The NFL player page supplies Josh Allen\u2019s full name, and the matchup team-leader listing gives his 2,825 passing yards and 16 passing touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/josh-allen/stats",
+          "excerpts": [
+            "Josh Allen"
+          ],
+          "title": "Josh Allen Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/bills-at-packers-2026-reg-14",
+          "excerpts": [
+            "Allen 2825 YDS 62.7%CMP 16TD 12INT](https://www.nfl.com/players/josh-allen/stats) PASSING [J."
+          ],
+          "title": "Buffalo Bills at Green Bay Packers 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The NFL passing statistics list Jordan Love with 3,380 passing yards and 24 passing touchdowns for Green Bay.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/stats/player-stats/category/passing/2026/reg/all/passingyards/desc",
+          "excerpts": [
+            "| [Jordan Love](https://www.nfl.com/players/jordan-love/) | 3380 | 7.9 | 428 | 268 | 62.6 | 24 | 10 | 96.1 | 141 | 32.9 | 52 | 14 | 81 | 28 | 188 |"
+          ],
+          "title": "2026 NFL passing stats - Players | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "matchup_notes.0",
+      "matchup_notes.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The 10-2 Buffalo Bills head to Green Bay for Sunday night football. The 7-5 Packers are ready to meet them! Watch the QBs sparkle. Josh Allen has 2,825 passing yards and 16 passing TDs. Jordan Love has 3,380 passing yards and 24 passing TDs. A win would help either team in its division standings.",
+    "big_words": [
+      {
+        "word": "sparkle",
+        "definition": "To shine with little flashes of light.",
+        "example": "Jamal watches raindrops sparkle on his window."
+      }
+    ],
+    "opener": "Start with the road team's side of the story.",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1086,
+        "output": 252
+      },
+      {
+        "input": 1233,
+        "output": 191
+      }
+    ]
+  }
+}

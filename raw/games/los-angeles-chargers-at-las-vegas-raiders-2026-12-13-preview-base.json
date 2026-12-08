@@ -1,0 +1,380 @@
+{
+  "run_id": "trun_1714e31eeb204d32ac7f6ba76bf96be3",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 202.9,
+  "input": {
+    "away_team": "Los Angeles Chargers",
+    "home_team": "Las Vegas Raiders",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "away_record": "1-11",
+    "away_team": "Los Angeles Chargers",
+    "storyline": "The Chargers enter at 1-11 and have been eliminated from postseason contention, while the Raiders are 5-7 and third in the AFC West. Las Vegas won the teams\u2019 Week 2 meeting 26-14.",
+    "matchup_notes": [
+      "Los Angeles lost to Tampa Bay 20-12 in Week 13, falling to 1-11.",
+      "Las Vegas had a Week 13 bye; its most recent completed game was a 16-13 Week 12 win at Cleveland.",
+      "The Raiders beat the Chargers 26-14 in their Week 2 meeting.",
+      "The Raiders were third in the AFC West at 5-7, while the Chargers were fourth at 1-11.",
+      "The Chargers were eliminated from postseason contention after their Week 13 loss."
+    ],
+    "players_to_watch": [
+      {
+        "stat_line": "2,040 passing yards, 8 TD, 13 INT",
+        "team": "Los Angeles Chargers",
+        "name": "Justin Herbert"
+      },
+      {
+        "stat_line": "712 rushing yards, 5 TD",
+        "team": "Los Angeles Chargers",
+        "name": "Omarion Hampton"
+      },
+      {
+        "stat_line": "676 receiving yards, 50 REC, 6 TD",
+        "team": "Las Vegas Raiders",
+        "name": "Brock Bowers"
+      },
+      {
+        "stat_line": "632 passing yards, 4 TD, 1 INT",
+        "team": "Las Vegas Raiders",
+        "name": "Fernando Mendoza"
+      }
+    ],
+    "home_record": "5-7",
+    "home_team": "Las Vegas Raiders",
+    "game_was_played": false
+  },
+  "basis": [
+    {
+      "field": "away_record",
+      "reasoning": "The NFL game center lists the Chargers at 1-11, with one win and 11 losses.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chargers-at-raiders-2026-reg-14",
+          "excerpts": [
+            "Skip to main content Los Angeles Chargers LAC Los Angeles Chargers CHARGERS Los Angeles Chargers LOS ANGELES CHARGERS 1-11 1 win, 11 losses, 0 ties Las Vegas Raiders LV Las Vegas Raiders RAIDERS Las Vegas Raiders LAS VEGAS RAIDERS 5-7 5 wins, 7 losses, 0 ties CBS network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Los Angeles Chargers at Las Vegas Raiders 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game center identifies the visiting team as the Los Angeles Chargers.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chargers-at-raiders-2026-reg-14",
+          "excerpts": [
+            "Skip to main content Los Angeles Chargers LAC Los Angeles Chargers CHARGERS Los Angeles Chargers LOS ANGELES CHARGERS 1-11 1 win, 11 losses, 0 ties Las Vegas Raiders LV Las Vegas Raiders RAIDERS Las Vegas Raiders LAS VEGAS RAIDERS 5-7 5 wins, 7 losses, 0 ties CBS network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Los Angeles Chargers at Las Vegas Raiders 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The Week 13 coverage says the Chargers were eliminated from postseason contention. The game center places Las Vegas third in the AFC West at 5-7 and Los Angeles at 1-11; the Week 2 recap shows the Raiders won their earlier meeting 26-14.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Los Angeles earned its 11th loss of the season, which coupled with the Browns' upset win over Cincinnati, mercifully eliminated the Chargers from postseason contention."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/chargers-at-raiders-2026-reg-14",
+          "excerpts": [
+            "AFC WEST TEAM W Wins L Losses T Ties PCT Win Percentage [BRONCOS DEN BRONCOS BRONCOS 9 9 wins 3 3 losses 0 0 ties 0.75 0.75 win percentage](https://www.nfl.com/teams/denver-broncos) [CHIEFS KC CHIEFS CHIEFS 9 9 wins 3 3 losses 0 0 ties 0.75 0.75 win percentage](https://www.nfl.com/teams/kansas-city-chiefs) [RAIDERS LV RAIDERS RAIDERS 5 5 wins 7 7 losses 0 0 ties 0.417 0.417 win percentage](https://www.nfl.com/teams/las-vegas-raiders) [CHARGERS LAC CHARGERS CHARGERS 1 1 wins 11 11 losses 0 0 ties 0.083 0.083 win percentage](https://www.nfl.com/teams/los-angeles-chargers)"
+          ],
+          "title": "Los Angeles Chargers at Las Vegas Raiders 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401872941",
+          "excerpts": [
+            "[Las Vegas Raiders Raiders LV](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders)\n\n2-0 , 1-0 Away\n\n26\n\n2-0 , 1-0 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Raiders](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders) LV |0 |10 |7 |9 |26 |\n|[Chargers](https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers) LAC |0 |7 |7 |0 |14 |"
+          ],
+          "title": "Raiders 26-14 Chargers (Sep 20, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The Week 13 recap records the Chargers\u2019 20-12 loss and 1-11 record. The Raiders\u2019 schedule identifies their Week 13 bye, and their recent-games listing shows a 16-13 Week 12 win at Cleveland. The Week 2 recap gives the Raiders\u2019 26-14 win over Los Angeles. The game-center standings show the teams\u2019 AFC West positions and records, and Week 13 coverage states the Chargers were eliminated from postseason contention.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games?remove_header",
+          "excerpts": [
+            "* Green Bay Packers 33, New Orleans Saints 20\n* San Francisco 49ers 33, New York Giants 23\n* Tampa Bay Buccaneers 20, Los Angeles Chargers 12\n* Tennessee Titans 27, Washington Commanders 20\n\n**Late Window**",
+            "_Nick Shook's analysis to come_\n\nBack to top\n\nLoading...\n\nHighlights from the Week 13 matchup between the Los Angeles Chargers and the Tampa Bay Buccaneers during the 2026 NFL season.\n\nSCORE\n\n12\n\n[Los Angeles Chargers 1-11](https://www.nfl.com/teams/los-angeles-chargers)\n\nSCORE\n\n20\n\n[Tampa Bay Buccaneers 4-8](https://www.nfl.com/teams/tampa-bay-buccaneers)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/las-vegas-raiders",
+          "excerpts": [
+            "Cleveland Browns Team Logo BROWNS 6-5\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/raiders-at-browns-2026-reg-12)\n\n### Week 13\n\nCURRENT WEEK\n\n* RAIDERS' BYE WEEK\n\n### Week 14\n\n* [Chargers at Raiders, Sunday, December 13th, 4:05 PM, CBS](https://www.nfl.com/games/chargers-at-raiders-2026-reg-14)\n  \n  LOCAL\n  \n  Los Angeles Chargers Team Logo CHARGERS"
+          ],
+          "title": "NFL 2026 Las Vegas Raiders Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/raiders-at-cardinals-2026-reg-17?tab=preview",
+          "excerpts": [
+            "RAIDERS CARDINALS\n\n[Week 12 Wk 12 @ at Cleveland Browns Logo BROWNS W Win 16-13 16 to 13 points Watch Replay Replay"
+          ],
+          "title": "Las Vegas Raiders at Arizona Cardinals 2026 REG 17 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401872941",
+          "excerpts": [
+            "[Las Vegas Raiders Raiders LV](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders)\n\n2-0 , 1-0 Away\n\n26\n\n2-0 , 1-0 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Raiders](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders) LV |0 |10 |7 |9 |26 |\n|[Chargers](https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers) LAC |0 |7 |7 |0 |14 |"
+          ],
+          "title": "Raiders 26-14 Chargers (Sep 20, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/games/chargers-at-raiders-2026-reg-14",
+          "excerpts": [
+            "AFC WEST TEAM W Wins L Losses T Ties PCT Win Percentage [BRONCOS DEN BRONCOS BRONCOS 9 9 wins 3 3 losses 0 0 ties 0.75 0.75 win percentage](https://www.nfl.com/teams/denver-broncos) [CHIEFS KC CHIEFS CHIEFS 9 9 wins 3 3 losses 0 0 ties 0.75 0.75 win percentage](https://www.nfl.com/teams/kansas-city-chiefs) [RAIDERS LV RAIDERS RAIDERS 5 5 wins 7 7 losses 0 0 ties 0.417 0.417 win percentage](https://www.nfl.com/teams/las-vegas-raiders) [CHARGERS LAC CHARGERS CHARGERS 1 1 wins 11 11 losses 0 0 ties 0.083 0.083 win percentage](https://www.nfl.com/teams/los-angeles-chargers)"
+          ],
+          "title": "Los Angeles Chargers at Las Vegas Raiders 2026 REG 14 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Los Angeles earned its 11th loss of the season, which coupled with the Browns' upset win over Cincinnati, mercifully eliminated the Chargers from postseason contention."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The official game-center team leaders give the listed season-to-date passing totals for Herbert and Mendoza, rushing totals for Hampton, and receiving totals for Bowers.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chargers-at-raiders-2026-reg-14",
+          "excerpts": [
+            "Herbert 2040 YDS 62.3%CMP 8TD 13INT](https://www.nfl.com/players/justin-herbert/stats) PASSING [F.",
+            "Hampton 712 YDS 176ATT 5TD 4.1AVG](https://www.nfl.com/players/omarion-hampton/stats) RUSHING [A.",
+            "Bowers 676 YDS 50REC 6TD 13.5AVG](https://www.nfl.com/players/brock-bowers/stats)",
+            "Mendoza 632 YDS 58.4%CMP 4TD 1INT](https://www.nfl.com/players/fernando-mendoza/stats) RUSHING [O."
+          ],
+          "title": "Los Angeles Chargers at Las Vegas Raiders 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The NFL game center lists the Raiders at 5-7, with five wins and seven losses.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chargers-at-raiders-2026-reg-14",
+          "excerpts": [
+            "Skip to main content Los Angeles Chargers LAC Los Angeles Chargers CHARGERS Los Angeles Chargers LOS ANGELES CHARGERS 1-11 1 win, 11 losses, 0 ties Las Vegas Raiders LV Las Vegas Raiders RAIDERS Las Vegas Raiders LAS VEGAS RAIDERS 5-7 5 wins, 7 losses, 0 ties CBS network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Los Angeles Chargers at Las Vegas Raiders 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game center identifies the home team as the Las Vegas Raiders.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chargers-at-raiders-2026-reg-14",
+          "excerpts": [
+            "Skip to main content Los Angeles Chargers LAC Los Angeles Chargers CHARGERS Los Angeles Chargers LOS ANGELES CHARGERS 1-11 1 win, 11 losses, 0 ties Las Vegas Raiders LV Las Vegas Raiders RAIDERS Las Vegas Raiders LAS VEGAS RAIDERS 5-7 5 wins, 7 losses, 0 ties CBS network icon OVERVIEW STATS STREAMS"
+          ],
+          "title": "Los Angeles Chargers at Las Vegas Raiders 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists the Chargers at Raiders for Sunday, December 13, 2026. That scheduled date is after the supplied current date of December 8, so the game had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/week-14-schedule-change",
+          "excerpts": [
+            "**NEW YORK \u2014** The Week 14 matchup between the Chiefs and Bengals in Cincinnati moves to 1 p.m. ET on FOX.\n\nThe final Week 14 schedule is below.\n\nWEEK 14 SCHEDULE\n\nAll times Eastern\n\n|THURSDAY, DECEMBER 10 | | | | |\n| --- | --- | --- | --- | --- |\n|**Minnesota Vikings** |at |**New England Patriots** |8:15 p.m. ET |Prime |\n\n|SUNDAY, DECEMBER 13 | | | | |\n| --- | --- | --- | --- | --- |\n|**Atlanta Falcons** |at |**Cleveland Browns** |1:00 p.m. ET |CBS |\n|**Chicago Bears** |at |**Miami Dolphins** |1:00 p.m. ET |CBS |\n|**Denver Broncos** |at |**New York Jets** |1:00 p.m. ET |CBS |\n|**Houston Texans** |at |**Washington Commanders** |1:00 p.m. ET |CBS |\n|**New Orleans Saints** |at |**Carolina Panthers** |1:00 p.m. ET |CBS |\n|**Indianapolis Colts** |at |**Philadelphia Eagles** |1:00 p.m. ET |FOX |",
+            "ET |FOX |\n|**Los Angeles Chargers** |at |**Las Vegas Raiders** |4:05 p.m. ET |CBS |\n|**Los Angeles Rams** |at |**San Francisco 49ers** |4:25 p.m. ET |FOX |"
+          ],
+          "title": "Week 14 schedule change | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Week 13 results and score listing show Tampa Bay beat Los Angeles 20-12, with the Chargers at 1-11.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games?remove_header",
+          "excerpts": [
+            "* Green Bay Packers 33, New Orleans Saints 20\n* San Francisco 49ers 33, New York Giants 23\n* Tampa Bay Buccaneers 20, Los Angeles Chargers 12\n* Tennessee Titans 27, Washington Commanders 20\n\n**Late Window**",
+            "_Nick Shook's analysis to come_\n\nBack to top\n\nLoading...\n\nHighlights from the Week 13 matchup between the Los Angeles Chargers and the Tampa Bay Buccaneers during the 2026 NFL season.\n\nSCORE\n\n12\n\n[Los Angeles Chargers 1-11](https://www.nfl.com/teams/los-angeles-chargers)\n\nSCORE\n\n20\n\n[Tampa Bay Buccaneers 4-8](https://www.nfl.com/teams/tampa-bay-buccaneers)"
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Raiders\u2019 schedule identifies Week 13 as their bye, and the recent-games listing shows their 16-13 Week 12 win at Cleveland.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/las-vegas-raiders",
+          "excerpts": [
+            "Cleveland Browns Team Logo BROWNS 6-5\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/raiders-at-browns-2026-reg-12)\n\n### Week 13\n\nCURRENT WEEK\n\n* RAIDERS' BYE WEEK\n\n### Week 14\n\n* [Chargers at Raiders, Sunday, December 13th, 4:05 PM, CBS](https://www.nfl.com/games/chargers-at-raiders-2026-reg-14)\n  \n  LOCAL\n  \n  Los Angeles Chargers Team Logo CHARGERS"
+          ],
+          "title": "NFL 2026 Las Vegas Raiders Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/raiders-at-cardinals-2026-reg-17?tab=preview",
+          "excerpts": [
+            "RAIDERS CARDINALS\n\n[Week 12 Wk 12 @ at Cleveland Browns Logo BROWNS W Win 16-13 16 to 13 points Watch Replay Replay"
+          ],
+          "title": "Las Vegas Raiders at Arizona Cardinals 2026 REG 17 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Week 2 game recap\u2019s final score shows Las Vegas beat Los Angeles 26-14.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401872941",
+          "excerpts": [
+            "[Las Vegas Raiders Raiders LV](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders)\n\n2-0 , 1-0 Away\n\n26\n\n2-0 , 1-0 Away\n\nFinal\n\n| |1 |2 |3 |4 |T |\n| --- | --- | --- | --- | --- | --- |\n|[Raiders](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders) LV |0 |10 |7 |9 |26 |\n|[Chargers](https://www.espn.com/nfl/team/_/name/lac/los-angeles-chargers) LAC |0 |7 |7 |0 |14 |"
+          ],
+          "title": "Raiders 26-14 Chargers (Sep 20, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The AFC West standings list the Raiders third at 5-7 and the Chargers fourth at 1-11.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chargers-at-raiders-2026-reg-14",
+          "excerpts": [
+            "AFC WEST TEAM W Wins L Losses T Ties PCT Win Percentage [BRONCOS DEN BRONCOS BRONCOS 9 9 wins 3 3 losses 0 0 ties 0.75 0.75 win percentage](https://www.nfl.com/teams/denver-broncos) [CHIEFS KC CHIEFS CHIEFS 9 9 wins 3 3 losses 0 0 ties 0.75 0.75 win percentage](https://www.nfl.com/teams/kansas-city-chiefs) [RAIDERS LV RAIDERS RAIDERS 5 5 wins 7 7 losses 0 0 ties 0.417 0.417 win percentage](https://www.nfl.com/teams/las-vegas-raiders) [CHARGERS LAC CHARGERS CHARGERS 1 1 wins 11 11 losses 0 0 ties 0.083 0.083 win percentage](https://www.nfl.com/teams/los-angeles-chargers)"
+          ],
+          "title": "Los Angeles Chargers at Las Vegas Raiders 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.4",
+      "reasoning": "The Week 13 coverage states that Los Angeles was eliminated from postseason contention after its 11th loss.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Los Angeles earned its 11th loss of the season, which coupled with the Browns' upset win over Cincinnati, mercifully eliminated the Chargers from postseason contention."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The Chargers\u2019 team-leader listing reports Herbert\u2019s 2,040 passing yards, eight touchdowns, and 13 interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chargers-at-raiders-2026-reg-14",
+          "excerpts": [
+            "Herbert 2040 YDS 62.3%CMP 8TD 13INT](https://www.nfl.com/players/justin-herbert/stats) PASSING [F."
+          ],
+          "title": "Los Angeles Chargers at Las Vegas Raiders 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The Chargers\u2019 team-leader listing reports Hampton\u2019s 712 rushing yards and five touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chargers-at-raiders-2026-reg-14",
+          "excerpts": [
+            "Hampton 712 YDS 176ATT 5TD 4.1AVG](https://www.nfl.com/players/omarion-hampton/stats) RUSHING [A."
+          ],
+          "title": "Los Angeles Chargers at Las Vegas Raiders 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "The Raiders\u2019 team-leader listing reports Bowers\u2019 676 receiving yards, 50 receptions, and six touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chargers-at-raiders-2026-reg-14",
+          "excerpts": [
+            "Bowers 676 YDS 50REC 6TD 13.5AVG](https://www.nfl.com/players/brock-bowers/stats)"
+          ],
+          "title": "Los Angeles Chargers at Las Vegas Raiders 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.3",
+      "reasoning": "The Raiders\u2019 team-leader listing reports Mendoza\u2019s 632 passing yards, four touchdowns, and one interception.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/chargers-at-raiders-2026-reg-14",
+          "excerpts": [
+            "Mendoza 632 YDS 58.4%CMP 4TD 1INT](https://www.nfl.com/players/fernando-mendoza/stats) RUSHING [O."
+          ],
+          "title": "Los Angeles Chargers at Las Vegas Raiders 2026 REG 14 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "game_was_played",
+      "matchup_notes",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "2,040 passing yards for Justin Herbert this season! His Los Angeles Chargers are 1-11. They play the 5-7 Raiders in Las Vegas. Raiders pass catcher Brock Bowers has 6 touchdowns this season. The Raiders need this game as they fight to climb from third in the AFC West.",
+    "big_words": [
+      {
+        "word": "climb",
+        "definition": "To move up higher.",
+        "example": "Priya hopes to climb to the top of the talent show list."
+      }
+    ],
+    "opener": "Start with a striking number from this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1153,
+        "output": 108
+      }
+    ]
+  }
+}

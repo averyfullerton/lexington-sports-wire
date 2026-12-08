@@ -1,0 +1,504 @@
+{
+  "run_id": "trun_64eebd575c494505a2bbbfb3107433da",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 151.6,
+  "input": {
+    "away_team": "Buffalo Bills",
+    "home_team": "New England Patriots",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Buffalo Bills",
+    "key_plays": [
+      "Q1 11:59: Tommy DeVito 1-yard TD pass to Eli Raridon.",
+      "Q1 10:25: Josh Allen 61-yard TD pass to Khalil Shakir.",
+      "Q4 11:27: James Cook 5-yard rushing TD gave Buffalo a 24-23 lead.",
+      "Q4 7:13: Andy Borregales made a 41-yard field goal to put New England ahead 26-24.",
+      "Q4 2:00: New England stopped Josh Allen on a fourth-down QB sneak at the 1-yard line."
+    ],
+    "away_score": 24,
+    "storyline": "New England completed its first season sweep of AFC East-leading Buffalo since 2019, ending the Bills\u2019 seven-game winning streak. The Patriots improved to 7-5 while the Bills fell to 10-2.",
+    "top_performers": [
+      {
+        "stat_line": "19 of 25, 265 yards, 2 TD, 0 INT",
+        "team": "New England Patriots",
+        "name": "Tommy DeVito"
+      },
+      {
+        "stat_line": "18 of 31, 217 yards, 2 TD, 1 INT; 8 carries, 70 yards",
+        "team": "Buffalo Bills",
+        "name": "Josh Allen"
+      },
+      {
+        "stat_line": "5 receptions, 90 yards, 1 TD",
+        "team": "Buffalo Bills",
+        "name": "Khalil Shakir"
+      },
+      {
+        "stat_line": "17 carries, 92 yards, long of 52 yards",
+        "team": "New England Patriots",
+        "name": "Rhamondre Stevenson"
+      },
+      {
+        "stat_line": "2 receptions, 61 yards, 1 TD",
+        "team": "New England Patriots",
+        "name": "Eli Raridon"
+      }
+    ],
+    "home_record_after": "7-5",
+    "tough_day": [
+      {
+        "stat_line": "18 of 31, 217 yards, 2 TD, 1 INT; stopped on two QB sneaks at the goal line",
+        "team": "Buffalo Bills",
+        "name": "Josh Allen"
+      }
+    ],
+    "away_record_after": "10-2",
+    "home_team": "New England Patriots",
+    "home_score": 26
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary gives the visitor and home quarter-by-quarter scores and a total, establishing that the matchup reached a final result.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Buffalo Bills 7 3 7 7 0 24 HOME: New England Patriots 7 13 3 3 0 26 **1 2 3 4 OT Total"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official scoring summary identifies Buffalo as the visitor, which is the away team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Buffalo Bills 7 3 7 7 0 24"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official game summary lists the opening touchdowns, Cook\u2019s fourth-quarter score, Borregales\u2019s go-ahead field goal, and the fourth-down stop. The recap confirms that the goal-line stop preserved New England\u2019s win.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Patriots E.Raridon 1 yd. pass from T.DeVito (A.Borregales kick) (4-65, 1:49) 0 7 1 11:59 Bills K.Shakir 61 yd. pass from J.Allen (T.Bass kick) (3-68, 1:34) 7 7 1 10:25",
+            "Bills J.Cook 5 yd. run (T.Bass kick) (10-82, 4:31) 24 23 4 11:27 **National Football League Game Summary** **National Football League Game Summary** Paid Attendance: 64,628 Time: 3:05 Patriots A.Borregales 41 yd. Field Goal (9-30, 4:14) 24 26 4 7:13",
+            "(2:00) J.Allen up the middle to NE 1 for no gain (C.Elliss; L.Taylor). The Replay Official reviewed the short of the goal line ruling, and the play was Upheld. The ruling on the field stands."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873105",
+          "excerpts": [
+            "New England\u2019s defense [stuffed Allen](https://x.com/NFL/status/2129734216548241523) on the fourth-down run with just under two minutes to play, [](https://x.com/Patriots/status/2129700240282341841?a=NX5bN--nlox7csCmTmX8&s=20) [Tommy DeVito](http://www.espn.com/nfl/player/_/id/4240391/tommy-devito) threw for two touchdowns, and the Patriots held on to beat Buffalo 26-24 on Sunday. DeVito finished 19 of 25 for 265 yards and improved to 2-0 as the starter in place of the injured [Drake Maye](http://www.espn.com/nfl/player/_/id/4431452/drake-maye) . After the Patriots prevented Allen from scoring, DeVito connected with [Mack Hollins](http://www.espn.com/nfl/player/_/id/2991662/mack-hollins) for 13 yards to give New England some breathing room,"
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official game summary lists Buffalo\u2019s final total as 24.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Buffalo Bills 7 3 7 7 0 24"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states that New England completed its first season sweep of Buffalo since 2019 and that Buffalo had won seven straight before this game. The final standings show New England at 7-5 and Buffalo at 10-2.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873105",
+          "excerpts": [
+            "New England (7-5) completed its first season sweep of AFC East-leading Buffalo (10-2) since 2019 and its 28th in the series. The Bills had won seven straight since the visiting Patriots beat them on Oct. 4. Elliss and [Leonard Taylor](http://www.espn.com/nfl/player/_/id/4360082/leonard-taylor) III were credited with the tackle when Allen failed to get across the goal line."
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box-score statistics support the listed passing, rushing, and receiving lines. The player names are confirmed in the corresponding game box score and recap.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873105",
+          "excerpts": [
+            "| [Tommy DeVito](https://www.espn.com/nfl/player/_/id/4240391/tommy-devito) #16 | | team | | C/ATT | YDS | TD | INT | SACKS | | 19/25 | 265 | 2 | 0 | 6-43 |",
+            "| [Josh Allen](https://www.espn.com/nfl/player/_/id/3918298/josh-allen) #17 | | team | | C/ATT | YDS | TD | INT | SACKS | | 18/31 | 217 | 2 | 1 | 0-0 |"
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "K.Shakir 90 18.0 1 5 7",
+            "J.Allen 70 8.8 0 8 20 R.Stevenson 92 5.4 0 17 52",
+            "J.Cook 10 5.0 0 2 2 E.Raridon 61 30.5 1 2 3 60 9"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The NFL standings after the game list New England with 7 wins and 5 losses.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bills-at-patriots-2026-reg-13?tab=recap",
+          "excerpts": [
+            "## Game Info\n\nLOCATION\n    FOXBOROUGH, MA\n\nSTADIUM\n    GILLETTE STADIUM\n\n## Standings\n\nAFC EAST\n\nTEAM\n\nW Wins L Losses T Ties\n\nPCT Win Percentage\n\n[BILLS BUF BILLS BILLS 10 10 wins 2 2 losses 0 0 ties 0\\.833 0\\.833 win percentage](https://www.nfl.com/teams/buffalo-bills) [PATRIOTS NE PATRIOTS PATRIOTS 7 7 wins 5 5 losses 0 0 ties 0\\.583 0\\.583 win percentage](https://www.nfl.com/teams/new-england-patriots) [JETS NYJ JETS JETS 4 4 wins 8 8 losses 0 0 ties 0\\.333 0\\.333 win percentage](https://www.nfl.com/teams/new-york-jets) [DOLPHINS MIA DOLPHINS DOLPHINS 1 1 wins 11 11 losses 0 0 ties 0\\.083 0\\.083 win percentage](https://www.nfl.com/teams/miami-dolphins)\n\n[See All](https://www.nfl.com/standings)"
+          ],
+          "title": "Buffalo Bills at New England Patriots 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The recap records Allen\u2019s interception and says he was stopped on two goal-line QB sneaks; the official play-by-play confirms the decisive fourth-down stop at the 1-yard line.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873105",
+          "excerpts": [
+            "Allen finished 18 of 31 for 217 yards with two touchdowns and the pick. He rushed eight times for 70 yards, but he twice couldn't punch it in on QB sneaks after the Patriots were flagged twice in a row for having too many men on the field, giving the Bills third-and-goal at the 1 1/2-yard line. Bills coach Joe Brady could have kicked a go-ahead field goal instead of trying the second sneak, but that would have left plenty of time for the Patriots and DeVito to answer. \u201cThere was no decision."
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(2:00) J.Allen up the middle to NE 1 for no gain (C.Elliss; L.Taylor). The Replay Official reviewed the short of the goal line ruling, and the play was Upheld. The ruling on the field stands."
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The NFL standings after the game list Buffalo with 10 wins and 2 losses.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/bills-at-patriots-2026-reg-13?tab=recap",
+          "excerpts": [
+            "## Game Info\n\nLOCATION\n    FOXBOROUGH, MA\n\nSTADIUM\n    GILLETTE STADIUM\n\n## Standings\n\nAFC EAST\n\nTEAM\n\nW Wins L Losses T Ties\n\nPCT Win Percentage\n\n[BILLS BUF BILLS BILLS 10 10 wins 2 2 losses 0 0 ties 0\\.833 0\\.833 win percentage](https://www.nfl.com/teams/buffalo-bills) [PATRIOTS NE PATRIOTS PATRIOTS 7 7 wins 5 5 losses 0 0 ties 0\\.583 0\\.583 win percentage](https://www.nfl.com/teams/new-england-patriots) [JETS NYJ JETS JETS 4 4 wins 8 8 losses 0 0 ties 0\\.333 0\\.333 win percentage](https://www.nfl.com/teams/new-york-jets) [DOLPHINS MIA DOLPHINS DOLPHINS 1 1 wins 11 11 losses 0 0 ties 0\\.083 0\\.083 win percentage](https://www.nfl.com/teams/miami-dolphins)\n\n[See All](https://www.nfl.com/standings)"
+          ],
+          "title": "Buffalo Bills at New England Patriots 2026 REG 13 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary identifies New England as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: New England Patriots 7 13 3 3 0 26"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official game summary lists New England\u2019s final total as 26.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: New England Patriots 7 13 3 3 0 26"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The game summary records the first-quarter touchdown pass from DeVito to Raridon, and the recap supplies the players\u2019 full names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Patriots E.Raridon 1 yd. pass from T.DeVito (A.Borregales kick) (4-65, 1:49) 0 7 1 11:59"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873105",
+          "excerpts": [
+            "DeVito connected with [Eli Raridon](http://www.espn.com/nfl/player/_/id/4831959/eli-raridon) and [Hunter Henry](http://www.espn.com/nfl/player/_/id/3046439/hunter-henry) for touchdowns in the first half, and New England settled for four field goals by [Andy Borregales](http://www.espn.com/nfl/player/_/id/4569923/andy-borregales) the rest of the way."
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The official scoring summary records a 61-yard Allen touchdown pass to Shakir at 10:25 of the first quarter; the box score gives Shakir\u2019s full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bills K.Shakir 61 yd. pass from J.Allen (T.Bass kick) (3-68, 1:34) 7 7 1 10:25"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873105",
+          "excerpts": [
+            "| [Khalil Shakir](https://www.espn.com/nfl/player/_/id/4373678/khalil-shakir) #10 |"
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The official scoring summary records Cook\u2019s five-yard touchdown run at 11:27 of the fourth quarter, and the box score identifies him by his full roster name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bills J.Cook 5 yd. run (T.Bass kick) (10-82, 4:31) 24 23 4 11:27"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873105",
+          "excerpts": [
+            "| [James Cook III](https://www.espn.com/nfl/player/_/id/4379399/james-cook-iii) #4 | | [Greg Dortch](https://www.espn.com/nfl/player/_/id/4037235/greg-dortch) #19 | | [Ty Johnson](https://www.espn.com/nfl/player/_/id/3915411/ty-johnson) #26 | | team | | CAR | YDS | TD | LONG | | 8 | 70 | 0 | 20 |"
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The official game summary records the 41-yard field goal at 7:13 of the fourth quarter; the recap identifies Borregales and confirms it put New England ahead.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Patriots A.Borregales 41 yd. Field Goal (9-30, 4:14) 24 26 4 7:13"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873105",
+          "excerpts": [
+            "His 41-yarder with 7:13 left put the Patriots ahead to stay. \u201cThere was never a doubt on the sideline throughout the game,\u201d DeVito said. \u201cNobody ever wavered."
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The official play-by-play shows Allen stopped short on fourth-and-goal at the 1-yard line with two minutes remaining; the recap describes the stop as preserving New England\u2019s win.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(2:00) J.Allen up the middle to NE 1 for no gain (C.Elliss; L.Taylor). The Replay Official reviewed the short of the goal line ruling, and the play was Upheld. The ruling on the field stands."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873105",
+          "excerpts": [
+            "New England\u2019s defense [stuffed Allen](https://x.com/NFL/status/2129734216548241523) on the fourth-down run with just under two minutes to play, [](https://x.com/Patriots/status/2129700240282341841?a=NX5bN--nlox7csCmTmX8&s=20) [Tommy DeVito](http://www.espn.com/nfl/player/_/id/4240391/tommy-devito) threw for two touchdowns, and the Patriots held on to beat Buffalo 26-24 on Sunday."
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The box score identifies DeVito and lists 19 completions on 25 attempts, 265 yards, two touchdowns, and no interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873105",
+          "excerpts": [
+            "| [Tommy DeVito](https://www.espn.com/nfl/player/_/id/4240391/tommy-devito) #16 | | team | | C/ATT | YDS | TD | INT | SACKS | | 19/25 | 265 | 2 | 0 | 6-43 |"
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The box score gives Allen\u2019s passing line and rushing totals.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873105",
+          "excerpts": [
+            "| [Josh Allen](https://www.espn.com/nfl/player/_/id/3918298/josh-allen) #17 | | team | | C/ATT | YDS | TD | INT | SACKS | | 18/31 | 217 | 2 | 1 | 0-0 |",
+            "| [Josh Allen](https://www.espn.com/nfl/player/_/id/3918298/josh-allen) #17 | | [James Cook III](https://www.espn.com/nfl/player/_/id/4379399/james-cook-iii) #4 | | [Greg Dortch](https://www.espn.com/nfl/player/_/id/4037235/greg-dortch) #19 | | [Ty Johnson](https://www.espn.com/nfl/player/_/id/3915411/ty-johnson) #26 | | team | | CAR | YDS | TD | LONG | | 8 | 70 | 0 | 20 |"
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The official game summary lists Shakir\u2019s receiving totals, and the box score confirms his full name.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873105",
+          "excerpts": [
+            "| [Khalil Shakir](https://www.espn.com/nfl/player/_/id/4373678/khalil-shakir) #10 | | [Dalton Kincaid](https://www.espn.com/nfl/player/_/id/4385690/dalton-kincaid) #86 | | [DJ Moore](https://www.espn.com/nfl/player/_/id/3915416/dj-moore) #2 | | [Dawson Knox](https://www.espn.com/nfl/player/_/id/3930086/dawson-knox) #88 | | [Ty Johnson](https://www.espn.com/nfl/player/_/id/3915411/ty-johnson) #26 |"
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "K.Shakir 90 18.0 1 5 7"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The box score identifies Stevenson by full name, while the official game summary lists his carries, rushing yards, and longest run.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873105",
+          "excerpts": [
+            "| [Rhamondre Stevenson](https://www.espn.com/nfl/player/_/id/4569173/rhamondre-stevenson) #38 | | [Tommy DeVito](https://www.espn.com/nfl/player/_/id/4240391/tommy-devito) #16 | | [Corey Kiner](https://www.espn.com/nfl/player/_/id/4431431/corey-kiner) #9 | | team | | CAR | YDS | TD | LONG | | 17 | 92 | 0 | 52 |"
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "J.Allen 70 8.8 0 8 20 R.Stevenson 92 5.4 0 17 52"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The box score identifies Raridon by full name; the official receiving statistics show two catches for 61 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873105",
+          "excerpts": [
+            "| [Eli Raridon](https://www.espn.com/nfl/player/_/id/4831959/eli-raridon) #82 |"
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "J.Cook 10 5.0 0 2 2 E.Raridon 61 30.5 1 2 3 60 9"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The recap states Allen\u2019s passing statistics and describes his two unsuccessful goal-line sneaks; the official play-by-play confirms the final fourth-down stop.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873105",
+          "excerpts": [
+            "Allen finished 18 of 31 for 217 yards with two touchdowns and the pick. He rushed eight times for 70 yards, but he twice couldn't punch it in on QB sneaks after the Patriots were flagged twice in a row for having too many men on the field, giving the Bills third-and-goal at the 1 1/2-yard line. Bills coach Joe Brady could have kicked a go-ahead field goal instead of trying the second sneak, but that would have left plenty of time for the Patriots and DeVito to answer. \u201cThere was no decision."
+          ],
+          "title": "Patriots 26-24 Bills (Dec 6, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644139/gamecenter/ac207191-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(2:00) J.Allen up the middle to NE 1 for no gain (C.Elliss; L.Taylor). The Replay Official reviewed the short of the goal line ruling, and the play was Upheld. The ruling on the field stands."
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "In Massachusetts, the Patriots faced the AFC East-leading Bills with a season sweep at stake. Tommy DeVito tossed an early touchdown to Eli Raridon. Josh Allen zipped a 61-yard touchdown pass to Khalil Shakir. James Cook ran for a touchdown to put Buffalo ahead 24-23. Andy Borregales kicked a field goal, and the Patriots led 26-24. Then New England stopped Allen on fourth down at the 1-yard line! The Patriots got their first season sweep of Buffalo since 2019 and rose to 7-5.",
+    "big_words": [
+      {
+        "word": "sweep",
+        "definition": "Winning every game against a team in a season.",
+        "example": "Zoe got a sweep by winning both of her block-building races."
+      }
+    ],
+    "opener": "Start by setting the scene with drama: where the game was and what was at stake.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1269,
+        "output": 207
+      }
+    ]
+  }
+}

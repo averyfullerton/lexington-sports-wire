@@ -1,0 +1,482 @@
+{
+  "run_id": "trun_64eebd575c49450598c6502a6756ea9f",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 107.2,
+  "input": {
+    "away_team": "Houston Texans",
+    "home_team": "Pittsburgh Steelers",
+    "game_date": "2026-12-06",
+    "season": 2026,
+    "week": 13
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Houston Texans",
+    "key_plays": [
+      "Q2 0:54: Ka\u2019imi Fairbairn 37-yard field goal.",
+      "Q2 0:05: Mason Rudolph 5-yard touchdown pass to Pat Freiermuth.",
+      "Q3 8:46: C.J. Stroud 2-yard touchdown pass to Marlin Klein.",
+      "Q3 2:11: Chris Boswell 29-yard field goal tied the game.",
+      "Q4 0:00: Chris Boswell 32-yard field goal won it for Pittsburgh."
+    ],
+    "away_score": 10,
+    "storyline": "Pittsburgh improved to 8-4 and moved into a tie with Cincinnati atop the AFC North. Chris Boswell\u2019s game-winning kick came on the night he became the Steelers\u2019 career scoring leader.",
+    "top_performers": [
+      {
+        "stat_line": "20/29, 286 yards, 1 TD, 1 INT",
+        "team": "Pittsburgh Steelers",
+        "name": "Mason Rudolph"
+      },
+      {
+        "stat_line": "4 REC, 83 YDS, 0 TD",
+        "team": "Houston Texans",
+        "name": "Xavier Hutchinson"
+      },
+      {
+        "stat_line": "2 REC, 56 YDS, 0 TD",
+        "team": "Pittsburgh Steelers",
+        "name": "Max Hurleman"
+      },
+      {
+        "stat_line": "1 REC, 54 YDS, 0 TD",
+        "team": "Pittsburgh Steelers",
+        "name": "Darnell Washington"
+      },
+      {
+        "stat_line": "4 REC, 28 YDS, 1 TD",
+        "team": "Pittsburgh Steelers",
+        "name": "Pat Freiermuth"
+      }
+    ],
+    "home_record_after": "8-4",
+    "tough_day": [
+      {
+        "stat_line": "25/39, 238 yards, 1 TD, 1 INT",
+        "team": "Houston Texans",
+        "name": "C.J. Stroud"
+      },
+      {
+        "stat_line": "1/2 FG; missed a 56-yard attempt",
+        "team": "Houston Texans",
+        "name": "Ka\u2019imi Fairbairn"
+      }
+    ],
+    "away_record_after": "5-7",
+    "home_team": "Pittsburgh Steelers",
+    "home_score": 13
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists the Texans-Steelers matchup as final, and the official game summary records a final score.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "* [Texans 10, Steelers 13, FINAL, Sunday, December 6th](https://www.nfl.com/games/texans-at-steelers-2026-reg-13)\n  \n  Final\n  \n  Houston Texans Team Logo TEXANS 5-7\n  \n  Hidden Score\n  \n  Pittsburgh Steelers Team Logo STEELERS 8-4\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/texans-at-steelers-2026-reg-13)\n\nMNF football logo"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644132/gamecenter/ac207ad3-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "10 13 **FINAL SCORE"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game summary identifies Houston as the visiting team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644132/gamecenter/ac207ad3-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Houston Texans 0 3 7 0 0 10"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring summary lists the five scoring plays in order, with their quarters and times.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644132/gamecenter/ac207ad3-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Texans K.Fairbairn 37 yd. Field Goal (16-79, 7:46) 3 0 2 0:54 Steelers P.Freiermuth 5 yd. pass from M.Rudolph (C.Boswell kick) (7-80, 0:49) 3 7 2 0:05 Texans M.Klein 2 yd. pass from C.Stroud (K.Fairbairn kick) (10-80, 6:14) 10 7 3 8:46 Steelers C.Boswell 29 yd. Field Goal (11-62, 6:35) 10 10 3 2:11 Steelers C.Boswell 32 yd. Field Goal (10-21, 3:41) 10 13 4 0:00"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official summary gives the visiting Texans\u2019 final score as 10.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644132/gamecenter/ac207ad3-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Houston Texans 0 3 7 0 0 10"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap says Pittsburgh reached 8-4 and tied Cincinnati atop the AFC North; it also states that Boswell surpassed Gary Anderson as the franchise\u2019s career scoring leader.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873107",
+          "excerpts": [
+            "Pittsburgh (8-4) moved into a tie with Cincinnati atop the AFC North by riding another excellent defensive performance and an occasional big play from Rudolph to avenge a playoff loss to the Texans 11 months ago.",
+            "A 29-yard field goal by Boswell \u2014 who surpassed Gary Anderson as the franchise's career scoring leader on a night the Steelers wore garish throwbacks to the club's inaugural 1933 season \u2014 tied the game."
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box-score entries provide the players\u2019 names and game statistics, including Rudolph\u2019s passing totals and the listed receiving totals.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873107",
+          "excerpts": [
+            "| [Mason Rudolph](https://www.espn.com/nfl/player/_/id/3116407/mason-rudolph) #2 | | team | | C/ATT | YDS | AVG | TD | INT | SACKS | QBR | RTG | | 20/29 | 286 | 9.9 | 1 | 1 | 0-0 | 78.0 | 97.8 |",
+            "| [Xavier Hutchinson](https://www.espn.com/nfl/player/_/id/4686422/xavier-hutchinson) #19 | | [Marvin Harrison Jr.](https://www.espn.com/nfl/player/_/id/4432708/marvin-harrison-jr) #18 | | [David Montgomery](https://www.espn.com/nfl/player/_/id/4035538/david-montgomery) #32 | | [Tank Dell](https://www.espn.com/nfl/player/_/id/4366031/tank-dell) #1 | | [Nico Collins](https://www.espn.com/nfl/player/_/id/4258173/nico-collins) #12 | | [Woody Marks](https://www.espn.com/nfl/player/_/id/4429059/woody-marks) #4 | | [Marlin Klein](https://www.espn.com/nfl/player/_/id/4695705/marlin-klein) #83 | | [Josh Kelly](https://www.espn.com/nfl/player/_/id/4575558/josh-kelly) #85 | | [Dalton Schultz](https://www.espn.com/nfl/player/_/id/3117256/dalton-schultz) #86 | | team | | REC | YDS | AVG | TD | LONG | TGTS | | 4 | 83 | 20.8 | 0 | 45 | 7 |",
+            "| [Max Hurleman](https://www.espn.com/nfl/player/_/id/4694237/max-hurleman) #84 | | [Darnell Washington](https://www.espn.com/nfl/player/_/id/4430802/darnell-washington) #80 | | [Roman Wilson](https://www.espn.com/nfl/player/_/id/4431492/roman-wilson) #14 | | [Michael Pittman Jr.](https://www.espn.com/nfl/player/_/id/4035687/michael-pittman-jr) #11 | | [Pat Freiermuth](https://www.espn.com/nfl/player/_/id/4361411/pat-freiermuth) #88 | ... | REC | YDS | AVG | TD | LONG | TGTS | | 4 | 59 | 14.8 | 0 | 21 | 7 | | 2 | 56 | 28.0 | 0 | 31 | 3 |",
+            "| [Darnell Washington](https://www.espn.com/nfl/player/_/id/4430802/darnell-washington) #80 | | [Roman Wilson](https://www.espn.com/nfl/player/_/id/4431492/roman-wilson) #14 | | [Michael Pittman Jr.](https://www.espn.com/nfl/player/_/id/4035687/michael-pittman-jr) #11 | | [Pat Freiermuth](https://www.espn.com/nfl/player/_/id/4361411/pat-freiermuth) #88 | ... | REC | YDS | AVG | TD | LONG | TGTS | | 4 | 59 | 14.8 | 0 | 21 | 7 | | 2 |",
+            "| [Pat Freiermuth](https://www.espn.com/nfl/player/_/id/4361411/pat-freiermuth) #88 | ... | REC | YDS | AVG | TD | LONG | TGTS | | 4 | 59 | 14.8 | 0 | 21 | 7 | | 2 | 56 | 28.0 | 0 | 31 | 3 | | 1 | 54 | 54.0 | 0 | 54 | 2 | | 1 | 31 | 31.0 | 0 | 31 | 1 | | 2 | 29 | 14.5 | 0 | 19 | 2 | | 4 | 28 | 7.0 | 1 | 13 | 6 |"
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The NFL schedule lists Pittsburgh at 8-4 after the game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "* [Texans 10, Steelers 13, FINAL, Sunday, December 6th](https://www.nfl.com/games/texans-at-steelers-2026-reg-13)\n  \n  Final\n  \n  Houston Texans Team Logo TEXANS 5-7\n  \n  Hidden Score\n  \n  Pittsburgh Steelers Team Logo STEELERS 8-4\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/texans-at-steelers-2026-reg-13)\n\nMNF football logo"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "Stroud\u2019s box-score line records an interception. The recap states that Fairbairn\u2019s 56-yard field-goal attempt went wide right; the game summary records his other field goal as made.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873107",
+          "excerpts": [
+            "| [C.J. Stroud](https://www.espn.com/nfl/player/_/id/4432577/cj-stroud) #7 | | team | | C/ATT | YDS | AVG | TD | INT | SACKS | QBR | RTG | | 25/39 | 238 | 6.1 | 1 | 1 | 1-9 | 62.2 | 78.8 |"
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873107",
+          "excerpts": [
+            "Not this time. [Ka'imi Fairbairn](http://www.espn.com/nfl/player/_/id/2971573/ka'imi-fairbairn) saw a 56-yard field goal attempt drift wide right with 10:43 to play and then the Rudolph-led Steelers did what the Rodgers-led Steelers could not: find a way."
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The NFL schedule lists Houston at 5-7 after the game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-13",
+          "excerpts": [
+            "* [Texans 10, Steelers 13, FINAL, Sunday, December 6th](https://www.nfl.com/games/texans-at-steelers-2026-reg-13)\n  \n  Final\n  \n  Houston Texans Team Logo TEXANS 5-7\n  \n  Hidden Score\n  \n  Pittsburgh Steelers Team Logo STEELERS 8-4\n  \n  Hidden Score\n  \n* * *\n  \n  Final\n  \n  [Watch Replay](https://www.nfl.com/games/texans-at-steelers-2026-reg-13)\n\nMNF football logo"
+          ],
+          "title": "NFL Week 13 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary identifies Pittsburgh as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644132/gamecenter/ac207ad3-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Pittsburgh Steelers 0 7 3 3 0 13"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official summary gives the home Steelers\u2019 final score as 13.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644132/gamecenter/ac207ad3-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Pittsburgh Steelers 0 7 3 3 0 13"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The official scoring summary records Houston\u2019s 37-yard field goal at 0:54 of the second quarter; the recap gives the kicker\u2019s full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644132/gamecenter/ac207ad3-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Texans K.Fairbairn 37 yd. Field Goal (16-79, 7:46) 3 0 2 0:54"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873107",
+          "excerpts": [
+            "Not this time. [Ka'imi Fairbairn](http://www.espn.com/nfl/player/_/id/2971573/ka'imi-fairbairn) saw a 56-yard field goal attempt drift wide right with 10:43 to play and then the Rudolph-led Steelers did what the Rodgers-led Steelers could not: find a way."
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records Pittsburgh\u2019s 5-yard touchdown pass at 0:05 of the second quarter, and the recap identifies Rudolph and Freiermuth by name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644132/gamecenter/ac207ad3-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Steelers P.Freiermuth 5 yd. pass from M.Rudolph (C.Boswell kick) (7-80, 0:49) 3 7 2 0:05"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873107",
+          "excerpts": [
+            "The Steelers took a 7-3 halftime lead on a 5-yard touchdown pass from Rudolph to [Pat Freiermuth](http://www.espn.com/nfl/player/_/id/4361411/pat-freiermuth) during a two-minute drill highlighted by a pair of downfield heaves to [undrafted rookie free"
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The official scoring summary records Houston\u2019s touchdown at 8:46 of the third quarter; the recap identifies it as Stroud\u2019s 2-yard pass to Marlin Klein.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644132/gamecenter/ac207ad3-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Texans M.Klein 2 yd. pass from C.Stroud (K.Fairbairn kick) (10-80, 6:14) 10 7 3 8:46"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873107",
+          "excerpts": [
+            "The Texans moved in front early in the second half on a 2-yard flip from Stroud to tight end [Marlin Klein](http://www.espn.com/nfl/player/_/id/4695705/marlin-klein) ."
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The official scoring summary records Boswell\u2019s 29-yard field goal at 2:11 of the third quarter, which tied the score.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644132/gamecenter/ac207ad3-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Steelers C.Boswell 29 yd. Field Goal (11-62, 6:35) 10 10 3 2:11"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873107",
+          "excerpts": [
+            "A 29-yard field goal by Boswell \u2014 who surpassed Gary Anderson as the franchise's career scoring leader on a night the Steelers wore garish throwbacks to the club's inaugural 1933 season \u2014 tied the game."
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The official scoring summary records Pittsburgh\u2019s 32-yard field goal at 0:00 of the fourth quarter; the recap identifies Chris Boswell as the kicker.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1796644132/gamecenter/ac207ad3-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Steelers C.Boswell 32 yd. Field Goal (10-21, 3:41) 10 13 4 0:00"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873107",
+          "excerpts": [
+            "Mason Rudolph](http://www.espn.com/nfl/player/_/id/3116407/mason-rudolph) threw for 286 yards and picked up two first downs to set up [Chris Boswell](http://www.espn.com/nfl/player/_/id/17372/chris-boswell) 's 32-yard field goal as time expired, and the Steelers slipped past the [Houston Texans](http://www.espn.com/nfl/team/_/name/hou/houston-texans) 13-10 on Sunday night."
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The box score lists Rudolph\u2019s completions, passing yards, touchdown, and interception.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873107",
+          "excerpts": [
+            "| [Mason Rudolph](https://www.espn.com/nfl/player/_/id/3116407/mason-rudolph) #2 | | team | | C/ATT | YDS | AVG | TD | INT | SACKS | QBR | RTG | | 20/29 | 286 | 9.9 | 1 | 1 | 0-0 | 78.0 | 97.8 |"
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The box score lists Hutchinson\u2019s four receptions for 83 yards and no touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873107",
+          "excerpts": [
+            "| [Xavier Hutchinson](https://www.espn.com/nfl/player/_/id/4686422/xavier-hutchinson) #19 | | [Marvin Harrison Jr.](https://www.espn.com/nfl/player/_/id/4432708/marvin-harrison-jr) #18 | | [David Montgomery](https://www.espn.com/nfl/player/_/id/4035538/david-montgomery) #32 | | [Tank Dell](https://www.espn.com/nfl/player/_/id/4366031/tank-dell) #1 | | [Nico Collins](https://www.espn.com/nfl/player/_/id/4258173/nico-collins) #12 | | [Woody Marks](https://www.espn.com/nfl/player/_/id/4429059/woody-marks) #4 | | [Marlin Klein](https://www.espn.com/nfl/player/_/id/4695705/marlin-klein) #83 | | [Josh Kelly](https://www.espn.com/nfl/player/_/id/4575558/josh-kelly) #85 | | [Dalton Schultz](https://www.espn.com/nfl/player/_/id/3117256/dalton-schultz) #86 | | team | | REC | YDS | AVG | TD | LONG | TGTS | | 4 | 83 | 20.8 | 0 | 45 | 7 |"
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The box score lists Hurleman\u2019s two receptions for 56 yards and no touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873107",
+          "excerpts": [
+            "| [Max Hurleman](https://www.espn.com/nfl/player/_/id/4694237/max-hurleman) #84 | | [Darnell Washington](https://www.espn.com/nfl/player/_/id/4430802/darnell-washington) #80 | | [Roman Wilson](https://www.espn.com/nfl/player/_/id/4431492/roman-wilson) #14 | | [Michael Pittman Jr.](https://www.espn.com/nfl/player/_/id/4035687/michael-pittman-jr) #11 | | [Pat Freiermuth](https://www.espn.com/nfl/player/_/id/4361411/pat-freiermuth) #88 | ... | REC | YDS | AVG | TD | LONG | TGTS | | 4 | 59 | 14.8 | 0 | 21 | 7 | | 2 | 56 | 28.0 | 0 | 31 | 3 |"
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The box score lists Washington\u2019s reception for 54 yards and no touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873107",
+          "excerpts": [
+            "| [Darnell Washington](https://www.espn.com/nfl/player/_/id/4430802/darnell-washington) #80 | | [Roman Wilson](https://www.espn.com/nfl/player/_/id/4431492/roman-wilson) #14 | | [Michael Pittman Jr.](https://www.espn.com/nfl/player/_/id/4035687/michael-pittman-jr) #11 | | [Pat Freiermuth](https://www.espn.com/nfl/player/_/id/4361411/pat-freiermuth) #88 | ... | REC | YDS | AVG | TD | LONG | TGTS | | 4 | 59 | 14.8 | 0 | 21 | 7 | | 2 |"
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The box score lists Freiermuth\u2019s four receptions for 28 yards and a touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873107",
+          "excerpts": [
+            "| [Pat Freiermuth](https://www.espn.com/nfl/player/_/id/4361411/pat-freiermuth) #88 | ... | REC | YDS | AVG | TD | LONG | TGTS | | 4 | 59 | 14.8 | 0 | 21 | 7 | | 2 | 56 | 28.0 | 0 | 31 | 3 | | 1 | 54 | 54.0 | 0 | 54 | 2 | | 1 | 31 | 31.0 | 0 | 31 | 1 | | 2 | 29 | 14.5 | 0 | 19 | 2 | | 4 | 28 | 7.0 | 1 | 13 | 6 |"
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The box score records Stroud\u2019s passing totals, including one interception.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873107",
+          "excerpts": [
+            "| [C.J. Stroud](https://www.espn.com/nfl/player/_/id/4432577/cj-stroud) #7 | | team | | C/ATT | YDS | AVG | TD | INT | SACKS | QBR | RTG | | 25/39 | 238 | 6.1 | 1 | 1 | 1-9 | 62.2 | 78.8 |"
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The recap identifies Fairbairn and states that his 56-yard field-goal attempt went wide right.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873107",
+          "excerpts": [
+            "Not this time. [Ka'imi Fairbairn](http://www.espn.com/nfl/player/_/id/2971573/ka'imi-fairbairn) saw a 56-yard field goal attempt drift wide right with 10:43 to play and then the Rudolph-led Steelers did what the Rodgers-led Steelers could not: find a way."
+          ],
+          "title": "Steelers 13-10 Texans (Dec 6, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0",
+      "tough_day.1"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Who won the tight game in Pittsburgh? The Steelers edged the Texans 13-10! Mason Rudolph zipped a touchdown pass to Pat Freiermuth. C.J. Stroud answered with a touchdown pass to Marlin Klein. Chris Boswell tied the game with a field goal. Then Boswell kicked a 32-yard field goal as time ran out! He also became the Steelers\u2019 career scoring leader that night. The 8-4 Steelers joined Cincinnati atop the AFC North.",
+    "big_words": [
+      {
+        "word": "career",
+        "definition": "The time someone spends doing a job or sport.",
+        "example": "Ethan pretended his camping trip was the start of his career as a park ranger."
+      }
+    ],
+    "opener": "Start with a short question a fan might ask, then answer it.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1276,
+        "output": 205
+      }
+    ]
+  }
+}
