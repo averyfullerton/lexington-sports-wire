@@ -1,0 +1,780 @@
+{
+  "run_id": "trun_bd5aff7f279040ea9f0c7c09a90e97f3",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 108.6,
+  "input": {
+    "away_team": "Louisville Cardinals",
+    "home_team": "Ole Miss Rebels",
+    "game_date": "2026-09-06",
+    "season": 2026,
+    "week": 1
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Louisville Cardinals",
+    "home_team": "Ole Miss Rebels",
+    "away_score": 38,
+    "home_score": 41,
+    "away_record_after": "0-1",
+    "home_record_after": "1-0",
+    "top_performers": [
+      {
+        "name": "Trinidad Chambliss",
+        "team": "Ole Miss Rebels",
+        "stat_line": "21/36, 336 yards, 3 TD, 1 INT; 9 carries, 60 yards, 1 TD"
+      },
+      {
+        "name": "Lincoln Kienholz",
+        "team": "Louisville Cardinals",
+        "stat_line": "18/29, 307 yards, 2 TD, 0 INT; 14 carries, 69 yards, 1 TD"
+      },
+      {
+        "name": "Deuce Alexander",
+        "team": "Ole Miss Rebels",
+        "stat_line": "5 receptions, 159 yards, 2 TD"
+      },
+      {
+        "name": "Tre Richardson",
+        "team": "Louisville Cardinals",
+        "stat_line": "4 receptions, 83 yards, 1 TD; 1 carry, 30 yards, 1 TD"
+      },
+      {
+        "name": "Lawayne McCoy",
+        "team": "Louisville Cardinals",
+        "stat_line": "2 receptions, 62 yards, 1 TD"
+      }
+    ],
+    "key_plays": [
+      "Q3 8:53: Trinidad Chambliss 62-yard TD pass to Deuce Alexander",
+      "Q3 1:01: Trinidad Chambliss 62-yard TD pass to Deuce Alexander",
+      "Q4 4:42: Lincoln Kienholz 54-yard TD pass to Lawayne McCoy",
+      "Q4 1:28: Lincoln Kienholz 7-yard TD run to tie the score at 38",
+      "Q4 0:00: Lucas Carneiro 48-yard field goal for the win"
+    ],
+    "tough_day": [
+      {
+        "name": "Isaac Brown",
+        "team": "Louisville Cardinals",
+        "stat_line": "16 carries, 36 yards"
+      }
+    ],
+    "storyline": "No. 9 Ole Miss beat No. 24 Louisville in the Liberty Mutual Music City Kickoff on Lucas Carneiro\u2019s 48-yard field goal as time expired. Lincoln Kienholz made his first career start and tied the game at 38 with 1:28 remaining; Ole Miss won the only matchup between ranked teams that week."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The ESPN game page marks the matchup Final and reports a completed score.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856661/louisville-ole-miss",
+          "excerpts": [
+            "Skip to main content Skip to navigation",
+            "Liberty Mutual Music City Kickoff",
+            "[](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)",
+            "24",
+            "[Louisville Cardinals Louisville LOU](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)",
+            "0-1",
+            "38",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Louisville](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals) LOU |3 |3 |18 |14 |38 |",
+            "|[Ole Miss](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels) MISS |0 |10 |14 |17 |41 |",
+            "[](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels)",
+            "9",
+            "[Ole Miss Rebels Ole Miss MISS](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels)",
+            "1-0",
+            "41"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game listing identifies Louisville as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856661/louisville-ole-miss",
+          "excerpts": [
+            "Skip to main content Skip to navigation",
+            "Liberty Mutual Music City Kickoff",
+            "[](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)",
+            "24",
+            "[Louisville Cardinals Louisville LOU](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)",
+            "0-1",
+            "38",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Louisville](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals) LOU |3 |3 |18 |14 |38 |",
+            "|[Ole Miss](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels) MISS |0 |10 |14 |17 |41 |",
+            "[](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels)",
+            "9",
+            "[Ole Miss Rebels Ole Miss MISS](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels)",
+            "1-0",
+            "41"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game listing identifies Ole Miss as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856661/louisville-ole-miss",
+          "excerpts": [
+            "Skip to main content Skip to navigation",
+            "Liberty Mutual Music City Kickoff",
+            "[](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)",
+            "24",
+            "[Louisville Cardinals Louisville LOU](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)",
+            "0-1",
+            "38",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Louisville](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals) LOU |3 |3 |18 |14 |38 |",
+            "|[Ole Miss](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels) MISS |0 |10 |14 |17 |41 |",
+            "[](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels)",
+            "9",
+            "[Ole Miss Rebels Ole Miss MISS](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels)",
+            "1-0",
+            "41"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final scoreboard gives Louisville 38 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856661/louisville-ole-miss",
+          "excerpts": [
+            "Skip to main content Skip to navigation",
+            "Liberty Mutual Music City Kickoff",
+            "[](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)",
+            "24",
+            "[Louisville Cardinals Louisville LOU](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)",
+            "0-1",
+            "38",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Louisville](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals) LOU |3 |3 |18 |14 |38 |",
+            "|[Ole Miss](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels) MISS |0 |10 |14 |17 |41 |",
+            "[](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels)",
+            "9",
+            "[Ole Miss Rebels Ole Miss MISS](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels)",
+            "1-0",
+            "41"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final scoreboard gives Ole Miss 41 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856661/louisville-ole-miss",
+          "excerpts": [
+            "Skip to main content Skip to navigation",
+            "Liberty Mutual Music City Kickoff",
+            "[](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)",
+            "24",
+            "[Louisville Cardinals Louisville LOU](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)",
+            "0-1",
+            "38",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Louisville](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals) LOU |3 |3 |18 |14 |38 |",
+            "|[Ole Miss](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels) MISS |0 |10 |14 |17 |41 |",
+            "[](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels)",
+            "9",
+            "[Ole Miss Rebels Ole Miss MISS](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels)",
+            "1-0",
+            "41"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The game display lists Louisville at 0-1 after the final.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856661/louisville-ole-miss",
+          "excerpts": [
+            "Skip to main content Skip to navigation",
+            "Liberty Mutual Music City Kickoff",
+            "[](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)",
+            "24",
+            "[Louisville Cardinals Louisville LOU](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)",
+            "0-1",
+            "38",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Louisville](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals) LOU |3 |3 |18 |14 |38 |",
+            "|[Ole Miss](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels) MISS |0 |10 |14 |17 |41 |",
+            "[](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels)",
+            "9",
+            "[Ole Miss Rebels Ole Miss MISS](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels)",
+            "1-0",
+            "41"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The game display lists Ole Miss at 1-0 after the final.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856661/louisville-ole-miss",
+          "excerpts": [
+            "Skip to main content Skip to navigation",
+            "Liberty Mutual Music City Kickoff",
+            "[](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)",
+            "24",
+            "[Louisville Cardinals Louisville LOU](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals)",
+            "0-1",
+            "38",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Louisville](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals) LOU |3 |3 |18 |14 |38 |",
+            "|[Ole Miss](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels) MISS |0 |10 |14 |17 |41 |",
+            "[](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels)",
+            "9",
+            "[Ole Miss Rebels Ole Miss MISS](https://www.espn.com/college-football/team/_/id/145/ole-miss-rebels)",
+            "1-0",
+            "41"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box-score tables give the selected quarterbacks\u2019 passing and rushing figures and the selected receivers\u2019 receptions, yards, and touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856661",
+          "excerpts": [
+            "|[Lincoln Kienholz](https://www.espn.com/college-football/player/_/id/5078278/lincoln-kienholz) \\#3 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT | |",
+            "| --- | --- | --- | --- | --- |",
+            "|18/29 |307 |2 |0 | |",
+            "## Ole Miss Passing",
+            "| |",
+            "| --- |",
+            "|[Trinidad Chambliss](https://www.espn.com/college-football/player/_/id/4911529/trinidad-chambliss) \\#6 |",
+            "|Team |",
+            "|21/36 |336 |3 |1 | |",
+            "|[Keyjuan Brown](https://www.espn.com/college-football/player/_/id/4923046/keyjuan-brown) \\#5 |",
+            "|[Isaac Brown](https://www.espn.com/college-football/player/_/id/5079349/isaac-brown) \\#1 |",
+            "|[Tre Richardson](https://www.espn.com/college-football/player/_/id/5294063/tre-richardson) \\#0 |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|14 |69 |1 |41 |",
+            "|7 |56 |0 |17 |",
+            "|16 |36 |0 |9 |",
+            "|1 |30 |1 |30 |",
+            "|[Kewan Lacy](https://www.espn.com/college-football/player/_/id/5086388/kewan-lacy) \\#5 |",
+            "|[Makhi Frazier](https://www.espn.com/college-football/player/_/id/5084286/makhi-frazier) \\#25 |",
+            "|[JT Lindsey](https://www.espn.com/college-football/player/_/id/5209688/jt-lindsey) \\#26 |",
+            "|17 |61 |1 |10 |",
+            "|9 |60 |1 |17 |",
+            "|[TreyShun Hurry](https://www.espn.com/college-football/player/_/id/5085609/treyshun-hurry) \\#2 |",
+            "|[Lawayne McCoy](https://www.espn.com/college-football/player/_/id/5086096/lawayne-mccoy) \\#7 |",
+            "|[Jaleel Skinner](https://www.espn.com/college-football/player/_/id/4685560/jaleel-skinner) \\#88 |",
+            "|[Brody Foley](https://www.espn.com/college-football/player/_/id/4819226/brody-foley) \\#80 |",
+            "|REC |YDS |TD |LONG | |",
+            "|4 |83 |1 |62 | |",
+            "|4 |67 |0 |27 | |",
+            "|2 |62 |1 |54 | |",
+            "|3 |55 |0 |25 | |",
+            "|[Deuce Alexander](https://www.espn.com/college-football/player/_/id/5152158/deuce-alexander) \\#1 |",
+            "|[Caleb Odom](https://www.espn.com/college-football/player/_/id/5079647/caleb-odom) \\#4 |",
+            "|[Horatio Fields](https://www.espn.com/college-football/player/_/id/4711408/horatio-fields) \\#11 |",
+            "|[Traylon Ray](https://www.espn.com/college-football/player/_/id/4870912/traylon-ray) \\#7 |",
+            "|[Luke Hasz](https://www.espn.com/college-football/player/_/id/4870797/luke-hasz) \\#9 |",
+            "|5 |159 |2 |62 | |",
+            "|3 |66 |1 |35 | |"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The scoring summary lists these touchdowns and the game-ending field goal with their quarter and clock times.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856661/louisville-ole-miss",
+          "excerpts": [
+            "Touchdown",
+            "8:53 - 3rd",
+            "13",
+            "LOU",
+            "17",
+            "MISS",
+            "Deuce Alexander 62 Yd pass from Trinidad Chambliss (Lucas Carneiro Kick)",
+            "5 plays, 62 yards, 1:58",
+            "1:01 - 3rd",
+            "16",
+            "24",
+            "4:42 - 4th",
+            "31",
+            "38",
+            "Lawayne McCoy 54 Yd pass from Lincoln Kienholz (Carson Hilbert Kick)",
+            "1:28 - 4th",
+            "Lincoln Kienholz 7 Yd Run (Carson Hilbert Kick)",
+            "Field Goal",
+            "0:00 - 4th",
+            "41",
+            "Lucas Carneiro 48 Yd Field Goal"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The recap reports that Isaac Brown gained 36 yards on 16 carries, and the box-score rushing table contains the same line.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856661",
+          "excerpts": [
+            "The takeaway",
+            "Louisville: Brohm didn't get a chance to ease his new starting quarterback in with an easy opponent. Kienholz threw for 307 yards with two TD passes. He also led the Cardinals rushing for 69 yards.",
+            "Ole Miss: The Rebels held Louisville running back [Isaac Brown](http://www.espn.com/college-football/player/_/id/5079349/isaac-brown) to 36 yards on 16 carries. Brown led the nation last season averaging 8.8 yards per carry."
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856661",
+          "excerpts": [
+            "|[Lincoln Kienholz](https://www.espn.com/college-football/player/_/id/5078278/lincoln-kienholz) \\#3 |",
+            "|[Keyjuan Brown](https://www.espn.com/college-football/player/_/id/4923046/keyjuan-brown) \\#5 |",
+            "|[Isaac Brown](https://www.espn.com/college-football/player/_/id/5079349/isaac-brown) \\#1 |",
+            "|[Tre Richardson](https://www.espn.com/college-football/player/_/id/5294063/tre-richardson) \\#0 |",
+            "|Team |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|14 |69 |1 |41 |",
+            "|7 |56 |0 |17 |",
+            "|16 |36 |0 |9 |",
+            "|1 |30 |1 |30 |"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap identifies the ranked Music City Kickoff matchup, Kienholz\u2019s first career start and late tying score, and Ole Miss\u2019s walk-off win; the scoring summary specifies Carneiro\u2019s final-play field goal.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856661",
+          "excerpts": [
+            "# Wild 2nd half ends with Carneiro\u2019s 48-yard winner for No. 9 Ole Miss over No. 24 Louisville",
+            "1:19",
+            "## Lawayne McCoy is a human highlight reel with this ridiculous Louisville TD",
+            "* * *",
+            "By AP",
+            "Updated: Sep 7, 2026, 04:33 pm",
+            "Facebook Facebook Messenger Twitter Email",
+            "NASHVILLE, Tenn. -- \u2014 [Lucas Carneiro](http://www.espn.com/college-football/player/_/id/5092504/lucas-carneiro) kicked a 48-yard field goal as time expired to give [ninth-ranked Mississippi](https://apnews.com/hub/mississippi-rebels-football) a 41-38 victory over No. 24 [Louisville](https://apnews.com/hub/louisville-cardinals-football/) on Sunday night in the [Music City Kickoff](https://apnews.com/hub/college-football) .",
+            "The week's only game between [ranked teams](https://apnews.com/hub/ap-top-25-college-football-poll) started sloppy, only to turn into a second-half thriller that Ole Miss coach Pete Golding called a heavyweight fight.",
+            "\u201cWow, what an unbelievable atmosphere,\u201d Golding said. \"I think that\u2019s really good for college football.\u201d",
+            "Louisville coach Jeff Brohm agreed.",
+            "\u201cWe go home 0-1 but a lot to learn,\" Brohm said. \"I think anybody who likes football likes to watch these games, so we played it. We had our chances, and we move forward.\u201d",
+            "[Lincoln Kienholz](http://www.espn.com/college-football/player/_/id/5078278/lincoln-kienholz) , in his first career start after three seasons on Ohio State\u2019s bench, tied it for Louisville at 38 with 1:28 left. The quarterback found [Lawayne McCoy](http://www.espn.com/college-football/player/_/id/5086096/lawayne-mccoy) on the sideline for a 54-yard catch-and-run TD with 4:42 to go before his 7-yard TD run with 1:28 left.",
+            "[Trinidad Chambliss](http://www.espn.com/college-football/player/_/id/4911529/trinidad-chambliss) set up the winning field goal with an 18-yard pass on third-and-6. Chambliss finished with 351 yards passing with three touchdowns, and he ran for a fourth score, all after halftime.",
+            "\u201cI don\u2019t know how many times he\u2019s got to do it,\u201d Golding said. \u201cI mean that\u2019s just who he is.\u201d",
+            "The Ole Miss quarterback would like to avoid some of his heroics.",
+            "\u201cI honestly hate these games,\" Chambliss said. \u201cI don\u2019t know why we do this every time. We like close, one-score games, but yeah, we got the win. That\u2019s all that matters.\u201d",
+            "[Kewan Lacy](http://www.espn.com/college-football/player/_/id/5086388/kewan-lacy) ran for 61 yards on 17 carries with a 1-yard TD before being sidelined by a thigh injury. Golding said he didn't think it was serious, though Lacy will be checked out by the team\u2019s medical staff.",
+            "Maybe it was a bit of opening night nerves or starting with a ranked, Power Four opponent. Both Ole Miss, which ended last season losing to Miami in the [College Football Playoff semifinals,](https://apnews.com/article/fiesta-bowl-ole-miss-mississippi-miami-cfp-53f743fd675984f86f2aa7ca60e1210b) and Louisville had issues in the first half.",
+            "A shotgun snap went over Chambliss\u2019 head on the opening series, and Louisville's long snapper sent the ball flying over punter Niall Hayes\u2019 head to set up the 1-yard TD run by Lacy.",
+            "Chambliss looked nothing like the [Heisman Trophy candidate](https://x.com/espn/status/2096761732584665184?s=20) Ole Miss has been promoting at Times Square in New York City and the Sphere in Las Vegas early. He fumbled after picking up a first down on a fourth-down run. [Stanquan Clark](http://www.espn.com/college-football/player/_/id/4870664/stanquan-clark) also picked off a Chambliss pass to [Deuce Alexander](http://www.espn.com/college-football/player/_/id/5152158/deuce-alexander) in the second.",
+            "The quarterback playing thanks to a [Mississippi Supreme Court ruling](https://apnews.com/article/chambliss-ncaa-mississippi-ole-miss-975b226515d2ab1a69bf5ed261c5f6fe) put on a show in the second half.",
+            "Chambliss found Alexander for not one, but a pair of 62-yard TD passes in the third quarter. He connected with [](https://x.com/espn/status/2096792213514580130?s=20) [Caleb Odom](http://www.espn.com/college-football/player/_/id/5079647/caleb-odom) on a 35-yard TD early in the fourth, then Chambliss gave Ole Miss its biggest lead with a 5-yard TD run with 6:43 to go.",
+            "The takeaway",
+            "Louisville: Brohm didn't get a chance to ease his new starting quarterback in with an easy opponent. Kienholz threw for 307 yards with two TD passes. He also led the Cardinals rushing for 69 yards.",
+            "Ole Miss: The Rebels held Louisville running back [Isaac Brown](http://www.espn.com/college-football/player/_/id/5079349/isaac-brown) to 36 yards on 16 carries. Brown led the nation last season averaging 8.8 yards per carry.",
+            "Remembering Dolly Parton",
+            "A tribute to the late singer and songwriter took place before the fourth quarter playing snippets of her hits from \u201cJolene\u201d to \u201c9 to 5\u201d and \u201cI Will Always Love You.\" Nissan Stadium's lights dimmed, with fans standing and many holding up their cellphone flashlights.",
+            "Sweet 16 for the SEC",
+            "With Ole Miss' victory, the Southeastern Conference finished the opening week with each of its teams finishing in the [win column.](https://x.com/SECNetwork/status/2096807760641855655?s=20) This was the [SEC's third season](https://apnews.com/article/politics-sports-oklahoma-sooners-southeastern-conference-texas-ce80a9e3658cfa0e174910d525cb9319) since the league expanded to 16 teams.",
+            "Up next",
+            "Louisville hosts Villanova on Saturday.",
+            "Ole Miss hosts Charlotte on Saturday.",
+            "\\------",
+            "[Sign up for Top 25 poll alerts here](https://apnews.com/newsletters) , visit [the Top 25 here](https://apnews.com/hub/ap-top-25-college-football-poll) and see AP\u2019s full [college football coverage here](https://apnews.com/hub/college-football)"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856661/louisville-ole-miss",
+          "excerpts": [
+            "Field Goal",
+            "0:00 - 4th",
+            "38",
+            "LOU",
+            "41",
+            "MISS",
+            "Lucas Carneiro 48 Yd Field Goal"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The passing and rushing tables give Chambliss\u2019s line.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856661",
+          "excerpts": [
+            "|[Lincoln Kienholz](https://www.espn.com/college-football/player/_/id/5078278/lincoln-kienholz) \\#3 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT | |",
+            "| --- | --- | --- | --- | --- |",
+            "|18/29 |307 |2 |0 | |",
+            "## Ole Miss Passing",
+            "| |",
+            "| --- |",
+            "|[Trinidad Chambliss](https://www.espn.com/college-football/player/_/id/4911529/trinidad-chambliss) \\#6 |",
+            "|Team |",
+            "|21/36 |336 |3 |1 | |",
+            "|[Kewan Lacy](https://www.espn.com/college-football/player/_/id/5086388/kewan-lacy) \\#5 |",
+            "|[Makhi Frazier](https://www.espn.com/college-football/player/_/id/5084286/makhi-frazier) \\#25 |",
+            "|[JT Lindsey](https://www.espn.com/college-football/player/_/id/5209688/jt-lindsey) \\#26 |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|17 |61 |1 |10 |",
+            "|9 |60 |1 |17 |"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The passing and rushing tables give Kienholz\u2019s line.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856661",
+          "excerpts": [
+            "|[Lincoln Kienholz](https://www.espn.com/college-football/player/_/id/5078278/lincoln-kienholz) \\#3 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT | |",
+            "| --- | --- | --- | --- | --- |",
+            "|18/29 |307 |2 |0 | |",
+            "## Ole Miss Passing",
+            "| |",
+            "| --- |",
+            "|[Trinidad Chambliss](https://www.espn.com/college-football/player/_/id/4911529/trinidad-chambliss) \\#6 |",
+            "|Team |",
+            "|21/36 |336 |3 |1 | |",
+            "|[Keyjuan Brown](https://www.espn.com/college-football/player/_/id/4923046/keyjuan-brown) \\#5 |",
+            "|[Isaac Brown](https://www.espn.com/college-football/player/_/id/5079349/isaac-brown) \\#1 |",
+            "|[Tre Richardson](https://www.espn.com/college-football/player/_/id/5294063/tre-richardson) \\#0 |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|14 |69 |1 |41 |",
+            "|7 |56 |0 |17 |",
+            "|16 |36 |0 |9 |",
+            "|1 |30 |1 |30 |"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The Ole Miss receiving table gives Alexander\u2019s catches, yards, and touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856661",
+          "excerpts": [
+            "|[Deuce Alexander](https://www.espn.com/college-football/player/_/id/5152158/deuce-alexander) \\#1 |",
+            "|[Caleb Odom](https://www.espn.com/college-football/player/_/id/5079647/caleb-odom) \\#4 |",
+            "|[Horatio Fields](https://www.espn.com/college-football/player/_/id/4711408/horatio-fields) \\#11 |",
+            "|[Traylon Ray](https://www.espn.com/college-football/player/_/id/4870912/traylon-ray) \\#7 |",
+            "|[Kewan Lacy](https://www.espn.com/college-football/player/_/id/5086388/kewan-lacy) \\#5 |",
+            "|[Luke Hasz](https://www.espn.com/college-football/player/_/id/4870797/luke-hasz) \\#9 |",
+            "|[JT Lindsey](https://www.espn.com/college-football/player/_/id/5209688/jt-lindsey) \\#26 |",
+            "|team |",
+            "|REC |YDS |TD |LONG | |",
+            "| --- | --- | --- | --- | --- |",
+            "|5 |159 |2 |62 | |",
+            "|3 |66 |1 |35 | |"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The Louisville receiving and rushing tables give Richardson\u2019s figures.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856661",
+          "excerpts": [
+            "|[Tre Richardson](https://www.espn.com/college-football/player/_/id/5294063/tre-richardson) \\#0 |",
+            "|[TreyShun Hurry](https://www.espn.com/college-football/player/_/id/5085609/treyshun-hurry) \\#2 |",
+            "|[Lawayne McCoy](https://www.espn.com/college-football/player/_/id/5086096/lawayne-mccoy) \\#7 |",
+            "|[Jaleel Skinner](https://www.espn.com/college-football/player/_/id/4685560/jaleel-skinner) \\#88 |",
+            "|[Isaac Brown](https://www.espn.com/college-football/player/_/id/5079349/isaac-brown) \\#1 |",
+            "|[Keyjuan Brown](https://www.espn.com/college-football/player/_/id/4923046/keyjuan-brown) \\#5 |",
+            "|[Brody Foley](https://www.espn.com/college-football/player/_/id/4819226/brody-foley) \\#80 |",
+            "|team |",
+            "|REC |YDS |TD |LONG | |",
+            "| --- | --- | --- | --- | --- |",
+            "|4 |83 |1 |62 | |",
+            "|4 |67 |0 |27 | |",
+            "|2 |62 |1 |54 | |",
+            "|3 |55 |0 |25 | |",
+            "|[Lincoln Kienholz](https://www.espn.com/college-football/player/_/id/5078278/lincoln-kienholz) \\#3 |",
+            "|Team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|14 |69 |1 |41 |",
+            "|7 |56 |0 |17 |",
+            "|16 |36 |0 |9 |",
+            "|1 |30 |1 |30 |"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The Louisville receiving table gives McCoy\u2019s catches, yards, and touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856661",
+          "excerpts": [
+            "|[Tre Richardson](https://www.espn.com/college-football/player/_/id/5294063/tre-richardson) \\#0 |",
+            "|[TreyShun Hurry](https://www.espn.com/college-football/player/_/id/5085609/treyshun-hurry) \\#2 |",
+            "|[Lawayne McCoy](https://www.espn.com/college-football/player/_/id/5086096/lawayne-mccoy) \\#7 |",
+            "|[Jaleel Skinner](https://www.espn.com/college-football/player/_/id/4685560/jaleel-skinner) \\#88 |",
+            "|[Isaac Brown](https://www.espn.com/college-football/player/_/id/5079349/isaac-brown) \\#1 |",
+            "|[Keyjuan Brown](https://www.espn.com/college-football/player/_/id/4923046/keyjuan-brown) \\#5 |",
+            "|[Brody Foley](https://www.espn.com/college-football/player/_/id/4819226/brody-foley) \\#80 |",
+            "|team |",
+            "|REC |YDS |TD |LONG | |",
+            "| --- | --- | --- | --- | --- |",
+            "|4 |83 |1 |62 | |",
+            "|4 |67 |0 |27 | |",
+            "|2 |62 |1 |54 | |",
+            "|3 |55 |0 |25 | |"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The third-quarter scoring entry identifies the 8:53 touchdown pass.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856661/louisville-ole-miss",
+          "excerpts": [
+            "Touchdown",
+            "8:53 - 3rd",
+            "13",
+            "LOU",
+            "17",
+            "MISS",
+            "Deuce Alexander 62 Yd pass from Trinidad Chambliss (Lucas Carneiro Kick)",
+            "5 plays, 62 yards, 1:58"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The third-quarter scoring entry identifies the 1:01 touchdown pass.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856661/louisville-ole-miss",
+          "excerpts": [
+            "Touchdown",
+            "1:01 - 3rd",
+            "16",
+            "LOU",
+            "24",
+            "MISS",
+            "Deuce Alexander 62 Yd pass from Trinidad Chambliss (Lucas Carneiro Kick)"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The fourth-quarter scoring entry identifies McCoy\u2019s touchdown reception.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856661/louisville-ole-miss",
+          "excerpts": [
+            "Touchdown",
+            "4:42 - 4th",
+            "31",
+            "LOU",
+            "38",
+            "MISS",
+            "Lawayne McCoy 54 Yd pass from Lincoln Kienholz (Carson Hilbert Kick)"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The fourth-quarter scoring entry identifies Kienholz\u2019s tying touchdown run.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856661/louisville-ole-miss",
+          "excerpts": [
+            "Touchdown",
+            "1:28 - 4th",
+            "38",
+            "LOU",
+            "MISS",
+            "Lincoln Kienholz 7 Yd Run (Carson Hilbert Kick)"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The final scoring entry identifies the game-ending field goal.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856661/louisville-ole-miss",
+          "excerpts": [
+            "Field Goal",
+            "0:00 - 4th",
+            "38",
+            "LOU",
+            "41",
+            "MISS",
+            "Lucas Carneiro 48 Yd Field Goal"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The recap and rushing table show Brown\u2019s 16-carry, 36-yard output.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856661",
+          "excerpts": [
+            "The takeaway",
+            "Louisville: Brohm didn't get a chance to ease his new starting quarterback in with an easy opponent. Kienholz threw for 307 yards with two TD passes. He also led the Cardinals rushing for 69 yards.",
+            "Ole Miss: The Rebels held Louisville running back [Isaac Brown](http://www.espn.com/college-football/player/_/id/5079349/isaac-brown) to 36 yards on 16 carries. Brown led the nation last season averaging 8.8 yards per carry."
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856661",
+          "excerpts": [
+            "|[Lincoln Kienholz](https://www.espn.com/college-football/player/_/id/5078278/lincoln-kienholz) \\#3 |",
+            "|[Keyjuan Brown](https://www.espn.com/college-football/player/_/id/4923046/keyjuan-brown) \\#5 |",
+            "|[Isaac Brown](https://www.espn.com/college-football/player/_/id/5079349/isaac-brown) \\#1 |",
+            "|[Tre Richardson](https://www.espn.com/college-football/player/_/id/5294063/tre-richardson) \\#0 |",
+            "|Team |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|14 |69 |1 |41 |",
+            "|7 |56 |0 |17 |",
+            "|16 |36 |0 |9 |",
+            "|1 |30 |1 |30 |"
+          ],
+          "title": "Ole Miss 41-38 Louisville (Sep 6, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "home_record_after",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "In Nashville, No. 9 Ole Miss and No. 24 Louisville chased their first win. Trinidad Chambliss zipped 2 touchdown passes to Deuce Alexander, each for 62 yards! Lincoln Kienholz ran for a touchdown to tie it at 38. The clock ran down. Then Lucas Carneiro made a clutch 48-yard field goal as time ran out! Ole Miss won 41-38 and started the season 1-0. Louisville fell to 0-1.",
+    "big_words": [
+      {
+        "word": "clutch",
+        "definition": "Great at an important moment.",
+        "example": "Omar made a clutch kick to reach the pool wall at his swimming lesson."
+      }
+    ],
+    "opener": "Start by setting the scene with drama: where the game was and what was at stake.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1414,
+        "output": 193
+      }
+    ]
+  }
+}

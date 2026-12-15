@@ -1,0 +1,204 @@
+{
+  "run_id": "trun_1d63cf7e4268416e9afddd604c53c62b",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 64.2,
+  "input": {
+    "player": "Isaiah Horton",
+    "team": "Texas A&M Aggies",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "hometown": "Nashville, Tennessee",
+    "high_school": null,
+    "fun_facts": [
+      "Isaiah Horton was born in Nashville, Tennessee.",
+      "At 6 feet 4 inches tall, Isaiah Horton is a notably big target at wide receiver.",
+      "Against South Florida in 2024, Isaiah Horton caught eight passes for 108 yards and a touchdown.",
+      "Isaiah Horton caught the game-winning touchdown in Miami\u2019s 2024 win over Virginia Tech, capping an 89-yard drive.",
+      "In the 2025 Iron Bowl against Auburn, Isaiah Horton caught three touchdown passes.",
+      "In the 2026 season with Texas A&M, Isaiah Horton recorded 34 catches, 456 receiving yards and four touchdowns."
+    ]
+  },
+  "basis": [
+    {
+      "field": "hometown",
+      "reasoning": "The ESPN recruiting profile gives Nashville, Tennessee as Isaiah Horton\u2019s hometown, and his player biography also identifies Nashville as his birthplace.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/270483/isaiah-horton",
+          "excerpts": [
+            "Isaiah Horton * 6-4, 208 | Class of 2026 Hometown [Nashville, Tenn.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/49/hometown/2229/class/2026)"
+          ],
+          "title": "Isaiah Horton Wide Receiver Recruiting Profile - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/bio/_/id/4685383/isaiah-horton",
+          "excerpts": [
+            "Isaiah Horton Texas A&M Aggies [Texas A&M Aggies](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) \\#7 Wide Receiver WR Class Senior HT/WT 6' 4\", 215 lbs Birthplace Nashville, TN"
+          ],
+          "title": "Isaiah Horton Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages identify Horton as a Nashville-born receiver, give his height, document an eight-catch, 108-yard touchdown game and a late game-winning score for Miami, report his three touchdown catches in the Iron Bowl, and list his 2026 Texas A&M receiving totals.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/270483/isaiah-horton",
+          "excerpts": [
+            "Isaiah Horton * 6-4, 208 | Class of 2026 Hometown [Nashville, Tenn.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/49/hometown/2229/class/2026)"
+          ],
+          "title": "Isaiah Horton Wide Receiver Recruiting Profile - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/bio/_/id/4685383/isaiah-horton",
+          "excerpts": [
+            "Isaiah Horton Texas A&M Aggies [Texas A&M Aggies](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) \\#7 Wide Receiver WR Class Senior HT/WT 6' 4\", 215 lbs Birthplace Nashville, TN"
+          ],
+          "title": "Isaiah Horton Biography - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401635555/miami-south-florida",
+          "excerpts": [
+            "Horton WR 8 REC, 1 TD 108](https://www.espn.com/college-football/player/_/id/4685383/isaiah-horton)"
+          ],
+          "title": "Miami 50-15 South Florida (Sep 21, 2024) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.ncaa.com/news/football/article/2024-09-27/no-7-miami-hangs-wild-finish-overturned-hail-mary-against-virginia-tech",
+          "excerpts": [
+            "After a defensive stop, Ward led Miami on an 89-yard drive, converting a crucial fourth-down pass to Xavier Restrepo, and eventually finding Horton for what ended up being the game-winning touchdown."
+          ],
+          "title": "No. 7 Miami hangs on with wild finish, overturned Hail Mary against Virginia Tech | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401752784",
+          "excerpts": [
+            "Horton WR 5 REC, 3 TD 35](https://www.espn.com/college-football/player/_/id/4685383/isaiah-horton)",
+            "10 Alabama escapes Auburn with a 27-20 victory thanks to Simpson-Horton connection \u2014 Ty Simpson and Isaiah Horton connected three times for touchdowns, and No. 10 Alabama escaped Auburn with a 27-20 victory in the rivalry known as the Iron Bowl on Saturday night. Nov 30, 2025, 08:03 am - AP](https://www.espn.com/college-football/recap/_/gameId/401752784)"
+          ],
+          "title": "Alabama 27-20 Auburn (Nov 29, 2025) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/4685383/isaiah-horton",
+          "excerpts": [
+            "|Receiving / REC |Receiving / YDS |Receiving / AVG |Receiving / TD |Receiving / LNG |Rushing / CAR |Rushing / YDS |Rushing / AVG |Rushing / TD |Rushing / LNG |Fumbles / FUM |Fumbles / LST | |34 |456 |13\\.4 |4 |36 |0 |0 |0\\.0 |0 |0 |2 |1 |"
+          ],
+          "title": "Isaiah Horton - Texas A&M Aggies Wide Receiver - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The recruiting profile labels Nashville, Tennessee as Horton\u2019s hometown, while his biography independently reports Nashville as his birthplace.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/270483/isaiah-horton",
+          "excerpts": [
+            "Isaiah Horton * 6-4, 208 | Class of 2026 Hometown [Nashville, Tenn.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/49/hometown/2229/class/2026)"
+          ],
+          "title": "Isaiah Horton Wide Receiver Recruiting Profile - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/bio/_/id/4685383/isaiah-horton",
+          "excerpts": [
+            "Isaiah Horton Texas A&M Aggies [Texas A&M Aggies](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) \\#7 Wide Receiver WR Class Senior HT/WT 6' 4\", 215 lbs Birthplace Nashville, TN"
+          ],
+          "title": "Isaiah Horton Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "His ESPN biography identifies him as a wide receiver and lists his height as 6 feet 4 inches.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/bio/_/id/4685383/isaiah-horton",
+          "excerpts": [
+            "Isaiah Horton Texas A&M Aggies [Texas A&M Aggies](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) \\#7 Wide Receiver WR Class Senior HT/WT 6' 4\", 215 lbs Birthplace Nashville, TN"
+          ],
+          "title": "Isaiah Horton Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The game summary lists Horton with eight receptions, 108 receiving yards, and one touchdown against South Florida.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401635555/miami-south-florida",
+          "excerpts": [
+            "Horton WR 8 REC, 1 TD 108](https://www.espn.com/college-football/player/_/id/4685383/isaiah-horton)"
+          ],
+          "title": "Miami 50-15 South Florida (Sep 21, 2024) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The NCAA recap describes Miami\u2019s 89-yard drive ending with Horton\u2019s game-winning touchdown against Virginia Tech.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2024-09-27/no-7-miami-hangs-wild-finish-overturned-hail-mary-against-virginia-tech",
+          "excerpts": [
+            "After a defensive stop, Ward led Miami on an 89-yard drive, converting a crucial fourth-down pass to Xavier Restrepo, and eventually finding Horton for what ended up being the game-winning touchdown."
+          ],
+          "title": "No. 7 Miami hangs on with wild finish, overturned Hail Mary against Virginia Tech | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The ESPN game summary records three touchdown receptions by Horton, and its recap identifies the Auburn matchup as the Iron Bowl.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401752784",
+          "excerpts": [
+            "Horton WR 5 REC, 3 TD 35](https://www.espn.com/college-football/player/_/id/4685383/isaiah-horton)",
+            "10 Alabama escapes Auburn with a 27-20 victory thanks to Simpson-Horton connection \u2014 Ty Simpson and Isaiah Horton connected three times for touchdowns, and No. 10 Alabama escaped Auburn with a 27-20 victory in the rivalry known as the Iron Bowl on Saturday night. Nov 30, 2025, 08:03 am - AP](https://www.espn.com/college-football/recap/_/gameId/401752784)"
+          ],
+          "title": "Alabama 27-20 Auburn (Nov 29, 2025) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.5",
+      "reasoning": "The ESPN player statistics identify Horton with Texas A&M and list 34 receptions, 456 receiving yards, and four touchdowns for 2026.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/_/id/4685383/isaiah-horton",
+          "excerpts": [
+            "[Texas A&M Aggies](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) \\#7 Wide Receiver WR Class Senior HT/WT 6' 4\", 215 lbs Birthplace Nashville, TN",
+            "|Receiving / REC |Receiving / YDS |Receiving / AVG |Receiving / TD |Receiving / LNG |Rushing / CAR |Rushing / YDS |Rushing / AVG |Rushing / TD |Rushing / LNG |Fumbles / FUM |Fumbles / LST | |34 |456 |13\\.4 |4 |36 |0 |0 |0\\.0 |0 |0 |2 |1 |"
+          ],
+          "title": "Isaiah Horton - Texas A&M Aggies Wide Receiver - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "fun_facts.5",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

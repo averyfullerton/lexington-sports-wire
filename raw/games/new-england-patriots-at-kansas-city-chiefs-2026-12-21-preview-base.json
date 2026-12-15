@@ -1,0 +1,322 @@
+{
+  "run_id": "trun_1714e31eeb204d32a3ac12bef7ea933c",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 95.8,
+  "input": {
+    "away_team": "New England Patriots",
+    "home_team": "Kansas City Chiefs",
+    "game_date": "2026-12-21",
+    "season": 2026,
+    "week": 15
+  },
+  "content": {
+    "game_was_played": false,
+    "away_team": "New England Patriots",
+    "home_team": "Kansas City Chiefs",
+    "away_record": "7-6",
+    "home_record": "9-4",
+    "players_to_watch": [
+      {
+        "name": "Rhamondre Stevenson",
+        "team": "New England Patriots",
+        "stat_line": "638 rushing yards, 5 rushing TD; 315 receiving yards, 3 receiving TD"
+      },
+      {
+        "name": "Patrick Mahomes",
+        "team": "Kansas City Chiefs",
+        "stat_line": "3,441 passing yards, 24 TD, 8 INT"
+      }
+    ],
+    "matchup_notes": [
+      "New England lost 10-9 at home to Minnesota in Week 14 on December 10.",
+      "Kansas City lost 30-20 at Cincinnati in Week 14 on December 13.",
+      "Entering this game, the Patriots are second in the AFC East at 7-6, and the Chiefs are second in the AFC West at 9-4.",
+      "The Week 15 matchup is scheduled for Monday, December 21, at 8:15 p.m. ET."
+    ],
+    "storyline": "New England enters at 7-6 after a narrow Week 14 loss, while Kansas City is 9-4 after its own Week 14 defeat. With both teams chasing their division and postseason positions late in the regular season, this is an important Week 15 standings matchup."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official schedule lists this as a Monday, December 21 game. Since the reference date is December 15, it is still upcoming and has not been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "[Patriots at Chiefs, Monday, December 21st, 8:15 PM, ESPN](https://www.nfl.com/games/patriots-at-chiefs-2026-reg-15) LOCAL New England Patriots Team Logo PATRIOTS Kansas City Chiefs Team Logo CHIEFS"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The NFL game center names New England as the visitor and identifies it as the New England Patriots.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/patriots-at-chiefs-2026-reg-15",
+          "excerpts": [
+            "New England Patriots NE New England Patriots PATRIOTS New England Patriots NEW ENGLAND PATRIOTS 7-6 7 wins, 6 losses, 0 ties"
+          ],
+          "title": "New England Patriots at Kansas City Chiefs 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The NFL game center names Kansas City as the home team and identifies it as the Kansas City Chiefs.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/patriots-at-chiefs-2026-reg-15",
+          "excerpts": [
+            "Kansas City Chiefs KC Kansas City Chiefs CHIEFS Kansas City Chiefs KANSAS CITY CHIEFS 9-3 9 wins, 3 losses, 0 ties"
+          ],
+          "title": "New England Patriots at Kansas City Chiefs 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record",
+      "reasoning": "The current NFL division standings show New England with seven wins, six losses and no ties before the scheduled Week 15 game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[New England Patriots Patriots](https://www.nfl.com/teams/new-england-patriots/) |7 |6 |0 |0\\.538 |291 |286 |5 |4 - 2 - 0 |3 - 4 - 0 |4 - 0 - 0 |1\\.000 |7 - 1 - 0 |0\\.875 |0 - 5 - 0 |1L |2 - 3 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The current NFL division standings show Kansas City with nine wins, four losses and no ties before the scheduled Week 15 game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[Kansas City Chiefs Chiefs](https://www.nfl.com/teams/kansas-city-chiefs/) |9 |4 |0 |0\\.692 |318 |216 |102 |5 - 0 - 0 |4 - 4 - 0 |3 - 1 - 0 |0\\.750 |6 - 3 - 0 |0\\.667 |3 - 1 - 0 |1L |3 - 2 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NFL player profile identifies Stevenson with New England and gives his 2026 rushing and receiving totals. Mahomes\u2019s player profile identifies him with Kansas City, and the current NFL passing statistics list his passing yards, touchdowns and interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/rhamondre-stevenson/stats",
+          "excerpts": [
+            "Rhamondre Stevenson Stats Summary | NFL.com Rhamondre Stevenson RB \u2022 \\#38 [New England Patriots](https://www.nfl.com/teams/new-england-patriots/)",
+            "|2026 |New England Patriots |13 |13 |156 |638 |4\\.1 |5 |39 |315 |8\\.1 |48 |3 |3 |2 |"
+          ],
+          "title": "Rhamondre Stevenson Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://amp.nfl.com/players/patrick-mahomes/stats",
+          "excerpts": [
+            "Patrick Mahomes Stats Summary | NFL.com Patrick Mahomes QB \u2022 \\#15 [Kansas City Chiefs](https://amp.nfl.com/teams/kansas-city-chiefs/)"
+          ],
+          "title": "Patrick Mahomes Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/stats/player-stats/",
+          "excerpts": [
+            "|[Patrick Mahomes](https://www.nfl.com/players/patrick-mahomes/) |3441 |7\\.8 |443 |289 |65\\.2 |24 |8 |99\\.4 |162 |36\\.6 |41 |9 |73 |16 |98 |"
+          ],
+          "title": "NFL 2026 Player Stats | passing Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The official Week 14 schedule records New England\u2019s 10-9 loss and Kansas City\u2019s 30-20 loss, with postgame records of 7-6 and 9-4. The playoff-picture page identifies each club as second in its division, and the Week 15 schedule supplies the game date and time.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+          "excerpts": [
+            "[Vikings 10, Patriots 9, FINAL, Thursday, December 10th](https://www.nfl.com/games/vikings-at-patriots-2026-reg-14) Final Minnesota Vikings Team Logo VIKINGS 10-3 Hidden Score New England Patriots Team Logo PATRIOTS 7-6",
+            "[Chiefs 20, Bengals 30, FINAL, Sunday, December 13th](https://www.nfl.com/games/chiefs-at-bengals-2026-reg-14) Final Kansas City Chiefs Team Logo CHIEFS 9-4 Hidden Score Cincinnati Bengals Team Logo BENGALS 9-4"
+          ],
+          "title": "NFL Week 14 Schedule 2026: Games, Times, Matchups & Tickets"
+        },
+        {
+          "url": "https://www.nfl.com/standings/playoff-picture",
+          "excerpts": [
+            "Kansas City Chiefs CHIEFS 9-4 \u2022 2nd AFC West W14 Week 14 at",
+            "New England Patriots PATRIOTS 7-6 \u2022 2nd AFC East"
+          ],
+          "title": "NFL Playoff Picture 2026: Seeds & Clinching Scenarios | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "[Patriots at Chiefs, Monday, December 21st, 8:15 PM, ESPN](https://www.nfl.com/games/patriots-at-chiefs-2026-reg-15) LOCAL New England Patriots Team Logo PATRIOTS Kansas City Chiefs Team Logo CHIEFS"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The current standings place New England at 7-6 and Kansas City at 9-4, and the Week 14 schedule shows both are coming off losses. Their division positions and records make the Week 15 meeting relevant to late-season standings.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[New England Patriots Patriots](https://www.nfl.com/teams/new-england-patriots/) |7 |6 |0 |0\\.538 |291 |286 |5 |4 - 2 - 0 |3 - 4 - 0 |4 - 0 - 0 |1\\.000 |7 - 1 - 0 |0\\.875 |0 - 5 - 0 |1L |2 - 3 - 0 |",
+            "|[Kansas City Chiefs Chiefs](https://www.nfl.com/teams/kansas-city-chiefs/) |9 |4 |0 |0\\.692 |318 |216 |102 |5 - 0 - 0 |4 - 4 - 0 |3 - 1 - 0 |0\\.750 |6 - 3 - 0 |0\\.667 |3 - 1 - 0 |1L |3 - 2 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+          "excerpts": [
+            "[Vikings 10, Patriots 9, FINAL, Thursday, December 10th](https://www.nfl.com/games/vikings-at-patriots-2026-reg-14) Final Minnesota Vikings Team Logo VIKINGS 10-3 Hidden Score New England Patriots Team Logo PATRIOTS 7-6",
+            "[Chiefs 20, Bengals 30, FINAL, Sunday, December 13th](https://www.nfl.com/games/chiefs-at-bengals-2026-reg-14) Final Kansas City Chiefs Team Logo CHIEFS 9-4 Hidden Score Cincinnati Bengals Team Logo BENGALS 9-4"
+          ],
+          "title": "NFL Week 14 Schedule 2026: Games, Times, Matchups & Tickets"
+        },
+        {
+          "url": "https://www.nfl.com/standings/playoff-picture",
+          "excerpts": [
+            "Kansas City Chiefs CHIEFS 9-4 \u2022 2nd AFC West W14 Week 14 at",
+            "New England Patriots PATRIOTS 7-6 \u2022 2nd AFC East"
+          ],
+          "title": "NFL Playoff Picture 2026: Seeds & Clinching Scenarios | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The NFL player profile names Stevenson and identifies the Patriots as his team; his 2026 season row reports 638 rushing yards and five rushing TDs plus 315 receiving yards and three receiving TDs.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/rhamondre-stevenson/stats",
+          "excerpts": [
+            "Rhamondre Stevenson Stats Summary | NFL.com Rhamondre Stevenson RB \u2022 \\#38 [New England Patriots](https://www.nfl.com/teams/new-england-patriots/)",
+            "|2026 |New England Patriots |13 |13 |156 |638 |4\\.1 |5 |39 |315 |8\\.1 |48 |3 |3 |2 |"
+          ],
+          "title": "Rhamondre Stevenson Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The player profile identifies Mahomes as a Chiefs quarterback, and the NFL\u2019s 2026 passing-stat line reports 3,441 yards, 24 touchdown passes and eight interceptions.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/players/patrick-mahomes/stats",
+          "excerpts": [
+            "Patrick Mahomes Stats Summary | NFL.com Patrick Mahomes QB \u2022 \\#15 [Kansas City Chiefs](https://amp.nfl.com/teams/kansas-city-chiefs/)"
+          ],
+          "title": "Patrick Mahomes Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/stats/player-stats/",
+          "excerpts": [
+            "|[Patrick Mahomes](https://www.nfl.com/players/patrick-mahomes/) |3441 |7\\.8 |443 |289 |65\\.2 |24 |8 |99\\.4 |162 |36\\.6 |41 |9 |73 |16 |98 |"
+          ],
+          "title": "NFL 2026 Player Stats | passing Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Week 14 schedule identifies the Vikings-Patriots result as a 10-9 Minnesota win and gives New England\u2019s postgame 7-6 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+          "excerpts": [
+            "[Vikings 10, Patriots 9, FINAL, Thursday, December 10th](https://www.nfl.com/games/vikings-at-patriots-2026-reg-14) Final Minnesota Vikings Team Logo VIKINGS 10-3 Hidden Score New England Patriots Team Logo PATRIOTS 7-6"
+          ],
+          "title": "NFL Week 14 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Week 14 schedule identifies Cincinnati\u2019s 30-20 win over Kansas City and the Chiefs\u2019 postgame 9-4 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+          "excerpts": [
+            "[Chiefs 20, Bengals 30, FINAL, Sunday, December 13th](https://www.nfl.com/games/chiefs-at-bengals-2026-reg-14) Final Kansas City Chiefs Team Logo CHIEFS 9-4 Hidden Score Cincinnati Bengals Team Logo BENGALS 9-4"
+          ],
+          "title": "NFL Week 14 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The NFL playoff-picture listing labels the Chiefs second in the AFC West and the Patriots second in the AFC East, alongside their respective current records.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/playoff-picture",
+          "excerpts": [
+            "Kansas City Chiefs CHIEFS 9-4 \u2022 2nd AFC West W14 Week 14 at",
+            "New England Patriots PATRIOTS 7-6 \u2022 2nd AFC East"
+          ],
+          "title": "NFL Playoff Picture 2026: Seeds & Clinching Scenarios | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The NFL schedule lists the Week 15 game for Monday, December 21 at 8:15 p.m. ET.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "[Patriots at Chiefs, Monday, December 21st, 8:15 PM, ESPN](https://www.nfl.com/games/patriots-at-chiefs-2026-reg-15) LOCAL New England Patriots Team Logo PATRIOTS Kansas City Chiefs Team Logo CHIEFS"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "players_to_watch",
+      "players_to_watch.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Both teams have important spots in the standings to play for. The 7-6 Patriots visit the 9-4 Chiefs in Kansas City on Monday. Patriots runner Rhamondre Stevenson has 638 rushing yards and 5 rushing TDs this season. Chiefs QB Patrick Mahomes has 3,441 passing yards and 24 TDs. Watch the matchup: Stevenson and the Patriots against Mahomes and the Chiefs!",
+    "big_words": [
+      {
+        "word": "important",
+        "definition": "Something that matters a lot.",
+        "example": "Diego picked an important library book for his class project."
+      }
+    ],
+    "opener": "Start with what is at stake in the standings.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1097,
+        "output": 213
+      }
+    ]
+  }
+}

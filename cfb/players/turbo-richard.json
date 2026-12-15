@@ -1,0 +1,56 @@
+{
+  "name": "Turbo Richard",
+  "espn_id": "5146724",
+  "team": "Indiana Hoosiers",
+  "team_abbr": "IU",
+  "number": "1",
+  "position": "Running Back",
+  "position_abbr": "RB",
+  "college": null,
+  "experience": null,
+  "class_year": "Junior",
+  "hometown": "Charlotte, NC",
+  "league": "cfb",
+  "fun_facts": [
+    "Turbo ran for 204 yards and a touchdown against Rutgers in 2026.",
+    "Turbo ran for 315 yards and four touchdowns in Indiana\u2019s first three games in 2026.",
+    "Turbo ran for 749 yards and nine touchdowns at Boston College in 2025."
+  ],
+  "stats": {
+    "kind": "rushing",
+    "columns": [
+      "Season",
+      "Team",
+      "Carries",
+      "Yards",
+      "Avg",
+      "TDs"
+    ],
+    "rows": [
+      [
+        "2024",
+        "BC",
+        "55",
+        "278",
+        "5.1",
+        "2"
+      ],
+      [
+        "2025",
+        "BC",
+        "145",
+        "749",
+        "5.2",
+        "9"
+      ],
+      [
+        "2026",
+        "IU",
+        "138",
+        "877",
+        "6.4",
+        "7"
+      ]
+    ]
+  }
+}

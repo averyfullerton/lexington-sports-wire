@@ -1,0 +1,609 @@
+{
+  "run_id": "trun_bd5aff7f279040ea823f4ea350167d03",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 116.1,
+  "input": {
+    "away_team": "Florida Atlantic Owls",
+    "home_team": "Florida Gators",
+    "game_date": "2026-09-05",
+    "season": 2026,
+    "week": 1
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Florida Atlantic Owls",
+    "home_team": "Florida Gators",
+    "away_score": 21,
+    "home_score": 66,
+    "away_record_after": "0-1",
+    "home_record_after": "1-0",
+    "top_performers": [
+      {
+        "name": "Jadan Baugh",
+        "team": "Florida Gators",
+        "stat_line": "14 carries, 160 rushing yards, 3 TD"
+      },
+      {
+        "name": "Aaron Philo",
+        "team": "Florida Gators",
+        "stat_line": "16 of 21, 275 passing yards, 3 passing TD, 1 INT; 6 carries, 20 rushing yards, 1 rushing TD"
+      },
+      {
+        "name": "Vernell Brown III",
+        "team": "Florida Gators",
+        "stat_line": "6 receptions, 117 yards, 1 TD"
+      },
+      {
+        "name": "Kelby Valsin",
+        "team": "Florida Atlantic Owls",
+        "stat_line": "10 receptions, 92 yards, 1 TD"
+      }
+    ],
+    "key_plays": [
+      "Q1 8:41: Aaron Philo 49-yard TD pass to Vernell Brown III",
+      "Q2 13:54: Ethan Ervin 1-yard TD run",
+      "Q2 11:02: Aaron Philo 3-yard TD run",
+      "Q2 4:05: Jadan Baugh 12-yard TD run",
+      "Q3 13:08: Jadan Baugh 6-yard TD run"
+    ],
+    "tough_day": [
+      {
+        "name": "Caden Veltkamp",
+        "team": "Florida Atlantic Owls",
+        "stat_line": "34 of 52, 276 passing yards, 1 TD, 2 INT, 1 fumble"
+      }
+    ],
+    "storyline": "Florida opened Jon Sumrall's tenure with a 66\u201321 win; the AP recap noted it was the Gators' seventh consecutive home debut win for a new coach and their highest-scoring season opener since 1994. Jadan Baugh rushed for 160 yards and three touchdowns."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official box score labels the matchup as final and lists both teams with their completed scores, establishing that the game was played to completion.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "09/05/2026",
+            "Ben Hill Griffin Stadium",
+            "Fla. Atlantic",
+            "0-1 , 0-0",
+            "21",
+            "Final",
+            "66",
+            "Florida",
+            "1-0 , 0-0"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The matchup heading identifies Florida Atlantic as the visiting opponent to Florida, and the official box score confirms Florida Atlantic is the away-side entry.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856637/fau-florida",
+          "excerpts": [
+            "# Florida Atlantic Owls @ Florida Gators"
+          ],
+          "title": "Florida 66-21 Florida Atlantic (Sep 5, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "09/05/2026",
+            "Ben Hill Griffin Stadium",
+            "Fla. Atlantic",
+            "0-1 , 0-0",
+            "21",
+            "Final",
+            "66",
+            "Florida",
+            "1-0 , 0-0"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The matchup heading identifies Florida as the home opponent, and the official box score confirms Florida is the home-side entry.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856637/fau-florida",
+          "excerpts": [
+            "# Florida Atlantic Owls @ Florida Gators"
+          ],
+          "title": "Florida 66-21 Florida Atlantic (Sep 5, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "09/05/2026",
+            "Ben Hill Griffin Stadium",
+            "Fla. Atlantic",
+            "0-1 , 0-0",
+            "21",
+            "Final",
+            "66",
+            "Florida",
+            "1-0 , 0-0"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official final scoring table gives Florida Atlantic 21 points.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "Fla. Atlantic",
+            "0-1 , 0-0",
+            "21",
+            "Final",
+            "66"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official final scoring table gives Florida 66 points.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "Fla. Atlantic",
+            "0-1 , 0-0",
+            "21",
+            "Final",
+            "66"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The official postgame scoreboard lists Florida Atlantic at 0-1 after the result.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "09/05/2026",
+            "Ben Hill Griffin Stadium",
+            "Fla. Atlantic",
+            "0-1 , 0-0",
+            "21",
+            "Final",
+            "66",
+            "Florida",
+            "1-0 , 0-0"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The official postgame scoreboard lists Florida at 1-0 after the result.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "09/05/2026",
+            "Ben Hill Griffin Stadium",
+            "Fla. Atlantic",
+            "0-1 , 0-0",
+            "21",
+            "Final",
+            "66",
+            "Florida",
+            "1-0 , 0-0"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official individual statistics document Baugh\u2019s rushing production, Philo\u2019s passing and rushing line, Brown\u2019s receiving line, and Valsin\u2019s receiving line; these are the selected leading offensive performances.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "|Player |Att |Gain |Loss |Net |TD |Lg |Avg. |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|[Baugh, Jadan](https://floridagators.com/sports/football/roster/jadan-baugh/18251) |14 |160 |0 |160 |3 |61 |11\\.4 |",
+            "|Player |Cmp |Att |Yds. |TD |INT |Long |Sack |",
+            "|[Philo, Aaron](https://floridagators.com/sports/football/roster/aaron-philo/18345) |16 |21 |275 |3 |1 |63 |0 |",
+            "|[Jones Jr., Tramell](https://floridagators.com/sports/football/roster/tramell-jones-jr/18278) |4 |5 |68 |1 |0 |32 |0 |",
+            "|[Clark, Duke](https://floridagators.com/sports/football/roster/duke-clark/18258) |8 |65 |0 |65 |1 |28 |8\\.1 |",
+            "|[Philo, Aaron](https://floridagators.com/sports/football/roster/aaron-philo/18345) |6 |22 |2 |20 |1 |9 |3\\.3 |",
+            "|Player |Rec. |Yds. |TD |Long |",
+            "| --- | --- | --- | --- | --- |",
+            "|Valsin, Kelby |10 |92 |1 |20 |",
+            "|Messer, Easton |7 |73 |0 |25 |",
+            "|Hoch, Branden |5 |44 |0 |14 |",
+            "|Henry, Dom |6 |38 |0 |12 |",
+            "|Farrow, Leonard |2 |14 |0 |11 |",
+            "|Johnson, Antonio |2 |6 |0 |4 |",
+            "|Shields-dutton, Kaden |1 |6 |0 |6 |",
+            "|Tillman, Brady |1 |3 |0 |3 |",
+            "|Totals |34 |276 |1 |25 |",
+            "Receiving",
+            "|[Brown III, Vernell](https://floridagators.com/sports/football/roster/vernell-brown-iii/18253) |6 |117 |1 |49 |"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring summary lists the cited touchdown plays with their quarter, time, scorer, and play description in chronological order.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "|Team |Quarter |Team abbreviation |Time |Scoring play |FAU |FLA |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+            "| |1st |FLA |08:41 |FLA - Brown III,Vernell 49 yd pass from Philo,Aaron (Durkin,Patrick kick) 7 plays, 94 yards, TOP 03:20 |0 |7 |",
+            "| |1st |FLA |06:28 |FLA - Stockton,Bailey 12 yd pass from Philo,Aaron (Durkin,Patrick kick) 3 plays, 48 yards, TOP 00:50 |0 |14 |",
+            "| |1st |FLA |02:06 |FLA - Durkin,Patrick 53 yd field goal 7 plays, 42 yards, TOP 03:24 |0 |17 |",
+            "| |2nd |FAU |13:54 |FAU - Ervin,Ethan 1 yd run (Rogers,Collin kick), 13 plays, 75 yards, TOP 03:12 |7 |17 |",
+            "| |2nd |FLA |11:02 |FLA - Philo,Aaron 3 yd run (Durkin,Patrick kick), 6 plays, 75 yards, TOP 02:52 |7 |24 |",
+            "| |2nd |FAU |06:50 |FAU - Veltkamp,Caden 7 yd run (Rogers,Collin kick), 12 plays, 78 yards, TOP 04:07 |14 |24 |",
+            "| |2nd |FLA |04:05 |FLA - Baugh,Jadan 12 yd run (Durkin,Patrick kick), 8 plays, 75 yards, TOP 02:45 |14 |31 |",
+            "| |2nd |FLA |02:50 |FLA - Baugh,Jadan 7 yd run (Durkin,Patrick kick), 3 plays, 29 yards, TOP 01:10 |14 |38 |",
+            "| |3rd |FLA |13:08 |FLA - Baugh,Jadan 6 yd run (Durkin,Patrick kick), 4 plays, 75 yards, TOP 01:52 |14 |45 |",
+            "| |3rd |FLA |04:21 |FLA - Clark,Duke 10 yd pass from Philo,Aaron (Durkin,Patrick kick) 8 plays, 79 yards, TOP 04:47 |14 |52 |",
+            "| |3rd |FAU |01:15 |FAU - Valsin,Kelby 20 yd pass from Veltkamp,Caden (Rogers,Collin kick) 9 plays, 75 yards, TOP 03:06 |21 |52 |",
+            "| |4th |FLA |12:24 |FLA - Clark,Duke 4 yd run (Durkin,Patrick kick), 8 plays, 75 yards, TOP 03:51 |21 |59 |",
+            "| |4th |FLA |00:25 |FLA - Jones,Micah 6 yd pass from Jones Jr.,Tramell (Padron,Liam kick) 11 plays, 89 yards, TOP 06:14 |21 |66 |"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The official box score records Veltkamp\u2019s passing totals and two interceptions, and the game recap reports a fumble, supporting the factual turnover line.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "|Player |Cmp |Att |Yds. |TD |INT |Long |Sack |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|Veltkamp, Caden |34 |52 |276 |1 |2 |25 |2 |",
+            "|Messer, Easton |0 |1 |0 |0 |0 |0 |0 |"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856637",
+          "excerpts": [
+            "Florida Atlantic: The Owls, who led the nation in passing offense last season, returned quarterback [Caden Veltkamp](http://www.espn.com/college-football/player/_/id/4869991/caden-veltkamp) and leading receiver [Easton Messer](http://www.espn.com/college-football/player/_/id/4914830/easton-messer) . But the duo had trouble connecting in the Swamp. Veltkamp completed 34 of 52 passes for 276 yards, with a TD, two interceptions and a fumble. Messer finished with seven receptions for 73 yards on 13 targets.",
+            "Florida: Philo flashed in his second career start and first at Florida. He beat out [Tramell Jones Jr](http://www.espn.com/college-football/player/_/id/5295814/tramell-jones-jr) . in training camp while displaying a better grasp of Buster Faulkner\u2019s offense. Philo completed 16 of 21 passes, with an INT."
+          ],
+          "title": "Florida 66-21 Florida Atlantic (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states that Florida opened Jon Sumrall\u2019s tenure with the win, notes the streak of home debuts and the season-opener scoring milestone, and records Baugh\u2019s rushing totals.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856637",
+          "excerpts": [
+            "[Jadan Baugh](http://www.espn.com/college-football/player/_/id/5079322/jadan-baugh) ran for 160 yards and three touchdowns, [juking defenders nearly every time he touched the ball,](https://twitter.com/GatorsFB/status/2096410277906407898) and Florida opened the Sumrall era with a 66-21 win over Florida Atlantic on Saturday night.",
+            "[Aaron Philo](http://www.espn.com/college-football/player/_/id/5132812/aaron-philo) added 275 yards passing and [four total scores](https://twitter.com/GatorsFB/status/2096425230348497337) as the Gators won their seventh consecutive home debut for a new coach. This one was Florida's highest-scoring season opener since 1994."
+          ],
+          "title": "Florida 66-21 Florida Atlantic (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The official rushing table lists Baugh with 14 attempts, 160 net yards, and three touchdowns.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "|Player |Att |Gain |Loss |Net |TD |Lg |Avg. |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|[Baugh, Jadan](https://floridagators.com/sports/football/roster/jadan-baugh/18251) |14 |160 |0 |160 |3 |61 |11\\.4 |"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The official passing and rushing tables provide Philo\u2019s completion, yardage, touchdown, interception, and rushing totals.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "|Player |Cmp |Att |Yds. |TD |INT |Long |Sack |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|[Philo, Aaron](https://floridagators.com/sports/football/roster/aaron-philo/18345) |16 |21 |275 |3 |1 |63 |0 |",
+            "|[Jones Jr., Tramell](https://floridagators.com/sports/football/roster/tramell-jones-jr/18278) |4 |5 |68 |1 |0 |32 |0 |",
+            "|Player |Att |Gain |Loss |Net |TD |Lg |Avg. |",
+            "|[Baugh, Jadan](https://floridagators.com/sports/football/roster/jadan-baugh/18251) |14 |160 |0 |160 |3 |61 |11\\.4 |",
+            "|[Clark, Duke](https://floridagators.com/sports/football/roster/duke-clark/18258) |8 |65 |0 |65 |1 |28 |8\\.1 |",
+            "|[Philo, Aaron](https://floridagators.com/sports/football/roster/aaron-philo/18345) |6 |22 |2 |20 |1 |9 |3\\.3 |"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The official receiving table lists Brown III with six catches, 117 yards, and a touchdown.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "|Player |Rec. |Yds. |TD |Long |",
+            "| --- | --- | --- | --- | --- |",
+            "|Valsin, Kelby |10 |92 |1 |20 |",
+            "|Messer, Easton |7 |73 |0 |25 |",
+            "|Hoch, Branden |5 |44 |0 |14 |",
+            "|Henry, Dom |6 |38 |0 |12 |",
+            "|Farrow, Leonard |2 |14 |0 |11 |",
+            "|Johnson, Antonio |2 |6 |0 |4 |",
+            "|Shields-dutton, Kaden |1 |6 |0 |6 |",
+            "|Tillman, Brady |1 |3 |0 |3 |",
+            "|Totals |34 |276 |1 |25 |",
+            "Receiving",
+            "|[Brown III, Vernell](https://floridagators.com/sports/football/roster/vernell-brown-iii/18253) |6 |117 |1 |49 |"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The official receiving table lists Valsin with 10 catches, 92 yards, and a touchdown.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "|Player |Rec. |Yds. |TD |Long |",
+            "| --- | --- | --- | --- | --- |",
+            "|Valsin, Kelby |10 |92 |1 |20 |",
+            "|Messer, Easton |7 |73 |0 |25 |",
+            "|Hoch, Branden |5 |44 |0 |14 |",
+            "|Henry, Dom |6 |38 |0 |12 |",
+            "|Farrow, Leonard |2 |14 |0 |11 |",
+            "|Johnson, Antonio |2 |6 |0 |4 |",
+            "|Shields-dutton, Kaden |1 |6 |0 |6 |",
+            "|Tillman, Brady |1 |3 |0 |3 |",
+            "|Totals |34 |276 |1 |25 |",
+            "Receiving",
+            "|[Brown III, Vernell](https://floridagators.com/sports/football/roster/vernell-brown-iii/18253) |6 |117 |1 |49 |"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The official scoring summary records this touchdown and its timing, supporting the listed play in game order.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "|Team |Quarter |Team abbreviation |Time |Scoring play |FAU |FLA |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+            "| |1st |FLA |08:41 |FLA - Brown III,Vernell 49 yd pass from Philo,Aaron (Durkin,Patrick kick) 7 plays, 94 yards, TOP 03:20 |0 |7 |",
+            "| |1st |FLA |06:28 |FLA - Stockton,Bailey 12 yd pass from Philo,Aaron (Durkin,Patrick kick) 3 plays, 48 yards, TOP 00:50 |0 |14 |",
+            "| |1st |FLA |02:06 |FLA - Durkin,Patrick 53 yd field goal 7 plays, 42 yards, TOP 03:24 |0 |17 |",
+            "| |2nd |FAU |13:54 |FAU - Ervin,Ethan 1 yd run (Rogers,Collin kick), 13 plays, 75 yards, TOP 03:12 |7 |17 |",
+            "| |2nd |FLA |11:02 |FLA - Philo,Aaron 3 yd run (Durkin,Patrick kick), 6 plays, 75 yards, TOP 02:52 |7 |24 |",
+            "| |2nd |FAU |06:50 |FAU - Veltkamp,Caden 7 yd run (Rogers,Collin kick), 12 plays, 78 yards, TOP 04:07 |14 |24 |",
+            "| |2nd |FLA |04:05 |FLA - Baugh,Jadan 12 yd run (Durkin,Patrick kick), 8 plays, 75 yards, TOP 02:45 |14 |31 |",
+            "| |2nd |FLA |02:50 |FLA - Baugh,Jadan 7 yd run (Durkin,Patrick kick), 3 plays, 29 yards, TOP 01:10 |14 |38 |",
+            "| |3rd |FLA |13:08 |FLA - Baugh,Jadan 6 yd run (Durkin,Patrick kick), 4 plays, 75 yards, TOP 01:52 |14 |45 |",
+            "| |3rd |FLA |04:21 |FLA - Clark,Duke 10 yd pass from Philo,Aaron (Durkin,Patrick kick) 8 plays, 79 yards, TOP 04:47 |14 |52 |",
+            "| |3rd |FAU |01:15 |FAU - Valsin,Kelby 20 yd pass from Veltkamp,Caden (Rogers,Collin kick) 9 plays, 75 yards, TOP 03:06 |21 |52 |",
+            "| |4th |FLA |12:24 |FLA - Clark,Duke 4 yd run (Durkin,Patrick kick), 8 plays, 75 yards, TOP 03:51 |21 |59 |",
+            "| |4th |FLA |00:25 |FLA - Jones,Micah 6 yd pass from Jones Jr.,Tramell (Padron,Liam kick) 11 plays, 89 yards, TOP 06:14 |21 |66 |"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The official scoring summary records this touchdown and its timing, supporting the listed play in game order.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "|Team |Quarter |Team abbreviation |Time |Scoring play |FAU |FLA |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+            "| |1st |FLA |08:41 |FLA - Brown III,Vernell 49 yd pass from Philo,Aaron (Durkin,Patrick kick) 7 plays, 94 yards, TOP 03:20 |0 |7 |",
+            "| |1st |FLA |06:28 |FLA - Stockton,Bailey 12 yd pass from Philo,Aaron (Durkin,Patrick kick) 3 plays, 48 yards, TOP 00:50 |0 |14 |",
+            "| |1st |FLA |02:06 |FLA - Durkin,Patrick 53 yd field goal 7 plays, 42 yards, TOP 03:24 |0 |17 |",
+            "| |2nd |FAU |13:54 |FAU - Ervin,Ethan 1 yd run (Rogers,Collin kick), 13 plays, 75 yards, TOP 03:12 |7 |17 |",
+            "| |2nd |FLA |11:02 |FLA - Philo,Aaron 3 yd run (Durkin,Patrick kick), 6 plays, 75 yards, TOP 02:52 |7 |24 |",
+            "| |2nd |FAU |06:50 |FAU - Veltkamp,Caden 7 yd run (Rogers,Collin kick), 12 plays, 78 yards, TOP 04:07 |14 |24 |",
+            "| |2nd |FLA |04:05 |FLA - Baugh,Jadan 12 yd run (Durkin,Patrick kick), 8 plays, 75 yards, TOP 02:45 |14 |31 |",
+            "| |2nd |FLA |02:50 |FLA - Baugh,Jadan 7 yd run (Durkin,Patrick kick), 3 plays, 29 yards, TOP 01:10 |14 |38 |",
+            "| |3rd |FLA |13:08 |FLA - Baugh,Jadan 6 yd run (Durkin,Patrick kick), 4 plays, 75 yards, TOP 01:52 |14 |45 |",
+            "| |3rd |FLA |04:21 |FLA - Clark,Duke 10 yd pass from Philo,Aaron (Durkin,Patrick kick) 8 plays, 79 yards, TOP 04:47 |14 |52 |",
+            "| |3rd |FAU |01:15 |FAU - Valsin,Kelby 20 yd pass from Veltkamp,Caden (Rogers,Collin kick) 9 plays, 75 yards, TOP 03:06 |21 |52 |",
+            "| |4th |FLA |12:24 |FLA - Clark,Duke 4 yd run (Durkin,Patrick kick), 8 plays, 75 yards, TOP 03:51 |21 |59 |",
+            "| |4th |FLA |00:25 |FLA - Jones,Micah 6 yd pass from Jones Jr.,Tramell (Padron,Liam kick) 11 plays, 89 yards, TOP 06:14 |21 |66 |"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The official scoring summary records this touchdown and its timing, supporting the listed play in game order.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "|Team |Quarter |Team abbreviation |Time |Scoring play |FAU |FLA |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+            "| |1st |FLA |08:41 |FLA - Brown III,Vernell 49 yd pass from Philo,Aaron (Durkin,Patrick kick) 7 plays, 94 yards, TOP 03:20 |0 |7 |",
+            "| |1st |FLA |06:28 |FLA - Stockton,Bailey 12 yd pass from Philo,Aaron (Durkin,Patrick kick) 3 plays, 48 yards, TOP 00:50 |0 |14 |",
+            "| |1st |FLA |02:06 |FLA - Durkin,Patrick 53 yd field goal 7 plays, 42 yards, TOP 03:24 |0 |17 |",
+            "| |2nd |FAU |13:54 |FAU - Ervin,Ethan 1 yd run (Rogers,Collin kick), 13 plays, 75 yards, TOP 03:12 |7 |17 |",
+            "| |2nd |FLA |11:02 |FLA - Philo,Aaron 3 yd run (Durkin,Patrick kick), 6 plays, 75 yards, TOP 02:52 |7 |24 |",
+            "| |2nd |FAU |06:50 |FAU - Veltkamp,Caden 7 yd run (Rogers,Collin kick), 12 plays, 78 yards, TOP 04:07 |14 |24 |",
+            "| |2nd |FLA |04:05 |FLA - Baugh,Jadan 12 yd run (Durkin,Patrick kick), 8 plays, 75 yards, TOP 02:45 |14 |31 |",
+            "| |2nd |FLA |02:50 |FLA - Baugh,Jadan 7 yd run (Durkin,Patrick kick), 3 plays, 29 yards, TOP 01:10 |14 |38 |",
+            "| |3rd |FLA |13:08 |FLA - Baugh,Jadan 6 yd run (Durkin,Patrick kick), 4 plays, 75 yards, TOP 01:52 |14 |45 |",
+            "| |3rd |FLA |04:21 |FLA - Clark,Duke 10 yd pass from Philo,Aaron (Durkin,Patrick kick) 8 plays, 79 yards, TOP 04:47 |14 |52 |",
+            "| |3rd |FAU |01:15 |FAU - Valsin,Kelby 20 yd pass from Veltkamp,Caden (Rogers,Collin kick) 9 plays, 75 yards, TOP 03:06 |21 |52 |",
+            "| |4th |FLA |12:24 |FLA - Clark,Duke 4 yd run (Durkin,Patrick kick), 8 plays, 75 yards, TOP 03:51 |21 |59 |",
+            "| |4th |FLA |00:25 |FLA - Jones,Micah 6 yd pass from Jones Jr.,Tramell (Padron,Liam kick) 11 plays, 89 yards, TOP 06:14 |21 |66 |"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The official scoring summary records this touchdown and its timing, supporting the listed play in game order.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "|Team |Quarter |Team abbreviation |Time |Scoring play |FAU |FLA |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+            "| |1st |FLA |08:41 |FLA - Brown III,Vernell 49 yd pass from Philo,Aaron (Durkin,Patrick kick) 7 plays, 94 yards, TOP 03:20 |0 |7 |",
+            "| |1st |FLA |06:28 |FLA - Stockton,Bailey 12 yd pass from Philo,Aaron (Durkin,Patrick kick) 3 plays, 48 yards, TOP 00:50 |0 |14 |",
+            "| |1st |FLA |02:06 |FLA - Durkin,Patrick 53 yd field goal 7 plays, 42 yards, TOP 03:24 |0 |17 |",
+            "| |2nd |FAU |13:54 |FAU - Ervin,Ethan 1 yd run (Rogers,Collin kick), 13 plays, 75 yards, TOP 03:12 |7 |17 |",
+            "| |2nd |FLA |11:02 |FLA - Philo,Aaron 3 yd run (Durkin,Patrick kick), 6 plays, 75 yards, TOP 02:52 |7 |24 |",
+            "| |2nd |FAU |06:50 |FAU - Veltkamp,Caden 7 yd run (Rogers,Collin kick), 12 plays, 78 yards, TOP 04:07 |14 |24 |",
+            "| |2nd |FLA |04:05 |FLA - Baugh,Jadan 12 yd run (Durkin,Patrick kick), 8 plays, 75 yards, TOP 02:45 |14 |31 |",
+            "| |2nd |FLA |02:50 |FLA - Baugh,Jadan 7 yd run (Durkin,Patrick kick), 3 plays, 29 yards, TOP 01:10 |14 |38 |",
+            "| |3rd |FLA |13:08 |FLA - Baugh,Jadan 6 yd run (Durkin,Patrick kick), 4 plays, 75 yards, TOP 01:52 |14 |45 |",
+            "| |3rd |FLA |04:21 |FLA - Clark,Duke 10 yd pass from Philo,Aaron (Durkin,Patrick kick) 8 plays, 79 yards, TOP 04:47 |14 |52 |",
+            "| |3rd |FAU |01:15 |FAU - Valsin,Kelby 20 yd pass from Veltkamp,Caden (Rogers,Collin kick) 9 plays, 75 yards, TOP 03:06 |21 |52 |",
+            "| |4th |FLA |12:24 |FLA - Clark,Duke 4 yd run (Durkin,Patrick kick), 8 plays, 75 yards, TOP 03:51 |21 |59 |",
+            "| |4th |FLA |00:25 |FLA - Jones,Micah 6 yd pass from Jones Jr.,Tramell (Padron,Liam kick) 11 plays, 89 yards, TOP 06:14 |21 |66 |"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The official scoring summary records this touchdown and its timing, supporting the listed play in game order.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "|Team |Quarter |Team abbreviation |Time |Scoring play |FAU |FLA |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+            "| |1st |FLA |08:41 |FLA - Brown III,Vernell 49 yd pass from Philo,Aaron (Durkin,Patrick kick) 7 plays, 94 yards, TOP 03:20 |0 |7 |",
+            "| |1st |FLA |06:28 |FLA - Stockton,Bailey 12 yd pass from Philo,Aaron (Durkin,Patrick kick) 3 plays, 48 yards, TOP 00:50 |0 |14 |",
+            "| |1st |FLA |02:06 |FLA - Durkin,Patrick 53 yd field goal 7 plays, 42 yards, TOP 03:24 |0 |17 |",
+            "| |2nd |FAU |13:54 |FAU - Ervin,Ethan 1 yd run (Rogers,Collin kick), 13 plays, 75 yards, TOP 03:12 |7 |17 |",
+            "| |2nd |FLA |11:02 |FLA - Philo,Aaron 3 yd run (Durkin,Patrick kick), 6 plays, 75 yards, TOP 02:52 |7 |24 |",
+            "| |2nd |FAU |06:50 |FAU - Veltkamp,Caden 7 yd run (Rogers,Collin kick), 12 plays, 78 yards, TOP 04:07 |14 |24 |",
+            "| |2nd |FLA |04:05 |FLA - Baugh,Jadan 12 yd run (Durkin,Patrick kick), 8 plays, 75 yards, TOP 02:45 |14 |31 |",
+            "| |2nd |FLA |02:50 |FLA - Baugh,Jadan 7 yd run (Durkin,Patrick kick), 3 plays, 29 yards, TOP 01:10 |14 |38 |",
+            "| |3rd |FLA |13:08 |FLA - Baugh,Jadan 6 yd run (Durkin,Patrick kick), 4 plays, 75 yards, TOP 01:52 |14 |45 |",
+            "| |3rd |FLA |04:21 |FLA - Clark,Duke 10 yd pass from Philo,Aaron (Durkin,Patrick kick) 8 plays, 79 yards, TOP 04:47 |14 |52 |",
+            "| |3rd |FAU |01:15 |FAU - Valsin,Kelby 20 yd pass from Veltkamp,Caden (Rogers,Collin kick) 9 plays, 75 yards, TOP 03:06 |21 |52 |",
+            "| |4th |FLA |12:24 |FLA - Clark,Duke 4 yd run (Durkin,Patrick kick), 8 plays, 75 yards, TOP 03:51 |21 |59 |",
+            "| |4th |FLA |00:25 |FLA - Jones,Micah 6 yd pass from Jones Jr.,Tramell (Padron,Liam kick) 11 plays, 89 yards, TOP 06:14 |21 |66 |"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The box score records Veltkamp\u2019s 34 completions on 52 attempts, 276 yards, one touchdown, and two interceptions; the recap also reports a fumble.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/sports/football/stats/2026/florida-atlantic/boxscore/27903",
+          "excerpts": [
+            "|Player |Cmp |Att |Yds. |TD |INT |Long |Sack |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|Veltkamp, Caden |34 |52 |276 |1 |2 |25 |2 |",
+            "|Messer, Easton |0 |1 |0 |0 |0 |0 |0 |"
+          ],
+          "title": "Football vs Fla. Atlantic on 09/05/2026 - Box Score - Florida Gators"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856637",
+          "excerpts": [
+            "Florida Atlantic: The Owls, who led the nation in passing offense last season, returned quarterback [Caden Veltkamp](http://www.espn.com/college-football/player/_/id/4869991/caden-veltkamp) and leading receiver [Easton Messer](http://www.espn.com/college-football/player/_/id/4914830/easton-messer) . But the duo had trouble connecting in the Swamp. Veltkamp completed 34 of 52 passes for 276 yards, with a TD, two interceptions and a fumble. Messer finished with seven receptions for 73 yards on 13 targets.",
+            "Florida: Philo flashed in his second career start and first at Florida. He beat out [Tramell Jones Jr](http://www.espn.com/college-football/player/_/id/5295814/tramell-jones-jr) . in training camp while displaying a better grasp of Buster Faulkner\u2019s offense. Philo completed 16 of 21 passes, with an INT."
+          ],
+          "title": "Florida 66-21 Florida Atlantic (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_team",
+      "home_team",
+      "key_plays",
+      "storyline",
+      "top_performers",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Jadan Baugh rumbled for 160 yards and 3 touchdowns! His Florida Gators beat Florida Atlantic 66-21 in Florida. Aaron Philo zipped a 49-yard touchdown pass to Vernell Brown III. Philo also ran for a score. Baugh kept the Gators rolling with 2 more touchdown runs. Florida put on a spectacular show to start coach Jon Sumrall\u2019s time there. It was the Gators\u2019 highest-scoring season opener since 1994!",
+    "big_words": [
+      {
+        "word": "spectacular",
+        "definition": "Amazing to see.",
+        "example": "Ethan did a spectacular dance at the talent show."
+      }
+    ],
+    "opener": "Start with the star player's name and what he did.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1309,
+        "output": 142
+      }
+    ]
+  }
+}

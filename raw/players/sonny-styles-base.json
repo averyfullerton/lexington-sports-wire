@@ -1,0 +1,170 @@
+{
+  "run_id": "trun_415f3f698c1f435b8c1fcd1b70253ae2",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 51.1,
+  "input": {
+    "player": "Sonny Styles",
+    "team": "Washington Commanders",
+    "position": "Linebacker",
+    "season": 2026
+  },
+  "content": {
+    "college": "Ohio State",
+    "draft": "2026, round 1, pick 7",
+    "fun_facts": [
+      "Sonny Styles is from Pickerington, Ohio, and played football at Pickerington Central High School.",
+      "Sonny Styles began college as a safety before switching to linebacker in 2024.",
+      "In the season before his 2025 senior year, Sonny Styles helped Ohio State win the national championship while recording 100 tackles, six sacks, and a forced fumble.",
+      "Sonny Styles was named a First-Team All-American and an All-Big Ten selection.",
+      "At the NFL combine, Sonny Styles leaped 43\u00bd inches in the vertical jump\u2014the highest mark since 2003 for a player at least 6-foot-4 tall."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "ESPN\u2019s player biography identifies Ohio State as Sonny Styles\u2019s college.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/5081807/sonny-styles",
+          "excerpts": [
+            "College [Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes)"
+          ],
+          "title": "Sonny Styles Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The player biography lists his 2026 draft information as round 1, pick 7 for Washington.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/5081807/sonny-styles",
+          "excerpts": [
+            "Draft Info 2026: Rd 1, Pk 7 (WSH)"
+          ],
+          "title": "Sonny Styles Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages support the hometown and high-school detail, his move from safety to linebacker, his championship-season production and honors, and his notable combine vertical jump.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/recruiting/football/story/_/id/32621142/safety-sonny-styles-no-9-prospect-class-2023-commits-ohio-s",
+          "excerpts": [
+            "Styles is a 6-foot-4, 215-pound safety from Pickerington (Ohio) Central High School and is the [No."
+          ],
+          "title": "Safety Sonny Styles, No. 9 prospect in class of 2023, commits to Ohio State - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/sonny-styles-commanders-no-7-overall-pick-2026-nfl-draft",
+          "excerpts": [
+            "Styles began his career in Columbus as a safety before switching to linebacker in the spring of 2024. In his first year playing the position full time, he started all 16 games for Ohio State en route to a national championship."
+          ],
+          "title": "2026 NFL Draft: Commanders select Ohio State LB Sonny Styles with No. 7 overall pick | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.commanders.com/news/commanders-select-sonny-styles-no-7-overall",
+          "excerpts": [
+            "A First-Team All-American and All-Big Ten selection, Styles (6-foot-5, 244 pounds) was a key piece of the best defense in college football last season. In his senior season in 2025, he earned at least an 87 from Pro Football Focus in run game, tackling (he had an FBS-best 92.2) and coverage. ..."
+          ],
+          "title": "Commanders select LB Sonny Styles No. 7 overall"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/48084357/2026-nfl-combine-superlatives-fernando-mendoza-sonny-styles-taylen-green",
+          "excerpts": [
+            "Styles, a linebacker from [Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes) , led three of Day 1's drills, highlighted by a 43\u00bd-inch vertical jump -- the highest by any player 6-foot-4 or taller since 2003, per NFL Network."
+          ],
+          "title": "2026 NFL combine superlatives led by Fernando Mendoza, Sonny Styles, Taylen Green - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The recruiting profile describes Sonny Styles as a safety from Pickerington Central High School in Ohio.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/recruiting/football/story/_/id/32621142/safety-sonny-styles-no-9-prospect-class-2023-commits-ohio-s",
+          "excerpts": [
+            "Styles is a 6-foot-4, 215-pound safety from Pickerington (Ohio) Central High School and is the [No."
+          ],
+          "title": "Safety Sonny Styles, No. 9 prospect in class of 2023, commits to Ohio State - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The NFL account says Sonny Styles started in Columbus as a safety and switched to linebacker in spring 2024.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/sonny-styles-commanders-no-7-overall-pick-2026-nfl-draft",
+          "excerpts": [
+            "Styles began his career in Columbus as a safety before switching to linebacker in the spring of 2024."
+          ],
+          "title": "2026 NFL Draft: Commanders select Ohio State LB Sonny Styles with No. 7 overall pick | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The Commanders report describes his senior 2025 season and states that the preceding year Ohio State won the national championship as he tallied 100 tackles, six sacks, and a forced fumble.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/commanders-select-sonny-styles-no-7-overall",
+          "excerpts": [
+            "In his senior season in 2025, he earned at least an 87 from Pro Football Focus in run game, tackling (he had an FBS-best 92.2) and coverage. ..."
+          ],
+          "title": "Commanders select LB Sonny Styles No. 7 overall"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The Commanders report identifies Sonny Styles as a First-Team All-American and All-Big Ten selection.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/commanders-select-sonny-styles-no-7-overall",
+          "excerpts": [
+            "A First-Team All-American and All-Big Ten selection, Styles (6-foot-5, 244 pounds) was a key piece of the best defense in college football last season. In his senior season in 2025, he earned at least an 87 from Pro Football Focus in run game, tackling (he had an FBS-best 92.2) and coverage."
+          ],
+          "title": "Commanders select LB Sonny Styles No. 7 overall"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "ESPN reports his 43\u00bd-inch vertical jump and says it was the highest since 2003 among players 6-foot-4 or taller.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/48084357/2026-nfl-combine-superlatives-fernando-mendoza-sonny-styles-taylen-green",
+          "excerpts": [
+            "Styles, a linebacker from [Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes) , led three of Day 1's drills, highlighted by a 43\u00bd-inch vertical jump -- the highest by any player 6-foot-4 or taller since 2003, per NFL Network."
+          ],
+          "title": "2026 NFL combine superlatives led by Fernando Mendoza, Sonny Styles, Taylen Green - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "draft",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

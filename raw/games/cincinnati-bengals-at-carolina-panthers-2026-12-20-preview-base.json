@@ -1,0 +1,367 @@
+{
+  "run_id": "trun_1714e31eeb204d3289e3cefa92381137",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 109.9,
+  "input": {
+    "away_team": "Cincinnati Bengals",
+    "home_team": "Carolina Panthers",
+    "game_date": "2026-12-20",
+    "season": 2026,
+    "week": 15
+  },
+  "content": {
+    "game_was_played": false,
+    "away_team": "Cincinnati Bengals",
+    "home_team": "Carolina Panthers",
+    "away_record": "9-4",
+    "home_record": "7-6",
+    "players_to_watch": [
+      {
+        "name": "Joe Burrow",
+        "team": "Cincinnati Bengals",
+        "stat_line": "3,759 passing yards, 30 passing TD"
+      },
+      {
+        "name": "Bryce Young",
+        "team": "Carolina Panthers",
+        "stat_line": "3,522 passing yards, 26 passing TD"
+      }
+    ],
+    "matchup_notes": [
+      "Cincinnati beat Kansas City 30-20 on Dec. 13 and, after the win, took a half-game lead in the AFC North.",
+      "Carolina beat New Orleans 52-35 on Dec. 13, matching the franchise single-game scoring record after scoring on all six red-zone trips.",
+      "The Panthers maintained a two-game lead over Tampa Bay in the NFC South."
+    ],
+    "storyline": "This is a matchup between division leaders: Cincinnati entered at 9-4 atop the AFC North, while Carolina entered at 7-6 atop the NFC South with a two-game cushion over Tampa Bay."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official Week 15 schedule lists Cincinnati at Carolina for Sunday, December 20, and the pregame listing gives the same upcoming date. Since today is December 15, the scheduled game has not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "* [Bengals at Panthers, Sunday, December 20th, 1:00 PM, FOX](https://www.nfl.com/games/bengals-at-panthers-2026-reg-15)",
+            "  LOCAL",
+            "  Cincinnati Bengals Team Logo BENGALS",
+            "  Carolina Panthers Team Logo PANTHERS"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        },
+        {
+          "url": "https://www.espn.com/nfl/preview/_/gameId/401873129",
+          "excerpts": [
+            "[Cincinnati Bengals Bengals CIN](https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals)",
+            "9-4 , 4-3 Away",
+            "Dec 20",
+            "6:00 PM",
+            "Fox",
+            "[](https://www.espn.com/nfl/team/_/name/car/carolina-panthers)",
+            "[Carolina Panthers Panthers CAR](https://www.espn.com/nfl/team/_/name/car/carolina-panthers)",
+            "7-6 , 3-3 Home",
+            "## Cincinnati Bengals @ Carolina Panthers"
+          ],
+          "title": "Bengals vs. Panthers (Dec 20, 2026) Pregame - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The pregame listing identifies the visiting team as the Cincinnati Bengals.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/preview/_/gameId/401873129",
+          "excerpts": [
+            "[Cincinnati Bengals Bengals CIN](https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals)",
+            "9-4 , 4-3 Away"
+          ],
+          "title": "Bengals vs. Panthers (Dec 20, 2026) Pregame - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The pregame listing names Carolina as the home team, and the official schedule labels the fixture Bengals at Panthers.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/preview/_/gameId/401873129",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/car/carolina-panthers)",
+            "[Carolina Panthers Panthers CAR](https://www.espn.com/nfl/team/_/name/car/carolina-panthers)",
+            "7-6 , 3-3 Home",
+            "## Cincinnati Bengals @ Carolina Panthers"
+          ],
+          "title": "Bengals vs. Panthers (Dec 20, 2026) Pregame - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "* [Bengals at Panthers, Sunday, December 20th, 1:00 PM, FOX](https://www.nfl.com/games/bengals-at-panthers-2026-reg-15)",
+            "  LOCAL",
+            "  Cincinnati Bengals Team Logo BENGALS",
+            "  Carolina Panthers Team Logo PANTHERS"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record",
+      "reasoning": "The Bengals\u2019 pregame listing gives their current record as 9-4 before the scheduled game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/preview/_/gameId/401873129",
+          "excerpts": [
+            "[Cincinnati Bengals Bengals CIN](https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals)",
+            "9-4 , 4-3 Away"
+          ],
+          "title": "Bengals vs. Panthers (Dec 20, 2026) Pregame - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The Panthers\u2019 pregame listing gives their current record as 7-6 before the scheduled game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/preview/_/gameId/401873129",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/car/carolina-panthers)",
+            "[Carolina Panthers Panthers CAR](https://www.espn.com/nfl/team/_/name/car/carolina-panthers)",
+            "7-6 , 3-3 Home"
+          ],
+          "title": "Bengals vs. Panthers (Dec 20, 2026) Pregame - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The current-season team leader listings name Joe Burrow and Bryce Young and show their respective passing-yard and touchdown totals.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
+          "excerpts": [
+            "### 2026 Team Leaders",
+            "* Offense",
+            "* Defense",
+            "[## Passing Yards headshot fallback image ### Joe Burrow QB #9 3,759 TD 30 QBR 74\\.4](https://www.espn.com/nfl/player/_/id/3915511/joe-burrow)"
+          ],
+          "title": "Cincinnati Bengals Scores, Stats and Highlights - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers",
+          "excerpts": [
+            "### 2026 Team Leaders",
+            "* Offense",
+            "* Defense",
+            "[## Passing Yards Bryce Young ### Bryce Young QB #9 3,522 TD 26 QBR 58.9](https://www.espn.com/nfl/player/_/id/4685720/bryce-young)",
+            "[## Rushing Yards Chuba Hubbard ### Chuba Hubbard RB #30 1,254 CAR 255 TD 15](https://www.espn.com/nfl/player/_/id/4241416/chuba-hubbard)"
+          ],
+          "title": "Carolina Panthers Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The Bengals recap reports the 30-20 Chiefs win and half-game AFC North lead; the Panthers recap reports the 52-35 Saints win, the six-for-six red-zone finish, the franchise scoring mark, and the maintained two-game NFC South lead.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873119",
+          "excerpts": [
+            "[Bryan Cook](http://www.espn.com/nfl/player/_/id/4247726/bryan-cook) had a [game-saving interception](https://x.com/NFL/status/2132216734157541617?a=GuY8TPMAGQiJi0phqRY&s=20) in the end zone during the fourth quarter and Dexter Lawrence scored his first touchdown in the final seconds of the game as the Bengals defeated the Chiefs 30-20 Sunday in a pivotal AFC matchup.",
+            "\u201cWe made some big moves in the offseason and those guys just keep making plays for us. That\u2019s what you expect from guys like that,\u201d said Burrow, who passed for 217 yards and had a rushing score. \u201cDex stepped up big and Bryan Cook obviously made the big play at the end to really seal it. I know guys are still striving to be better.\u201d",
+            "Cincinnati's defense and sputtering run game took the brunt of criticism after last week's 27-10 loss at Cleveland, but both came up big as the Bengals (9-4) bounced back and took a half-game lead in the AFC North."
+          ],
+          "title": "Bengals 30-20 Chiefs (Dec 13, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873115",
+          "excerpts": [
+            "Young handed the ball off 31 times on Sunday to Hubbard, who finished with 174 yards rushing and [three touchdowns](https://x.com/Panthers/status/2132185893674897538?a=AMFOqK--NZG0Kp-dZUk8&s=20) as the [Carolina Panthers](http://www.espn.com/nfl/team/_/name/car/carolina-panthers) rolled to a 52-35 win over the [New Orleans Saints](http://www.espn.com/nfl/team/_/name/no/new-orleans-saints) .",
+            "Hubbard has amassed a career-high 1,254 yards on the ground and 17 total touchdowns this season, tied for [third most in team history](https://apnews.com/article/panthers-chuba-hubbard-88f62b99266ddbbdfc47f8a37b895be7) with four games left. He has combined for 799 yards from scrimmage and 10 TDs in the last five games, four of which have been wins.",
+            "\u201cI have said it since the beginning of the year, we have one of the best O-lines in the league,\u201d Hubbard said. \u201cThose guys work extremely hard and the tight ends block their (butts) off \u2014 and the receivers too. We have so many selfless guys and that is the identity of our team.\u201d",
+            "Young did his part, too.",
+            "The No. 1 pick in the 2023 NFL draft threw for 312 yards and a [career-high four touchdowns](https://x.com/Panthers/status/2132204937039720910?a=8UUxhXDgg6HZ-ZXUPTU&s=20) as the Panthers (7-6) scored on all six trips to the red zone and matched the franchise's single-game scoring record.",
+            "The last time the Panthers scored 52 points, Young was 1 year old.",
+            "Young now has a career-high 26 touchdown passes.",
+            "[Tommy Tremble](http://www.espn.com/nfl/player/_/id/4372780/tommy-tremble) had five receptions for 87 yards and two touchdowns and [Tetairoa McMillan](http://www.espn.com/nfl/player/_/id/4685472/tetairoa-mcmillan) added five catches for 71 yards and a TD. [Jalen Coker](http://www.espn.com/nfl/player/_/id/4695883/jalen-coker) chipped in with eight catches for 90 yards for Carolina, which finished with 499 yards of offense and 29 first downs.",
+            "\u201cThey had the run game and pass game going,\u201d Saints coach Kellen Moore said.",
+            "It turned out to be an important win for the Panthers, allowing them to maintain a two-game lead in the NFC South over Tampa Bay, which pulled out a [33-32 win over Baltimore](https://apnews.com/article/ravens-buccaneers-score-605f532394186891ecf87d22e7967c7e) on the final play of the game."
+          ],
+          "title": "Panthers 52-35 Saints (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The standings identify Cincinnati and Carolina as divisional leaders at 9-4 and 7-6, respectively. The game recaps explain the Bengals\u2019 half-game lead and Carolina\u2019s two-game advantage over Tampa Bay, making their divisional positions the relevant context.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/preview/_/gameId/401873129",
+          "excerpts": [
+            "|AFC North |W |L |T |PCT |PF |PA |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+            "|[Cincinnati](https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals) |9 |4 |0 |.692 |357 |271 |",
+            "|[Pittsburgh](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) |8 |4 |0 |.667 |254 |216 |",
+            "|[Cleveland](https://www.espn.com/nfl/team/_/name/cle/cleveland-browns) |8 |5 |0 |.615 |255 |259 |",
+            "|[Baltimore](https://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) |4 |9 |0 |.308 |297 |353 |",
+            "National Football Conference",
+            "|NFC South |W |L |T |PCT |PF |PA |",
+            "|[Carolina](https://www.espn.com/nfl/team/_/name/car/carolina-panthers) |7 |6 |0 |.538 |361 |354 |",
+            "|[Tampa Bay](https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) |5 |8 |0 |.385 |296 |291 |"
+          ],
+          "title": "Bengals vs. Panthers (Dec 20, 2026) Pregame - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873119",
+          "excerpts": [
+            "[Bryan Cook](http://www.espn.com/nfl/player/_/id/4247726/bryan-cook) had a [game-saving interception](https://x.com/NFL/status/2132216734157541617?a=GuY8TPMAGQiJi0phqRY&s=20) in the end zone during the fourth quarter and Dexter Lawrence scored his first touchdown in the final seconds of the game as the Bengals defeated the Chiefs 30-20 Sunday in a pivotal AFC matchup.",
+            "\u201cWe made some big moves in the offseason and those guys just keep making plays for us. That\u2019s what you expect from guys like that,\u201d said Burrow, who passed for 217 yards and had a rushing score. \u201cDex stepped up big and Bryan Cook obviously made the big play at the end to really seal it. I know guys are still striving to be better.\u201d",
+            "Cincinnati's defense and sputtering run game took the brunt of criticism after last week's 27-10 loss at Cleveland, but both came up big as the Bengals (9-4) bounced back and took a half-game lead in the AFC North."
+          ],
+          "title": "Bengals 30-20 Chiefs (Dec 13, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873115",
+          "excerpts": [
+            "It turned out to be an important win for the Panthers, allowing them to maintain a two-game lead in the NFC South over Tampa Bay, which pulled out a [33-32 win over Baltimore](https://apnews.com/article/ravens-buccaneers-score-605f532394186891ecf87d22e7967c7e) on the final play of the game."
+          ],
+          "title": "Panthers 52-35 Saints (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The Cincinnati team leaders list identifies Joe Burrow and gives 3,759 passing yards and 30 touchdowns for 2026.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals",
+          "excerpts": [
+            "### 2026 Team Leaders",
+            "* Offense",
+            "* Defense",
+            "[## Passing Yards headshot fallback image ### Joe Burrow QB #9 3,759 TD 30 QBR 74\\.4](https://www.espn.com/nfl/player/_/id/3915511/joe-burrow)"
+          ],
+          "title": "Cincinnati Bengals Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The Carolina team leaders list identifies Bryce Young and gives 3,522 passing yards and 26 touchdowns for 2026.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/car/carolina-panthers",
+          "excerpts": [
+            "### 2026 Team Leaders",
+            "* Offense",
+            "* Defense",
+            "[## Passing Yards Bryce Young ### Bryce Young QB #9 3,522 TD 26 QBR 58.9](https://www.espn.com/nfl/player/_/id/4685720/bryce-young)",
+            "[## Rushing Yards Chuba Hubbard ### Chuba Hubbard RB #30 1,254 CAR 255 TD 15](https://www.espn.com/nfl/player/_/id/4241416/chuba-hubbard)"
+          ],
+          "title": "Carolina Panthers Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The recap states Cincinnati defeated Kansas City 30-20 and that the Bengals took a half-game lead in the AFC North.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873119",
+          "excerpts": [
+            "[Bryan Cook](http://www.espn.com/nfl/player/_/id/4247726/bryan-cook) had a [game-saving interception](https://x.com/NFL/status/2132216734157541617?a=GuY8TPMAGQiJi0phqRY&s=20) in the end zone during the fourth quarter and Dexter Lawrence scored his first touchdown in the final seconds of the game as the Bengals defeated the Chiefs 30-20 Sunday in a pivotal AFC matchup.",
+            "\u201cWe made some big moves in the offseason and those guys just keep making plays for us. That\u2019s what you expect from guys like that,\u201d said Burrow, who passed for 217 yards and had a rushing score. \u201cDex stepped up big and Bryan Cook obviously made the big play at the end to really seal it. I know guys are still striving to be better.\u201d",
+            "Cincinnati's defense and sputtering run game took the brunt of criticism after last week's 27-10 loss at Cleveland, but both came up big as the Bengals (9-4) bounced back and took a half-game lead in the AFC North."
+          ],
+          "title": "Bengals 30-20 Chiefs (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The recap records Carolina\u2019s 52-35 win, six successful red-zone trips, and the franchise single-game scoring record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873115",
+          "excerpts": [
+            "Young handed the ball off 31 times on Sunday to Hubbard, who finished with 174 yards rushing and [three touchdowns](https://x.com/Panthers/status/2132185893674897538?a=AMFOqK--NZG0Kp-dZUk8&s=20) as the [Carolina Panthers](http://www.espn.com/nfl/team/_/name/car/carolina-panthers) rolled to a 52-35 win over the [New Orleans Saints](http://www.espn.com/nfl/team/_/name/no/new-orleans-saints) .",
+            "Hubbard has amassed a career-high 1,254 yards on the ground and 17 total touchdowns this season, tied for [third most in team history](https://apnews.com/article/panthers-chuba-hubbard-88f62b99266ddbbdfc47f8a37b895be7) with four games left. He has combined for 799 yards from scrimmage and 10 TDs in the last five games, four of which have been wins.",
+            "\u201cI have said it since the beginning of the year, we have one of the best O-lines in the league,\u201d Hubbard said. \u201cThose guys work extremely hard and the tight ends block their (butts) off \u2014 and the receivers too. We have so many selfless guys and that is the identity of our team.\u201d",
+            "Young did his part, too.",
+            "The No. 1 pick in the 2023 NFL draft threw for 312 yards and a [career-high four touchdowns](https://x.com/Panthers/status/2132204937039720910?a=8UUxhXDgg6HZ-ZXUPTU&s=20) as the Panthers (7-6) scored on all six trips to the red zone and matched the franchise's single-game scoring record.",
+            "The last time the Panthers scored 52 points, Young was 1 year old.",
+            "Young now has a career-high 26 touchdown passes.",
+            "[Tommy Tremble](http://www.espn.com/nfl/player/_/id/4372780/tommy-tremble) had five receptions for 87 yards and two touchdowns and [Tetairoa McMillan](http://www.espn.com/nfl/player/_/id/4685472/tetairoa-mcmillan) added five catches for 71 yards and a TD. [Jalen Coker](http://www.espn.com/nfl/player/_/id/4695883/jalen-coker) chipped in with eight catches for 90 yards for Carolina, which finished with 499 yards of offense and 29 first downs.",
+            "\u201cThey had the run game and pass game going,\u201d Saints coach Kellen Moore said.",
+            "It turned out to be an important win for the Panthers, allowing them to maintain a two-game lead in the NFC South over Tampa Bay, which pulled out a [33-32 win over Baltimore](https://apnews.com/article/ravens-buccaneers-score-605f532394186891ecf87d22e7967c7e) on the final play of the game."
+          ],
+          "title": "Panthers 52-35 Saints (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The recap explicitly says the Panthers\u2019 win maintained a two-game lead over Tampa Bay in the NFC South.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873115",
+          "excerpts": [
+            "It turned out to be an important win for the Panthers, allowing them to maintain a two-game lead in the NFC South over Tampa Bay, which pulled out a [33-32 win over Baltimore](https://apnews.com/article/ravens-buccaneers-score-605f532394186891ecf87d22e7967c7e) on the final play of the game."
+          ],
+          "title": "Panthers 52-35 Saints (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record",
+      "home_record",
+      "matchup_notes",
+      "matchup_notes.0",
+      "matchup_notes.1",
+      "matchup_notes.2",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Can the Bengals and Panthers keep their passes flying? The 9-4 Bengals face the 7-6 Panthers. Joe Burrow has 3,759 passing yards and 30 passing TDs. Bryce Young has 3,522 passing yards and 26 passing TDs. Both teams are perched atop their divisions! Kickoff is Sunday, Dec 20, in North Carolina.",
+    "big_words": [
+      {
+        "word": "perched",
+        "definition": "Sitting high up on something.",
+        "example": "Leo perched on a log by the campfire."
+      }
+    ],
+    "opener": "Start with a short question a fan might ask about this game.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1033,
+        "output": 268
+      }
+    ]
+  }
+}

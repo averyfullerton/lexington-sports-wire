@@ -1,0 +1,176 @@
+{
+  "run_id": "trun_415f3f698c1f435bb3ec4a9fa5b9201c",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 54.3,
+  "input": {
+    "player": "Quez Watkins",
+    "team": "Indianapolis Colts",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "college": "Southern Miss",
+    "draft": "2020, round 6, pick 200",
+    "fun_facts": [
+      "Quez Watkins was born in Athens, Alabama.",
+      "At the 2020 NFL Scouting Combine, Quez Watkins ran the 40-yard dash in 4.35 seconds, one of the fastest times listed.",
+      "In a 2019 game against Troy, Quez Watkins caught seven passes for 209 yards and two touchdowns.",
+      "Quez Watkins had a 91-yard reception for the Eagles in 2021.",
+      "One nickname listed for Quez Watkins is \u201cFast Batman.\u201d"
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "ESPN identifies Southern Miss as Quez Watkins\u2019s college, which supports the college answer.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4050373/quez-watkins",
+          "excerpts": [
+            "College [Southern Miss](https://www.espn.com/college-football/team/_/id/2572/southern-miss-golden-eagles)"
+          ],
+          "title": "Quez Watkins Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The 2020 NFL Draft tracker identifies Quez Watkins at overall pick 200 in the sixth-round listing.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/draft/tracker/2020/rounds/6",
+          "excerpts": [
+            "PICK 21 (200) TEAMEagles PLAYER QUEZ WATKINS WR SOUTHERN MISSISSIPPI R-JR Redshirt Junior"
+          ],
+          "title": "2020 NFL Draft Picks - Round 6 | NFL.com "
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages respectively give his birthplace, his 4.35-second combine time, his seven-catch/209-yard/two-touchdown game against Troy, his 91-yard reception, and the nickname \u201cFast Batman.\u201d",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4050373/quez-watkins",
+          "excerpts": [
+            "Birthplace Athens, AL"
+          ],
+          "title": "Quez Watkins Biography - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/top-10-40-yard-dash-times-from-the-2020-combine-0ap3000001104865",
+          "excerpts": [
+            "After Ruggs and Guidry, the rest of the top 10 fastest players at the combine were as follows: \\*\\*\u00bb \\*\\*WR Quez Watkins: 4.35 \\*\\*\u00bb \\*\\*DB L'Jarius Sneed: 4.37"
+          ],
+          "title": "Top 10 40-yard dash times from the 2020 combine | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "http://www.espn.com/college-football/game?gameId=401114260",
+          "excerpts": [
+            "Receiving Yards [209 Q. Watkins WR 7 REC, 2 TD 209](http://www.espn.com/college-football/player/_/id/4050373/quez-watkins) Receiving Yards"
+          ],
+          "title": "Southern Mississippi 47-42 Troy (Sep 14, 2019) Final Score - ESPN"
+        },
+        {
+          "url": "https://amp.nfl.com/news/eagles-wr-quez-watkins-loved-trade-for-a-j-brown-my-role-is-not-going-to-change-",
+          "excerpts": [
+            "A number of traits Watkins has in his favor are his newfound versatility and ability to play in the slot, and his speed. Watkins, as evidenced by his 91-yard reception last season against the San Francisco 49ers, has big-play ability and might well be the fastest among the Eagles WR corps."
+          ],
+          "title": "Eagles WR Quez Watkins 'loved' trade for A.J. Brown: 'My role is not going to change -- I'm going to continue to do what I do'"
+        },
+        {
+          "url": "https://www.pro-football-reference.com/players/W/WatkQu00.htm",
+          "excerpts": [
+            "What are Quez Watkins' nicknames? Fast Batman is a nickname for Quez Watkins."
+          ],
+          "title": "Quez Watkins Stats, Height, Weight, Position, Draft, College | Pro-Football-Reference.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "ESPN lists Athens, Alabama as Quez Watkins\u2019s birthplace.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4050373/quez-watkins",
+          "excerpts": [
+            "Birthplace Athens, AL"
+          ],
+          "title": "Quez Watkins Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "NFL.com lists Quez Watkins with a 4.35-second 40-yard dash among the fastest 2020 combine times.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/top-10-40-yard-dash-times-from-the-2020-combine-0ap3000001104865",
+          "excerpts": [
+            "After Ruggs and Guidry, the rest of the top 10 fastest players at the combine were as follows: \\*\\*\u00bb \\*\\*WR Quez Watkins: 4.35 \\*\\*\u00bb \\*\\*DB L'Jarius Sneed: 4.37"
+          ],
+          "title": "Top 10 40-yard dash times from the 2020 combine | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "ESPN\u2019s game listing against Troy records Watkins with 209 receiving yards, seven catches, and two touchdowns.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-football/game?gameId=401114260",
+          "excerpts": [
+            "Receiving Yards [209 Q. Watkins WR 7 REC, 2 TD 209](http://www.espn.com/college-football/player/_/id/4050373/quez-watkins) Receiving Yards"
+          ],
+          "title": "Southern Mississippi 47-42 Troy (Sep 14, 2019) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "NFL.com points to Watkins\u2019s 91-yard reception during the 2021 season.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/news/eagles-wr-quez-watkins-loved-trade-for-a-j-brown-my-role-is-not-going-to-change-",
+          "excerpts": [
+            "A number of traits Watkins has in his favor are his newfound versatility and ability to play in the slot, and his speed. Watkins, as evidenced by his 91-yard reception last season against the San Francisco 49ers, has big-play ability and might well be the fastest among the Eagles WR corps."
+          ],
+          "title": "Eagles WR Quez Watkins 'loved' trade for A.J. Brown: 'My role is not going to change -- I'm going to continue to do what I do'"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "Pro-Football-Reference identifies \u201cFast Batman\u201d as a nickname for Quez Watkins.",
+      "citations": [
+        {
+          "url": "https://www.pro-football-reference.com/players/W/WatkQu00.htm",
+          "excerpts": [
+            "What are Quez Watkins' nicknames? Fast Batman is a nickname for Quez Watkins."
+          ],
+          "title": "Quez Watkins Stats, Height, Weight, Position, Draft, College | Pro-Football-Reference.com"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.2",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "run_id": "trun_415f3f698c1f435b8ef147ec915d407d",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 62.6,
+  "input": {
+    "player": "Jakobi Meyers",
+    "team": "Jacksonville Jaguars",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "college": "North Carolina State University",
+    "draft": "Undrafted",
+    "fun_facts": [
+      "Jakobi Meyers is a Lithonia, Georgia native.",
+      "At NC State, Jakobi Meyers switched from quarterback to wide receiver and finished with 168 catches, 1,932 yards, and nine touchdowns.",
+      "Jakobi Meyers set NC State\u2019s single-season receptions record with 92 catches for 1,047 yards.",
+      "Jakobi Meyers earned a degree in sports management and minored in business administration.",
+      "Jakobi Meyers has also thrown three NFL touchdown passes, completing six of seven passes for 100 yards."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The Jaguars\u2019 biography states that Meyers played collegiately at North Carolina State University from 2015 through 2018.",
+      "citations": [
+        {
+          "url": "http://www.jaguars.com/news/k000227-roster-moves-jaguars-extend-wr-jakobi-meyers",
+          "excerpts": [
+            "The Lithonia, Ga. native played collegiately at North Carolina State University from 2015-18 where he transitioned from quarterback to wide receiver. Meyers registered 168 receptions for 1,932 yards and nine touchdowns with the Wolfpack."
+          ],
+          "title": "Jaguars, WR Jakobi Meyers Agree to Terms on Contract Extension"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The Jaguars state that Meyers entered the NFL in 2019 as an undrafted free agent, so he was not selected in the NFL draft.",
+      "citations": [
+        {
+          "url": "http://www.jaguars.com/news/k000227-roster-moves-jaguars-extend-wr-jakobi-meyers",
+          "excerpts": [
+            "Meyers originally entered the NFL in 2019 as an undrafted free agent with the New England Patriots, where he spent four seasons (2019-22) before joining the Las Vegas Raiders (2023-25) in free agency. His career totals include 453 receptions for 5,299 yards and 23 touchdowns in 104 games (80 starts). He also has totaled 15 carries for 66 yards and two touchdowns and completed six-of-seven passes for 100 yards and three touchdowns."
+          ],
+          "title": "Jaguars, WR Jakobi Meyers Agree to Terms on Contract Extension"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The Jaguars biography identifies Meyers as a Lithonia native, describes his move from quarterback to receiver and his Wolfpack statistics, and gives his NFL passing totals. The Associated Press report supplies the NC State single-season receptions record and his degree and minor.",
+      "citations": [
+        {
+          "url": "http://www.jaguars.com/news/k000227-roster-moves-jaguars-extend-wr-jakobi-meyers",
+          "excerpts": [
+            "The Lithonia, Ga. native played collegiately at North Carolina State University from 2015-18 where he transitioned from quarterback to wide receiver. Meyers registered 168 receptions for 1,932 yards and nine touchdowns with the Wolfpack.",
+            "Meyers originally entered the NFL in 2019 as an undrafted free agent with the New England Patriots, where he spent four seasons (2019-22) before joining the Las Vegas Raiders (2023-25) in free agency. His career totals include 453 receptions for 5,299 yards and 23 touchdowns in 104 games (80 starts). He also has totaled 15 carries for 66 yards and two touchdowns and completed six-of-seven passes for 100 yards and three touchdowns."
+          ],
+          "title": "Jaguars, WR Jakobi Meyers Agree to Terms on Contract Extension"
+        },
+        {
+          "url": "https://www.espn.com/nfl/draft2019/story/_/id/25662471/nc-state-wolfpack-wr-jakobi-meyers-skipping-final-season-enter-nfl-draft",
+          "excerpts": [
+            "The school announced the redshirt junior's decision on Tuesday, less than 24 hours after the Wolfpack lost to Texas A&M in the Gator Bowl. Meyers came to N.C. State as a quarterback but moved to receiver and set a single-season school receptions record with 92 catches for 1,047 yards this year.",
+            "Meyers earned his degree last month in sports management with a minor in business administration. Coach Dave Doeren says in a statement it's been \"a joy to coach Jakobi and watch him mature as a player and a person.\"",
+            "Meyers finished with 168 career catches for fifth in school history. He had three catches for 19 yards in his college finale against the Aggies."
+          ],
+          "title": "NC State Wolfpack WR Jakobi Meyers skipping final season to enter NFL draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The Jaguars biography identifies Jakobi Meyers as a Lithonia, Georgia native.",
+      "citations": [
+        {
+          "url": "http://www.jaguars.com/news/k000227-roster-moves-jaguars-extend-wr-jakobi-meyers",
+          "excerpts": [
+            "The Lithonia, Ga. native played collegiately at North Carolina State University from 2015-18 where he transitioned from quarterback to wide receiver. Meyers registered 168 receptions for 1,932 yards and nine touchdowns with the Wolfpack."
+          ],
+          "title": "Jaguars, WR Jakobi Meyers Agree to Terms on Contract Extension"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The Jaguars biography says Meyers transitioned from quarterback to wide receiver at North Carolina State and records his 168 catches, 1,932 yards, and nine touchdowns there.",
+      "citations": [
+        {
+          "url": "http://www.jaguars.com/news/k000227-roster-moves-jaguars-extend-wr-jakobi-meyers",
+          "excerpts": [
+            "The Lithonia, Ga. native played collegiately at North Carolina State University from 2015-18 where he transitioned from quarterback to wide receiver. Meyers registered 168 receptions for 1,932 yards and nine touchdowns with the Wolfpack."
+          ],
+          "title": "Jaguars, WR Jakobi Meyers Agree to Terms on Contract Extension"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The report says Meyers set a single-season school receptions record with 92 catches for 1,047 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/draft2019/story/_/id/25662471/nc-state-wolfpack-wr-jakobi-meyers-skipping-final-season-enter-nfl-draft",
+          "excerpts": [
+            "The school announced the redshirt junior's decision on Tuesday, less than 24 hours after the Wolfpack lost to Texas A&M in the Gator Bowl. Meyers came to N.C. State as a quarterback but moved to receiver and set a single-season school receptions record with 92 catches for 1,047 yards this year.",
+            "Meyers earned his degree last month in sports management with a minor in business administration. Coach Dave Doeren says in a statement it's been \"a joy to coach Jakobi and watch him mature as a player and a person.\"",
+            "Meyers finished with 168 career catches for fifth in school history. He had three catches for 19 yards in his college finale against the Aggies."
+          ],
+          "title": "NC State Wolfpack WR Jakobi Meyers skipping final season to enter NFL draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The report states that Meyers earned a degree in sports management and a minor in business administration.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/draft2019/story/_/id/25662471/nc-state-wolfpack-wr-jakobi-meyers-skipping-final-season-enter-nfl-draft",
+          "excerpts": [
+            "The school announced the redshirt junior's decision on Tuesday, less than 24 hours after the Wolfpack lost to Texas A&M in the Gator Bowl. Meyers came to N.C. State as a quarterback but moved to receiver and set a single-season school receptions record with 92 catches for 1,047 yards this year.",
+            "Meyers earned his degree last month in sports management with a minor in business administration. Coach Dave Doeren says in a statement it's been \"a joy to coach Jakobi and watch him mature as a player and a person.\"",
+            "Meyers finished with 168 career catches for fifth in school history. He had three catches for 19 yards in his college finale against the Aggies."
+          ],
+          "title": "NC State Wolfpack WR Jakobi Meyers skipping final season to enter NFL draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The Jaguars report says Meyers completed six of seven passes for 100 yards and three touchdowns during his NFL career.",
+      "citations": [
+        {
+          "url": "http://www.jaguars.com/news/k000227-roster-moves-jaguars-extend-wr-jakobi-meyers",
+          "excerpts": [
+            "Meyers originally entered the NFL in 2019 as an undrafted free agent with the New England Patriots, where he spent four seasons (2019-22) before joining the Las Vegas Raiders (2023-25) in free agency. His career totals include 453 receptions for 5,299 yards and 23 touchdowns in 104 games (80 starts). He also has totaled 15 carries for 66 yards and two touchdowns and completed six-of-seven passes for 100 yards and three touchdowns.",
+            "The Lithonia, Ga. native played collegiately at North Carolina State University from 2015-18 where he transitioned from quarterback to wide receiver. Meyers registered 168 receptions for 1,932 yards and nine touchdowns with the Wolfpack."
+          ],
+          "title": "Jaguars, WR Jakobi Meyers Agree to Terms on Contract Extension"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.2",
+      "fun_facts.3"
+    ],
+    "off_allowlist_citations": []
+  }
+}

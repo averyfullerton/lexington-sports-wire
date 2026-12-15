@@ -1,0 +1,166 @@
+{
+  "run_id": "trun_415f3f698c1f435bb1e3b0aeaad47ada",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 71.9,
+  "input": {
+    "player": "J.K. Dobbins",
+    "team": "Jacksonville Jaguars",
+    "position": "Running Back",
+    "season": 2026
+  },
+  "content": {
+    "college": "Ohio State",
+    "draft": "2020, round 2, pick 55",
+    "fun_facts": [
+      "J.K. Dobbins is from La Grange, Texas.",
+      "At Ohio State, J.K. Dobbins gained more than 1,000 rushing yards and earned All-Big Ten honors in each of his three seasons.",
+      "In 2019, J.K. Dobbins rushed for 2,003 yards, breaking Ohio State\u2019s single-season rushing record that had belonged to Eddie George.",
+      "J.K. Dobbins was a finalist for the Doak Walker Award, which honors college football\u2019s top running back.",
+      "J.K. Dobbins finished sixth in the 2019 Heisman Trophy voting and received two first-place votes."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The Jaguars\u2019 biographical account says he played collegiately at Ohio State, identifying the college he attended as a player.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/roster-moves-jaguars-sign-rb-j-k-dobbins",
+          "excerpts": [
+            "A native of La Grange, Texas, Dobbins played collegiately at Ohio State (2017-19). He rushed for over 1,000 yards and earned All-Big Ten honors all three years with the Buckeyes, including a 2,000-yard season in 2019 in which he scored 21 rushing touchdowns. Dobbins finished his career as the school's second-leading rusher all-time with 4,459 yards."
+          ],
+          "title": "Roster Moves: Jaguars Sign RB J.K. Dobbins"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The Jaguars state that Baltimore drafted him in the second round, 55th overall, in the 2020 NFL Draft.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/roster-moves-jaguars-sign-rb-j-k-dobbins",
+          "excerpts": [
+            "Dobbins was originally drafted by Baltimore in the second round (55th overall) of the 2020 NFL Draft. In 57 games (37 starts) with the Ravens (2020-23), Chargers (2024) and Broncos (2025-26), Dobbins has rushed for 3,348 yards and 28 touchdowns on 681 carries (4.9 avg.) and caught 78 passes for 398 yards and a touchdown. Dobbins' 4.9 yards per carry is the sixth best mark in the NFL since he entered the league in 2020 (min. 600 rushes). He has also appeared in four postseason contests (three starts) where he totaled 261 scrimmage yards and a pair of touchdowns."
+          ],
+          "title": "Roster Moves: Jaguars Sign RB J.K. Dobbins"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The Jaguars biography gives his hometown and three-year Ohio State achievement; ESPN reports his 2019 school rushing record, Doak Walker finalist status, and Heisman voting result.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/roster-moves-jaguars-sign-rb-j-k-dobbins",
+          "excerpts": [
+            "A native of La Grange, Texas, Dobbins played collegiately at Ohio State (2017-19). He rushed for over 1,000 yards and earned All-Big Ten honors all three years with the Buckeyes, including a 2,000-yard season in 2019 in which he scored 21 rushing touchdowns. Dobbins finished his career as the school's second-leading rusher all-time with 4,459 yards."
+          ],
+          "title": "Roster Moves: Jaguars Sign RB J.K. Dobbins"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/28385221/jk-dobbins-breaks-ohio-state-season-rushing-record",
+          "excerpts": [
+            "GLENDALE, Ariz. -- [J.K. Dobbins](http://www.espn.com/college-football/player/_/id/4241985/jk-dobbins) ran for 174 yards Saturday night to break Eddie George's [Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes) school record for most rushing yards in a season, though the Buckeyes lost to [Clemson](https://www.espn.com/college-football/team/_/id/228/clemson-tigers) 29-23 in the College Football Playoff semifinal at the PlayStation Fiesta Bowl.",
+            "George rushed for 1,927 yards during his Heisman Trophy-winning 1995 season. Dobbins, a 5-10, 217-pound junior, romped for 141 yards in the first quarter to break the record and finished the season with 2,003 career yards."
+          ],
+          "title": "J.K. Dobbins breaks Ohio State season rushing record - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/28397743/ohio-state-single-season-top-rusher-jk-dobbins-says-entering-draft",
+          "excerpts": [
+            "Dobbins, a finalist for the Doak Walker Award, is ESPN NFL draft analyst Mel Kiper Jr.'s No. 3-ranked draft-eligible running back and the No. 24-ranked overall player according to Scouts Inc.",
+            "Dobbins rushed for an Ohio State-record 2,003 yards this season, including 174 yards against Clemson on Saturday in the College Football Playoff semifinal loss to Clemson. He finished No. 6 in the Heisman Trophy voting and picked up two first-place votes.",
+            "A native of La Grange, Texas, Dobbins cracked 1,000 yards rushing in each of his three seasons with the Buckeyes and finished his career with 4,459 yards on the ground."
+          ],
+          "title": "Ohio State's single-season top rusher J.K. Dobbins says he's entering draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The Jaguars describe Dobbins as a native of La Grange, Texas.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/roster-moves-jaguars-sign-rb-j-k-dobbins",
+          "excerpts": [
+            "A native of La Grange, Texas, Dobbins played collegiately at Ohio State (2017-19). He rushed for over 1,000 yards and earned All-Big Ten honors all three years with the Buckeyes, including a 2,000-yard season in 2019 in which he scored 21 rushing touchdowns. Dobbins finished his career as the school's second-leading rusher all-time with 4,459 yards."
+          ],
+          "title": "Roster Moves: Jaguars Sign RB J.K. Dobbins"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The Jaguars state he exceeded 1,000 rushing yards and earned All-Big Ten honors in all three of his Ohio State seasons.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/roster-moves-jaguars-sign-rb-j-k-dobbins",
+          "excerpts": [
+            "A native of La Grange, Texas, Dobbins played collegiately at Ohio State (2017-19). He rushed for over 1,000 yards and earned All-Big Ten honors all three years with the Buckeyes, including a 2,000-yard season in 2019 in which he scored 21 rushing touchdowns. Dobbins finished his career as the school's second-leading rusher all-time with 4,459 yards."
+          ],
+          "title": "Roster Moves: Jaguars Sign RB J.K. Dobbins"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "ESPN reports that Dobbins broke the Ohio State single-season rushing record by finishing with 2,003 yards, surpassing Eddie George\u2019s prior mark.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/28385221/jk-dobbins-breaks-ohio-state-season-rushing-record",
+          "excerpts": [
+            "GLENDALE, Ariz. -- [J.K. Dobbins](http://www.espn.com/college-football/player/_/id/4241985/jk-dobbins) ran for 174 yards Saturday night to break Eddie George's [Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes) school record for most rushing yards in a season, though the Buckeyes lost to [Clemson](https://www.espn.com/college-football/team/_/id/228/clemson-tigers) 29-23 in the College Football Playoff semifinal at the PlayStation Fiesta Bowl.",
+            "George rushed for 1,927 yards during his Heisman Trophy-winning 1995 season. Dobbins, a 5-10, 217-pound junior, romped for 141 yards in the first quarter to break the record and finished the season with 2,003 career yards."
+          ],
+          "title": "J.K. Dobbins breaks Ohio State season rushing record - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "ESPN identifies Dobbins as a finalist for the Doak Walker Award.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/28397743/ohio-state-single-season-top-rusher-jk-dobbins-says-entering-draft",
+          "excerpts": [
+            "Dobbins, a finalist for the Doak Walker Award, is ESPN NFL draft analyst Mel Kiper Jr.'s No. 3-ranked draft-eligible running back and the No. 24-ranked overall player according to Scouts Inc."
+          ],
+          "title": "Ohio State's single-season top rusher J.K. Dobbins says he's entering draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "ESPN reports his sixth-place finish in Heisman voting and his two first-place votes.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/28397743/ohio-state-single-season-top-rusher-jk-dobbins-says-entering-draft",
+          "excerpts": [
+            "Dobbins rushed for an Ohio State-record 2,003 yards this season, including 174 yards against Clemson on Saturday in the College Football Playoff semifinal loss to Clemson. He finished No. 6 in the Heisman Trophy voting and picked up two first-place votes.",
+            "A native of La Grange, Texas, Dobbins cracked 1,000 yards rushing in each of his three seasons with the Buckeyes and finished his career with 4,459 yards on the ground."
+          ],
+          "title": "Ohio State's single-season top rusher J.K. Dobbins says he's entering draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

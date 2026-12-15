@@ -1,0 +1,1057 @@
+{
+  "run_id": "trun_64eebd575c494505bb4de1844d048547",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 188.0,
+  "input": {
+    "away_team": "Tennessee Titans",
+    "home_team": "Detroit Lions",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Tennessee Titans",
+    "home_team": "Detroit Lions",
+    "away_score": 24,
+    "home_score": 31,
+    "away_record_after": "2-11",
+    "home_record_after": "10-3",
+    "top_performers": [
+      {
+        "name": "Jared Goff",
+        "team": "Detroit Lions",
+        "stat_line": "24 of 33, 286 yards, 2 passing TD, 1 rushing TD"
+      },
+      {
+        "name": "Jameson Williams",
+        "team": "Detroit Lions",
+        "stat_line": "6 receptions, 132 yards, 1 receiving TD, 1 rushing TD"
+      },
+      {
+        "name": "Cam Ward",
+        "team": "Tennessee Titans",
+        "stat_line": "29 of 40, 256 yards, 2 TD, 0 INT"
+      },
+      {
+        "name": "Amon-Ra St. Brown",
+        "team": "Detroit Lions",
+        "stat_line": "10 receptions, 92 yards, 1 TD"
+      },
+      {
+        "name": "Tony Pollard",
+        "team": "Tennessee Titans",
+        "stat_line": "18 carries, 62 yards, 1 rushing TD; 5 receptions, 16 yards, 1 receiving TD"
+      }
+    ],
+    "key_plays": [
+      "Q1 3:32: Jared Goff 1-yard rushing touchdown",
+      "Q2 5:51: Cam Ward 3-yard touchdown pass to Carnell Tate",
+      "Q3 9:41: Jared Goff 8-yard touchdown pass to Jameson Williams",
+      "Q3 4:22: Jameson Williams 3-yard rushing touchdown",
+      "Q4 2:00: Cam Ward 4-yard touchdown pass to Tony Pollard"
+    ],
+    "tough_day": [
+      {
+        "name": "Tennessee Titans defense",
+        "team": "Tennessee Titans",
+        "stat_line": "Allowed 388 net yards and 31 points"
+      }
+    ],
+    "storyline": "Detroit improved to 10-3 and moved into a second-place tie with Minnesota in the NFC North. Tennessee fell to 2-11 and extended its streak to 71 consecutive games without winning back-to-back games."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary lists the dated Titans-at-Lions game and its completed quarter-by-quarter scoring, establishing that the game reached a final result.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Tennessee Titans 0 10 0 14 0 24",
+            "HOME: Detroit Lions 7 10 14 0 0 31"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game summary labels Tennessee as the visiting team, identifying the away side.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Tennessee Titans 0 10 0 14 0 24",
+            "HOME: Detroit Lions 7 10 14 0 0 31"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game summary labels Detroit as the home team, identifying the home side.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Tennessee Titans 0 10 0 14 0 24",
+            "HOME: Detroit Lions 7 10 14 0 0 31"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official summary gives the visitor\u2019s final total as 24.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Tennessee Titans 0 10 0 14 0 24",
+            "HOME: Detroit Lions 7 10 14 0 0 31"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official summary gives the home team\u2019s final total as 31.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Tennessee Titans 0 10 0 14 0 24",
+            "HOME: Detroit Lions 7 10 14 0 0 31"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame standings show Tennessee with two wins and eleven losses.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873117",
+          "excerpts": [
+            "## 2026 Standings",
+            "American Football Conference",
+            "|AFC South |W |L |T |PCT |PF |PA |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+            "|[Jacksonville](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) |9 |4 |0 |.692 |360 |223 |",
+            "|[Houston](https://www.espn.com/nfl/team/_/name/hou/houston-texans) |5 |8 |0 |.385 |314 |280 |",
+            "|[Indianapolis](https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts) |4 |9 |0 |.308 |268 |331 |",
+            "|[Tennessee](https://www.espn.com/nfl/team/_/name/ten/tennessee-titans) |2 |11 |0 |.154 |268 |378 |",
+            "National Football Conference",
+            "|NFC North |W |L |T |PCT |PF |PA |",
+            "|[Chicago](https://www.espn.com/nfl/team/_/name/chi/chicago-bears) |11 |2 |0 |.846 |357 |264 |",
+            "|[Detroit](https://www.espn.com/nfl/team/_/name/det/detroit-lions) |10 |3 |0 |.769 |374 |295 |",
+            "|[Minnesota](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings) |10 |3 |0 |.769 |254 |201 |",
+            "|[Green Bay](https://www.espn.com/nfl/team/_/name/gb/green-bay-packers) |7 |6 |0 |.538 |309 |307 |",
+            "[Full Standings](https://www.espn.com/nfl/standings)"
+          ],
+          "title": "Lions 31-24 Titans (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame standings show Detroit with ten wins and three losses.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873117",
+          "excerpts": [
+            "## 2026 Standings",
+            "American Football Conference",
+            "|AFC South |W |L |T |PCT |PF |PA |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+            "|[Jacksonville](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) |9 |4 |0 |.692 |360 |223 |",
+            "|[Houston](https://www.espn.com/nfl/team/_/name/hou/houston-texans) |5 |8 |0 |.385 |314 |280 |",
+            "|[Indianapolis](https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts) |4 |9 |0 |.308 |268 |331 |",
+            "|[Tennessee](https://www.espn.com/nfl/team/_/name/ten/tennessee-titans) |2 |11 |0 |.154 |268 |378 |",
+            "National Football Conference",
+            "|NFC North |W |L |T |PCT |PF |PA |",
+            "|[Chicago](https://www.espn.com/nfl/team/_/name/chi/chicago-bears) |11 |2 |0 |.846 |357 |264 |",
+            "|[Detroit](https://www.espn.com/nfl/team/_/name/det/detroit-lions) |10 |3 |0 |.769 |374 |295 |",
+            "|[Minnesota](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings) |10 |3 |0 |.769 |254 |201 |",
+            "|[Green Bay](https://www.espn.com/nfl/team/_/name/gb/green-bay-packers) |7 |6 |0 |.538 |309 |307 |",
+            "[Full Standings](https://www.espn.com/nfl/standings)"
+          ],
+          "title": "Lions 31-24 Titans (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box score supplies player statistics, while the game recap identifies full names and describes the touchdowns and receiving performances that distinguish the selected players.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Paid Attendance: 63,950 Time: 3:01",
+            "**Tennessee Titans Detroit Lions**",
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "T.Pollard 62 3.4 1 18 11 I.Pacheco 57 3.8 0 15 10",
+            "C.Ward 33 6.6 0 5 12 S.Vaki 36 5.1 0 7 13",
+            "E.Ayomanor 1 1.0 0 1 1 J.Goff 4 0.7 1 6 2",
+            "J.Williams 3 3.0 1 1 **3**",
+            "J.Saylors 1 1.0 0 1 1",
+            "24 96 4.0 12 1 Total 30 101 3.4 13 2 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "C.Ward 256 2 40 29 4/29 0 105.8 J.Goff 286 2 33 24 1/9 0 119.0 50 58",
+            "J.Fox 10 0 1 1 0/0 0 108.3 10",
+            "34 296 2 25 1/9 0 119.2 29 256 2 40 4/29 0 105.8 Total Total 50 58",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "G.Helm 63 7.9 0 8 10 A.St. Brown 92 9.2 1 10 13 16 14",
+            "C.Tate 112 18.7 1 6 11 J.Williams 132 22.0 1 6 10 50 58",
+            "T.Pollard 16 3.2 1 5 5 S.LaPorta 28 9.3 0 3 4 17 5",
+            "E.Ayomanor 38 9.5 0 4 4 S.Vaki 8 4.0 0 2 2 9 13",
+            "X.Restrepo 19 4.8 0 4 5 I.Pacheco 20 20.0 0 1 1 20 8",
+            "N.Singleton 5 5.0 0 1 1 T.Martin 10 10.0 0 1 1 10 5",
+            "D.Bellinger 3 3.0 0 1 2 J.Saylors 4 4.0 0 1 1 4 3",
+            "C.Ridley 0 0.0 0 0 1 I.TeSlaa 2 2.0 0 1 1 2 0",
+            "29 256 8.8 58 2 Total 39 25 296 11.8 50 2 Total 33"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873117",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873117)",
+            "# Lions top Titans 31-24, pull into 2nd-place tie with Vikings before next week's matchup in Minnesota",
+            "0:16",
+            "## Cam Ward finds Carnell Tate for a 3-yard TD",
+            "* * *",
+            "By AP",
+            "Updated: Dec 13, 2026, 09:53 pm",
+            "Facebook Facebook Messenger Twitter Email",
+            "DETROIT -- \u2014 [Jameson Williams](http://www.espn.com/nfl/player/_/id/4426388/jameson-williams) dropped a perfect pass, which [Jared Goff](http://www.espn.com/nfl/player/_/id/3046779/jared-goff) lofted in the air for 50-plus yards, to raise more concerns about his unreliable hands.",
+            "The speedy receiver more than made up for it.",
+            "Williams had six catches for a season-high 132 yards and a touchdown, and ran for a score to help the [](https://apnews.com/hub/detroit-lions) [Detroit Lions](http://www.espn.com/nfl/team/_/name/det/detroit-lions) beat the [](https://apnews.com/hub/tennessee-titans) [Tennessee Titans](http://www.espn.com/nfl/team/_/name/ten/tennessee-titans) 31-24 on Sunday.",
+            "\u201cHe doesn\u2019t lose confidence and nobody is more (upset) about that (drop) than Jamo is,\u201d coach Dan Campbell said. \u201cAll it did was made him more determined.\u201d",
+            "The Lions (10-3) pulled into a second-place tie with Minnesota in the NFC North, a week before visiting the Vikings in prime time. Chicago has a one-game lead in the division and Green Bay is the NFL's only last-place team with a winning record.",
+            "\u201cThis is as good as it gets,\u201d Campbell said. \u201cThis is why we do it and we\u2019re fortunate to be here.",
+            "\u201cWe are in the hunt.\"",
+            "Goff, who was 24 of 33 for 286 yards, threw two touchdown passes and scored on a sneak. Amon-Ra St. Brown had 10 receptions for 92 yards and his ninth receiving score this season.",
+            "The Titans (2-11) lost for the sixth time in seven games and have played an [NFL-record](https://apnews.com/article/titans-saleh-ward-pollard-taylor-aef67d70ce2c5fedfb82c3eb34263143) 71 consecutive games without winning two in a row in part because they could not contain Williams.",
+            "\u201cHe\u2019s an elite receiver with elite speed,\u201d Tennessee coach Robert Saleh said. \u201cI thought we did a good job with him for most of the game, but he did get us too many times.\u201d",
+            "Detroit's banged-up team was without star running back [Jahmyr Gibbs](http://www.espn.com/nfl/player/_/id/4429795/jahmyr-gibbs) , who rested an ankle injury, and lost a key player on both sides of the ball in the first half.",
+            "Rookie offensive tackle [Blake Miller](http://www.espn.com/nfl/player/_/id/5081450/blake-miller) left the game with a knee injury on the opening drive and safety [Chuck Clark](http://www.espn.com/nfl/player/_/id/3045463/chuck-clark) was ejected for throwing punches and cost his team a first down with a tirade.",
+            "The Lions have put three of their best players ( [Penei Sewell](http://www.espn.com/nfl/player/_/id/4373825/penei-sewell) , [](https://apnews.com/article/jack-campbell-lions-d424e948b5d3b35483c8057da459d850) [Jack Campbell](http://www.espn.com/nfl/player/_/id/4569465/jack-campbell) and [Aidan Hutchinson](http://www.espn.com/nfl/player/_/id/4372099/aidan-hutchinson) ) on injured reserve over the last several weeks, so Tennessee's visit was right on time.",
+            "The Titans, coming off a win over Washington, extended their league mark that previously was held by the [Cleveland Browns](http://www.espn.com/nfl/team/_/name/cle/cleveland-browns) , who went 65 games between 2014 and 2018 without winning two in a row.",
+            "After Clark's unsportsmanlike conduct penalty converted a third down for the Titans, [Cam Ward](http://www.espn.com/nfl/player/_/id/4688380/cam-ward) threw a 3-yard touchdown pass to rookie receiver [Carnell Tate](http://www.espn.com/nfl/player/_/id/4871023/carnell-tate) to cut their deficit to seven points with 5:48 left in the first half.",
+            "The Lions looked like they were going three and out on the next drive, but Campbell called for a fake punt on fourth-and-3 from his 41 and Jake Fox threw a 10-yard pass that put them in a position for [Jake Bates](http://www.espn.com/nfl/player/_/id/4689936/jake-bates) to kick a 58-yard field goal to make it 17-7.",
+            "Detroit created a three-touchdown cushion with Williams' 8-yard touchdown catch early in the third and his 3-yard, end-around run to go ahead 31-10 late in the quarter.",
+            "\u201cI thought the third quarter was the turning point,\u201d Saleh said.",
+            "The Titans \u2014 with an assist from Campbell \u2014 rallied to make the end a little more interesting.",
+            "Campbell went for it on fourth-and-3 from the 4 instead of kicking a short field goal for a 17-point lead and turned it over on downs late in the game.",
+            "The Titans took advantage, quickly going down the field to set up Ward\u2019s 4-yard touchdown pass to [Tony Pollard](http://www.espn.com/nfl/player/_/id/3916148/tony-pollard) to pull within a touchdown with 1:56 left after the running back scored on a run earlier in the quarter.",
+            "Detroit recovered the onside kick and picked up a first down to seal the win.",
+            "Injuries",
+            "Titans: Safety [Tony Adams](http://www.espn.com/nfl/player/_/id/4240532/tony-adams) was carted from the sideline off the field with a hand injury and tackle JC Lathan, who was punched by Clark, left the game with a shoulder injury. Offensive tackle Dan Moore was inactive for a second straight game with a biceps injury.",
+            "Lions: Gibbs, who practiced Friday, was inactive perhaps as a precaution and his backup, [Sione Vaki](http://www.espn.com/nfl/player/_/id/4912274/sione-vaki) left the game in the third quarter with injuries and Campbell said he cleared concussion protocol. Miller's injury is a potential problem, a week after losing Sewell for the rest of the regular season.",
+            "Up next",
+            "Titans: Host Indianapolis on Sunday.",
+            "Lions: Play at Minnesota on Sunday night."
+          ],
+          "title": "Lions 31-24 Titans (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring summary and play-by-play list the selected touchdown plays, players, quarters and game-clock times in chronological order.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "J.Slye (31) J.Bates (58)",
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Lions J.Goff 1 yd. run (J.Bates kick) (6-75, 2:24) 0 7 1 3:29",
+            "Lions A.St. Brown 3 yd. pass from J.Goff (J.Bates kick) (8-54, 3:38) 0 14 2 13:35",
+            "Titans C.Tate 3 yd. pass from C.Ward (J.Slye kick) (15-65, 7:47) 7 14 2 5:48",
+            "Lions J.Bates 58 yd. Field Goal (10-26, 4:51) 7 17 2 0:57",
+            "Titans J.Slye 31 yd. Field Goal (8-53, 0:57) 10 17 2 0:00",
+            "Lions J.Williams 8 yd. pass from J.Goff (J.Bates kick) (8-55, 4:06) 10 24 3 9:37",
+            "Lions J.Williams 3 yd. run (J.Bates kick) (7-78, 3:43) 10 31 3 4:17",
+            "Titans T.Pollard 4 yd. run (J.Slye kick) (11-77, 4:28) 17 31 4 9:33",
+            "Titans T.Pollard 4 yd. pass from C.Ward (J.Slye kick) (7-95, 1:57) 24 31 4 1:56",
+            "### **National Football League Game Summary**",
+            "**Detroit Lions at 5:53**",
+            "(5:53) J.Goff pass incomplete deep middle to J.Williams. 1-10-DET 25",
+            "(5:46) S.Vaki left tackle to DET 30 for 5 yards (A.Hill). 2-10-DET 25",
+            "(5:04) (Shotgun) J.Goff pass short right to A.St. Brown to DET 36 for 6 yards (J.Franklin-Myers; K.Winston). 3-5-DET 30 P3",
+            "(4:27) S.Vaki up the middle to DET 49 for 13 yards (T.Adams). 1-10-DET 36 R4",
+            "(3:58) (No Huddle) J.Goff pass deep middle to J.Williams for 51 yards, TOUCHDOWN. 1-10-DET 49 P5",
+            "_Penalty on TEN-K.Winston, Defensive Pass Interference, declined._",
+            "The Replay Official reviewed the runner broke the plane ruling, and the play was REVERSED. (No Huddle) J.Goff pass deep middle to J.Williams to TEN 1 for 50 yards (K.Winston). _Penalty on TEN-K.Winston, Defensive Pass Interference, declined._",
+            "**(3:32) J.Goff up the middle for 1 yard, TOUCHDOWN.** 1-1-TEN 1 R6",
+            "J.Bates extra point is GOOD, Center-H.Hatten, Holder-J.Fox.",
+            "Timeout at 03:29.",
+            "**TEN 0 DET 7, 6 plays, 75 yards, 2:24 drive, 11:31 elapsed**",
+            "J.Bates kicks 67 yards from DET 35 to TEN -2. J.Chestnut to TEN 24 for 26 yards (T.Martin).",
+            "**Tennessee Titans at 3:29, (1st play from scrimmage 3:24)**",
+            "(3:24) (Shotgun) C.Ward pass incomplete short right to C.Ridley. 1-10-TEN 24",
+            "_Penalty on TEN-A.Mafi, Ineligible Downfield Pass, declined._",
+            "(3:21) (Shotgun) T.Pollard up the middle to TEN 24 for no gain (A.Cisco; B.Wagner). 2-10-TEN 24",
+            "**Tennessee Titans vs Detroit Lions at Ford Field**",
+            "(15:00) (Shotgun) J.Goff pass short right to S.Vaki to TEN 16 for -1 yards (C.Barton). 1-10-TEN 15",
+            "(14:26) I.Pacheco left tackle to TEN 19 for -3 yards (J.Martin, A.Hill). 2-11-TEN 16",
+            "(13:53) (Shotgun) J.Goff pass deep left to A.St. Brown pushed ob at TEN 3 for 16 yards (C.Flott). Tennessee challenged the pass completion ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",
+            "3-14-TEN 19 P9",
+            "**(13:39) J.Goff pass short right to A.St. Brown for 3 yards, TOUCHDOWN. The Replay Official reviewed the pass completion ruling, and the play was Upheld. The ruling on the field stands.**",
+            "1-3-TEN 3 P10",
+            "**TEN 0 DET 14, 8 plays, 54 yards, 3:38 drive, 1:25 elapsed**",
+            "J.Bates kicks 65 yards from DET 35 to end zone, Touchback to the TEN 35.",
+            "**Tennessee Titans at 13:35**",
+            "(13:35) T.Pollard left tackle to TEN 41 for 6 yards (B.Wagner). 1-10-TEN 35",
+            "(13:01) (No Huddle) T.Pollard right end to TEN 38 for -3 yards (B.Wagner). 2-4-TEN 41",
+            "Timeout #1 by DET at 12:32.",
+            "(12:32) (Shotgun) C.Ward pass short left to E.Ayomanor to TEN 45 for 7 yards (R.McCreary). 3-7-TEN 38 P4",
+            "(11:54) (Shotgun) C.Ward pass short right to T.Pollard to TEN 43 for -2 yards (B.Branch) [A.McNeill]. 1-10-TEN 45",
+            "(11:14) T.Pollard right tackle to DET 46 for 11 yards (K.Joseph). 2-12-TEN 43",
+            "(10:47) (No Huddle) C.Ward up the middle to DET 44 for 2 yards (B.Wagner). 3-1-DET 46 R5",
+            "(10:09) (Shotgun) C.Ward pass incomplete short left. 1-10-DET 44",
+            "_(10:00) (Shotgun) PENALTY on TEN-J.Hudson, False Start, 4 yards, enforced at DET 44 - No Play._ 2-10-DET 44",
+            "(10:00) (Shotgun) C.Ward pass short middle to G.Helm to DET 35 for 13 yards (A.Cisco). 2-14-DET 48",
+            "(9:33) C.Ward up the middle to DET 33 for 2 yards (D.White). 3-1-DET 35 R6",
+            "(8:53) (Shotgun) C.Ward pass short middle to C.Tate to DET 24 for 9 yards (R.Ya-Sin). 1-10-DET 33",
+            "(8:27) (No Huddle) T.Pollard up the middle to DET 25 for -1 yards (B.Branch, D.White). 2-1-DET 24",
+            "(7:55) E.Ayomanor right end to DET 24 for 1 yard (A.McNeill). 3-2-DET 25",
+            "_Penalty on DET-C.Clark, Disqualification, offsetting. Penalty on TEN-J.Latham, Unnecessary Roughness, offsetting. PENALTY on DET-C.Clark, Unsportsmanlike Conduct, 12 yards, enforced at DET 24._",
+            "X7",
+            "Timeout #2 by TEN at 07:13.",
+            "(7:13) (Shotgun) C.Ward pass short right to G.Helm to DET 4 for 8 yards (A.Cisco). 1-10-DET 12",
+            "(6:33) T.Pollard up the middle to DET 3 for 1 yard (T.Williams; D.Wonnum). 2-2-DET 4",
+            "**(5:51) (Shotgun) C.Ward pass short left to C.Tate for 3 yards, TOUCHDOWN.** 3-1-DET 3 P8",
+            "J.Slye extra point is GOOD, Center-M.Cox, Holder-T.Morstead.",
+            "Timeout at 05:48.",
+            "**TEN 7 DET 14, 15 plays, 65 yards, 1 penalty, 7:47 drive, 9:12 elapsed**",
+            "\\*\\* Injury Update: DET-B.Miller is Out of the game.",
+            "(14:19) (Shotgun) C.Ward pass short left to T.Pollard to DET 45 for 5 yards (D.Reed). 3-8-50",
+            "(13:50) (No Huddle, Shotgun) C.Ward pass incomplete short right to G.Helm. 4-3-DET 45",
+            "**Detroit Lions at 13:43**",
+            "(13:43) J.Goff pass short middle to S.Vaki to TEN 46 for 9 yards (C.Gray; J.Martin). 1-10-DET 45",
+            "(13:05) S.Vaki up the middle to TEN 44 for 2 yards (A.Hill; J.Laulu). DET-S.Vaki was injured during the play. 2-1-TEN 46 R13",
+            "Timeout at 12:52.",
+            "(12:41) J.Goff pass short right to S.LaPorta to TEN 27 for 17 yards (A.Hill). 1-10-TEN 44 P14",
+            "(12:04) I.Pacheco left tackle to TEN 18 for 9 yards (J.Johnson; C.Gray). 1-10-TEN 27",
+            "(11:29) I.Pacheco left tackle to TEN 15 for 3 yards (C.Gray). 2-1-TEN 18 R15",
+            "(10:55) I.Pacheco left tackle to TEN 9 for 6 yards (A.Hill). 1-10-TEN 15",
+            "(10:20) I.Pacheco left end to TEN 8 for 1 yard (C.Gray). 2-4-TEN 9",
+            "**(9:41) (Shotgun) J.Goff pass short left to J.Williams for 8 yards, TOUCHDOWN.** 3-3-TEN 8 P16",
+            "Timeout at 09:37.",
+            "**TEN 10 DET 24, 8 plays, 55 yards, 4:06 drive, 5:23 elapsed**",
+            "J.Bates kicks 65 yards from DET 35 to TEN 0. J.Chestnut to TEN 26 for 26 yards (K.Britt).",
+            "**Tennessee Titans at 9:37, (1st play from scrimmage 9:32)**",
+            "\\*\\* Injury Update: DET-S.Vaki return is Questionable.",
+            "**Detroit Lions at 8:00**",
+            "(8:00) J.Goff pass deep left to J.Williams pushed ob at TEN 45 for 33 yards (I.Oliver). 1-10-DET 22 P17",
+            "(7:20) I.Pacheco right tackle to TEN 40 for 5 yards (J.Johnson). 1-10-TEN 45",
+            "(6:45) J.Goff pass incomplete deep right to J.Williams (Jo.Williams). 2-5-TEN 40",
+            "_PENALTY on TEN-Jo.Williams, Defensive Pass Interference, 18 yards, enforced at TEN 40 - No Play._ X18",
+            "(6:39) J.Goff pass short left to J.Williams to TEN 16 for 6 yards (C.Flott; C.Barton). 1-10-TEN 22",
+            "(5:58) I.Pacheco left tackle to TEN 16 for no gain (J.Laulu). 2-4-TEN 16",
+            "(5:22) (Shotgun) J.Goff pass short left to A.St. Brown to TEN 10 for 6 yards (A.Hill). 3-4-TEN 16 P19",
+            "(4:58) (Shotgun) J.Goff pass short left to S.LaPorta to TEN 3 for 7 yards (K.Winston). 1-10-TEN 10",
+            "**(4:22) J.Williams right end for 3 yards, TOUCHDOWN. \\*\\* Injury Update: TEN-T.Adams has returned to the game.** 2-3-TEN 3 R20",
+            "Timeout at 04:17.",
+            "\\*\\* Injury Update: TEN-J.Latham return is Questionable.",
+            "**TEN 10 DET 31, 7 plays, 78 yards, 1 penalty, 3:43 drive, 10:43 elapsed**",
+            "J.Bates kicks 60 yards from DET 35 to TEN 5. J.Chestnut to TEN 22 for 17 yards (T.Wheat).",
+            "**Tennessee Titans at 4:17, (1st play from scrimmage 4:13)**",
+            "(4:13) (Shotgun) T.Pollard up the middle to TEN 27 for 5 yards (T.Williams). 1-10-TEN 22",
+            "(5:22) J.Saylors left tackle to TEN 10 for 1 yard (O.Oladejo). 1-10-TEN 11",
+            "(4:41) (Shotgun) J.Goff pass short right to I.TeSlaa to TEN 8 for 2 yards (T.Adams; M.Harris). 2-9-TEN 10",
+            "(4:00) (Shotgun) J.Goff pass short right to A.St. Brown ran ob at TEN 4 for 4 yards. 3-7-TEN 8",
+            "(3:57) (Shotgun) J.Goff pass incomplete short left to A.St. Brown (C.Flott). 4-3-TEN 4",
+            "**Tennessee Titans at 3:53**",
+            "(3:53) (Shotgun) T.Pollard up the middle to TEN 13 for 8 yards (T.Williams). 1-10-TEN 5",
+            "(3:31) (No Huddle, Shotgun) T.Pollard left tackle to TEN 15 for 2 yards (D.Barnes; E.O'Neill). 2-2-TEN 13 R19",
+            "(3:05) (No Huddle, Shotgun) C.Ward pass short middle to G.Helm to TEN 20 for 5 yards (K.Joseph). 1-10-TEN 15",
+            "(2:38) (No Huddle, Shotgun) C.Ward pass incomplete short left to C.Tate (R.Ya-Sin). 2-5-TEN 20",
+            "(2:34) (Shotgun) C.Ward pass deep left to C.Tate to DET 22 for 58 yards (K.Joseph). 3-5-TEN 20 P20",
+            "_PENALTY on DET-K.Joseph, Horse Collar Tackle, 11 yards, enforced at DET 22._ X21",
+            "(2:21) (Shotgun) C.Ward pass short right to X.Restrepo to DET 4 for 7 yards (B.Branch). 1-10-DET 11",
+            "\\*\\* Injury Update: DET-S.Vaki is Out of the game.",
+            "Two-Minute Warning",
+            "**(2:00) (Shotgun) C.Ward pass short right to T.Pollard for 4 yards, TOUCHDOWN.** 2-3-DET 4 P22",
+            "**TEN 24 DET 31, 7 plays, 95 yards, 1 penalty, 1:57 drive, 13:04 elapsed**",
+            "(Onside Kick formation) J.Slye kicks onside 16 yards from TEN 35 to DET 49. I.TeSlaa (didn't try to advance) to DET 49 for no gain.",
+            "**Detroit Lions at 1:56, (1st play from scrimmage 1:55)**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The final team statistics show Detroit gained 388 net yards, and the final score shows the Titans allowed 31 points.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "## **Final Team Statistics**",
+            "**Home Visitor Titans Lions**",
+            "22 26 **TOTAL FIRST DOWNS**",
+            "9 8 By Rushing",
+            "11 15 By Passing",
+            "2 3 By Penalty",
+            "9-16-56.3% 6-12-50.0% **THIRD DOWN EFFICIENCY**",
+            "1-2-50.0% 1-2-50.0% **FOURTH DOWN EFFICIENCY**",
+            "323 388 **TOTAL NET YARDS**",
+            "68 65 Total Offensive Plays (inc. times thrown passing)",
+            "4\\.8 6.0 Average gain per offensive play",
+            "96 101 **NET YARDS RUSHING**",
+            "24 30 Total Rushing Plays",
+            "4\\.0 3.4 Average gain per rushing play",
+            "2-4 2-5 Tackles for a loss-number and yards",
+            "227 287 **NET YARDS PASSING**",
+            "4-29 1-9 Times thrown - yards lost attempting to pass",
+            "256 296 Gross yards passing",
+            "40-29-0 34-25-0 **PASS ATTEMPTS-COMPLETIONS-HAD INTERCEPTED**",
+            "5\\.2 8.2 Avg gain per pass play (inc.# thrown passing)",
+            "4-1-1 6-4-1 **KICKOFFS Number-In End Zone-Touchbacks**",
+            "4-43.3 2-40.5 **PUNTS Number and Average**",
+            "0 0 Had Blocked",
+            "0-0 0-0 **FGs - PATs Had Blocked**",
+            "41\\.8 40.5 **Net Punting Average**",
+            "0 6 **TOTAL RETURN YARDAGE (Not Including Kickoffs)**",
+            "0-0 2-6 No. and Yards Punt Returns",
+            "5-150 2-57 No. and Yards Kickoff Returns",
+            "0-0 0-0 No. and Yards Interception Returns",
+            "4-39 4-33 **PENALTIES Number and Yards**",
+            "1-0 0-0 **FUMBLES Number and Lost**",
+            "3 4 **TOUCHDOWNS**",
+            "1 2 Rushing",
+            "2 2 Passing",
+            "VISITOR: Tennessee Titans 0 10 0 14 0 24",
+            "HOME: Detroit Lions 7 10 14 0 0 31"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap and standings state Detroit\u2019s divisional position and Tennessee\u2019s postgame record and consecutive-win drought.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873117",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873117)",
+            "# Lions top Titans 31-24, pull into 2nd-place tie with Vikings before next week's matchup in Minnesota",
+            "0:16",
+            "## Cam Ward finds Carnell Tate for a 3-yard TD",
+            "* * *",
+            "By AP",
+            "Updated: Dec 13, 2026, 09:53 pm",
+            "Facebook Facebook Messenger Twitter Email",
+            "DETROIT -- \u2014 [Jameson Williams](http://www.espn.com/nfl/player/_/id/4426388/jameson-williams) dropped a perfect pass, which [Jared Goff](http://www.espn.com/nfl/player/_/id/3046779/jared-goff) lofted in the air for 50-plus yards, to raise more concerns about his unreliable hands.",
+            "The speedy receiver more than made up for it.",
+            "Williams had six catches for a season-high 132 yards and a touchdown, and ran for a score to help the [](https://apnews.com/hub/detroit-lions) [Detroit Lions](http://www.espn.com/nfl/team/_/name/det/detroit-lions) beat the [](https://apnews.com/hub/tennessee-titans) [Tennessee Titans](http://www.espn.com/nfl/team/_/name/ten/tennessee-titans) 31-24 on Sunday.",
+            "\u201cHe doesn\u2019t lose confidence and nobody is more (upset) about that (drop) than Jamo is,\u201d coach Dan Campbell said. \u201cAll it did was made him more determined.\u201d",
+            "The Lions (10-3) pulled into a second-place tie with Minnesota in the NFC North, a week before visiting the Vikings in prime time. Chicago has a one-game lead in the division and Green Bay is the NFL's only last-place team with a winning record.",
+            "\u201cThis is as good as it gets,\u201d Campbell said. \u201cThis is why we do it and we\u2019re fortunate to be here.",
+            "\u201cWe are in the hunt.\"",
+            "Goff, who was 24 of 33 for 286 yards, threw two touchdown passes and scored on a sneak. Amon-Ra St. Brown had 10 receptions for 92 yards and his ninth receiving score this season.",
+            "The Titans (2-11) lost for the sixth time in seven games and have played an [NFL-record](https://apnews.com/article/titans-saleh-ward-pollard-taylor-aef67d70ce2c5fedfb82c3eb34263143) 71 consecutive games without winning two in a row in part because they could not contain Williams.",
+            "\u201cHe\u2019s an elite receiver with elite speed,\u201d Tennessee coach Robert Saleh said. \u201cI thought we did a good job with him for most of the game, but he did get us too many times.\u201d",
+            "Detroit's banged-up team was without star running back [Jahmyr Gibbs](http://www.espn.com/nfl/player/_/id/4429795/jahmyr-gibbs) , who rested an ankle injury, and lost a key player on both sides of the ball in the first half.",
+            "Rookie offensive tackle [Blake Miller](http://www.espn.com/nfl/player/_/id/5081450/blake-miller) left the game with a knee injury on the opening drive and safety [Chuck Clark](http://www.espn.com/nfl/player/_/id/3045463/chuck-clark) was ejected for throwing punches and cost his team a first down with a tirade.",
+            "The Lions have put three of their best players ( [Penei Sewell](http://www.espn.com/nfl/player/_/id/4373825/penei-sewell) , [](https://apnews.com/article/jack-campbell-lions-d424e948b5d3b35483c8057da459d850) [Jack Campbell](http://www.espn.com/nfl/player/_/id/4569465/jack-campbell) and [Aidan Hutchinson](http://www.espn.com/nfl/player/_/id/4372099/aidan-hutchinson) ) on injured reserve over the last several weeks, so Tennessee's visit was right on time.",
+            "The Titans, coming off a win over Washington, extended their league mark that previously was held by the [Cleveland Browns](http://www.espn.com/nfl/team/_/name/cle/cleveland-browns) , who went 65 games between 2014 and 2018 without winning two in a row.",
+            "After Clark's unsportsmanlike conduct penalty converted a third down for the Titans, [Cam Ward](http://www.espn.com/nfl/player/_/id/4688380/cam-ward) threw a 3-yard touchdown pass to rookie receiver [Carnell Tate](http://www.espn.com/nfl/player/_/id/4871023/carnell-tate) to cut their deficit to seven points with 5:48 left in the first half.",
+            "The Lions looked like they were going three and out on the next drive, but Campbell called for a fake punt on fourth-and-3 from his 41 and Jake Fox threw a 10-yard pass that put them in a position for [Jake Bates](http://www.espn.com/nfl/player/_/id/4689936/jake-bates) to kick a 58-yard field goal to make it 17-7.",
+            "Detroit created a three-touchdown cushion with Williams' 8-yard touchdown catch early in the third and his 3-yard, end-around run to go ahead 31-10 late in the quarter.",
+            "\u201cI thought the third quarter was the turning point,\u201d Saleh said.",
+            "The Titans \u2014 with an assist from Campbell \u2014 rallied to make the end a little more interesting.",
+            "Campbell went for it on fourth-and-3 from the 4 instead of kicking a short field goal for a 17-point lead and turned it over on downs late in the game.",
+            "The Titans took advantage, quickly going down the field to set up Ward\u2019s 4-yard touchdown pass to [Tony Pollard](http://www.espn.com/nfl/player/_/id/3916148/tony-pollard) to pull within a touchdown with 1:56 left after the running back scored on a run earlier in the quarter.",
+            "Detroit recovered the onside kick and picked up a first down to seal the win.",
+            "Injuries",
+            "Titans: Safety [Tony Adams](http://www.espn.com/nfl/player/_/id/4240532/tony-adams) was carted from the sideline off the field with a hand injury and tackle JC Lathan, who was punched by Clark, left the game with a shoulder injury. Offensive tackle Dan Moore was inactive for a second straight game with a biceps injury.",
+            "Lions: Gibbs, who practiced Friday, was inactive perhaps as a precaution and his backup, [Sione Vaki](http://www.espn.com/nfl/player/_/id/4912274/sione-vaki) left the game in the third quarter with injuries and Campbell said he cleared concussion protocol. Miller's injury is a potential problem, a week after losing Sewell for the rest of the regular season.",
+            "Up next",
+            "Titans: Host Indianapolis on Sunday.",
+            "Lions: Play at Minnesota on Sunday night.",
+            "## 2026 Standings",
+            "American Football Conference",
+            "|AFC South |W |L |T |PCT |PF |PA |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+            "|[Jacksonville](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) |9 |4 |0 |.692 |360 |223 |",
+            "|[Houston](https://www.espn.com/nfl/team/_/name/hou/houston-texans) |5 |8 |0 |.385 |314 |280 |",
+            "|[Indianapolis](https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts) |4 |9 |0 |.308 |268 |331 |",
+            "|[Tennessee](https://www.espn.com/nfl/team/_/name/ten/tennessee-titans) |2 |11 |0 |.154 |268 |378 |",
+            "National Football Conference",
+            "|NFC North |W |L |T |PCT |PF |PA |",
+            "|[Chicago](https://www.espn.com/nfl/team/_/name/chi/chicago-bears) |11 |2 |0 |.846 |357 |264 |",
+            "|[Detroit](https://www.espn.com/nfl/team/_/name/det/detroit-lions) |10 |3 |0 |.769 |374 |295 |",
+            "|[Minnesota](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings) |10 |3 |0 |.769 |254 |201 |",
+            "|[Green Bay](https://www.espn.com/nfl/team/_/name/gb/green-bay-packers) |7 |6 |0 |.538 |309 |307 |",
+            "[Full Standings](https://www.espn.com/nfl/standings)"
+          ],
+          "title": "Lions 31-24 Titans (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The game recap reports Goff\u2019s passing yardage and passing scores as well as his rushing touchdown; the box score gives his passing line.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Paid Attendance: 63,950 Time: 3:01",
+            "**Tennessee Titans Detroit Lions**",
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "T.Pollard 62 3.4 1 18 11 I.Pacheco 57 3.8 0 15 10",
+            "C.Ward 33 6.6 0 5 12 S.Vaki 36 5.1 0 7 13",
+            "E.Ayomanor 1 1.0 0 1 1 J.Goff 4 0.7 1 6 2",
+            "J.Williams 3 3.0 1 1 **3**",
+            "J.Saylors 1 1.0 0 1 1",
+            "24 96 4.0 12 1 Total 30 101 3.4 13 2 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "C.Ward 256 2 40 29 4/29 0 105.8 J.Goff 286 2 33 24 1/9 0 119.0 50 58",
+            "J.Fox 10 0 1 1 0/0 0 108.3 10",
+            "34 296 2 25 1/9 0 119.2 29 256 2 40 4/29 0 105.8 Total Total 50 58",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "G.Helm 63 7.9 0 8 10 A.St. Brown 92 9.2 1 10 13 16 14",
+            "C.Tate 112 18.7 1 6 11 J.Williams 132 22.0 1 6 10 50 58",
+            "T.Pollard 16 3.2 1 5 5 S.LaPorta 28 9.3 0 3 4 17 5",
+            "E.Ayomanor 38 9.5 0 4 4 S.Vaki 8 4.0 0 2 2 9 13",
+            "X.Restrepo 19 4.8 0 4 5 I.Pacheco 20 20.0 0 1 1 20 8",
+            "N.Singleton 5 5.0 0 1 1 T.Martin 10 10.0 0 1 1 10 5",
+            "D.Bellinger 3 3.0 0 1 2 J.Saylors 4 4.0 0 1 1 4 3",
+            "C.Ridley 0 0.0 0 0 1 I.TeSlaa 2 2.0 0 1 1 2 0",
+            "29 256 8.8 58 2 Total 39 25 296 11.8 50 2 Total 33"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873117",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873117)",
+            "# Lions top Titans 31-24, pull into 2nd-place tie with Vikings before next week's matchup in Minnesota",
+            "0:16",
+            "## Cam Ward finds Carnell Tate for a 3-yard TD",
+            "* * *",
+            "By AP",
+            "Updated: Dec 13, 2026, 09:53 pm",
+            "Facebook Facebook Messenger Twitter Email",
+            "DETROIT -- \u2014 [Jameson Williams](http://www.espn.com/nfl/player/_/id/4426388/jameson-williams) dropped a perfect pass, which [Jared Goff](http://www.espn.com/nfl/player/_/id/3046779/jared-goff) lofted in the air for 50-plus yards, to raise more concerns about his unreliable hands.",
+            "The speedy receiver more than made up for it.",
+            "Williams had six catches for a season-high 132 yards and a touchdown, and ran for a score to help the [](https://apnews.com/hub/detroit-lions) [Detroit Lions](http://www.espn.com/nfl/team/_/name/det/detroit-lions) beat the [](https://apnews.com/hub/tennessee-titans) [Tennessee Titans](http://www.espn.com/nfl/team/_/name/ten/tennessee-titans) 31-24 on Sunday.",
+            "\u201cHe doesn\u2019t lose confidence and nobody is more (upset) about that (drop) than Jamo is,\u201d coach Dan Campbell said. \u201cAll it did was made him more determined.\u201d",
+            "The Lions (10-3) pulled into a second-place tie with Minnesota in the NFC North, a week before visiting the Vikings in prime time. Chicago has a one-game lead in the division and Green Bay is the NFL's only last-place team with a winning record.",
+            "\u201cThis is as good as it gets,\u201d Campbell said. \u201cThis is why we do it and we\u2019re fortunate to be here.",
+            "\u201cWe are in the hunt.\"",
+            "Goff, who was 24 of 33 for 286 yards, threw two touchdown passes and scored on a sneak. Amon-Ra St. Brown had 10 receptions for 92 yards and his ninth receiving score this season.",
+            "The Titans (2-11) lost for the sixth time in seven games and have played an [NFL-record](https://apnews.com/article/titans-saleh-ward-pollard-taylor-aef67d70ce2c5fedfb82c3eb34263143) 71 consecutive games without winning two in a row in part because they could not contain Williams.",
+            "\u201cHe\u2019s an elite receiver with elite speed,\u201d Tennessee coach Robert Saleh said. \u201cI thought we did a good job with him for most of the game, but he did get us too many times.\u201d",
+            "Detroit's banged-up team was without star running back [Jahmyr Gibbs](http://www.espn.com/nfl/player/_/id/4429795/jahmyr-gibbs) , who rested an ankle injury, and lost a key player on both sides of the ball in the first half.",
+            "Rookie offensive tackle [Blake Miller](http://www.espn.com/nfl/player/_/id/5081450/blake-miller) left the game with a knee injury on the opening drive and safety [Chuck Clark](http://www.espn.com/nfl/player/_/id/3045463/chuck-clark) was ejected for throwing punches and cost his team a first down with a tirade.",
+            "The Lions have put three of their best players ( [Penei Sewell](http://www.espn.com/nfl/player/_/id/4373825/penei-sewell) , [](https://apnews.com/article/jack-campbell-lions-d424e948b5d3b35483c8057da459d850) [Jack Campbell](http://www.espn.com/nfl/player/_/id/4569465/jack-campbell) and [Aidan Hutchinson](http://www.espn.com/nfl/player/_/id/4372099/aidan-hutchinson) ) on injured reserve over the last several weeks, so Tennessee's visit was right on time.",
+            "The Titans, coming off a win over Washington, extended their league mark that previously was held by the [Cleveland Browns](http://www.espn.com/nfl/team/_/name/cle/cleveland-browns) , who went 65 games between 2014 and 2018 without winning two in a row.",
+            "After Clark's unsportsmanlike conduct penalty converted a third down for the Titans, [Cam Ward](http://www.espn.com/nfl/player/_/id/4688380/cam-ward) threw a 3-yard touchdown pass to rookie receiver [Carnell Tate](http://www.espn.com/nfl/player/_/id/4871023/carnell-tate) to cut their deficit to seven points with 5:48 left in the first half."
+          ],
+          "title": "Lions 31-24 Titans (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The recap identifies Jameson Williams by full name and records his six catches, 132 yards and scores as a receiver and runner; the box score supports the receiving line.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Paid Attendance: 63,950 Time: 3:01",
+            "**Tennessee Titans Detroit Lions**",
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "T.Pollard 62 3.4 1 18 11 I.Pacheco 57 3.8 0 15 10",
+            "C.Ward 33 6.6 0 5 12 S.Vaki 36 5.1 0 7 13",
+            "E.Ayomanor 1 1.0 0 1 1 J.Goff 4 0.7 1 6 2",
+            "J.Williams 3 3.0 1 1 **3**",
+            "J.Saylors 1 1.0 0 1 1",
+            "24 96 4.0 12 1 Total 30 101 3.4 13 2 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "C.Ward 256 2 40 29 4/29 0 105.8 J.Goff 286 2 33 24 1/9 0 119.0 50 58",
+            "J.Fox 10 0 1 1 0/0 0 108.3 10",
+            "34 296 2 25 1/9 0 119.2 29 256 2 40 4/29 0 105.8 Total Total 50 58",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "G.Helm 63 7.9 0 8 10 A.St. Brown 92 9.2 1 10 13 16 14",
+            "C.Tate 112 18.7 1 6 11 J.Williams 132 22.0 1 6 10 50 58",
+            "T.Pollard 16 3.2 1 5 5 S.LaPorta 28 9.3 0 3 4 17 5",
+            "E.Ayomanor 38 9.5 0 4 4 S.Vaki 8 4.0 0 2 2 9 13",
+            "X.Restrepo 19 4.8 0 4 5 I.Pacheco 20 20.0 0 1 1 20 8",
+            "N.Singleton 5 5.0 0 1 1 T.Martin 10 10.0 0 1 1 10 5",
+            "D.Bellinger 3 3.0 0 1 2 J.Saylors 4 4.0 0 1 1 4 3",
+            "C.Ridley 0 0.0 0 0 1 I.TeSlaa 2 2.0 0 1 1 2 0",
+            "29 256 8.8 58 2 Total 39 25 296 11.8 50 2 Total 33"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873117",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873117)",
+            "# Lions top Titans 31-24, pull into 2nd-place tie with Vikings before next week's matchup in Minnesota",
+            "0:16",
+            "## Cam Ward finds Carnell Tate for a 3-yard TD",
+            "* * *",
+            "By AP",
+            "Updated: Dec 13, 2026, 09:53 pm",
+            "Facebook Facebook Messenger Twitter Email",
+            "DETROIT -- \u2014 [Jameson Williams](http://www.espn.com/nfl/player/_/id/4426388/jameson-williams) dropped a perfect pass, which [Jared Goff](http://www.espn.com/nfl/player/_/id/3046779/jared-goff) lofted in the air for 50-plus yards, to raise more concerns about his unreliable hands.",
+            "The speedy receiver more than made up for it.",
+            "Williams had six catches for a season-high 132 yards and a touchdown, and ran for a score to help the [](https://apnews.com/hub/detroit-lions) [Detroit Lions](http://www.espn.com/nfl/team/_/name/det/detroit-lions) beat the [](https://apnews.com/hub/tennessee-titans) [Tennessee Titans](http://www.espn.com/nfl/team/_/name/ten/tennessee-titans) 31-24 on Sunday.",
+            "\u201cHe doesn\u2019t lose confidence and nobody is more (upset) about that (drop) than Jamo is,\u201d coach Dan Campbell said. \u201cAll it did was made him more determined.\u201d",
+            "The Lions (10-3) pulled into a second-place tie with Minnesota in the NFC North, a week before visiting the Vikings in prime time. Chicago has a one-game lead in the division and Green Bay is the NFL's only last-place team with a winning record.",
+            "\u201cThis is as good as it gets,\u201d Campbell said. \u201cThis is why we do it and we\u2019re fortunate to be here.",
+            "\u201cWe are in the hunt.\"",
+            "Goff, who was 24 of 33 for 286 yards, threw two touchdown passes and scored on a sneak. Amon-Ra St. Brown had 10 receptions for 92 yards and his ninth receiving score this season.",
+            "The Titans (2-11) lost for the sixth time in seven games and have played an [NFL-record](https://apnews.com/article/titans-saleh-ward-pollard-taylor-aef67d70ce2c5fedfb82c3eb34263143) 71 consecutive games without winning two in a row in part because they could not contain Williams.",
+            "\u201cHe\u2019s an elite receiver with elite speed,\u201d Tennessee coach Robert Saleh said. \u201cI thought we did a good job with him for most of the game, but he did get us too many times.\u201d",
+            "Detroit's banged-up team was without star running back [Jahmyr Gibbs](http://www.espn.com/nfl/player/_/id/4429795/jahmyr-gibbs) , who rested an ankle injury, and lost a key player on both sides of the ball in the first half.",
+            "Rookie offensive tackle [Blake Miller](http://www.espn.com/nfl/player/_/id/5081450/blake-miller) left the game with a knee injury on the opening drive and safety [Chuck Clark](http://www.espn.com/nfl/player/_/id/3045463/chuck-clark) was ejected for throwing punches and cost his team a first down with a tirade.",
+            "The Lions have put three of their best players ( [Penei Sewell](http://www.espn.com/nfl/player/_/id/4373825/penei-sewell) , [](https://apnews.com/article/jack-campbell-lions-d424e948b5d3b35483c8057da459d850) [Jack Campbell](http://www.espn.com/nfl/player/_/id/4569465/jack-campbell) and [Aidan Hutchinson](http://www.espn.com/nfl/player/_/id/4372099/aidan-hutchinson) ) on injured reserve over the last several weeks, so Tennessee's visit was right on time.",
+            "The Titans, coming off a win over Washington, extended their league mark that previously was held by the [Cleveland Browns](http://www.espn.com/nfl/team/_/name/cle/cleveland-browns) , who went 65 games between 2014 and 2018 without winning two in a row.",
+            "After Clark's unsportsmanlike conduct penalty converted a third down for the Titans, [Cam Ward](http://www.espn.com/nfl/player/_/id/4688380/cam-ward) threw a 3-yard touchdown pass to rookie receiver [Carnell Tate](http://www.espn.com/nfl/player/_/id/4871023/carnell-tate) to cut their deficit to seven points with 5:48 left in the first half."
+          ],
+          "title": "Lions 31-24 Titans (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The box score records Ward\u2019s completions, attempts, yards, touchdowns and interceptions; the recap identifies him by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Paid Attendance: 63,950 Time: 3:01",
+            "**Tennessee Titans Detroit Lions**",
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "T.Pollard 62 3.4 1 18 11 I.Pacheco 57 3.8 0 15 10",
+            "C.Ward 33 6.6 0 5 12 S.Vaki 36 5.1 0 7 13",
+            "E.Ayomanor 1 1.0 0 1 1 J.Goff 4 0.7 1 6 2",
+            "J.Williams 3 3.0 1 1 **3**",
+            "J.Saylors 1 1.0 0 1 1",
+            "24 96 4.0 12 1 Total 30 101 3.4 13 2 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "C.Ward 256 2 40 29 4/29 0 105.8 J.Goff 286 2 33 24 1/9 0 119.0 50 58",
+            "J.Fox 10 0 1 1 0/0 0 108.3 10",
+            "34 296 2 25 1/9 0 119.2 29 256 2 40 4/29 0 105.8 Total Total 50 58",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "G.Helm 63 7.9 0 8 10 A.St. Brown 92 9.2 1 10 13 16 14",
+            "C.Tate 112 18.7 1 6 11 J.Williams 132 22.0 1 6 10 50 58",
+            "T.Pollard 16 3.2 1 5 5 S.LaPorta 28 9.3 0 3 4 17 5",
+            "E.Ayomanor 38 9.5 0 4 4 S.Vaki 8 4.0 0 2 2 9 13",
+            "X.Restrepo 19 4.8 0 4 5 I.Pacheco 20 20.0 0 1 1 20 8",
+            "N.Singleton 5 5.0 0 1 1 T.Martin 10 10.0 0 1 1 10 5",
+            "D.Bellinger 3 3.0 0 1 2 J.Saylors 4 4.0 0 1 1 4 3",
+            "C.Ridley 0 0.0 0 0 1 I.TeSlaa 2 2.0 0 1 1 2 0",
+            "29 256 8.8 58 2 Total 39 25 296 11.8 50 2 Total 33"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873117",
+          "excerpts": [
+            "The Titans, coming off a win over Washington, extended their league mark that previously was held by the [Cleveland Browns](http://www.espn.com/nfl/team/_/name/cle/cleveland-browns) , who went 65 games between 2014 and 2018 without winning two in a row.",
+            "After Clark's unsportsmanlike conduct penalty converted a third down for the Titans, [Cam Ward](http://www.espn.com/nfl/player/_/id/4688380/cam-ward) threw a 3-yard touchdown pass to rookie receiver [Carnell Tate](http://www.espn.com/nfl/player/_/id/4871023/carnell-tate) to cut their deficit to seven points with 5:48 left in the first half.",
+            "The Lions looked like they were going three and out on the next drive, but Campbell called for a fake punt on fourth-and-3 from his 41 and Jake Fox threw a 10-yard pass that put them in a position for [Jake Bates](http://www.espn.com/nfl/player/_/id/4689936/jake-bates) to kick a 58-yard field goal to make it 17-7.",
+            "Detroit created a three-touchdown cushion with Williams' 8-yard touchdown catch early in the third and his 3-yard, end-around run to go ahead 31-10 late in the quarter.",
+            "\u201cI thought the third quarter was the turning point,\u201d Saleh said.",
+            "The Titans \u2014 with an assist from Campbell \u2014 rallied to make the end a little more interesting.",
+            "Campbell went for it on fourth-and-3 from the 4 instead of kicking a short field goal for a 17-point lead and turned it over on downs late in the game.",
+            "The Titans took advantage, quickly going down the field to set up Ward\u2019s 4-yard touchdown pass to [Tony Pollard](http://www.espn.com/nfl/player/_/id/3916148/tony-pollard) to pull within a touchdown with 1:56 left after the running back scored on a run earlier in the quarter.",
+            "Detroit recovered the onside kick and picked up a first down to seal the win.",
+            "Injuries",
+            "Titans: Safety [Tony Adams](http://www.espn.com/nfl/player/_/id/4240532/tony-adams) was carted from the sideline off the field with a hand injury and tackle JC Lathan, who was punched by Clark, left the game with a shoulder injury. Offensive tackle Dan Moore was inactive for a second straight game with a biceps injury.",
+            "Lions: Gibbs, who practiced Friday, was inactive perhaps as a precaution and his backup, [Sione Vaki](http://www.espn.com/nfl/player/_/id/4912274/sione-vaki) left the game in the third quarter with injuries and Campbell said he cleared concussion protocol. Miller's injury is a potential problem, a week after losing Sewell for the rest of the regular season.",
+            "Up next",
+            "Titans: Host Indianapolis on Sunday.",
+            "Lions: Play at Minnesota on Sunday night."
+          ],
+          "title": "Lions 31-24 Titans (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The recap states that Amon-Ra St. Brown had ten catches for 92 yards and a touchdown in this game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873117",
+          "excerpts": [
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873117)",
+            "# Lions top Titans 31-24, pull into 2nd-place tie with Vikings before next week's matchup in Minnesota",
+            "0:16",
+            "## Cam Ward finds Carnell Tate for a 3-yard TD",
+            "* * *",
+            "By AP",
+            "Updated: Dec 13, 2026, 09:53 pm",
+            "Facebook Facebook Messenger Twitter Email",
+            "DETROIT -- \u2014 [Jameson Williams](http://www.espn.com/nfl/player/_/id/4426388/jameson-williams) dropped a perfect pass, which [Jared Goff](http://www.espn.com/nfl/player/_/id/3046779/jared-goff) lofted in the air for 50-plus yards, to raise more concerns about his unreliable hands.",
+            "The speedy receiver more than made up for it.",
+            "Williams had six catches for a season-high 132 yards and a touchdown, and ran for a score to help the [](https://apnews.com/hub/detroit-lions) [Detroit Lions](http://www.espn.com/nfl/team/_/name/det/detroit-lions) beat the [](https://apnews.com/hub/tennessee-titans) [Tennessee Titans](http://www.espn.com/nfl/team/_/name/ten/tennessee-titans) 31-24 on Sunday.",
+            "\u201cHe doesn\u2019t lose confidence and nobody is more (upset) about that (drop) than Jamo is,\u201d coach Dan Campbell said. \u201cAll it did was made him more determined.\u201d",
+            "The Lions (10-3) pulled into a second-place tie with Minnesota in the NFC North, a week before visiting the Vikings in prime time. Chicago has a one-game lead in the division and Green Bay is the NFL's only last-place team with a winning record.",
+            "\u201cThis is as good as it gets,\u201d Campbell said. \u201cThis is why we do it and we\u2019re fortunate to be here.",
+            "\u201cWe are in the hunt.\"",
+            "Goff, who was 24 of 33 for 286 yards, threw two touchdown passes and scored on a sneak. Amon-Ra St. Brown had 10 receptions for 92 yards and his ninth receiving score this season.",
+            "The Titans (2-11) lost for the sixth time in seven games and have played an [NFL-record](https://apnews.com/article/titans-saleh-ward-pollard-taylor-aef67d70ce2c5fedfb82c3eb34263143) 71 consecutive games without winning two in a row in part because they could not contain Williams.",
+            "\u201cHe\u2019s an elite receiver with elite speed,\u201d Tennessee coach Robert Saleh said. \u201cI thought we did a good job with him for most of the game, but he did get us too many times.\u201d",
+            "Detroit's banged-up team was without star running back [Jahmyr Gibbs](http://www.espn.com/nfl/player/_/id/4429795/jahmyr-gibbs) , who rested an ankle injury, and lost a key player on both sides of the ball in the first half.",
+            "Rookie offensive tackle [Blake Miller](http://www.espn.com/nfl/player/_/id/5081450/blake-miller) left the game with a knee injury on the opening drive and safety [Chuck Clark](http://www.espn.com/nfl/player/_/id/3045463/chuck-clark) was ejected for throwing punches and cost his team a first down with a tirade.",
+            "The Lions have put three of their best players ( [Penei Sewell](http://www.espn.com/nfl/player/_/id/4373825/penei-sewell) , [](https://apnews.com/article/jack-campbell-lions-d424e948b5d3b35483c8057da459d850) [Jack Campbell](http://www.espn.com/nfl/player/_/id/4569465/jack-campbell) and [Aidan Hutchinson](http://www.espn.com/nfl/player/_/id/4372099/aidan-hutchinson) ) on injured reserve over the last several weeks, so Tennessee's visit was right on time.",
+            "The Titans, coming off a win over Washington, extended their league mark that previously was held by the [Cleveland Browns](http://www.espn.com/nfl/team/_/name/cle/cleveland-browns) , who went 65 games between 2014 and 2018 without winning two in a row.",
+            "After Clark's unsportsmanlike conduct penalty converted a third down for the Titans, [Cam Ward](http://www.espn.com/nfl/player/_/id/4688380/cam-ward) threw a 3-yard touchdown pass to rookie receiver [Carnell Tate](http://www.espn.com/nfl/player/_/id/4871023/carnell-tate) to cut their deficit to seven points with 5:48 left in the first half."
+          ],
+          "title": "Lions 31-24 Titans (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The box score gives Pollard\u2019s rushing and receiving production, while the recap confirms his full name and mentions that he scored on both a run and reception.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Paid Attendance: 63,950 Time: 3:01",
+            "**Tennessee Titans Detroit Lions**",
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "T.Pollard 62 3.4 1 18 11 I.Pacheco 57 3.8 0 15 10",
+            "C.Ward 33 6.6 0 5 12 S.Vaki 36 5.1 0 7 13",
+            "E.Ayomanor 1 1.0 0 1 1 J.Goff 4 0.7 1 6 2",
+            "J.Williams 3 3.0 1 1 **3**",
+            "J.Saylors 1 1.0 0 1 1",
+            "24 96 4.0 12 1 Total 30 101 3.4 13 2 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "C.Ward 256 2 40 29 4/29 0 105.8 J.Goff 286 2 33 24 1/9 0 119.0 50 58",
+            "J.Fox 10 0 1 1 0/0 0 108.3 10",
+            "34 296 2 25 1/9 0 119.2 29 256 2 40 4/29 0 105.8 Total Total 50 58",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "G.Helm 63 7.9 0 8 10 A.St. Brown 92 9.2 1 10 13 16 14",
+            "C.Tate 112 18.7 1 6 11 J.Williams 132 22.0 1 6 10 50 58",
+            "T.Pollard 16 3.2 1 5 5 S.LaPorta 28 9.3 0 3 4 17 5",
+            "E.Ayomanor 38 9.5 0 4 4 S.Vaki 8 4.0 0 2 2 9 13",
+            "X.Restrepo 19 4.8 0 4 5 I.Pacheco 20 20.0 0 1 1 20 8",
+            "N.Singleton 5 5.0 0 1 1 T.Martin 10 10.0 0 1 1 10 5",
+            "D.Bellinger 3 3.0 0 1 2 J.Saylors 4 4.0 0 1 1 4 3",
+            "C.Ridley 0 0.0 0 0 1 I.TeSlaa 2 2.0 0 1 1 2 0",
+            "29 256 8.8 58 2 Total 39 25 296 11.8 50 2 Total 33"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873117",
+          "excerpts": [
+            "The Titans, coming off a win over Washington, extended their league mark that previously was held by the [Cleveland Browns](http://www.espn.com/nfl/team/_/name/cle/cleveland-browns) , who went 65 games between 2014 and 2018 without winning two in a row.",
+            "After Clark's unsportsmanlike conduct penalty converted a third down for the Titans, [Cam Ward](http://www.espn.com/nfl/player/_/id/4688380/cam-ward) threw a 3-yard touchdown pass to rookie receiver [Carnell Tate](http://www.espn.com/nfl/player/_/id/4871023/carnell-tate) to cut their deficit to seven points with 5:48 left in the first half.",
+            "The Lions looked like they were going three and out on the next drive, but Campbell called for a fake punt on fourth-and-3 from his 41 and Jake Fox threw a 10-yard pass that put them in a position for [Jake Bates](http://www.espn.com/nfl/player/_/id/4689936/jake-bates) to kick a 58-yard field goal to make it 17-7.",
+            "Detroit created a three-touchdown cushion with Williams' 8-yard touchdown catch early in the third and his 3-yard, end-around run to go ahead 31-10 late in the quarter.",
+            "\u201cI thought the third quarter was the turning point,\u201d Saleh said.",
+            "The Titans \u2014 with an assist from Campbell \u2014 rallied to make the end a little more interesting.",
+            "Campbell went for it on fourth-and-3 from the 4 instead of kicking a short field goal for a 17-point lead and turned it over on downs late in the game.",
+            "The Titans took advantage, quickly going down the field to set up Ward\u2019s 4-yard touchdown pass to [Tony Pollard](http://www.espn.com/nfl/player/_/id/3916148/tony-pollard) to pull within a touchdown with 1:56 left after the running back scored on a run earlier in the quarter.",
+            "Detroit recovered the onside kick and picked up a first down to seal the win.",
+            "Injuries",
+            "Titans: Safety [Tony Adams](http://www.espn.com/nfl/player/_/id/4240532/tony-adams) was carted from the sideline off the field with a hand injury and tackle JC Lathan, who was punched by Clark, left the game with a shoulder injury. Offensive tackle Dan Moore was inactive for a second straight game with a biceps injury.",
+            "Lions: Gibbs, who practiced Friday, was inactive perhaps as a precaution and his backup, [Sione Vaki](http://www.espn.com/nfl/player/_/id/4912274/sione-vaki) left the game in the third quarter with injuries and Campbell said he cleared concussion protocol. Miller's injury is a potential problem, a week after losing Sewell for the rest of the regular season.",
+            "Up next",
+            "Titans: Host Indianapolis on Sunday.",
+            "Lions: Play at Minnesota on Sunday night."
+          ],
+          "title": "Lions 31-24 Titans (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The official play-by-play records this touchdown, its full source context, and the time remaining in the stated quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Detroit Lions at 5:53**",
+            "(5:53) J.Goff pass incomplete deep middle to J.Williams. 1-10-DET 25",
+            "(5:46) S.Vaki left tackle to DET 30 for 5 yards (A.Hill). 2-10-DET 25",
+            "(5:04) (Shotgun) J.Goff pass short right to A.St. Brown to DET 36 for 6 yards (J.Franklin-Myers; K.Winston). 3-5-DET 30 P3",
+            "(4:27) S.Vaki up the middle to DET 49 for 13 yards (T.Adams). 1-10-DET 36 R4",
+            "(3:58) (No Huddle) J.Goff pass deep middle to J.Williams for 51 yards, TOUCHDOWN. 1-10-DET 49 P5",
+            "_Penalty on TEN-K.Winston, Defensive Pass Interference, declined._",
+            "The Replay Official reviewed the runner broke the plane ruling, and the play was REVERSED. (No Huddle) J.Goff pass deep middle to J.Williams to TEN 1 for 50 yards (K.Winston). _Penalty on TEN-K.Winston, Defensive Pass Interference, declined._",
+            "**(3:32) J.Goff up the middle for 1 yard, TOUCHDOWN.** 1-1-TEN 1 R6",
+            "J.Bates extra point is GOOD, Center-H.Hatten, Holder-J.Fox.",
+            "Timeout at 03:29.",
+            "**TEN 0 DET 7, 6 plays, 75 yards, 2:24 drive, 11:31 elapsed**",
+            "J.Bates kicks 67 yards from DET 35 to TEN -2. J.Chestnut to TEN 24 for 26 yards (T.Martin).",
+            "**Tennessee Titans at 3:29, (1st play from scrimmage 3:24)**",
+            "(3:24) (Shotgun) C.Ward pass incomplete short right to C.Ridley. 1-10-TEN 24",
+            "_Penalty on TEN-A.Mafi, Ineligible Downfield Pass, declined._",
+            "(3:21) (Shotgun) T.Pollard up the middle to TEN 24 for no gain (A.Cisco; B.Wagner). 2-10-TEN 24",
+            "**Tennessee Titans vs Detroit Lions at Ford Field**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The official play-by-play records this touchdown, its full source context, and the time remaining in the stated quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(15:00) (Shotgun) J.Goff pass short right to S.Vaki to TEN 16 for -1 yards (C.Barton). 1-10-TEN 15",
+            "(14:26) I.Pacheco left tackle to TEN 19 for -3 yards (J.Martin, A.Hill). 2-11-TEN 16",
+            "(13:53) (Shotgun) J.Goff pass deep left to A.St. Brown pushed ob at TEN 3 for 16 yards (C.Flott). Tennessee challenged the pass completion ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)",
+            "3-14-TEN 19 P9",
+            "**(13:39) J.Goff pass short right to A.St. Brown for 3 yards, TOUCHDOWN. The Replay Official reviewed the pass completion ruling, and the play was Upheld. The ruling on the field stands.**",
+            "1-3-TEN 3 P10",
+            "J.Bates extra point is GOOD, Center-H.Hatten, Holder-J.Fox.",
+            "**TEN 0 DET 14, 8 plays, 54 yards, 3:38 drive, 1:25 elapsed**",
+            "J.Bates kicks 65 yards from DET 35 to end zone, Touchback to the TEN 35.",
+            "**Tennessee Titans at 13:35**",
+            "(13:35) T.Pollard left tackle to TEN 41 for 6 yards (B.Wagner). 1-10-TEN 35",
+            "(13:01) (No Huddle) T.Pollard right end to TEN 38 for -3 yards (B.Wagner). 2-4-TEN 41",
+            "Timeout #1 by DET at 12:32.",
+            "(12:32) (Shotgun) C.Ward pass short left to E.Ayomanor to TEN 45 for 7 yards (R.McCreary). 3-7-TEN 38 P4",
+            "(11:54) (Shotgun) C.Ward pass short right to T.Pollard to TEN 43 for -2 yards (B.Branch) [A.McNeill]. 1-10-TEN 45",
+            "(11:14) T.Pollard right tackle to DET 46 for 11 yards (K.Joseph). 2-12-TEN 43",
+            "(10:47) (No Huddle) C.Ward up the middle to DET 44 for 2 yards (B.Wagner). 3-1-DET 46 R5",
+            "(10:09) (Shotgun) C.Ward pass incomplete short left. 1-10-DET 44",
+            "_(10:00) (Shotgun) PENALTY on TEN-J.Hudson, False Start, 4 yards, enforced at DET 44 - No Play._ 2-10-DET 44",
+            "(10:00) (Shotgun) C.Ward pass short middle to G.Helm to DET 35 for 13 yards (A.Cisco). 2-14-DET 48",
+            "(9:33) C.Ward up the middle to DET 33 for 2 yards (D.White). 3-1-DET 35 R6",
+            "(8:53) (Shotgun) C.Ward pass short middle to C.Tate to DET 24 for 9 yards (R.Ya-Sin). 1-10-DET 33",
+            "(8:27) (No Huddle) T.Pollard up the middle to DET 25 for -1 yards (B.Branch, D.White). 2-1-DET 24",
+            "(7:55) E.Ayomanor right end to DET 24 for 1 yard (A.McNeill). 3-2-DET 25",
+            "_Penalty on DET-C.Clark, Disqualification, offsetting. Penalty on TEN-J.Latham, Unnecessary Roughness, offsetting. PENALTY on DET-C.Clark, Unsportsmanlike Conduct, 12 yards, enforced at DET 24._",
+            "X7",
+            "Timeout #2 by TEN at 07:13.",
+            "(7:13) (Shotgun) C.Ward pass short right to G.Helm to DET 4 for 8 yards (A.Cisco). 1-10-DET 12",
+            "(6:33) T.Pollard up the middle to DET 3 for 1 yard (T.Williams; D.Wonnum). 2-2-DET 4",
+            "**(5:51) (Shotgun) C.Ward pass short left to C.Tate for 3 yards, TOUCHDOWN.** 3-1-DET 3 P8",
+            "J.Slye extra point is GOOD, Center-M.Cox, Holder-T.Morstead.",
+            "Timeout at 05:48.",
+            "**TEN 7 DET 14, 15 plays, 65 yards, 1 penalty, 7:47 drive, 9:12 elapsed**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The official play-by-play records this touchdown, its full source context, and the time remaining in the stated quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "\\*\\* Injury Update: DET-B.Miller is Out of the game.",
+            "(14:19) (Shotgun) C.Ward pass short left to T.Pollard to DET 45 for 5 yards (D.Reed). 3-8-50",
+            "(13:50) (No Huddle, Shotgun) C.Ward pass incomplete short right to G.Helm. 4-3-DET 45",
+            "**Detroit Lions at 13:43**",
+            "(13:43) J.Goff pass short middle to S.Vaki to TEN 46 for 9 yards (C.Gray; J.Martin). 1-10-DET 45",
+            "(13:05) S.Vaki up the middle to TEN 44 for 2 yards (A.Hill; J.Laulu). DET-S.Vaki was injured during the play. 2-1-TEN 46 R13",
+            "Timeout at 12:52.",
+            "(12:41) J.Goff pass short right to S.LaPorta to TEN 27 for 17 yards (A.Hill). 1-10-TEN 44 P14",
+            "(12:04) I.Pacheco left tackle to TEN 18 for 9 yards (J.Johnson; C.Gray). 1-10-TEN 27",
+            "(11:29) I.Pacheco left tackle to TEN 15 for 3 yards (C.Gray). 2-1-TEN 18 R15",
+            "(10:55) I.Pacheco left tackle to TEN 9 for 6 yards (A.Hill). 1-10-TEN 15",
+            "(10:20) I.Pacheco left end to TEN 8 for 1 yard (C.Gray). 2-4-TEN 9",
+            "**(9:41) (Shotgun) J.Goff pass short left to J.Williams for 8 yards, TOUCHDOWN.** 3-3-TEN 8 P16",
+            "J.Bates extra point is GOOD, Center-H.Hatten, Holder-J.Fox.",
+            "Timeout at 09:37.",
+            "**TEN 10 DET 24, 8 plays, 55 yards, 4:06 drive, 5:23 elapsed**",
+            "J.Bates kicks 65 yards from DET 35 to TEN 0. J.Chestnut to TEN 26 for 26 yards (K.Britt).",
+            "**Tennessee Titans at 9:37, (1st play from scrimmage 9:32)**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The official play-by-play records this touchdown, its full source context, and the time remaining in the stated quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "\\*\\* Injury Update: DET-S.Vaki return is Questionable.",
+            "**Detroit Lions at 8:00**",
+            "(8:00) J.Goff pass deep left to J.Williams pushed ob at TEN 45 for 33 yards (I.Oliver). 1-10-DET 22 P17",
+            "(7:20) I.Pacheco right tackle to TEN 40 for 5 yards (J.Johnson). 1-10-TEN 45",
+            "(6:45) J.Goff pass incomplete deep right to J.Williams (Jo.Williams). 2-5-TEN 40",
+            "_PENALTY on TEN-Jo.Williams, Defensive Pass Interference, 18 yards, enforced at TEN 40 - No Play._ X18",
+            "(6:39) J.Goff pass short left to J.Williams to TEN 16 for 6 yards (C.Flott; C.Barton). 1-10-TEN 22",
+            "(5:58) I.Pacheco left tackle to TEN 16 for no gain (J.Laulu). 2-4-TEN 16",
+            "(5:22) (Shotgun) J.Goff pass short left to A.St. Brown to TEN 10 for 6 yards (A.Hill). 3-4-TEN 16 P19",
+            "(4:58) (Shotgun) J.Goff pass short left to S.LaPorta to TEN 3 for 7 yards (K.Winston). 1-10-TEN 10",
+            "**(4:22) J.Williams right end for 3 yards, TOUCHDOWN. \\*\\* Injury Update: TEN-T.Adams has returned to the game.** 2-3-TEN 3 R20",
+            "J.Bates extra point is GOOD, Center-H.Hatten, Holder-J.Fox.",
+            "Timeout at 04:17.",
+            "\\*\\* Injury Update: TEN-J.Latham return is Questionable.",
+            "**TEN 10 DET 31, 7 plays, 78 yards, 1 penalty, 3:43 drive, 10:43 elapsed**",
+            "J.Bates kicks 60 yards from DET 35 to TEN 5. J.Chestnut to TEN 22 for 17 yards (T.Wheat).",
+            "**Tennessee Titans at 4:17, (1st play from scrimmage 4:13)**",
+            "(4:13) (Shotgun) T.Pollard up the middle to TEN 27 for 5 yards (T.Williams). 1-10-TEN 22"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The official play-by-play records this touchdown, its full source context, and the time remaining in the stated quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(5:22) J.Saylors left tackle to TEN 10 for 1 yard (O.Oladejo). 1-10-TEN 11",
+            "(4:41) (Shotgun) J.Goff pass short right to I.TeSlaa to TEN 8 for 2 yards (T.Adams; M.Harris). 2-9-TEN 10",
+            "(4:00) (Shotgun) J.Goff pass short right to A.St. Brown ran ob at TEN 4 for 4 yards. 3-7-TEN 8",
+            "(3:57) (Shotgun) J.Goff pass incomplete short left to A.St. Brown (C.Flott). 4-3-TEN 4",
+            "**Tennessee Titans at 3:53**",
+            "(3:53) (Shotgun) T.Pollard up the middle to TEN 13 for 8 yards (T.Williams). 1-10-TEN 5",
+            "(3:31) (No Huddle, Shotgun) T.Pollard left tackle to TEN 15 for 2 yards (D.Barnes; E.O'Neill). 2-2-TEN 13 R19",
+            "(3:05) (No Huddle, Shotgun) C.Ward pass short middle to G.Helm to TEN 20 for 5 yards (K.Joseph). 1-10-TEN 15",
+            "(2:38) (No Huddle, Shotgun) C.Ward pass incomplete short left to C.Tate (R.Ya-Sin). 2-5-TEN 20",
+            "(2:34) (Shotgun) C.Ward pass deep left to C.Tate to DET 22 for 58 yards (K.Joseph). 3-5-TEN 20 P20",
+            "_PENALTY on DET-K.Joseph, Horse Collar Tackle, 11 yards, enforced at DET 22._ X21",
+            "(2:21) (Shotgun) C.Ward pass short right to X.Restrepo to DET 4 for 7 yards (B.Branch). 1-10-DET 11",
+            "\\*\\* Injury Update: DET-S.Vaki is Out of the game.",
+            "Two-Minute Warning",
+            "**(2:00) (Shotgun) C.Ward pass short right to T.Pollard for 4 yards, TOUCHDOWN.** 2-3-DET 4 P22",
+            "J.Slye extra point is GOOD, Center-M.Cox, Holder-T.Morstead.",
+            "**TEN 24 DET 31, 7 plays, 95 yards, 1 penalty, 1:57 drive, 13:04 elapsed**",
+            "**Tennessee Titans vs Detroit Lions at Ford Field**",
+            "(Onside Kick formation) J.Slye kicks onside 16 yards from TEN 35 to DET 49. I.TeSlaa (didn't try to advance) to DET 49 for no gain.",
+            "**Detroit Lions at 1:56, (1st play from scrimmage 1:55)**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The official team statistics list 388 net yards for Detroit, and the game summary records the Lions\u2019 31 points against Tennessee.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247465/gamecenter/ac208ebc-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "## **Final Team Statistics**",
+            "**Home Visitor Titans Lions**",
+            "22 26 **TOTAL FIRST DOWNS**",
+            "9 8 By Rushing",
+            "11 15 By Passing",
+            "2 3 By Penalty",
+            "9-16-56.3% 6-12-50.0% **THIRD DOWN EFFICIENCY**",
+            "1-2-50.0% 1-2-50.0% **FOURTH DOWN EFFICIENCY**",
+            "323 388 **TOTAL NET YARDS**",
+            "68 65 Total Offensive Plays (inc. times thrown passing)",
+            "4\\.8 6.0 Average gain per offensive play",
+            "96 101 **NET YARDS RUSHING**",
+            "24 30 Total Rushing Plays",
+            "4\\.0 3.4 Average gain per rushing play",
+            "2-4 2-5 Tackles for a loss-number and yards",
+            "227 287 **NET YARDS PASSING**",
+            "4-29 1-9 Times thrown - yards lost attempting to pass",
+            "256 296 Gross yards passing",
+            "40-29-0 34-25-0 **PASS ATTEMPTS-COMPLETIONS-HAD INTERCEPTED**",
+            "5\\.2 8.2 Avg gain per pass play (inc.# thrown passing)",
+            "4-1-1 6-4-1 **KICKOFFS Number-In End Zone-Touchbacks**",
+            "4-43.3 2-40.5 **PUNTS Number and Average**",
+            "0 0 Had Blocked",
+            "0-0 0-0 **FGs - PATs Had Blocked**",
+            "41\\.8 40.5 **Net Punting Average**",
+            "0 6 **TOTAL RETURN YARDAGE (Not Including Kickoffs)**",
+            "0-0 2-6 No. and Yards Punt Returns",
+            "5-150 2-57 No. and Yards Kickoff Returns",
+            "0-0 0-0 No. and Yards Interception Returns",
+            "4-39 4-33 **PENALTIES Number and Yards**",
+            "1-0 0-0 **FUMBLES Number and Lost**",
+            "3 4 **TOUCHDOWNS**",
+            "1 2 Rushing",
+            "2 2 Passing",
+            "VISITOR: Tennessee Titans 0 10 0 14 0 24",
+            "HOME: Detroit Lions 7 10 14 0 0 31"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "home_record_after",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "In Detroit, the Lions had a shot at a 10-3 record. Jared Goff ran in a touchdown, then Cam Ward tossed one to Carnell Tate. Goff later zipped a touchdown pass to Jameson Williams. Williams ran for another score! Ward found Tony Pollard for a late touchdown, but Detroit won 31-24. The Lions moved into a second-place tie with Minnesota in the NFC North. Tennessee fell to 2-11, with a streak of 71 games without back-to-back wins.",
+    "big_words": [
+      {
+        "word": "streak",
+        "definition": "A string of things that happen in a row.",
+        "example": "Sofia kept up her streak of singing every day before the talent show."
+      }
+    ],
+    "opener": "Start by setting the scene with drama: where the game was and what was at stake.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1212,
+        "output": 238
+      }
+    ]
+  }
+}

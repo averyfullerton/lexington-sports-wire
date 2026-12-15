@@ -1,0 +1,163 @@
+{
+  "run_id": "trun_1d63cf7e4268416eabf63410f8175b11",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 84.0,
+  "input": {
+    "player": "John Mateer",
+    "team": "Oklahoma Sooners",
+    "position": "Quarterback",
+    "season": 2026
+  },
+  "content": {
+    "hometown": "Little Elm, Texas",
+    "high_school": "Little Elm High School",
+    "fun_facts": [
+      "John Mateer was a four-year starter at Little Elm High School.",
+      "He set a pair of passing records at his high school.",
+      "John Mateer is the son of collegiate swimmers.",
+      "In 2024, he scored 44 total touchdowns at Washington State: 29 passing and 15 rushing.",
+      "In his Oklahoma debut, he threw for 392 yards, surpassing Baker Mayfield for the most passing yards by an Oklahoma quarterback in a Sooners debut."
+    ]
+  },
+  "basis": [
+    {
+      "field": "hometown",
+      "reasoning": "ESPN describes John Mateer as a native of Little Elm, Texas, which directly identifies his hometown and state.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/43048972/qb-john-mateer-commits-oklahoma-washington-st-transfer",
+          "excerpts": [
+            "Mateer, a native of Little Elm, Texas, was lightly recruited out of high school and was committed to play at the FCS level at Central Arkansas before Washington State made a late offer in January 2022."
+          ],
+          "title": "John Mateer commits to Oklahoma after Washington St. transfer - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The ESPN profile states that John Mateer was a four-year starter at Little Elm High School, directly identifying the school he played for.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/46122106/oklahoma-import-offense-john-mateer-ben-arbuckle",
+          "excerpts": [
+            "The son of collegiate swimmers, Mateer was a four-year starter at Little Elm High School, an underdog program within Texas' top classification situated 35 miles north of Dallas."
+          ],
+          "title": "Oklahoma Sooners pin hopes on new coach, QB to transform offense - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited ESPN passages provide biographical details and concrete high-school and college accomplishments about John Mateer, including his family background, high-school passing records, 2024 touchdowns and Oklahoma debut passing mark.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/46122106/oklahoma-import-offense-john-mateer-ben-arbuckle",
+          "excerpts": [
+            "The son of collegiate swimmers, Mateer was a four-year starter at Little Elm High School, an underdog program within Texas' top classification situated 35 miles north of Dallas.",
+            "Despite promising dual-threat ability and a pair of school passing records, Mateer went almost entirely overlooked in the 2022 recruiting class. He finished his senior season prepared to sign with FCS Central Arkansas. But when Eric Morris, Arbuckle's predecessor in Pullman, left Incarnate Word for WSU in Dec. 2021, he used his first flight in the job to fly back to Texas and flipped Mateer to the Cougars.",
+            "Mateer and Arbuckle delivered a promising start in Week 1. With 392 passing yards, Mateer passed Baker Mayfield for the most by an Oklahoma quarterback in a Sooners debut."
+          ],
+          "title": "Oklahoma Sooners pin hopes on new coach, QB to transform offense - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/43048972/qb-john-mateer-commits-oklahoma-washington-st-transfer",
+          "excerpts": [
+            "John Mateer, who has committed to Oklahoma, was tops among FBS players at Washington State with 44 total touchdowns (29 passing, 15 rushing) in 2024. He threw for 3,139 yards on 65% passing, and he ranked sixth among FBS QBs with 827 rushing yards. Getty Images",
+            "After backing up [Cam Ward](https://www.espn.com/college-football/player/_/id/4688380/cam-ward) for two years, Mateer took over as the Cougars' starter in 2024 and threw for 3,139 yards and 29 touchdowns on 64.6% passing. He was one of the top dual-threat playmakers in the FBS, ranking sixth among quarterbacks with 826 rushing yards and scoring 15 rushing touchdowns."
+          ],
+          "title": "John Mateer commits to Oklahoma after Washington St. transfer - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "ESPN states that John Mateer was a four-year starter at Little Elm High School.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/46122106/oklahoma-import-offense-john-mateer-ben-arbuckle",
+          "excerpts": [
+            "The son of collegiate swimmers, Mateer was a four-year starter at Little Elm High School, an underdog program within Texas' top classification situated 35 miles north of Dallas."
+          ],
+          "title": "Oklahoma Sooners pin hopes on new coach, QB to transform offense - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "ESPN reports that Mateer had a pair of school passing records, supporting the statement that he set two passing records at his high school.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/46122106/oklahoma-import-offense-john-mateer-ben-arbuckle",
+          "excerpts": [
+            "The son of collegiate swimmers, Mateer was a four-year starter at Little Elm High School, an underdog program within Texas' top classification situated 35 miles north of Dallas.",
+            "Despite promising dual-threat ability and a pair of school passing records, Mateer went almost entirely overlooked in the 2022 recruiting class. He finished his senior season prepared to sign with FCS Central Arkansas. But when Eric Morris, Arbuckle's predecessor in Pullman, left Incarnate Word for WSU in Dec. 2021, he used his first flight in the job to fly back to Texas and flipped Mateer to the Cougars."
+          ],
+          "title": "Oklahoma Sooners pin hopes on new coach, QB to transform offense - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The profile identifies Mateer as the son of collegiate swimmers.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/46122106/oklahoma-import-offense-john-mateer-ben-arbuckle",
+          "excerpts": [
+            "The son of collegiate swimmers, Mateer was a four-year starter at Little Elm High School, an underdog program within Texas' top classification situated 35 miles north of Dallas."
+          ],
+          "title": "Oklahoma Sooners pin hopes on new coach, QB to transform offense - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "ESPN reports 44 total touchdowns for Mateer in 2024 at Washington State, specifying 29 passing touchdowns and 15 rushing touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/43048972/qb-john-mateer-commits-oklahoma-washington-st-transfer",
+          "excerpts": [
+            "John Mateer, who has committed to Oklahoma, was tops among FBS players at Washington State with 44 total touchdowns (29 passing, 15 rushing) in 2024. He threw for 3,139 yards on 65% passing, and he ranked sixth among FBS QBs with 827 rushing yards. Getty Images",
+            "After backing up [Cam Ward](https://www.espn.com/college-football/player/_/id/4688380/cam-ward) for two years, Mateer took over as the Cougars' starter in 2024 and threw for 3,139 yards and 29 touchdowns on 64.6% passing. He was one of the top dual-threat playmakers in the FBS, ranking sixth among quarterbacks with 826 rushing yards and scoring 15 rushing touchdowns."
+          ],
+          "title": "John Mateer commits to Oklahoma after Washington St. transfer - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "ESPN states that Mateer threw for 392 yards in his Oklahoma debut, passing Baker Mayfield for the most passing yards by an Oklahoma quarterback in a Sooners debut.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/46122106/oklahoma-import-offense-john-mateer-ben-arbuckle",
+          "excerpts": [
+            "Mateer and Arbuckle delivered a promising start in Week 1. With 392 passing yards, Mateer passed Baker Mayfield for the most by an Oklahoma quarterback in a Sooners debut."
+          ],
+          "title": "Oklahoma Sooners pin hopes on new coach, QB to transform offense - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

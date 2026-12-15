@@ -1,0 +1,145 @@
+{
+  "run_id": "trun_415f3f698c1f435b9dd1ed99c828c07b",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 54.9,
+  "input": {
+    "player": "Jaylen Wright",
+    "team": "Miami Dolphins",
+    "position": "Running Back",
+    "season": 2026
+  },
+  "content": {
+    "college": "Tennessee",
+    "draft": "2024, round 4, pick 120",
+    "fun_facts": [
+      "Jaylen Wright attended Southern Durham High School in Durham, North Carolina, and also competed in track and field.",
+      "As a high school junior, Jaylen Wright rushed for 901 yards on 89 carries\u2014an average of 10.1 yards per carry\u2014and scored five touchdowns.",
+      "At Tennessee, Jaylen Wright led the Volunteers in rushing in both 2022 and 2023. In 2023, he rushed for 1,013 yards and four touchdowns on 137 carries, becoming Tennessee\u2019s first 1,000-yard rusher since 2015.",
+      "Jaylen Wright ran an official 4.38-second 40-yard dash at the 2024 NFL Scouting Combine."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The Dolphins\u2019 player biography labels the college section \u201cTennessee,\u201d directly identifying the college Jaylen Wright played for.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/dolphins/m96hfz7rize3keo07neb",
+          "excerpts": [
+            "**COLLEGE (TENNESSEE):** **CAREER:** Played in 34 games with 12 starts; 368 carries for 2,297 yards (6.2 avg.) and 18 TDs; 30 receptions for 171 yards (5.7 avg.)."
+          ],
+          "title": "NFL CAREER TRANSACTIONS: BEFORE THE NFL COLLEGE (TENNESSEE): CAREER HIGHLIGHTS: 2025 (MIAMI): HIGH SCHOOL (SOUTHERN DURHAM HS - DURHAM, N.C.)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The Dolphins\u2019 biography says Miami selected Jaylen Wright in the fourth round, 120th overall, of the 2024 NFL Draft.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/dolphins/m96hfz7rize3keo07neb",
+          "excerpts": [
+            "**NFL CAREER** **TRANSACTIONS:** 4th-round pick (120th overall) by Miami in the 2024 NFL Draft."
+          ],
+          "title": "NFL CAREER TRANSACTIONS: BEFORE THE NFL COLLEGE (TENNESSEE): CAREER HIGHLIGHTS: 2025 (MIAMI): HIGH SCHOOL (SOUTHERN DURHAM HS - DURHAM, N.C.)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited evidence supports the four facts in order: Wright\u2019s Durham high school and track participation; his junior-year rushing totals; his Tennessee rushing leadership and 2023 milestone season; and his official combine 40-yard dash time.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/dolphins/m96hfz7rize3keo07neb",
+          "excerpts": [
+            "**HIGH SCHOOL (SOUTHERN DURHAM HS - DURHAM, N.C.)** Also competed in track and field.",
+            "**JUNIOR (2019):** 89 carries for 901 yards (10.1 avg.) and 5 TDs; 6 receptions for 62 yards (10.3 avg.)."
+          ],
+          "title": "NFL CAREER TRANSACTIONS: BEFORE THE NFL COLLEGE (TENNESSEE): CAREER HIGHLIGHTS: 2025 (MIAMI): HIGH SCHOOL (SOUTHERN DURHAM HS - DURHAM, N.C.)"
+        },
+        {
+          "url": "https://www.nfl.com/news/dolphins-trade-up-to-select-tennessee-s-jaylen-wright-add-to-rb-room-in-round-4-of-2024-nfl-draft",
+          "excerpts": [
+            "If one needs proof, look no further than the sheer volume he posted in his three seasons at Tennessee, where he led the Volunteers in rushing yards in 2022 and 2023. His farewell campaign saw him finish with 1,013 yards and four touchdowns on just 137 carries, becoming Tennessee's first 1,000-yard rusher since Jalen Hurd in 2015."
+          ],
+          "title": "Dolphins trade up to select Tennessee's Jaylen Wright, add to RB room in Round 4 of 2024 NFL Draft | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/videos/jaylen-wright-runs-40-yard-dash-at-2024-combine",
+          "excerpts": [
+            "Jaylen Wright runs official 4.38-second 40-yard dash at 2024 combine Tennessee Volunteers running back Jaylen Wright runs an official 4.38-second 40-yard dash at the 2024 NFL Scouting Combine."
+          ],
+          "title": "Running back Jaylen Wright runs official 4.38-second 40-yard dash at 2024 combine"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The Dolphins\u2019 biography identifies Southern Durham High School in Durham, North Carolina, and says he also competed in track and field.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/dolphins/m96hfz7rize3keo07neb",
+          "excerpts": [
+            "**HIGH SCHOOL (SOUTHERN DURHAM HS - DURHAM, N.C.)** Also competed in track and field."
+          ],
+          "title": "NFL CAREER TRANSACTIONS: BEFORE THE NFL COLLEGE (TENNESSEE): CAREER HIGHLIGHTS: 2025 (MIAMI): HIGH SCHOOL (SOUTHERN DURHAM HS - DURHAM, N.C.)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The biography gives his 2019 junior-year totals as 89 carries for 901 yards, a 10.1 average, and five touchdowns.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/dolphins/m96hfz7rize3keo07neb",
+          "excerpts": [
+            "**JUNIOR (2019):** 89 carries for 901 yards (10.1 avg.) and 5 TDs; 6 receptions for 62 yards (10.3 avg.)."
+          ],
+          "title": "NFL CAREER TRANSACTIONS: BEFORE THE NFL COLLEGE (TENNESSEE): CAREER HIGHLIGHTS: 2025 (MIAMI): HIGH SCHOOL (SOUTHERN DURHAM HS - DURHAM, N.C.)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The report says Wright led Tennessee in rushing in 2022 and 2023 and that his 2023 totals were 1,013 yards and four touchdowns on 137 carries, making him Tennessee\u2019s first 1,000-yard rusher since 2015.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/dolphins-trade-up-to-select-tennessee-s-jaylen-wright-add-to-rb-room-in-round-4-of-2024-nfl-draft",
+          "excerpts": [
+            "If one needs proof, look no further than the sheer volume he posted in his three seasons at Tennessee, where he led the Volunteers in rushing yards in 2022 and 2023. His farewell campaign saw him finish with 1,013 yards and four touchdowns on just 137 carries, becoming Tennessee's first 1,000-yard rusher since Jalen Hurd in 2015."
+          ],
+          "title": "Dolphins trade up to select Tennessee's Jaylen Wright, add to RB room in Round 4 of 2024 NFL Draft | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The NFL combine video listing gives Wright\u2019s official 40-yard dash time as 4.38 seconds.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/videos/jaylen-wright-runs-40-yard-dash-at-2024-combine",
+          "excerpts": [
+            "Jaylen Wright runs official 4.38-second 40-yard dash at 2024 combine Tennessee Volunteers running back Jaylen Wright runs an official 4.38-second 40-yard dash at the 2024 NFL Scouting Combine."
+          ],
+          "title": "Running back Jaylen Wright runs official 4.38-second 40-yard dash at 2024 combine"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.2"
+    ],
+    "off_allowlist_citations": []
+  }
+}

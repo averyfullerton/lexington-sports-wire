@@ -1,0 +1,835 @@
+{
+  "run_id": "trun_bd5aff7f279040ea9f1c403a88266a59",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 127.7,
+  "input": {
+    "away_team": "UTEP Miners",
+    "home_team": "Oklahoma Sooners",
+    "game_date": "2026-09-04",
+    "season": 2026,
+    "week": 1
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "UTEP Miners",
+    "home_team": "Oklahoma Sooners",
+    "away_score": 0,
+    "home_score": 51,
+    "away_record_after": "0-1",
+    "home_record_after": "1-0",
+    "top_performers": [
+      {
+        "name": "John Mateer",
+        "team": "Oklahoma Sooners",
+        "stat_line": "11/17, 225 yards, 3 TD, 0 INT"
+      },
+      {
+        "name": "Isaiah Sategna III",
+        "team": "Oklahoma Sooners",
+        "stat_line": "4 REC, 76 yards, 1 receiving TD, 1 punt-return TD (88 yards)"
+      },
+      {
+        "name": "Rocky Beers",
+        "team": "Oklahoma Sooners",
+        "stat_line": "2 REC, 43 yards, 1 TD"
+      },
+      {
+        "name": "Trell Harris",
+        "team": "Oklahoma Sooners",
+        "stat_line": "2 REC, 61 yards, 1 TD"
+      },
+      {
+        "name": "Lloyd Avant",
+        "team": "Oklahoma Sooners",
+        "stat_line": "15 CAR, 79 yards, 1 TD"
+      }
+    ],
+    "key_plays": [
+      "Q1 9:16: Lloyd Avant 1-yard TD run",
+      "Q1 7:27: Isaiah Sategna III 88-yard punt-return TD",
+      "Q1 1:01: John Mateer 40-yard TD pass to Rocky Beers",
+      "Q3 11:47: John Mateer 34-yard TD pass to Isaiah Sategna III",
+      "Q3 8:22: John Mateer 48-yard TD pass to Trell Harris"
+    ],
+    "tough_day": [
+      {
+        "name": "Carlos Arreola",
+        "team": "UTEP Miners",
+        "stat_line": "0/3 field goals (0.0%)"
+      }
+    ],
+    "storyline": "No. 10 Oklahoma opened its season with a 51-0 win, scoring on its first eight possessions and holding UTEP to 198 yards. Isaiah Sategna III\u2019s punt-return touchdown was Oklahoma\u2019s first since the 2023 season opener."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game page identifies UTEP as the away team and Oklahoma as the home team, marks the contest Final, and displays the final score.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "Skip to main content Skip to navigation",
+            "Top Events NFL NBA NCAAM NCAAW NHL NCAAF Women's NCAA Volleyball Top Soccer PGA Tour LPGA Tour Tennis (W) Tennis (M) UFC W Champs PLL (Lacrosse) NLL (Lacrosse) NASCAR F1 Women's NCAA soccer Men's NCAA soccer PWHL MLB Men's NCAA Ice Hockey Women's NCAA Ice Hockey LALIGA Bundesliga Women's Super League",
+            "Week 14 Week 15 Bowls",
+            "[](https://www.espn.com/college-football/game/_/gameId/401862844/navy-army)",
+            "[Gamecast](https://www.espn.com/college-football/game/_/gameId/401862844/navy-army) [Tickets](https://www.vividseats.com/army-west-point-black-knights-football-tickets-metlife-stadium-12-11-2026--sports-ncaa-football/production/5412212?wsUser=717&wsVar=us~NCAA%20Football~scoreboard,NCAA%20Football,en)",
+            "* NAVY",
+            "  5-6",
+            "* ARMY",
+            "  6-5",
+            "8:00 PM",
+            "CBS",
+            "[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard)",
+            "[](https://www.espn.com/college-football/team/_/id/2638/utep-miners)",
+            "[UTEP Miners UTEP UTEP](https://www.espn.com/college-football/team/_/id/2638/utep-miners)",
+            "0-1 , 0-1 Away",
+            "0",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[UTEP](https://www.espn.com/college-football/team/_/id/2638/utep-miners) UTEP |0 |0 |0 |0 |0 |",
+            "|[Oklahoma](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners) OU |21 |6 |17 |7 |51 |",
+            "[](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners)",
+            "10",
+            "[Oklahoma Sooners Oklahoma OU](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners)",
+            "1-0 , 1-0 Home",
+            "51",
+            "# UTEP Miners @ Oklahoma Sooners"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game page names UTEP Miners as the away side in this matchup.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "Skip to main content Skip to navigation",
+            "Top Events NFL NBA NCAAM NCAAW NHL NCAAF Women's NCAA Volleyball Top Soccer PGA Tour LPGA Tour Tennis (W) Tennis (M) UFC W Champs PLL (Lacrosse) NLL (Lacrosse) NASCAR F1 Women's NCAA soccer Men's NCAA soccer PWHL MLB Men's NCAA Ice Hockey Women's NCAA Ice Hockey LALIGA Bundesliga Women's Super League",
+            "Week 14 Week 15 Bowls",
+            "[](https://www.espn.com/college-football/game/_/gameId/401862844/navy-army)",
+            "[Gamecast](https://www.espn.com/college-football/game/_/gameId/401862844/navy-army) [Tickets](https://www.vividseats.com/army-west-point-black-knights-football-tickets-metlife-stadium-12-11-2026--sports-ncaa-football/production/5412212?wsUser=717&wsVar=us~NCAA%20Football~scoreboard,NCAA%20Football,en)",
+            "* NAVY",
+            "  5-6",
+            "* ARMY",
+            "  6-5",
+            "8:00 PM",
+            "CBS",
+            "[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard)",
+            "[](https://www.espn.com/college-football/team/_/id/2638/utep-miners)",
+            "[UTEP Miners UTEP UTEP](https://www.espn.com/college-football/team/_/id/2638/utep-miners)",
+            "0-1 , 0-1 Away",
+            "0",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[UTEP](https://www.espn.com/college-football/team/_/id/2638/utep-miners) UTEP |0 |0 |0 |0 |0 |",
+            "|[Oklahoma](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners) OU |21 |6 |17 |7 |51 |",
+            "[](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners)",
+            "10",
+            "[Oklahoma Sooners Oklahoma OU](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners)",
+            "1-0 , 1-0 Home",
+            "51",
+            "# UTEP Miners @ Oklahoma Sooners"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game page names Oklahoma Sooners as the home side in this matchup.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "Skip to main content Skip to navigation",
+            "Top Events NFL NBA NCAAM NCAAW NHL NCAAF Women's NCAA Volleyball Top Soccer PGA Tour LPGA Tour Tennis (W) Tennis (M) UFC W Champs PLL (Lacrosse) NLL (Lacrosse) NASCAR F1 Women's NCAA soccer Men's NCAA soccer PWHL MLB Men's NCAA Ice Hockey Women's NCAA Ice Hockey LALIGA Bundesliga Women's Super League",
+            "Week 14 Week 15 Bowls",
+            "[](https://www.espn.com/college-football/game/_/gameId/401862844/navy-army)",
+            "[Gamecast](https://www.espn.com/college-football/game/_/gameId/401862844/navy-army) [Tickets](https://www.vividseats.com/army-west-point-black-knights-football-tickets-metlife-stadium-12-11-2026--sports-ncaa-football/production/5412212?wsUser=717&wsVar=us~NCAA%20Football~scoreboard,NCAA%20Football,en)",
+            "* NAVY",
+            "  5-6",
+            "* ARMY",
+            "  6-5",
+            "8:00 PM",
+            "CBS",
+            "[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard)",
+            "[](https://www.espn.com/college-football/team/_/id/2638/utep-miners)",
+            "[UTEP Miners UTEP UTEP](https://www.espn.com/college-football/team/_/id/2638/utep-miners)",
+            "0-1 , 0-1 Away",
+            "0",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[UTEP](https://www.espn.com/college-football/team/_/id/2638/utep-miners) UTEP |0 |0 |0 |0 |0 |",
+            "|[Oklahoma](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners) OU |21 |6 |17 |7 |51 |",
+            "[](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners)",
+            "10",
+            "[Oklahoma Sooners Oklahoma OU](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners)",
+            "1-0 , 1-0 Home",
+            "51",
+            "# UTEP Miners @ Oklahoma Sooners"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final scoreboard assigns UTEP a score of zero.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "Skip to main content Skip to navigation",
+            "Top Events NFL NBA NCAAM NCAAW NHL NCAAF Women's NCAA Volleyball Top Soccer PGA Tour LPGA Tour Tennis (W) Tennis (M) UFC W Champs PLL (Lacrosse) NLL (Lacrosse) NASCAR F1 Women's NCAA soccer Men's NCAA soccer PWHL MLB Men's NCAA Ice Hockey Women's NCAA Ice Hockey LALIGA Bundesliga Women's Super League",
+            "Week 14 Week 15 Bowls",
+            "[](https://www.espn.com/college-football/game/_/gameId/401862844/navy-army)",
+            "[Gamecast](https://www.espn.com/college-football/game/_/gameId/401862844/navy-army) [Tickets](https://www.vividseats.com/army-west-point-black-knights-football-tickets-metlife-stadium-12-11-2026--sports-ncaa-football/production/5412212?wsUser=717&wsVar=us~NCAA%20Football~scoreboard,NCAA%20Football,en)",
+            "* NAVY",
+            "  5-6",
+            "* ARMY",
+            "  6-5",
+            "8:00 PM",
+            "CBS",
+            "[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard)",
+            "[](https://www.espn.com/college-football/team/_/id/2638/utep-miners)",
+            "[UTEP Miners UTEP UTEP](https://www.espn.com/college-football/team/_/id/2638/utep-miners)",
+            "0-1 , 0-1 Away",
+            "0",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[UTEP](https://www.espn.com/college-football/team/_/id/2638/utep-miners) UTEP |0 |0 |0 |0 |0 |",
+            "|[Oklahoma](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners) OU |21 |6 |17 |7 |51 |",
+            "[](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners)",
+            "10",
+            "[Oklahoma Sooners Oklahoma OU](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners)",
+            "1-0 , 1-0 Home",
+            "51",
+            "# UTEP Miners @ Oklahoma Sooners"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final scoreboard assigns Oklahoma a score of 51.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "Skip to main content Skip to navigation",
+            "Top Events NFL NBA NCAAM NCAAW NHL NCAAF Women's NCAA Volleyball Top Soccer PGA Tour LPGA Tour Tennis (W) Tennis (M) UFC W Champs PLL (Lacrosse) NLL (Lacrosse) NASCAR F1 Women's NCAA soccer Men's NCAA soccer PWHL MLB Men's NCAA Ice Hockey Women's NCAA Ice Hockey LALIGA Bundesliga Women's Super League",
+            "Week 14 Week 15 Bowls",
+            "[](https://www.espn.com/college-football/game/_/gameId/401862844/navy-army)",
+            "[Gamecast](https://www.espn.com/college-football/game/_/gameId/401862844/navy-army) [Tickets](https://www.vividseats.com/army-west-point-black-knights-football-tickets-metlife-stadium-12-11-2026--sports-ncaa-football/production/5412212?wsUser=717&wsVar=us~NCAA%20Football~scoreboard,NCAA%20Football,en)",
+            "* NAVY",
+            "  5-6",
+            "* ARMY",
+            "  6-5",
+            "8:00 PM",
+            "CBS",
+            "[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard)",
+            "[](https://www.espn.com/college-football/team/_/id/2638/utep-miners)",
+            "[UTEP Miners UTEP UTEP](https://www.espn.com/college-football/team/_/id/2638/utep-miners)",
+            "0-1 , 0-1 Away",
+            "0",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[UTEP](https://www.espn.com/college-football/team/_/id/2638/utep-miners) UTEP |0 |0 |0 |0 |0 |",
+            "|[Oklahoma](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners) OU |21 |6 |17 |7 |51 |",
+            "[](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners)",
+            "10",
+            "[Oklahoma Sooners Oklahoma OU](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners)",
+            "1-0 , 1-0 Home",
+            "51",
+            "# UTEP Miners @ Oklahoma Sooners"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The game page shows UTEP at 0-1 after the final result.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "Skip to main content Skip to navigation",
+            "Top Events NFL NBA NCAAM NCAAW NHL NCAAF Women's NCAA Volleyball Top Soccer PGA Tour LPGA Tour Tennis (W) Tennis (M) UFC W Champs PLL (Lacrosse) NLL (Lacrosse) NASCAR F1 Women's NCAA soccer Men's NCAA soccer PWHL MLB Men's NCAA Ice Hockey Women's NCAA Ice Hockey LALIGA Bundesliga Women's Super League",
+            "Week 14 Week 15 Bowls",
+            "[](https://www.espn.com/college-football/game/_/gameId/401862844/navy-army)",
+            "[Gamecast](https://www.espn.com/college-football/game/_/gameId/401862844/navy-army) [Tickets](https://www.vividseats.com/army-west-point-black-knights-football-tickets-metlife-stadium-12-11-2026--sports-ncaa-football/production/5412212?wsUser=717&wsVar=us~NCAA%20Football~scoreboard,NCAA%20Football,en)",
+            "* NAVY",
+            "  5-6",
+            "* ARMY",
+            "  6-5",
+            "8:00 PM",
+            "CBS",
+            "[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard)",
+            "[](https://www.espn.com/college-football/team/_/id/2638/utep-miners)",
+            "[UTEP Miners UTEP UTEP](https://www.espn.com/college-football/team/_/id/2638/utep-miners)",
+            "0-1 , 0-1 Away",
+            "0",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[UTEP](https://www.espn.com/college-football/team/_/id/2638/utep-miners) UTEP |0 |0 |0 |0 |0 |",
+            "|[Oklahoma](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners) OU |21 |6 |17 |7 |51 |",
+            "[](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners)",
+            "10",
+            "[Oklahoma Sooners Oklahoma OU](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners)",
+            "1-0 , 1-0 Home",
+            "51",
+            "# UTEP Miners @ Oklahoma Sooners"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The game page shows Oklahoma at 1-0 after the final result.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "Skip to main content Skip to navigation",
+            "Top Events NFL NBA NCAAM NCAAW NHL NCAAF Women's NCAA Volleyball Top Soccer PGA Tour LPGA Tour Tennis (W) Tennis (M) UFC W Champs PLL (Lacrosse) NLL (Lacrosse) NASCAR F1 Women's NCAA soccer Men's NCAA soccer PWHL MLB Men's NCAA Ice Hockey Women's NCAA Ice Hockey LALIGA Bundesliga Women's Super League",
+            "Week 14 Week 15 Bowls",
+            "[](https://www.espn.com/college-football/game/_/gameId/401862844/navy-army)",
+            "[Gamecast](https://www.espn.com/college-football/game/_/gameId/401862844/navy-army) [Tickets](https://www.vividseats.com/army-west-point-black-knights-football-tickets-metlife-stadium-12-11-2026--sports-ncaa-football/production/5412212?wsUser=717&wsVar=us~NCAA%20Football~scoreboard,NCAA%20Football,en)",
+            "* NAVY",
+            "  5-6",
+            "* ARMY",
+            "  6-5",
+            "8:00 PM",
+            "CBS",
+            "[Full Scoreboard \u00bb](https://www.espn.com/college-football/scoreboard)",
+            "[](https://www.espn.com/college-football/team/_/id/2638/utep-miners)",
+            "[UTEP Miners UTEP UTEP](https://www.espn.com/college-football/team/_/id/2638/utep-miners)",
+            "0-1 , 0-1 Away",
+            "0",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[UTEP](https://www.espn.com/college-football/team/_/id/2638/utep-miners) UTEP |0 |0 |0 |0 |0 |",
+            "|[Oklahoma](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners) OU |21 |6 |17 |7 |51 |",
+            "[](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners)",
+            "10",
+            "[Oklahoma Sooners Oklahoma OU](https://www.espn.com/college-football/team/_/id/201/oklahoma-sooners)",
+            "1-0 , 1-0 Home",
+            "51",
+            "# UTEP Miners @ Oklahoma Sooners"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box score lists Mateer\u2019s passing production, the receiving totals and touchdowns for Sategna, Beers, and Harris, and Avant\u2019s rushing totals and touchdown. The game scoring summary confirms Sategna\u2019s punt-return score.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856664",
+          "excerpts": [
+            "## Oklahoma Passing",
+            "| |",
+            "| --- |",
+            "|[John Mateer](https://www.espn.com/college-football/player/_/id/4915980/john-mateer) \\#10 |",
+            "|[Whitt Newbauer](https://www.espn.com/college-football/player/_/id/5224237/whitt-newbauer) \\#16 |",
+            "|[Bowe Bentley](https://www.espn.com/college-football/player/_/id/5245123/bowe-bentley) \\#8 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|11/17 |225 |3 |0 |",
+            "|1/1 |6 |0 |0 |",
+            "|0/1 |0 |0 |0 |",
+            "|12/19 |231 |3 |0 |",
+            "## Oklahoma Receiving",
+            "|[Isaiah Sategna III](https://www.espn.com/college-football/player/_/id/5080703/isaiah-sategna-iii) \\#1 |",
+            "|[Trell Harris](https://www.espn.com/college-football/player/_/id/4912130/trell-harris) \\#11 |",
+            "|[Rocky Beers](https://www.espn.com/college-football/player/_/id/4907786/rocky-beers) \\#81 |",
+            "|[Elijah Thomas](https://www.espn.com/college-football/player/_/id/5141719/elijah-thomas) \\#14 |",
+            "|[Hayden Hansen](https://www.espn.com/college-football/player/_/id/4878109/hayden-hansen) \\#89 |",
+            "|[Lloyd Avant](https://www.espn.com/college-football/player/_/id/5079298/lloyd-avant) \\#9 |",
+            "|[Parker Livingstone](https://www.espn.com/college-football/player/_/id/5079556/parker-livingstone) \\#3 |",
+            "|REC |YDS |TD |LONG |",
+            "|4 |76 |1 |34 |",
+            "|2 |61 |1 |48 |",
+            "|2 |43 |1 |40 |",
+            "## Oklahoma Rushing",
+            "|[Ben McCreary](https://www.espn.com/college-football/player/_/id/5302489/ben-mccreary) \\#23 |",
+            "|[Xavier Robinson](https://www.espn.com/college-football/player/_/id/5122554/xavier-robinson) \\#21 |",
+            "|[Jonathan Hatton Jr.](https://www.espn.com/college-football/player/_/id/5159029/jonathan-hatton-jr) \\#20 |",
+            "|[Andy Bass](https://www.espn.com/college-football/player/_/id/5147405/andy-bass) \\#25 |",
+            "|CAR |YDS |TD |LONG |",
+            "|15 |79 |1 |13 |"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "Touchdown",
+            "7:27 - 1st",
+            "0",
+            "UTEP",
+            "14",
+            "OU",
+            "Isaiah Sategna III 88 Yd Punt Return (Tate Sandell Kick)"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The scoring summary gives the quarter, clock time, scorer, play type, and score outcome for the listed first-quarter and third-quarter touchdowns in chronological order.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "### 1st Quarter",
+            "Touchdown",
+            "9:16 - 1st",
+            "0",
+            "UTEP",
+            "7",
+            "OU",
+            "Lloyd Avant 1 Yd Run (Tate Sandell Kick)",
+            "12 plays, 76 yards, 5:39",
+            "7:27 - 1st",
+            "14",
+            "Isaiah Sategna III 88 Yd Punt Return (Tate Sandell Kick)",
+            "3 plays, 4 yards, 1:49",
+            "1:01 - 1st",
+            "21",
+            "Rocky Beers 40 Yd pass from John Mateer (Tate Sandell Kick)",
+            "### 3rd Quarter",
+            "11:47 - 3rd",
+            "34",
+            "Isaiah Sategna III 34 Yd pass from John Mateer (Tate Sandell Kick)",
+            "2 plays, 34 yards, 0:46",
+            "8:22 - 3rd",
+            "41",
+            "Trell Harris 48 Yd pass from John Mateer (Tate Sandell Kick)"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The kicking table lists Carlos Arreola at 0-for-3 on field goals with a 0.0% rate.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856664",
+          "excerpts": [
+            "## UTEP Kicking",
+            "| |",
+            "| --- |",
+            "|[Carlos Arreola](https://www.espn.com/college-football/player/_/id/5296572/carlos-arreola) \\#91 |",
+            "|team |",
+            "|FG |PCT |LONG |XP |PTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|0/3 |0.0 |0 |0/0 |0 |"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states that this was the season opener, Oklahoma won 51-0, scored on its first eight possessions, held UTEP to 198 yards, and had its first punt-return touchdown since the 2023 season opener.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856664",
+          "excerpts": [
+            "NORMAN, Okla. -- \u2014 [John Mateer](http://www.espn.com/college-football/player/_/id/4916238/jaelyn-davis-robinson) threw three touchdown passes, Isaiah Sategna returned a punt 88 yards for a score and No. 10 Oklahoma overpowered UTEP 51-0 on Friday night in the season opener for both teams.",
+            "The Sooners scored on their first eight possessions and limited UTEP to 198 yards.",
+            "Mateer looked sharp, completing 11 of 17 passes for 225 yards before being pulled late in the third quarter. He threw scoring passes of 40 yards to Colorado State transfer [Rocky Beers](http://www.espn.com/college-football/player/_/id/4907940/tyler-voltin) , 34 yards to Sategna and 48 yards to Virginia transfer [Trell Harris](http://www.espn.com/college-football/player/_/id/4912139/mason-ellis) .",
+            "Oklahoma drove 76 yards for a score on its first possession then forced a punt that was returned for a touchdown by Sategna to make it 14-0 midway through the first quarter. It was the first punt return for a score by OU since the 2023 season opener.",
+            "The Sooners led 27-0 at halftime, then the defense went to work. [Peyton Bowen](http://www.espn.com/college-football/player/_/id/4870629/jackson-bowers) forced a fumble that was recovered by [Taylor Wein](http://www.espn.com/college-football/player/_/id/5114332/jaivian-thomas) on UTEP first possession of the the third quarter. Two plays later, Mateer connected with Sategna to make it 34-0."
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The passing table lists Mateer at 11 of 17 for 225 yards with three touchdowns and no interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856664",
+          "excerpts": [
+            "## Oklahoma Passing",
+            "| |",
+            "| --- |",
+            "|[John Mateer](https://www.espn.com/college-football/player/_/id/4915980/john-mateer) \\#10 |",
+            "|[Whitt Newbauer](https://www.espn.com/college-football/player/_/id/5224237/whitt-newbauer) \\#16 |",
+            "|[Bowe Bentley](https://www.espn.com/college-football/player/_/id/5245123/bowe-bentley) \\#8 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|11/17 |225 |3 |0 |",
+            "|1/1 |6 |0 |0 |",
+            "|0/1 |0 |0 |0 |",
+            "|12/19 |231 |3 |0 |"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The receiving table gives Sategna four catches for 76 yards and a receiving touchdown; the scoring summary records his 88-yard punt-return touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856664",
+          "excerpts": [
+            "## Oklahoma Receiving",
+            "| |",
+            "| --- |",
+            "|[Isaiah Sategna III](https://www.espn.com/college-football/player/_/id/5080703/isaiah-sategna-iii) \\#1 |",
+            "|[Trell Harris](https://www.espn.com/college-football/player/_/id/4912130/trell-harris) \\#11 |",
+            "|[Rocky Beers](https://www.espn.com/college-football/player/_/id/4907786/rocky-beers) \\#81 |",
+            "|[Elijah Thomas](https://www.espn.com/college-football/player/_/id/5141719/elijah-thomas) \\#14 |",
+            "|[Hayden Hansen](https://www.espn.com/college-football/player/_/id/4878109/hayden-hansen) \\#89 |",
+            "|[Lloyd Avant](https://www.espn.com/college-football/player/_/id/5079298/lloyd-avant) \\#9 |",
+            "|[Parker Livingstone](https://www.espn.com/college-football/player/_/id/5079556/parker-livingstone) \\#3 |",
+            "|team |",
+            "|REC |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|4 |76 |1 |34 |"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "Touchdown",
+            "7:27 - 1st",
+            "0",
+            "UTEP",
+            "14",
+            "OU",
+            "Isaiah Sategna III 88 Yd Punt Return (Tate Sandell Kick)"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The receiving table lists Beers with two catches for 43 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856664",
+          "excerpts": [
+            "|[Isaiah Sategna III](https://www.espn.com/college-football/player/_/id/5080703/isaiah-sategna-iii) \\#1 |",
+            "|[Trell Harris](https://www.espn.com/college-football/player/_/id/4912130/trell-harris) \\#11 |",
+            "|[Rocky Beers](https://www.espn.com/college-football/player/_/id/4907786/rocky-beers) \\#81 |",
+            "|[Elijah Thomas](https://www.espn.com/college-football/player/_/id/5141719/elijah-thomas) \\#14 |",
+            "|[Hayden Hansen](https://www.espn.com/college-football/player/_/id/4878109/hayden-hansen) \\#89 |",
+            "|[Lloyd Avant](https://www.espn.com/college-football/player/_/id/5079298/lloyd-avant) \\#9 |",
+            "|[Parker Livingstone](https://www.espn.com/college-football/player/_/id/5079556/parker-livingstone) \\#3 |",
+            "|team |",
+            "|REC |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|4 |76 |1 |34 |",
+            "|2 |61 |1 |48 |",
+            "|2 |43 |1 |40 |"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The receiving table lists Harris with two catches for 61 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856664",
+          "excerpts": [
+            "|[Isaiah Sategna III](https://www.espn.com/college-football/player/_/id/5080703/isaiah-sategna-iii) \\#1 |",
+            "|[Trell Harris](https://www.espn.com/college-football/player/_/id/4912130/trell-harris) \\#11 |",
+            "|[Rocky Beers](https://www.espn.com/college-football/player/_/id/4907786/rocky-beers) \\#81 |",
+            "|[Elijah Thomas](https://www.espn.com/college-football/player/_/id/5141719/elijah-thomas) \\#14 |",
+            "|[Hayden Hansen](https://www.espn.com/college-football/player/_/id/4878109/hayden-hansen) \\#89 |",
+            "|[Lloyd Avant](https://www.espn.com/college-football/player/_/id/5079298/lloyd-avant) \\#9 |",
+            "|[Parker Livingstone](https://www.espn.com/college-football/player/_/id/5079556/parker-livingstone) \\#3 |",
+            "|team |",
+            "|REC |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|4 |76 |1 |34 |",
+            "|2 |61 |1 |48 |"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The rushing table lists Avant with 15 carries for 79 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856664",
+          "excerpts": [
+            "## Oklahoma Rushing",
+            "| |",
+            "| --- |",
+            "|[Lloyd Avant](https://www.espn.com/college-football/player/_/id/5079298/lloyd-avant) \\#9 |",
+            "|[Ben McCreary](https://www.espn.com/college-football/player/_/id/5302489/ben-mccreary) \\#23 |",
+            "|[Xavier Robinson](https://www.espn.com/college-football/player/_/id/5122554/xavier-robinson) \\#21 |",
+            "|[Jonathan Hatton Jr.](https://www.espn.com/college-football/player/_/id/5159029/jonathan-hatton-jr) \\#20 |",
+            "|[John Mateer](https://www.espn.com/college-football/player/_/id/4915980/john-mateer) \\#10 |",
+            "|[Whitt Newbauer](https://www.espn.com/college-football/player/_/id/5224237/whitt-newbauer) \\#16 |",
+            "|[Bowe Bentley](https://www.espn.com/college-football/player/_/id/5245123/bowe-bentley) \\#8 |",
+            "|[Andy Bass](https://www.espn.com/college-football/player/_/id/5147405/andy-bass) \\#25 |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|15 |79 |1 |13 |"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The first-quarter scoring summary lists Avant\u2019s one-yard touchdown run at 9:16.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "### 1st Quarter",
+            "Touchdown",
+            "9:16 - 1st",
+            "0",
+            "UTEP",
+            "7",
+            "OU",
+            "Lloyd Avant 1 Yd Run (Tate Sandell Kick)",
+            "12 plays, 76 yards, 5:39",
+            "7:27 - 1st",
+            "14",
+            "Isaiah Sategna III 88 Yd Punt Return (Tate Sandell Kick)",
+            "3 plays, 4 yards, 1:49",
+            "1:01 - 1st",
+            "21",
+            "Rocky Beers 40 Yd pass from John Mateer (Tate Sandell Kick)"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The first-quarter scoring summary lists Sategna\u2019s 88-yard punt-return touchdown at 7:27.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "### 1st Quarter",
+            "Touchdown",
+            "9:16 - 1st",
+            "0",
+            "UTEP",
+            "7",
+            "OU",
+            "Lloyd Avant 1 Yd Run (Tate Sandell Kick)",
+            "12 plays, 76 yards, 5:39",
+            "7:27 - 1st",
+            "14",
+            "Isaiah Sategna III 88 Yd Punt Return (Tate Sandell Kick)",
+            "3 plays, 4 yards, 1:49",
+            "1:01 - 1st",
+            "21",
+            "Rocky Beers 40 Yd pass from John Mateer (Tate Sandell Kick)"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The first-quarter scoring summary lists Mateer\u2019s 40-yard touchdown pass to Beers at 1:01.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "### 1st Quarter",
+            "Touchdown",
+            "9:16 - 1st",
+            "0",
+            "UTEP",
+            "7",
+            "OU",
+            "Lloyd Avant 1 Yd Run (Tate Sandell Kick)",
+            "12 plays, 76 yards, 5:39",
+            "7:27 - 1st",
+            "14",
+            "Isaiah Sategna III 88 Yd Punt Return (Tate Sandell Kick)",
+            "3 plays, 4 yards, 1:49",
+            "1:01 - 1st",
+            "21",
+            "Rocky Beers 40 Yd pass from John Mateer (Tate Sandell Kick)"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The third-quarter scoring summary lists Mateer\u2019s 34-yard touchdown pass to Sategna at 11:47.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "### 3rd Quarter",
+            "Touchdown",
+            "11:47 - 3rd",
+            "0",
+            "UTEP",
+            "34",
+            "OU",
+            "Isaiah Sategna III 34 Yd pass from John Mateer (Tate Sandell Kick)",
+            "2 plays, 34 yards, 0:46",
+            "8:22 - 3rd",
+            "41",
+            "Trell Harris 48 Yd pass from John Mateer (Tate Sandell Kick)"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The third-quarter scoring summary lists Mateer\u2019s 48-yard touchdown pass to Harris at 8:22.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401856664/utep-oklahoma",
+          "excerpts": [
+            "### 3rd Quarter",
+            "Touchdown",
+            "11:47 - 3rd",
+            "0",
+            "UTEP",
+            "34",
+            "OU",
+            "Isaiah Sategna III 34 Yd pass from John Mateer (Tate Sandell Kick)",
+            "2 plays, 34 yards, 0:46",
+            "8:22 - 3rd",
+            "41",
+            "Trell Harris 48 Yd pass from John Mateer (Tate Sandell Kick)"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The kicking table lists Arreola\u2019s field-goal line as 0-for-3 and 0.0%.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856664",
+          "excerpts": [
+            "## UTEP Kicking",
+            "| |",
+            "| --- |",
+            "|[Carlos Arreola](https://www.espn.com/college-football/player/_/id/5296572/carlos-arreola) \\#91 |",
+            "|team |",
+            "|FG |PCT |LONG |XP |PTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|0/3 |0.0 |0 |0/0 |0 |"
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_score",
+      "away_team",
+      "game_was_played",
+      "home_record_after",
+      "home_score",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "John Mateer tossed 3 touchdown passes as No. 10 Oklahoma stomped UTEP 51-0! Lloyd Avant ran in the first touchdown from 1 yard out. Then Isaiah Sategna III zipped 88 yards for a punt-return touchdown! Mateer also hit Sategna, Rocky Beers, and Trell Harris for scores. Oklahoma scored on its first 8 possessions. The Sooners started their season 1-0 with a dominant win.",
+    "big_words": [
+      {
+        "word": "possessions",
+        "definition": "Times when a team has the ball.",
+        "example": "Jamal counted his possessions and found 20 red blocks."
+      },
+      {
+        "word": "dominant",
+        "definition": "Much stronger or better than the rest.",
+        "example": "Jamal's tall block tower was dominant among the tiny houses."
+      }
+    ],
+    "opener": "Start with the star player's name and what he did.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1326,
+        "output": 173
+      }
+    ]
+  }
+}

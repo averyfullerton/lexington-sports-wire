@@ -1,0 +1,78 @@
+{
+  "name": "Bryan Cook",
+  "espn_id": "4247726",
+  "team": "Cincinnati Bengals",
+  "team_abbr": "CIN",
+  "number": "6",
+  "position": "Safety",
+  "position_abbr": "S",
+  "college": "Cincinnati",
+  "experience": 5,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "Bryan got an interception against Alabama in the college playoffs.",
+    "Bryan won two Super Bowls with the Kansas City Chiefs.",
+    "Bryan went to Howard and then Cincinnati for college."
+  ],
+  "stats": {
+    "kind": "defensive",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Tackles",
+      "Sacks",
+      "INTs",
+      "Forced fumbles"
+    ],
+    "rows": [
+      [
+        "2022",
+        "KC",
+        "16",
+        "33",
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "2023",
+        "KC",
+        "12",
+        "42",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "2024",
+        "KC",
+        "17",
+        "78",
+        "0",
+        "2",
+        "0"
+      ],
+      [
+        "2025",
+        "KC",
+        "17",
+        "85",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "2026",
+        "CIN",
+        "12",
+        "67",
+        "0.5",
+        "2",
+        "1"
+      ]
+    ]
+  }
+}

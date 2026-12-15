@@ -1,0 +1,175 @@
+{
+  "run_id": "trun_415f3f698c1f435b83b856129e977eb7",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 71.5,
+  "input": {
+    "player": "Cade Otton",
+    "team": "Tampa Bay Buccaneers",
+    "position": "Tight End",
+    "season": 2026
+  },
+  "content": {
+    "college": "Washington",
+    "draft": "2022, round 4, pick 106",
+    "fun_facts": [
+      "Cade Otton\u2019s hometown is Tumwater, Washington, and he attended Tumwater High School.",
+      "At Washington, Cade Otton caught 91 passes for 1,026 yards and nine touchdowns over four seasons.",
+      "The Buccaneers selected Cade Otton with the 106th overall pick\u2014the first pick of round four in the 2022 NFL Draft\u2014and he was the fifth tight end chosen.",
+      "Cade Otton is listed at 6 feet 5 inches tall.",
+      "In 2024, Cade Otton caught 59 passes for 600 yards and four touchdowns."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "Cade Otton\u2019s player biography identifies Washington as his college.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4243331/cade-otton",
+          "excerpts": [
+            "College [Washington"
+          ],
+          "title": "Cade Otton Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL draft report identifies the Buccaneers selection as the first pick of the fourth round and gives Otton\u2019s overall selection as No. 106 in the 2022 draft.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/buccaneers-select-washington-te-cade-otton-with-first-pick-of-fourth-round",
+          "excerpts": [
+            "Buccaneers select Washington TE Cade Otton with first pick of fourth round of 2022 NFL Draft Published: ... body=https%3A%2F%2Fwww.nfl.com%2Fnews%2Fbuccaneers-select-washington-te-cade-otton-with-first-pick-of-fourth-round) Day 3 of the 2022 NFL Draft kicked off with a tight end. The Tampa Bay Buccaneers selected [Cade Otton](https://www.nfl.com/prospects/cade-otton/32004f54-5471-2400-c87d-346814f25b06) , out of Washington, with the No. 106 overall pick on Saturday."
+          ],
+          "title": "Buccaneers select Washington TE Cade Otton with first pick of fourth round of 2022 NFL Draft | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited biographical and football records establish Otton\u2019s Tumwater birthplace and high school, his Washington college totals, his draft position and height, and his 2024 receiving totals.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4243331/cade-otton",
+          "excerpts": [
+            "Birthplace Tumwater, WA"
+          ],
+          "title": "Cade Otton Biography - ESPN"
+        },
+        {
+          "url": "https://www.pro-football-reference.com/players/O/OttoCa00/gamelog/2025",
+          "excerpts": [
+            "**High School** : [Tumwater](https://www.pro-football-reference.com/schools/high_schools.cgi?id=93c0d2bd) ( [WA](https://www.pro-football-reference.com/schools/high_schools.cgi?hs_state=WA) )"
+          ],
+          "title": "Cade Otton 2025 Game Log | Pro-Football-Reference.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/buccaneers-select-washington-te-cade-otton-with-first-pick-of-fourth-round",
+          "excerpts": [
+            "In four years, the Washington Huskies tight end caught 91 passes for 1,026 yards and nine touchdowns.",
+            "... Otton is the fifth tight end off the board in the 2022 NFL Draft. The 6-foot-5 tight end boasts solid hands and is a good route-runner."
+          ],
+          "title": "Buccaneers select Washington TE Cade Otton with first pick of fourth round of 2022 NFL Draft | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/cade-otton/stats",
+          "excerpts": [
+            "|2024 |Tampa Bay Buccaneers |14 |14 |59 |600 |10\\.2 |44 |4 |1 |\\-4 |\\-4 |\\-4 |0 |2 |1 |"
+          ],
+          "title": "Cade Otton Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The biography gives Tumwater, Washington as his birthplace, and the player record lists Tumwater High School.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4243331/cade-otton",
+          "excerpts": [
+            "Birthplace Tumwater, WA"
+          ],
+          "title": "Cade Otton Biography - ESPN"
+        },
+        {
+          "url": "https://www.pro-football-reference.com/players/O/OttoCa00/gamelog/2025",
+          "excerpts": [
+            "**High School** : [Tumwater](https://www.pro-football-reference.com/schools/high_schools.cgi?id=93c0d2bd) ( [WA](https://www.pro-football-reference.com/schools/high_schools.cgi?hs_state=WA) )"
+          ],
+          "title": "Cade Otton 2025 Game Log | Pro-Football-Reference.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The NFL report says that over four years at Washington, Otton recorded 91 catches, 1,026 receiving yards, and nine touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/buccaneers-select-washington-te-cade-otton-with-first-pick-of-fourth-round",
+          "excerpts": [
+            "In four years, the Washington Huskies tight end caught 91 passes for 1,026 yards and nine touchdowns."
+          ],
+          "title": "Buccaneers select Washington TE Cade Otton with first pick of fourth round of 2022 NFL Draft | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The report says the Buccaneers took him with the first pick of the fourth round, at No. 106 overall, and that he was the fifth tight end selected.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/buccaneers-select-washington-te-cade-otton-with-first-pick-of-fourth-round",
+          "excerpts": [
+            "Buccaneers select Washington TE Cade Otton with first pick of fourth round of 2022 NFL Draft Published: ... body=https%3A%2F%2Fwww.nfl.com%2Fnews%2Fbuccaneers-select-washington-te-cade-otton-with-first-pick-of-fourth-round) Day 3 of the 2022 NFL Draft kicked off with a tight end. The Tampa Bay Buccaneers selected [Cade Otton](https://www.nfl.com/prospects/cade-otton/32004f54-5471-2400-c87d-346814f25b06) , out of Washington, with the No. 106 overall pick on Saturday. ... Otton is the fifth tight end off the board in the 2022 NFL Draft."
+          ],
+          "title": "Buccaneers select Washington TE Cade Otton with first pick of fourth round of 2022 NFL Draft | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The NFL report describes Otton as a 6-foot-5 tight end.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/buccaneers-select-washington-te-cade-otton-with-first-pick-of-fourth-round",
+          "excerpts": [
+            "The 6-foot-5 tight end boasts solid hands and is a good route-runner."
+          ],
+          "title": "Buccaneers select Washington TE Cade Otton with first pick of fourth round of 2022 NFL Draft | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The official NFL season statistics show 59 receptions, 600 yards, and four touchdowns for Otton in 2024.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/cade-otton/stats",
+          "excerpts": [
+            "|2024 |Tampa Bay Buccaneers |14 |14 |59 |600 |10\\.2 |44 |4 |1 |\\-4 |\\-4 |\\-4 |0 |2 |1 |"
+          ],
+          "title": "Cade Otton Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "fun_facts",
+      "fun_facts.0"
+    ],
+    "off_allowlist_citations": []
+  }
+}

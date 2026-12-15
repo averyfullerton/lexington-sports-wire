@@ -1,0 +1,159 @@
+{
+  "run_id": "trun_1d63cf7e4268416e80813c6f6f6442c3",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 76.2,
+  "input": {
+    "player": "Aneyas Williams",
+    "team": "Notre Dame Fighting Irish",
+    "position": "Running Back",
+    "season": 2026
+  },
+  "content": {
+    "hometown": "Hannibal, Missouri",
+    "high_school": "Hannibal Senior High School",
+    "fun_facts": [
+      "Aneyas Williams is from Hannibal, Missouri.",
+      "He played high school football at Hannibal Senior High School.",
+      "In 2025, Aneyas Williams rushed for 224 yards and five touchdowns on 24 carries, averaging 9.3 yards per carry.",
+      "In 2024, his longest rush was 58 yards.",
+      "In 2026, he rushed for 398 yards and four touchdowns."
+    ]
+  },
+  "basis": [
+    {
+      "field": "hometown",
+      "reasoning": "The recruiting profile directly identifies Hannibal, Missouri as Aneyas Williams\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/250862/aneyas-williams",
+          "excerpts": [
+            "Hometown [Hannibal, Mo."
+          ],
+          "title": "Aneyas Williams Running Back Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The profile names Hannibal Senior High School as the school associated with Aneyas Williams.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/250862/aneyas-williams",
+          "excerpts": [
+            "School [Hannibal Senior High School"
+          ],
+          "title": "Aneyas Williams Running Back Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The profile supplies the hometown and high school. ESPN\u2019s Notre Dame stats identify Williams and list his rushing totals by season, including 224 yards, five touchdowns, and a 9.3 average in 2025; a 58-yard long in 2024; and 398 yards with four touchdowns in 2026.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/250862/aneyas-williams",
+          "excerpts": [
+            "Hometown [Hannibal, Mo.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/30/hometown/9431/class/2024) School [Hannibal Senior High School"
+          ],
+          "title": "Aneyas Williams Running Back Recruiting Profile - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/stats/_/id/5079742/aneyas-williams",
+          "excerpts": [
+            "Aneyas Williams Notre Dame Fighting Irish",
+            "|season |Team | |2024 |ND [ND](https://www.espn.com/college-football/team/_/id/87/notre-dame-fighting-irish) | ... |Career | | |CAR |YDS |AVG |TD |LNG | |34 |219 |6\\.4 |2 |58 | |24 |224 |9\\.3 |5 |54 | |82 |398 |4\\.9 |4 |28 | |140 |841 |6\\.0 |11 |58 |"
+          ],
+          "title": "Aneyas Williams Career Stats - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The profile identifies Hannibal, Missouri as Williams\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/250862/aneyas-williams",
+          "excerpts": [
+            "Hometown [Hannibal, Mo."
+          ],
+          "title": "Aneyas Williams Running Back Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The profile associates Williams with Hannibal Senior High School.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/250862/aneyas-williams",
+          "excerpts": [
+            "School [Hannibal Senior High School"
+          ],
+          "title": "Aneyas Williams Running Back Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The season rows show 224 rushing yards, a 9.3-yard average, and five touchdowns in 2025, with 24 carries.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/stats/_/id/5079742/aneyas-williams",
+          "excerpts": [
+            "|season |Team | |2024 |ND [ND](https://www.espn.com/college-football/team/_/id/87/notre-dame-fighting-irish) | ... |Career | | |CAR |YDS |AVG |TD |LNG | |34 |219 |6\\.4 |2 |58 | |24 |224 |9\\.3 |5 |54 | |82 |398 |4\\.9 |4 |28 | |140 |841 |6\\.0 |11 |58 |"
+          ],
+          "title": "Aneyas Williams Career Stats - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The 2024 season row lists 58 yards as his longest rush.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/stats/_/id/5079742/aneyas-williams",
+          "excerpts": [
+            "|season |Team | |2024 |ND [ND](https://www.espn.com/college-football/team/_/id/87/notre-dame-fighting-irish) | ... |Career | | |CAR |YDS |AVG |TD |LNG | |34 |219 |6\\.4 |2 |58 | |24 |224 |9\\.3 |5 |54 | |82 |398 |4\\.9 |4 |28 | |140 |841 |6\\.0 |11 |58 |"
+          ],
+          "title": "Aneyas Williams Career Stats - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The 2026 season row lists 398 rushing yards and four touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/stats/_/id/5079742/aneyas-williams",
+          "excerpts": [
+            "|season |Team | |2024 |ND [ND](https://www.espn.com/college-football/team/_/id/87/notre-dame-fighting-irish) | ... |Career | | |CAR |YDS |AVG |TD |LNG | |34 |219 |6\\.4 |2 |58 | |24 |224 |9\\.3 |5 |54 | |82 |398 |4\\.9 |4 |28 | |140 |841 |6\\.0 |11 |58 |"
+          ],
+          "title": "Aneyas Williams Career Stats - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

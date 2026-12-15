@@ -1,0 +1,1139 @@
+{
+  "run_id": "trun_64eebd575c494505aca07bb353f91336",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 189.2,
+  "input": {
+    "away_team": "Tampa Bay Buccaneers",
+    "home_team": "Baltimore Ravens",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Tampa Bay Buccaneers",
+    "home_team": "Baltimore Ravens",
+    "away_score": 33,
+    "home_score": 32,
+    "away_record_after": "5-8",
+    "home_record_after": "4-9",
+    "top_performers": [
+      {
+        "name": "Baker Mayfield",
+        "team": "Tampa Bay Buccaneers",
+        "stat_line": "35 of 47, 306 yards, 4 TD, 0 INT"
+      },
+      {
+        "name": "Jacoby Brissett",
+        "team": "Baltimore Ravens",
+        "stat_line": "19 of 28, 303 yards, 3 TD, 1 INT"
+      },
+      {
+        "name": "Zay Flowers",
+        "team": "Baltimore Ravens",
+        "stat_line": "4 receptions, 104 yards, 1 TD"
+      },
+      {
+        "name": "Ted Hurst III",
+        "team": "Tampa Bay Buccaneers",
+        "stat_line": "6 receptions, 75 yards, 2 TD"
+      },
+      {
+        "name": "Josh Cuevas",
+        "team": "Baltimore Ravens",
+        "stat_line": "4 receptions, 25 yards, 2 TD"
+      }
+    ],
+    "key_plays": [
+      "Q3 1:46: Zyon McCollum returned Mark Andrews\u2019 fumble 67 yards for a touchdown.",
+      "Q4 14:07: Jacoby Brissett threw a 47-yard touchdown pass to Zay Flowers.",
+      "Q4 10:00: Jacoby Brissett threw a 6-yard touchdown pass to Josh Cuevas.",
+      "Q4 4:31: Baker Mayfield threw a 5-yard touchdown pass to Ted Hurst III; Ethan Burke returned the blocked extra point for a defensive two-point conversion.",
+      "Q4 0:07: Baker Mayfield threw a 10-yard touchdown pass to Cade Otton for the game-winning score."
+    ],
+    "tough_day": [
+      {
+        "name": "Bucky Irving",
+        "team": "Tampa Bay Buccaneers",
+        "stat_line": "17 carries, 48 yards, 2.8 yards per carry, 0 TD"
+      }
+    ],
+    "storyline": "Baker Mayfield\u2019s 10-yard touchdown pass to Cade Otton on the final play gave Tampa Bay a 33\u201332 win. Baltimore lost its eighth straight game."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL game summary identifies the Dec. 13 matchup and records the final visitor and home scores; the recap explicitly describes the final-play result.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: Tampa Bay Buccaneers 0 14 7 12 0 33",
+            "HOME: Baltimore Ravens 9 7 0 16 0 32",
+            "**1 2 3 4 OT Total**",
+            "Replay Official: Sumstine, Matt (0)",
+            "**Game Day Weather**",
+            "**Field Goals (made ( ) & missed)**",
+            "**Scoring Plays**",
+            "Date: Sunday, 12/13/2026"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The game summary identifies Tampa Bay as the visitor, matching the requested away-team position.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: Tampa Bay Buccaneers 0 14 7 12 0 33",
+            "HOME: Baltimore Ravens 9 7 0 16 0 32",
+            "**1 2 3 4 OT Total**",
+            "Replay Official: Sumstine, Matt (0)",
+            "**Game Day Weather**",
+            "**Field Goals (made ( ) & missed)**",
+            "**Scoring Plays**",
+            "Date: Sunday, 12/13/2026"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The game summary identifies Baltimore as the home team, matching the requested home-team position.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: Tampa Bay Buccaneers 0 14 7 12 0 33",
+            "HOME: Baltimore Ravens 9 7 0 16 0 32",
+            "**1 2 3 4 OT Total**",
+            "Replay Official: Sumstine, Matt (0)",
+            "**Game Day Weather**",
+            "**Field Goals (made ( ) & missed)**",
+            "**Scoring Plays**",
+            "Date: Sunday, 12/13/2026"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The game summary lists Tampa Bay\u2019s final score as 33.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: Tampa Bay Buccaneers 0 14 7 12 0 33",
+            "HOME: Baltimore Ravens 9 7 0 16 0 32",
+            "**1 2 3 4 OT Total**",
+            "Replay Official: Sumstine, Matt (0)",
+            "**Game Day Weather**",
+            "**Field Goals (made ( ) & missed)**",
+            "**Scoring Plays**",
+            "Date: Sunday, 12/13/2026"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The game summary lists Baltimore\u2019s final score as 32.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: Tampa Bay Buccaneers 0 14 7 12 0 33",
+            "HOME: Baltimore Ravens 9 7 0 16 0 32",
+            "**1 2 3 4 OT Total**",
+            "Replay Official: Sumstine, Matt (0)",
+            "**Game Day Weather**",
+            "**Field Goals (made ( ) & missed)**",
+            "**Scoring Plays**",
+            "Date: Sunday, 12/13/2026"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The recap reports Tampa Bay at 5-8 after the win.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The recap reports Baltimore at 4-9 after the loss.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official game statistics give passing and receiving totals; the recap supplies full names for the abbreviated player entries.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "B.Irving 48 2.8 0 17 10 J.Hill 84 21.0 0 4 59",
+            "S.Tucker 24 6.0 0 4 8 D.Henry 26 1.7 1 15 9",
+            "Z.Flowers 4 4.0 0 1 4",
+            "D.Walker 1 1.0 0 1 1",
+            "J.Brissett -6 -3.0 0 2 -1",
+            "21 72 3.4 10 0 Total 23 109 4.7 59 1 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "B.Mayfield 306 4 47 35 6/38 0 119.6 J.Brissett 303 3 28 19 1/5 1 124.6 **47** 32",
+            "G.Larvadain 0 0 1 0 0/0 0 39.6 0",
+            "29 303 3 19 1/5 1 120.3 35 306 4 47 6/38 0 119.6 Total Total 47 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "C.Otton 65 7.2 1 9 9 Z.Flowers 104 26.0 1 4 9 **47** 13",
+            "T.Hurst 75 12.5 2 6 9 J.Cuevas 25 6.3 2 4 4 10 32",
+            "E.Egbuka 39 7.8 0 5 6 J.Lane 80 26.7 0 3 4 45 11",
+            "B.Irving 10 2.5 0 4 4 J.Hill 15 5.0 0 3 3 12 8",
+            "J.Williams 47 15.7 0 3 3 M.Hibner 47 23.5 0 2 3 39 29",
+            "J.McMillan 22 7.3 1 3 4 M.Andrews 19 9.5 0 2 2 12 **13**",
+            "B.Sharp 28 14.0 0 2 3 D.Walker 13 13.0 0 1 3 13 21",
+            "T.Johnson 14 7.0 0 2 4 D.Henry 0 0.0 0 0 1 0 8"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The NFL game summary lists the scoring sequence and times, while the detailed play-by-play and recap identify the decisive fumble return, conversion, and final touchdown pass.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Ravens J.Cuevas 4 yd. pass from J.Brissett (kick failed, wr) (5-60, 2:07) 0 6 1 8:38",
+            "Ravens R.Patterson 23 yd. Field Goal (4-5, 1:25) 0 9 1 4:00",
+            "Buccaneers T.Hurst 7 yd. pass from B.Mayfield (C.McLaughlin kick) (11-72, 6:55) 7 9 2 12:05",
+            "Ravens D.Henry 4 yd. run (R.Patterson kick) (7-88, 3:20) 7 16 2 1:55",
+            "Buccaneers J.McMillan 13 yd. pass from B.Mayfield (C.McLaughlin kick) (5-65, 1:42) 14 16 2 0:13",
+            "Buccaneers Z.McCollum 67 yd. fumble return (C.McLaughlin kick) 21 16 3 1:46",
+            "Ravens Z.Flowers 47 yd. pass from J.Brissett (R.Patterson kick) (5-63, 2:39) 21 23 4 14:07",
+            "Ravens J.Cuevas 6 yd. pass from J.Brissett (R.Patterson kick) (4-77, 1:40) 21 30 4 10:00",
+            "Buccaneers T.Hurst 5 yd. pass from B.Mayfield (12-65, 5:29) 27 30 4 4:31",
+            "### **National Football League Game Summary**",
+            "Paid Attendance: 68,737 Time: 3:21",
+            "Ravens E.Burke defensive two point conversion 27 32 4 4:31",
+            "Buccaneers C.Otton 10 yd. pass from B.Mayfield (13-56, 2:00) 33 32 4 0:00",
+            "(2:04) J.Brissett pass short right intended for M.Hibner INTERCEPTED by A.Muhammad at TB 44. A.Muhammad to TB 44 for no gain (E.Sarratt).",
+            "2-8-TB 41",
+            "Two-Minute Warning",
+            "**Tampa Bay Buccaneers at 2:00**",
+            "(2:00) (Shotgun) B.Mayfield pass short right to E.Egbuka to TB 49 for 5 yards (T.Tampa). 1-10-TB 44",
+            "(1:39) (No Huddle, Shotgun) B.Mayfield pass incomplete short left [M.Green]. 2-5-TB 49",
+            "(1:32) (Shotgun) B.Mayfield pass short left to J.Williams pushed ob at BLT 49 for 2 yards (M.Green). 3-5-TB 49",
+            "(1:24) (Shotgun) B.Mayfield pass short middle to J.McMillan to BLT 43 for 6 yards (J.Hawkins). 4-3-BLT 49 P19",
+            "(1:07) (No Huddle, Shotgun) B.Mayfield pass incomplete deep right to T.Hurst. 1-10-BLT 43",
+            "(1:02) (Shotgun) B.Mayfield pass short right to E.Egbuka to BLT 32 for 11 yards (T.Tampa). 2-10-BLT 43 P20",
+            "(:44) (No Huddle, Shotgun) B.Mayfield pass short middle to B.Sharp to BLT 25 for 7 yards (M.Green). 1-10-BLT 32",
+            "Timeout #3 by TB at 00:37.",
+            "(:37) (Shotgun) B.Mayfield pass short right to E.Egbuka pushed ob at BLT 20 for 5 yards (T.Tampa). 2-3-BLT 25 P21",
+            "(:34) (Shotgun) B.Mayfield pass short right to C.Otton to BLT 10 for 10 yards (T.Simpson; R.Smith). 1-10-BLT 20 P22",
+            "(:17) (No Huddle) B.Mayfield spiked the ball to stop the clock. 1-10-BLT 10",
+            "(:16) (Shotgun) B.Mayfield pass incomplete short right to T.Hurst (M.Humphrey). 2-10-BLT 10",
+            "(:13) (Shotgun) B.Mayfield pass incomplete short right [N.Madubuike]. 3-10-BLT 10",
+            "Timeout #3 by BLT at 00:07.",
+            "**(:07) (Shotgun) B.Mayfield pass short left to C.Otton for 10 yards, TOUCHDOWN. The Replay Official reviewed the pass completion ruling, and the play was Upheld. The ruling on the field stands.**",
+            "4-10-BLT 10 P23",
+            "**TB 33 BLT 32, 13 plays, 56 yards, 2:00 drive, 15:00 elapsed**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The official statistics show Irving\u2019s rushing attempts, yardage, and average; the recap also notes his 48 rushing yards.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "B.Irving 48 2.8 0 17 10 J.Hill 84 21.0 0 4 59",
+            "S.Tucker 24 6.0 0 4 8 D.Henry 26 1.7 1 15 9",
+            "Z.Flowers 4 4.0 0 1 4",
+            "D.Walker 1 1.0 0 1 1",
+            "J.Brissett -6 -3.0 0 2 -1",
+            "21 72 3.4 10 0 Total 23 109 4.7 59 1 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "B.Mayfield 306 4 47 35 6/38 0 119.6 J.Brissett 303 3 28 19 1/5 1 124.6 **47** 32",
+            "G.Larvadain 0 0 1 0 0/0 0 39.6 0",
+            "29 303 3 19 1/5 1 120.3 35 306 4 47 6/38 0 119.6 Total Total 47 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "C.Otton 65 7.2 1 9 9 Z.Flowers 104 26.0 1 4 9 **47** 13",
+            "T.Hurst 75 12.5 2 6 9 J.Cuevas 25 6.3 2 4 4 10 32",
+            "E.Egbuka 39 7.8 0 5 6 J.Lane 80 26.7 0 3 4 45 11",
+            "B.Irving 10 2.5 0 4 4 J.Hill 15 5.0 0 3 3 12 8",
+            "J.Williams 47 15.7 0 3 3 M.Hibner 47 23.5 0 2 3 39 29",
+            "J.McMillan 22 7.3 1 3 4 M.Andrews 19 9.5 0 2 2 12 **13**",
+            "B.Sharp 28 14.0 0 2 3 D.Walker 13 13.0 0 1 3 13 21",
+            "T.Johnson 14 7.0 0 2 4 D.Henry 0 0.0 0 0 1 0 8"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states that Otton\u2019s final-play touchdown pass catch won the game and that the loss was Baltimore\u2019s eighth in a row.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The game statistics provide this player\u2019s game totals, and the recap identifies the player by full name and team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "B.Irving 48 2.8 0 17 10 J.Hill 84 21.0 0 4 59",
+            "S.Tucker 24 6.0 0 4 8 D.Henry 26 1.7 1 15 9",
+            "Z.Flowers 4 4.0 0 1 4",
+            "D.Walker 1 1.0 0 1 1",
+            "J.Brissett -6 -3.0 0 2 -1",
+            "21 72 3.4 10 0 Total 23 109 4.7 59 1 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "B.Mayfield 306 4 47 35 6/38 0 119.6 J.Brissett 303 3 28 19 1/5 1 124.6 **47** 32",
+            "G.Larvadain 0 0 1 0 0/0 0 39.6 0",
+            "29 303 3 19 1/5 1 120.3 35 306 4 47 6/38 0 119.6 Total Total 47 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "C.Otton 65 7.2 1 9 9 Z.Flowers 104 26.0 1 4 9 **47** 13",
+            "T.Hurst 75 12.5 2 6 9 J.Cuevas 25 6.3 2 4 4 10 32",
+            "E.Egbuka 39 7.8 0 5 6 J.Lane 80 26.7 0 3 4 45 11",
+            "B.Irving 10 2.5 0 4 4 J.Hill 15 5.0 0 3 3 12 8",
+            "J.Williams 47 15.7 0 3 3 M.Hibner 47 23.5 0 2 3 39 29",
+            "J.McMillan 22 7.3 1 3 4 M.Andrews 19 9.5 0 2 2 12 **13**",
+            "B.Sharp 28 14.0 0 2 3 D.Walker 13 13.0 0 1 3 13 21",
+            "T.Johnson 14 7.0 0 2 4 D.Henry 0 0.0 0 0 1 0 8"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The game statistics provide this player\u2019s game totals, and the recap identifies the player by full name and team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "B.Irving 48 2.8 0 17 10 J.Hill 84 21.0 0 4 59",
+            "S.Tucker 24 6.0 0 4 8 D.Henry 26 1.7 1 15 9",
+            "Z.Flowers 4 4.0 0 1 4",
+            "D.Walker 1 1.0 0 1 1",
+            "J.Brissett -6 -3.0 0 2 -1",
+            "21 72 3.4 10 0 Total 23 109 4.7 59 1 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "B.Mayfield 306 4 47 35 6/38 0 119.6 J.Brissett 303 3 28 19 1/5 1 124.6 **47** 32",
+            "G.Larvadain 0 0 1 0 0/0 0 39.6 0",
+            "29 303 3 19 1/5 1 120.3 35 306 4 47 6/38 0 119.6 Total Total 47 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "C.Otton 65 7.2 1 9 9 Z.Flowers 104 26.0 1 4 9 **47** 13",
+            "T.Hurst 75 12.5 2 6 9 J.Cuevas 25 6.3 2 4 4 10 32",
+            "E.Egbuka 39 7.8 0 5 6 J.Lane 80 26.7 0 3 4 45 11",
+            "B.Irving 10 2.5 0 4 4 J.Hill 15 5.0 0 3 3 12 8",
+            "J.Williams 47 15.7 0 3 3 M.Hibner 47 23.5 0 2 3 39 29",
+            "J.McMillan 22 7.3 1 3 4 M.Andrews 19 9.5 0 2 2 12 **13**",
+            "B.Sharp 28 14.0 0 2 3 D.Walker 13 13.0 0 1 3 13 21",
+            "T.Johnson 14 7.0 0 2 4 D.Henry 0 0.0 0 0 1 0 8"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The game statistics provide this player\u2019s game totals, and the recap identifies the player by full name and team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "B.Irving 48 2.8 0 17 10 J.Hill 84 21.0 0 4 59",
+            "S.Tucker 24 6.0 0 4 8 D.Henry 26 1.7 1 15 9",
+            "Z.Flowers 4 4.0 0 1 4",
+            "D.Walker 1 1.0 0 1 1",
+            "J.Brissett -6 -3.0 0 2 -1",
+            "21 72 3.4 10 0 Total 23 109 4.7 59 1 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "B.Mayfield 306 4 47 35 6/38 0 119.6 J.Brissett 303 3 28 19 1/5 1 124.6 **47** 32",
+            "G.Larvadain 0 0 1 0 0/0 0 39.6 0",
+            "29 303 3 19 1/5 1 120.3 35 306 4 47 6/38 0 119.6 Total Total 47 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "C.Otton 65 7.2 1 9 9 Z.Flowers 104 26.0 1 4 9 **47** 13",
+            "T.Hurst 75 12.5 2 6 9 J.Cuevas 25 6.3 2 4 4 10 32",
+            "E.Egbuka 39 7.8 0 5 6 J.Lane 80 26.7 0 3 4 45 11",
+            "B.Irving 10 2.5 0 4 4 J.Hill 15 5.0 0 3 3 12 8",
+            "J.Williams 47 15.7 0 3 3 M.Hibner 47 23.5 0 2 3 39 29",
+            "J.McMillan 22 7.3 1 3 4 M.Andrews 19 9.5 0 2 2 12 **13**",
+            "B.Sharp 28 14.0 0 2 3 D.Walker 13 13.0 0 1 3 13 21",
+            "T.Johnson 14 7.0 0 2 4 D.Henry 0 0.0 0 0 1 0 8"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The game statistics provide this player\u2019s game totals, and the recap identifies the player by full name and team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "B.Irving 48 2.8 0 17 10 J.Hill 84 21.0 0 4 59",
+            "S.Tucker 24 6.0 0 4 8 D.Henry 26 1.7 1 15 9",
+            "Z.Flowers 4 4.0 0 1 4",
+            "D.Walker 1 1.0 0 1 1",
+            "J.Brissett -6 -3.0 0 2 -1",
+            "21 72 3.4 10 0 Total 23 109 4.7 59 1 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "B.Mayfield 306 4 47 35 6/38 0 119.6 J.Brissett 303 3 28 19 1/5 1 124.6 **47** 32",
+            "G.Larvadain 0 0 1 0 0/0 0 39.6 0",
+            "29 303 3 19 1/5 1 120.3 35 306 4 47 6/38 0 119.6 Total Total 47 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "C.Otton 65 7.2 1 9 9 Z.Flowers 104 26.0 1 4 9 **47** 13",
+            "T.Hurst 75 12.5 2 6 9 J.Cuevas 25 6.3 2 4 4 10 32",
+            "E.Egbuka 39 7.8 0 5 6 J.Lane 80 26.7 0 3 4 45 11",
+            "B.Irving 10 2.5 0 4 4 J.Hill 15 5.0 0 3 3 12 8",
+            "J.Williams 47 15.7 0 3 3 M.Hibner 47 23.5 0 2 3 39 29",
+            "J.McMillan 22 7.3 1 3 4 M.Andrews 19 9.5 0 2 2 12 **13**",
+            "B.Sharp 28 14.0 0 2 3 D.Walker 13 13.0 0 1 3 13 21",
+            "T.Johnson 14 7.0 0 2 4 D.Henry 0 0.0 0 0 1 0 8"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The game statistics provide this player\u2019s game totals, and the recap identifies the player by full name and team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "B.Irving 48 2.8 0 17 10 J.Hill 84 21.0 0 4 59",
+            "S.Tucker 24 6.0 0 4 8 D.Henry 26 1.7 1 15 9",
+            "Z.Flowers 4 4.0 0 1 4",
+            "D.Walker 1 1.0 0 1 1",
+            "J.Brissett -6 -3.0 0 2 -1",
+            "21 72 3.4 10 0 Total 23 109 4.7 59 1 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "B.Mayfield 306 4 47 35 6/38 0 119.6 J.Brissett 303 3 28 19 1/5 1 124.6 **47** 32",
+            "G.Larvadain 0 0 1 0 0/0 0 39.6 0",
+            "29 303 3 19 1/5 1 120.3 35 306 4 47 6/38 0 119.6 Total Total 47 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "C.Otton 65 7.2 1 9 9 Z.Flowers 104 26.0 1 4 9 **47** 13",
+            "T.Hurst 75 12.5 2 6 9 J.Cuevas 25 6.3 2 4 4 10 32",
+            "E.Egbuka 39 7.8 0 5 6 J.Lane 80 26.7 0 3 4 45 11",
+            "B.Irving 10 2.5 0 4 4 J.Hill 15 5.0 0 3 3 12 8",
+            "J.Williams 47 15.7 0 3 3 M.Hibner 47 23.5 0 2 3 39 29",
+            "J.McMillan 22 7.3 1 3 4 M.Andrews 19 9.5 0 2 2 12 **13**",
+            "B.Sharp 28 14.0 0 2 3 D.Walker 13 13.0 0 1 3 13 21",
+            "T.Johnson 14 7.0 0 2 4 D.Henry 0 0.0 0 0 1 0 8"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The official scoring summary or play-by-play gives the quarter, time, play, and score; the recap confirms full player names where needed.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Ravens J.Cuevas 4 yd. pass from J.Brissett (kick failed, wr) (5-60, 2:07) 0 6 1 8:38",
+            "Ravens R.Patterson 23 yd. Field Goal (4-5, 1:25) 0 9 1 4:00",
+            "Buccaneers T.Hurst 7 yd. pass from B.Mayfield (C.McLaughlin kick) (11-72, 6:55) 7 9 2 12:05",
+            "Ravens D.Henry 4 yd. run (R.Patterson kick) (7-88, 3:20) 7 16 2 1:55",
+            "Buccaneers J.McMillan 13 yd. pass from B.Mayfield (C.McLaughlin kick) (5-65, 1:42) 14 16 2 0:13",
+            "Buccaneers Z.McCollum 67 yd. fumble return (C.McLaughlin kick) 21 16 3 1:46",
+            "Ravens Z.Flowers 47 yd. pass from J.Brissett (R.Patterson kick) (5-63, 2:39) 21 23 4 14:07",
+            "Ravens J.Cuevas 6 yd. pass from J.Brissett (R.Patterson kick) (4-77, 1:40) 21 30 4 10:00",
+            "Buccaneers T.Hurst 5 yd. pass from B.Mayfield (12-65, 5:29) 27 30 4 4:31",
+            "### **National Football League Game Summary**",
+            "Paid Attendance: 68,737 Time: 3:21",
+            "Ravens E.Burke defensive two point conversion 27 32 4 4:31",
+            "Buccaneers C.Otton 10 yd. pass from B.Mayfield (13-56, 2:00) 33 32 4 0:00",
+            "(2:04) J.Brissett pass short right intended for M.Hibner INTERCEPTED by A.Muhammad at TB 44. A.Muhammad to TB 44 for no gain (E.Sarratt).",
+            "2-8-TB 41",
+            "Two-Minute Warning",
+            "**Tampa Bay Buccaneers at 2:00**",
+            "(2:00) (Shotgun) B.Mayfield pass short right to E.Egbuka to TB 49 for 5 yards (T.Tampa). 1-10-TB 44",
+            "(1:39) (No Huddle, Shotgun) B.Mayfield pass incomplete short left [M.Green]. 2-5-TB 49",
+            "(1:32) (Shotgun) B.Mayfield pass short left to J.Williams pushed ob at BLT 49 for 2 yards (M.Green). 3-5-TB 49",
+            "(1:24) (Shotgun) B.Mayfield pass short middle to J.McMillan to BLT 43 for 6 yards (J.Hawkins). 4-3-BLT 49 P19",
+            "(1:07) (No Huddle, Shotgun) B.Mayfield pass incomplete deep right to T.Hurst. 1-10-BLT 43",
+            "(1:02) (Shotgun) B.Mayfield pass short right to E.Egbuka to BLT 32 for 11 yards (T.Tampa). 2-10-BLT 43 P20",
+            "(:44) (No Huddle, Shotgun) B.Mayfield pass short middle to B.Sharp to BLT 25 for 7 yards (M.Green). 1-10-BLT 32",
+            "Timeout #3 by TB at 00:37.",
+            "(:37) (Shotgun) B.Mayfield pass short right to E.Egbuka pushed ob at BLT 20 for 5 yards (T.Tampa). 2-3-BLT 25 P21",
+            "(:34) (Shotgun) B.Mayfield pass short right to C.Otton to BLT 10 for 10 yards (T.Simpson; R.Smith). 1-10-BLT 20 P22",
+            "(:17) (No Huddle) B.Mayfield spiked the ball to stop the clock. 1-10-BLT 10",
+            "(:16) (Shotgun) B.Mayfield pass incomplete short right to T.Hurst (M.Humphrey). 2-10-BLT 10",
+            "(:13) (Shotgun) B.Mayfield pass incomplete short right [N.Madubuike]. 3-10-BLT 10",
+            "Timeout #3 by BLT at 00:07.",
+            "**(:07) (Shotgun) B.Mayfield pass short left to C.Otton for 10 yards, TOUCHDOWN. The Replay Official reviewed the pass completion ruling, and the play was Upheld. The ruling on the field stands.**",
+            "4-10-BLT 10 P23",
+            "**TB 33 BLT 32, 13 plays, 56 yards, 2:00 drive, 15:00 elapsed**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The official scoring summary or play-by-play gives the quarter, time, play, and score; the recap confirms full player names where needed.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Ravens J.Cuevas 4 yd. pass from J.Brissett (kick failed, wr) (5-60, 2:07) 0 6 1 8:38",
+            "Ravens R.Patterson 23 yd. Field Goal (4-5, 1:25) 0 9 1 4:00",
+            "Buccaneers T.Hurst 7 yd. pass from B.Mayfield (C.McLaughlin kick) (11-72, 6:55) 7 9 2 12:05",
+            "Ravens D.Henry 4 yd. run (R.Patterson kick) (7-88, 3:20) 7 16 2 1:55",
+            "Buccaneers J.McMillan 13 yd. pass from B.Mayfield (C.McLaughlin kick) (5-65, 1:42) 14 16 2 0:13",
+            "Buccaneers Z.McCollum 67 yd. fumble return (C.McLaughlin kick) 21 16 3 1:46",
+            "Ravens Z.Flowers 47 yd. pass from J.Brissett (R.Patterson kick) (5-63, 2:39) 21 23 4 14:07",
+            "Ravens J.Cuevas 6 yd. pass from J.Brissett (R.Patterson kick) (4-77, 1:40) 21 30 4 10:00",
+            "Buccaneers T.Hurst 5 yd. pass from B.Mayfield (12-65, 5:29) 27 30 4 4:31",
+            "### **National Football League Game Summary**",
+            "Paid Attendance: 68,737 Time: 3:21",
+            "Ravens E.Burke defensive two point conversion 27 32 4 4:31",
+            "Buccaneers C.Otton 10 yd. pass from B.Mayfield (13-56, 2:00) 33 32 4 0:00",
+            "(2:04) J.Brissett pass short right intended for M.Hibner INTERCEPTED by A.Muhammad at TB 44. A.Muhammad to TB 44 for no gain (E.Sarratt).",
+            "2-8-TB 41",
+            "Two-Minute Warning",
+            "**Tampa Bay Buccaneers at 2:00**",
+            "(2:00) (Shotgun) B.Mayfield pass short right to E.Egbuka to TB 49 for 5 yards (T.Tampa). 1-10-TB 44",
+            "(1:39) (No Huddle, Shotgun) B.Mayfield pass incomplete short left [M.Green]. 2-5-TB 49",
+            "(1:32) (Shotgun) B.Mayfield pass short left to J.Williams pushed ob at BLT 49 for 2 yards (M.Green). 3-5-TB 49",
+            "(1:24) (Shotgun) B.Mayfield pass short middle to J.McMillan to BLT 43 for 6 yards (J.Hawkins). 4-3-BLT 49 P19",
+            "(1:07) (No Huddle, Shotgun) B.Mayfield pass incomplete deep right to T.Hurst. 1-10-BLT 43",
+            "(1:02) (Shotgun) B.Mayfield pass short right to E.Egbuka to BLT 32 for 11 yards (T.Tampa). 2-10-BLT 43 P20",
+            "(:44) (No Huddle, Shotgun) B.Mayfield pass short middle to B.Sharp to BLT 25 for 7 yards (M.Green). 1-10-BLT 32",
+            "Timeout #3 by TB at 00:37.",
+            "(:37) (Shotgun) B.Mayfield pass short right to E.Egbuka pushed ob at BLT 20 for 5 yards (T.Tampa). 2-3-BLT 25 P21",
+            "(:34) (Shotgun) B.Mayfield pass short right to C.Otton to BLT 10 for 10 yards (T.Simpson; R.Smith). 1-10-BLT 20 P22",
+            "(:17) (No Huddle) B.Mayfield spiked the ball to stop the clock. 1-10-BLT 10",
+            "(:16) (Shotgun) B.Mayfield pass incomplete short right to T.Hurst (M.Humphrey). 2-10-BLT 10",
+            "(:13) (Shotgun) B.Mayfield pass incomplete short right [N.Madubuike]. 3-10-BLT 10",
+            "Timeout #3 by BLT at 00:07.",
+            "**(:07) (Shotgun) B.Mayfield pass short left to C.Otton for 10 yards, TOUCHDOWN. The Replay Official reviewed the pass completion ruling, and the play was Upheld. The ruling on the field stands.**",
+            "4-10-BLT 10 P23",
+            "**TB 33 BLT 32, 13 plays, 56 yards, 2:00 drive, 15:00 elapsed**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The official scoring summary or play-by-play gives the quarter, time, play, and score; the recap confirms full player names where needed.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Ravens J.Cuevas 4 yd. pass from J.Brissett (kick failed, wr) (5-60, 2:07) 0 6 1 8:38",
+            "Ravens R.Patterson 23 yd. Field Goal (4-5, 1:25) 0 9 1 4:00",
+            "Buccaneers T.Hurst 7 yd. pass from B.Mayfield (C.McLaughlin kick) (11-72, 6:55) 7 9 2 12:05",
+            "Ravens D.Henry 4 yd. run (R.Patterson kick) (7-88, 3:20) 7 16 2 1:55",
+            "Buccaneers J.McMillan 13 yd. pass from B.Mayfield (C.McLaughlin kick) (5-65, 1:42) 14 16 2 0:13",
+            "Buccaneers Z.McCollum 67 yd. fumble return (C.McLaughlin kick) 21 16 3 1:46",
+            "Ravens Z.Flowers 47 yd. pass from J.Brissett (R.Patterson kick) (5-63, 2:39) 21 23 4 14:07",
+            "Ravens J.Cuevas 6 yd. pass from J.Brissett (R.Patterson kick) (4-77, 1:40) 21 30 4 10:00",
+            "Buccaneers T.Hurst 5 yd. pass from B.Mayfield (12-65, 5:29) 27 30 4 4:31",
+            "### **National Football League Game Summary**",
+            "Paid Attendance: 68,737 Time: 3:21",
+            "Ravens E.Burke defensive two point conversion 27 32 4 4:31",
+            "Buccaneers C.Otton 10 yd. pass from B.Mayfield (13-56, 2:00) 33 32 4 0:00",
+            "(2:04) J.Brissett pass short right intended for M.Hibner INTERCEPTED by A.Muhammad at TB 44. A.Muhammad to TB 44 for no gain (E.Sarratt).",
+            "2-8-TB 41",
+            "Two-Minute Warning",
+            "**Tampa Bay Buccaneers at 2:00**",
+            "(2:00) (Shotgun) B.Mayfield pass short right to E.Egbuka to TB 49 for 5 yards (T.Tampa). 1-10-TB 44",
+            "(1:39) (No Huddle, Shotgun) B.Mayfield pass incomplete short left [M.Green]. 2-5-TB 49",
+            "(1:32) (Shotgun) B.Mayfield pass short left to J.Williams pushed ob at BLT 49 for 2 yards (M.Green). 3-5-TB 49",
+            "(1:24) (Shotgun) B.Mayfield pass short middle to J.McMillan to BLT 43 for 6 yards (J.Hawkins). 4-3-BLT 49 P19",
+            "(1:07) (No Huddle, Shotgun) B.Mayfield pass incomplete deep right to T.Hurst. 1-10-BLT 43",
+            "(1:02) (Shotgun) B.Mayfield pass short right to E.Egbuka to BLT 32 for 11 yards (T.Tampa). 2-10-BLT 43 P20",
+            "(:44) (No Huddle, Shotgun) B.Mayfield pass short middle to B.Sharp to BLT 25 for 7 yards (M.Green). 1-10-BLT 32",
+            "Timeout #3 by TB at 00:37.",
+            "(:37) (Shotgun) B.Mayfield pass short right to E.Egbuka pushed ob at BLT 20 for 5 yards (T.Tampa). 2-3-BLT 25 P21",
+            "(:34) (Shotgun) B.Mayfield pass short right to C.Otton to BLT 10 for 10 yards (T.Simpson; R.Smith). 1-10-BLT 20 P22",
+            "(:17) (No Huddle) B.Mayfield spiked the ball to stop the clock. 1-10-BLT 10",
+            "(:16) (Shotgun) B.Mayfield pass incomplete short right to T.Hurst (M.Humphrey). 2-10-BLT 10",
+            "(:13) (Shotgun) B.Mayfield pass incomplete short right [N.Madubuike]. 3-10-BLT 10",
+            "Timeout #3 by BLT at 00:07.",
+            "**(:07) (Shotgun) B.Mayfield pass short left to C.Otton for 10 yards, TOUCHDOWN. The Replay Official reviewed the pass completion ruling, and the play was Upheld. The ruling on the field stands.**",
+            "4-10-BLT 10 P23",
+            "**TB 33 BLT 32, 13 plays, 56 yards, 2:00 drive, 15:00 elapsed**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The official scoring summary or play-by-play gives the quarter, time, play, and score; the recap confirms full player names where needed.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Ravens J.Cuevas 4 yd. pass from J.Brissett (kick failed, wr) (5-60, 2:07) 0 6 1 8:38",
+            "Ravens R.Patterson 23 yd. Field Goal (4-5, 1:25) 0 9 1 4:00",
+            "Buccaneers T.Hurst 7 yd. pass from B.Mayfield (C.McLaughlin kick) (11-72, 6:55) 7 9 2 12:05",
+            "Ravens D.Henry 4 yd. run (R.Patterson kick) (7-88, 3:20) 7 16 2 1:55",
+            "Buccaneers J.McMillan 13 yd. pass from B.Mayfield (C.McLaughlin kick) (5-65, 1:42) 14 16 2 0:13",
+            "Buccaneers Z.McCollum 67 yd. fumble return (C.McLaughlin kick) 21 16 3 1:46",
+            "Ravens Z.Flowers 47 yd. pass from J.Brissett (R.Patterson kick) (5-63, 2:39) 21 23 4 14:07",
+            "Ravens J.Cuevas 6 yd. pass from J.Brissett (R.Patterson kick) (4-77, 1:40) 21 30 4 10:00",
+            "Buccaneers T.Hurst 5 yd. pass from B.Mayfield (12-65, 5:29) 27 30 4 4:31",
+            "### **National Football League Game Summary**",
+            "Paid Attendance: 68,737 Time: 3:21",
+            "Ravens E.Burke defensive two point conversion 27 32 4 4:31",
+            "Buccaneers C.Otton 10 yd. pass from B.Mayfield (13-56, 2:00) 33 32 4 0:00",
+            "(2:04) J.Brissett pass short right intended for M.Hibner INTERCEPTED by A.Muhammad at TB 44. A.Muhammad to TB 44 for no gain (E.Sarratt).",
+            "2-8-TB 41",
+            "Two-Minute Warning",
+            "**Tampa Bay Buccaneers at 2:00**",
+            "(2:00) (Shotgun) B.Mayfield pass short right to E.Egbuka to TB 49 for 5 yards (T.Tampa). 1-10-TB 44",
+            "(1:39) (No Huddle, Shotgun) B.Mayfield pass incomplete short left [M.Green]. 2-5-TB 49",
+            "(1:32) (Shotgun) B.Mayfield pass short left to J.Williams pushed ob at BLT 49 for 2 yards (M.Green). 3-5-TB 49",
+            "(1:24) (Shotgun) B.Mayfield pass short middle to J.McMillan to BLT 43 for 6 yards (J.Hawkins). 4-3-BLT 49 P19",
+            "(1:07) (No Huddle, Shotgun) B.Mayfield pass incomplete deep right to T.Hurst. 1-10-BLT 43",
+            "(1:02) (Shotgun) B.Mayfield pass short right to E.Egbuka to BLT 32 for 11 yards (T.Tampa). 2-10-BLT 43 P20",
+            "(:44) (No Huddle, Shotgun) B.Mayfield pass short middle to B.Sharp to BLT 25 for 7 yards (M.Green). 1-10-BLT 32",
+            "Timeout #3 by TB at 00:37.",
+            "(:37) (Shotgun) B.Mayfield pass short right to E.Egbuka pushed ob at BLT 20 for 5 yards (T.Tampa). 2-3-BLT 25 P21",
+            "(:34) (Shotgun) B.Mayfield pass short right to C.Otton to BLT 10 for 10 yards (T.Simpson; R.Smith). 1-10-BLT 20 P22",
+            "(:17) (No Huddle) B.Mayfield spiked the ball to stop the clock. 1-10-BLT 10",
+            "(:16) (Shotgun) B.Mayfield pass incomplete short right to T.Hurst (M.Humphrey). 2-10-BLT 10",
+            "(:13) (Shotgun) B.Mayfield pass incomplete short right [N.Madubuike]. 3-10-BLT 10",
+            "Timeout #3 by BLT at 00:07.",
+            "**(:07) (Shotgun) B.Mayfield pass short left to C.Otton for 10 yards, TOUCHDOWN. The Replay Official reviewed the pass completion ruling, and the play was Upheld. The ruling on the field stands.**",
+            "4-10-BLT 10 P23",
+            "**TB 33 BLT 32, 13 plays, 56 yards, 2:00 drive, 15:00 elapsed**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The official scoring summary or play-by-play gives the quarter, time, play, and score; the recap confirms full player names where needed.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Ravens J.Cuevas 4 yd. pass from J.Brissett (kick failed, wr) (5-60, 2:07) 0 6 1 8:38",
+            "Ravens R.Patterson 23 yd. Field Goal (4-5, 1:25) 0 9 1 4:00",
+            "Buccaneers T.Hurst 7 yd. pass from B.Mayfield (C.McLaughlin kick) (11-72, 6:55) 7 9 2 12:05",
+            "Ravens D.Henry 4 yd. run (R.Patterson kick) (7-88, 3:20) 7 16 2 1:55",
+            "Buccaneers J.McMillan 13 yd. pass from B.Mayfield (C.McLaughlin kick) (5-65, 1:42) 14 16 2 0:13",
+            "Buccaneers Z.McCollum 67 yd. fumble return (C.McLaughlin kick) 21 16 3 1:46",
+            "Ravens Z.Flowers 47 yd. pass from J.Brissett (R.Patterson kick) (5-63, 2:39) 21 23 4 14:07",
+            "Ravens J.Cuevas 6 yd. pass from J.Brissett (R.Patterson kick) (4-77, 1:40) 21 30 4 10:00",
+            "Buccaneers T.Hurst 5 yd. pass from B.Mayfield (12-65, 5:29) 27 30 4 4:31",
+            "### **National Football League Game Summary**",
+            "Paid Attendance: 68,737 Time: 3:21",
+            "Ravens E.Burke defensive two point conversion 27 32 4 4:31",
+            "Buccaneers C.Otton 10 yd. pass from B.Mayfield (13-56, 2:00) 33 32 4 0:00",
+            "(2:04) J.Brissett pass short right intended for M.Hibner INTERCEPTED by A.Muhammad at TB 44. A.Muhammad to TB 44 for no gain (E.Sarratt).",
+            "2-8-TB 41",
+            "Two-Minute Warning",
+            "**Tampa Bay Buccaneers at 2:00**",
+            "(2:00) (Shotgun) B.Mayfield pass short right to E.Egbuka to TB 49 for 5 yards (T.Tampa). 1-10-TB 44",
+            "(1:39) (No Huddle, Shotgun) B.Mayfield pass incomplete short left [M.Green]. 2-5-TB 49",
+            "(1:32) (Shotgun) B.Mayfield pass short left to J.Williams pushed ob at BLT 49 for 2 yards (M.Green). 3-5-TB 49",
+            "(1:24) (Shotgun) B.Mayfield pass short middle to J.McMillan to BLT 43 for 6 yards (J.Hawkins). 4-3-BLT 49 P19",
+            "(1:07) (No Huddle, Shotgun) B.Mayfield pass incomplete deep right to T.Hurst. 1-10-BLT 43",
+            "(1:02) (Shotgun) B.Mayfield pass short right to E.Egbuka to BLT 32 for 11 yards (T.Tampa). 2-10-BLT 43 P20",
+            "(:44) (No Huddle, Shotgun) B.Mayfield pass short middle to B.Sharp to BLT 25 for 7 yards (M.Green). 1-10-BLT 32",
+            "Timeout #3 by TB at 00:37.",
+            "(:37) (Shotgun) B.Mayfield pass short right to E.Egbuka pushed ob at BLT 20 for 5 yards (T.Tampa). 2-3-BLT 25 P21",
+            "(:34) (Shotgun) B.Mayfield pass short right to C.Otton to BLT 10 for 10 yards (T.Simpson; R.Smith). 1-10-BLT 20 P22",
+            "(:17) (No Huddle) B.Mayfield spiked the ball to stop the clock. 1-10-BLT 10",
+            "(:16) (Shotgun) B.Mayfield pass incomplete short right to T.Hurst (M.Humphrey). 2-10-BLT 10",
+            "(:13) (Shotgun) B.Mayfield pass incomplete short right [N.Madubuike]. 3-10-BLT 10",
+            "Timeout #3 by BLT at 00:07.",
+            "**(:07) (Shotgun) B.Mayfield pass short left to C.Otton for 10 yards, TOUCHDOWN. The Replay Official reviewed the pass completion ruling, and the play was Upheld. The ruling on the field stands.**",
+            "4-10-BLT 10 P23",
+            "**TB 33 BLT 32, 13 plays, 56 yards, 2:00 drive, 15:00 elapsed**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The game statistics document Irving\u2019s carries, 48 rushing yards, and per-carry average, and the recap gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247466/gamecenter/ac208548-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "B.Irving 48 2.8 0 17 10 J.Hill 84 21.0 0 4 59",
+            "S.Tucker 24 6.0 0 4 8 D.Henry 26 1.7 1 15 9",
+            "Z.Flowers 4 4.0 0 1 4",
+            "D.Walker 1 1.0 0 1 1",
+            "J.Brissett -6 -3.0 0 2 -1",
+            "21 72 3.4 10 0 Total 23 109 4.7 59 1 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "B.Mayfield 306 4 47 35 6/38 0 119.6 J.Brissett 303 3 28 19 1/5 1 124.6 **47** 32",
+            "G.Larvadain 0 0 1 0 0/0 0 39.6 0",
+            "29 303 3 19 1/5 1 120.3 35 306 4 47 6/38 0 119.6 Total Total 47 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "C.Otton 65 7.2 1 9 9 Z.Flowers 104 26.0 1 4 9 **47** 13",
+            "T.Hurst 75 12.5 2 6 9 J.Cuevas 25 6.3 2 4 4 10 32",
+            "E.Egbuka 39 7.8 0 5 6 J.Lane 80 26.7 0 3 4 45 11",
+            "B.Irving 10 2.5 0 4 4 J.Hill 15 5.0 0 3 3 12 8",
+            "J.Williams 47 15.7 0 3 3 M.Hibner 47 23.5 0 2 3 39 29",
+            "J.McMillan 22 7.3 1 3 4 M.Andrews 19 9.5 0 2 2 12 **13**",
+            "B.Sharp 28 14.0 0 2 3 D.Walker 13 13.0 0 1 3 13 21",
+            "T.Johnson 14 7.0 0 2 4 D.Henry 0 0.0 0 0 1 0 8"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873116",
+          "excerpts": [
+            "BALTIMORE -- \u2014 [Baker Mayfield](http://www.espn.com/nfl/player/_/id/3052587/baker-mayfield) threw a 10-yard touchdown pass to a diving [Cade Otton](http://www.espn.com/nfl/player/_/id/4243331/cade-otton) on the game's final play to give the [Tampa Bay Buccaneers](http://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) a 33-32 win over the [Baltimore Ravens](http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) on Sunday.",
+            "Otton's fingertip catch in the back corner of the end zone was upheld only after a replay review, handing the Ravens an eighth straight loss in a season that appears to become more agonizing every week \u2014 even when that seems impossible.",
+            "Baltimore didn't blow a double-digit lead as it has so many times in the past, but the Ravens were up 30-21 in the fourth quarter.",
+            "Mayfield threw for 306 yards and four touchdowns to keep Tampa Bay (5-8) within two games of first place in the NFC South. His 5-yard touchdown pass to [Ted Hurst III](http://www.espn.com/nfl/player/_/id/5220680/ted-hurst) made it 30-27 with 4:31 remaining.",
+            "But the extra point was blocked by [Ethan Burke](http://www.espn.com/nfl/player/_/id/4908867/ethan-burke) . [Chidobe Awuzie](http://www.espn.com/nfl/player/_/id/3052101/chidobe-awuzie) ran it back almost all the way to the end zone, and when he was running out of room, he was able to hand the ball to Burke, who took it the last few feet for a 2-point defensive conversion that put the Ravens up 32-27.",
+            "Baltimore (4-9) was one first down from having a stranglehold on the game, but on second-and-8 from the Tampa Bay 41, [Jacoby Brissett](http://www.espn.com/nfl/player/_/id/2578570/jacoby-brissett) 's pass was tipped in the air by [Al-Quadin Muhammad](http://www.espn.com/nfl/player/_/id/3051942/al-quadin-muhammad) , who then intercepted the ball with 2:00 remaining.",
+            "The Buccaneers converted one fourth down early in the drive, then faced fourth down again from the 10 with 7 seconds left. Mayfield scrambled to his left, buying enough time for Otton to beat [T.J. Tampa](http://www.espn.com/nfl/player/_/id/4575483/tj-tampa) to the outside, and he was able to make the grab.",
+            "Jacoby Brissett threw a pair of fourth-quarter touchdowns, and the Ravens sacked Mayfield six times. But as usual, they couldn't come up with a turnover or sack when they desperately needed one on the final drive.",
+            "[Bucky Irving](http://www.espn.com/nfl/player/_/id/4596448/bucky-irving) was held to 48 yards rushing for the Bucs. It was the first time in seven games he was held to fewer than 100 yards from scrimmage.",
+            "Baltimore opened the scoring on a 4-yard touchdown pass from Brissett to [Josh Cuevas](http://www.espn.com/nfl/player/_/id/4876132/josh-cuevas) . [Riley Patterson](http://www.espn.com/nfl/player/_/id/4243371/riley-patterson) missed the extra point.",
+            "It was 9-0 when Mayfield threw a 7-yard scoring pass to Hurst. The teams then traded TDs \u2014 a 4-yard run by [Derrick Henry](http://www.espn.com/nfl/player/_/id/3043078/derrick-henry) and a 13-yard pass from Mayfield to [Jalen McMillan](http://www.espn.com/nfl/player/_/id/4430834/jalen-mcmillan) \u2014 in the last minute of the half.",
+            "Tampa Bay led 21-16 after Baltimore's [Mark Andrews](http://www.espn.com/nfl/player/_/id/3116365/mark-andrews) fumbled near the sideline and [Zyon McCollum](http://www.espn.com/nfl/player/_/id/4250392/zyon-mccollum) returned the ball 67 yards for a touchdown.",
+            "The Ravens answered when [Zay Flowers](http://www.espn.com/nfl/player/_/id/4429615/zay-flowers) \u2014 dealing with fumbles and drops for most of the game \u2014 turned a short reception into a 47-yard touchdown with 14:07 to play. Then Cuevas caught his second TD pass of the game, a 6-yarder that made it 30-21.",
+            "Still, Tampa Bay had a chance to rally against a beat-up Baltimore secondary. A pass interference call on Tampa Jr on third-and-20 gave the Bucs the ball at the 3-yard line, setting up Hurst's second TD of the game."
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "home_record_after",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Baker Mayfield threw 4 touchdown passes in Baltimore. Zyon McCollum ran a fumble back 67 yards for a Tampa Bay touchdown! Jacoby Brissett threw touchdown passes to Zay Flowers and Josh Cuevas. Then Mayfield found Ted Hurst III for a score. On the final play, Cade Otton snagged Mayfield\u2019s 10-yard touchdown pass! Tampa Bay won 33-32 and is now 5-8. Baltimore is 4-9 after its eighth straight loss.",
+    "big_words": [
+      {
+        "word": "snagged",
+        "definition": "Caught something quickly.",
+        "example": "Lily snagged a cup before it tipped over at her lemonade stand."
+      }
+    ],
+    "opener": "Start with the star player's name and what he did.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1260,
+        "output": 250
+      }
+    ]
+  }
+}

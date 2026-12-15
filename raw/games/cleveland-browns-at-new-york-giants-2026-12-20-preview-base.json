@@ -1,0 +1,454 @@
+{
+  "run_id": "trun_1714e31eeb204d328103313c0cce2a43",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 131.5,
+  "input": {
+    "away_team": "Cleveland Browns",
+    "home_team": "New York Giants",
+    "game_date": "2026-12-20",
+    "season": 2026,
+    "week": 15
+  },
+  "content": {
+    "game_was_played": false,
+    "away_team": "Cleveland Browns",
+    "home_team": "New York Giants",
+    "away_record": "8-5",
+    "home_record": "7-5-1",
+    "players_to_watch": [
+      {
+        "name": "Shedeur Sanders",
+        "team": "Cleveland Browns",
+        "stat_line": "743 passing yards, 5 TD"
+      },
+      {
+        "name": "Harold Fannin Jr.",
+        "team": "Cleveland Browns",
+        "stat_line": "61 receptions, 702 receiving yards, 5 TD"
+      },
+      {
+        "name": "J.J. McCarthy",
+        "team": "New York Giants",
+        "stat_line": "1,760 passing yards, 7 TD"
+      },
+      {
+        "name": "Malik Nabers",
+        "team": "New York Giants",
+        "stat_line": "78 receptions, 917 receiving yards, 3 TD"
+      }
+    ],
+    "matchup_notes": [
+      "Cleveland beat Atlanta 27-13 in Week 14, earning its second straight win and moving to 8-5 while remaining in the AFC playoff race.",
+      "The Browns are second in the AFC North at 8-5, behind Cincinnati at 9-4.",
+      "New York lost 38-10 at Seattle in Week 14; the Giants have lost two straight.",
+      "The Giants remain atop the NFC East, but their lead over Washington is down to one game."
+    ],
+    "storyline": "Cleveland is still in the AFC playoff race, while New York is trying to protect its NFC East lead, now only one game after two consecutive losses."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official schedule lists the Browns at the Giants on Sunday, December 20. Since the current date is December 15, the scheduled game is still upcoming.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "[Browns at Giants, Sunday, December 20th, 1:00 PM, CBS](https://www.nfl.com/games/browns-at-giants-2026-reg-15) LOCAL Cleveland Browns Team Logo BROWNS New York Giants Team Logo GIANTS"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The schedule identifies Cleveland as the visiting team in the Browns-at-Giants matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "[Browns at Giants, Sunday, December 20th, 1:00 PM, CBS](https://www.nfl.com/games/browns-at-giants-2026-reg-15) LOCAL Cleveland Browns Team Logo BROWNS New York Giants Team Logo GIANTS"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The schedule identifies New York as the host team in the Browns-at-Giants matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "[Browns at Giants, Sunday, December 20th, 1:00 PM, CBS](https://www.nfl.com/games/browns-at-giants-2026-reg-15) LOCAL Cleveland Browns Team Logo BROWNS New York Giants Team Logo GIANTS"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record",
+      "reasoning": "The current AFC North standings list Cleveland with eight wins and five losses before the scheduled Week 15 game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[Cincinnati Bengals Bengals](https://www.nfl.com/teams/cincinnati-bengals/) |9 |4 |0 |0.692 |357 |271 |86 |5 - 1 - 0 |4 - 3 - 0 |2 - 2 - 0 |0.500 |6 - 3 - 0 |0.667 |3 - 1 - 0 |1W |3 - 2 - 0 |",
+            "|[Cleveland Browns Browns](https://www.nfl.com/teams/cleveland-browns/) |8 |5 |0 |0.615 |255 |259 |-4 |6 - 1 - 0 |2 - 4 - 0 |3 - 1 - 0 |0.750 |5 - 4 - 0 |0.556 |3 - 1 - 0 |2W |3 - 2 - 0 |",
+            "|[Pittsburgh Steelers Steelers](https://www.nfl.com/teams/pittsburgh-steelers/) |8 |5 |0 |0.615 |263 |243 |20 |6 - 0 - 0 |2 - 5 - 0 |2 - 2 - 0 |0.500 |5 - 4 - 0 |0.556 |3 - 1 - 0 |1L |2 - 3 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The current NFC East standings list New York with seven wins, five losses, and one tie before the scheduled Week 15 game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|NFC EAST |W |L |T |PCT |PF |PA |Net Pts |Home |Road |Div |Pct |Conf |Pct |Non-Conf |Strk |Last 5 |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|[New York Giants Giants](https://www.nfl.com/teams/new-york-giants/) |7 |5 |1 |0.577 |293 |315 |-22 |4 - 3 - 0 |3 - 2 - 1 |2 - 1 - 1 |0.625 |3 - 5 - 1 |0.389 |4 - 0 - 0 |2L |2 - 3 - 0 |",
+            "|[Washington Commanders Commanders](https://www.nfl.com/teams/washington-commanders/) |6 |6 |1 |0.500 |287 |306 |-19 |4 - 2 - 1 |2 - 4 - 0 |2 - 2 - 1 |0.500 |4 - 4 - 1 |0.500 |2 - 2 - 0 |1W |4 - 1 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The Cleveland 2026 regular-season passing and receiving tables show Sanders and Fannin\u2019s cumulative totals. The Giants quarterback season summary gives McCarthy\u2019s 1,760 passing yards and seven touchdowns, while Nabers\u2019s current season stats give 917 receiving yards, 78 catches, and three touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/stats/_/name/cle/cleveland-browns",
+          "excerpts": [
+            "|Name |",
+            "| --- |",
+            "|[Deshaun Watson](https://www.espn.com/nfl/player/_/id/3122840/deshaun-watson) QB |",
+            "|[Shedeur Sanders](https://www.espn.com/nfl/player/_/id/4432762/shedeur-sanders) QB |",
+            "|Total |",
+            "|[GP](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/gamesPlayed/dir/desc) |[CMP](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/completions/dir/desc) |[ATT](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/passingAttempts/dir/desc) |[CMP%](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/completionPct/dir/desc) |[YDS](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/passingYards/dir/asc) |[AVG](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/yardsPerPassAttempt/dir/desc) |[YDS/G](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/passingYardsPerGame/dir/desc) |[LNG](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/longPassing/dir/desc) |[TD](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/passingTouchdowns/dir/desc) |[INT](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/interceptions/dir/desc) |[SACK](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/sacks/dir/desc) |[SYL](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/sackYardsLost/dir/desc) |[RTG](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/QBRating/dir/desc) |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|10 |212 |326 |65\\.0 |2,388 |7\\.3 |238\\.8 |65 |8 |4 |40 |228 |89\\.9 |",
+            "|6 |66 |89 |74\\.2 |743 |8\\.3 |123\\.8 |66 |5 |0 |8 |58 |117\\.4 |",
+            "|[Harold Fannin Jr.](https://www.espn.com/nfl/player/_/id/5083076/harold-fannin-jr) TE |",
+            "|[KC Concepcion](https://www.espn.com/nfl/player/_/id/4870653/kc-concepcion) WR |",
+            "|[Denzel Boston](https://www.espn.com/nfl/player/_/id/4832800/denzel-boston) WR |",
+            "|[Jerry Jeudy](https://www.espn.com/nfl/player/_/id/4241463/jerry-jeudy) WR |",
+            "|[Dylan Sampson](https://www.espn.com/nfl/player/_/id/5081397/dylan-sampson) RB |",
+            "|[Quinshon Judkins](https://www.espn.com/nfl/player/_/id/4685702/quinshon-judkins) RB |",
+            "|[Isaiah Bond](https://www.espn.com/nfl/player/_/id/4808839/isaiah-bond) WR |",
+            "|[Tylan Wallace](https://www.espn.com/nfl/player/_/id/4241424/tylan-wallace) WR |",
+            "|[Raheim Sanders](https://www.espn.com/nfl/player/_/id/4601080/raheim-sanders) RB |",
+            "|[Blake Whiteheart](https://www.espn.com/nfl/player/_/id/4362018/blake-whiteheart) TE |",
+            "|[Malachi Corley](https://www.espn.com/nfl/player/_/id/4613104/malachi-corley) WR |",
+            "|[Carsen Ryan](https://www.espn.com/nfl/player/_/id/4685540/carsen-ryan) TE |",
+            "|[Jaleel McLaughlin](https://www.espn.com/nfl/player/_/id/4722893/jaleel-mclaughlin) RB |",
+            "|[GP](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/gamesPlayed/dir/desc) |[REC](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receptions/dir/desc) |[TGTS](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingTargets/dir/desc) |[YDS](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingYards/dir/asc) |[AVG](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/yardsPerReception/dir/desc) |[TD](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingTouchdowns/dir/desc) |[LNG](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/longReception/dir/desc) |[BIG](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingBigPlays/dir/desc) |[YDS/G](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingYardsPerGame/dir/desc) |[FUM](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingFumbles/dir/desc) |[LST](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingFumblesLost/dir/desc) |[YAC](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingYardsAfterCatch/dir/desc) |[FD](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingFirstDowns/dir/desc) |",
+            "|13 |61 |85 |702 |11\\.5 |5 |39 |10 |54\\.0 |2 |2 |414 |34 |"
+          ],
+          "title": "Cleveland Browns 2026 NFL Regular Season Players Stats - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/player/gamelog/_/id/4433970/jj-mccarthy",
+          "excerpts": [
+            "|2026 Regular Season (NYG) / Date |2026 Regular Season (NYG) / OPP |2026 Regular Season (NYG) / Result |Passing / CMP |Passing / ATT |Passing / YDS |Passing / CMP% |Passing / AVG |Passing / TD ... |Sun 12/13 |@ [SEA](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks \"Team - Seattle Seahawks\") |[L ... |Regular Season Stats | | |133 |228 |1,760 |58\\.3 |7\\.7 |7 |6 |66 |21 |82\\.1 |55\\.6 |29 |157 |5\\.4 |0 |28 |"
+          ],
+          "title": "J.J. McCarthy 2026 Stats per Game - NFL - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/player/gamelog/_/id/4595348/malik-nabers",
+          "excerpts": [
+            "2026 regular season stats REC 78 7th YDS 917 12th TD 3"
+          ],
+          "title": "Malik Nabers 2026 Stats per Game - NFL - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited Week 14 recap records Cleveland\u2019s win over Atlanta and its place in the AFC playoff race; the standings show the AFC North order and current Giants record, and the Giants recap documents the Seattle loss and the narrow NFC East lead.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873110/lang/en/region/au",
+          "excerpts": [
+            "[Deion Sanders](https://apnews.com/hub/deion-sanders) leaned in to whisper something into his youngest son's ear after watching Shedeur guide the surging Browns to a clinical 27-13 win over [Atlanta](https://apnews.com/hub/atlanta-falcons) when Shedeur stopped him and [pointed to the microphone](https://x.com/Browns/status/2132228390468153694?a=0liVAJxZagFsWTj2xS4&s=20) hovering above them eager to eavesdrop.",
+            "\u201cYou don't see that right there?\" Shedeur Sanders said with a laugh, playfully pushing Deion back.",
+            "It wasn't the first time the younger Sanders made the right call on Sunday. Cleveland is also banking it won't be the last.",
+            "The player who found himself briefly buried on the depth chart as a rookie a year ago under former coach Kevin Stefanski showed Stefanski \u2014 now running things in Atlanta \u2014 how far he's come by completing 30 of 33 passes for 235 yards and a touchdown without an interception as the Browns (8-5) remained in the thick of the AFC playoff race with a month to go."
+          ],
+          "title": "Browns 27-13 Falcons (14 Dec, 2026) Game Recap - ESPN (AU)"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+          "excerpts": [
+            "**Trending up in the AFC after their Week 14 game:** [Cleveland Browns](https://www.espn.com/nfl/team/_/name/cle/cleveland-browns) After back-to-back wins, Cleveland has over a 50% chance of making the playoffs in our FPI projections. ... The Browns can keep it up with the third-easiest remaining schedule, per ESPN Analytics."
+          ],
+          "title": "2026 NFL playoff picture: Projections, odds in Week 14 - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[Cincinnati Bengals Bengals](https://www.nfl.com/teams/cincinnati-bengals/) |9 |4 |0 |0.692 |357 |271 |86 |5 - 1 - 0 |4 - 3 - 0 |2 - 2 - 0 |0.500 |6 - 3 - 0 |0.667 |3 - 1 - 0 |1W |3 - 2 - 0 |",
+            "|[Cleveland Browns Browns](https://www.nfl.com/teams/cleveland-browns/) |8 |5 |0 |0.615 |255 |259 |-4 |6 - 1 - 0 |2 - 4 - 0 |3 - 1 - 0 |0.750 |5 - 4 - 0 |0.556 |3 - 1 - 0 |2W |3 - 2 - 0 |",
+            "|[Pittsburgh Steelers Steelers](https://www.nfl.com/teams/pittsburgh-steelers/) |8 |5 |0 |0.615 |263 |243 |20 |6 - 0 - 0 |2 - 5 - 0 |2 - 2 - 0 |0.500 |5 - 4 - 0 |0.556 |3 - 1 - 0 |1L |2 - 3 - 0 |",
+            "|NFC EAST |W |L |T |PCT |PF |PA |Net Pts |Home |Road |Div |Pct |Conf |Pct |Non-Conf |Strk |Last 5 |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|[New York Giants Giants](https://www.nfl.com/teams/new-york-giants/) |7 |5 |1 |0.577 |293 |315 |-22 |4 - 3 - 0 |3 - 2 - 1 |2 - 1 - 1 |0.625 |3 - 5 - 1 |0.389 |4 - 0 - 0 |2L |2 - 3 - 0 |",
+            "|[Washington Commanders Commanders](https://www.nfl.com/teams/washington-commanders/) |6 |6 |1 |0.500 |287 |306 |-19 |4 - 2 - 1 |2 - 4 - 0 |2 - 2 - 1 |0.500 |4 - 4 - 1 |0.500 |2 - 2 - 0 |1W |4 - 1 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) ."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The Browns recap places Cleveland in the AFC playoff race, while the Giants recap says New York\u2019s NFC East lead over Washington has shrunk to one game after two consecutive losses.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873110/lang/en/region/au",
+          "excerpts": [
+            "[Deion Sanders](https://apnews.com/hub/deion-sanders) leaned in to whisper something into his youngest son's ear after watching Shedeur guide the surging Browns to a clinical 27-13 win over [Atlanta](https://apnews.com/hub/atlanta-falcons) when Shedeur stopped him and [pointed to the microphone](https://x.com/Browns/status/2132228390468153694?a=0liVAJxZagFsWTj2xS4&s=20) hovering above them eager to eavesdrop.",
+            "\u201cYou don't see that right there?\" Shedeur Sanders said with a laugh, playfully pushing Deion back.",
+            "It wasn't the first time the younger Sanders made the right call on Sunday. Cleveland is also banking it won't be the last.",
+            "The player who found himself briefly buried on the depth chart as a rookie a year ago under former coach Kevin Stefanski showed Stefanski \u2014 now running things in Atlanta \u2014 how far he's come by completing 30 of 33 passes for 235 yards and a touchdown without an interception as the Browns (8-5) remained in the thick of the AFC playoff race with a month to go."
+          ],
+          "title": "Browns 27-13 Falcons (14 Dec, 2026) Game Recap - ESPN (AU)"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+          "excerpts": [
+            "**Trending up in the AFC after their Week 14 game:** [Cleveland Browns](https://www.espn.com/nfl/team/_/name/cle/cleveland-browns) After back-to-back wins, Cleveland has over a 50% chance of making the playoffs in our FPI projections. ... The Browns can keep it up with the third-easiest remaining schedule, per ESPN Analytics."
+          ],
+          "title": "2026 NFL playoff picture: Projections, odds in Week 14 - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) ."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The Browns passing table lists Shedeur Sanders with 743 passing yards and five touchdown passes for the 2026 regular season.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/stats/_/name/cle/cleveland-browns",
+          "excerpts": [
+            "|Name |",
+            "| --- |",
+            "|[Deshaun Watson](https://www.espn.com/nfl/player/_/id/3122840/deshaun-watson) QB |",
+            "|[Shedeur Sanders](https://www.espn.com/nfl/player/_/id/4432762/shedeur-sanders) QB |",
+            "|Total |",
+            "|[GP](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/gamesPlayed/dir/desc) |[CMP](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/completions/dir/desc) |[ATT](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/passingAttempts/dir/desc) |[CMP%](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/completionPct/dir/desc) |[YDS](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/passingYards/dir/asc) |[AVG](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/yardsPerPassAttempt/dir/desc) |[YDS/G](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/passingYardsPerGame/dir/desc) |[LNG](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/longPassing/dir/desc) |[TD](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/passingTouchdowns/dir/desc) |[INT](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/interceptions/dir/desc) |[SACK](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/sacks/dir/desc) |[SYL](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/sackYardsLost/dir/desc) |[RTG](https://www.espn.com/nfl/team/stats/_/name/cle/table/passing/sort/QBRating/dir/desc) |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|10 |212 |326 |65\\.0 |2,388 |7\\.3 |238\\.8 |65 |8 |4 |40 |228 |89\\.9 |",
+            "|6 |66 |89 |74\\.2 |743 |8\\.3 |123\\.8 |66 |5 |0 |8 |58 |117\\.4 |"
+          ],
+          "title": "Cleveland Browns 2026 NFL Regular Season Players Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The Browns receiving table lists Harold Fannin Jr. with 61 catches, 702 receiving yards, and five touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/stats/_/name/cle/cleveland-browns",
+          "excerpts": [
+            "|[Harold Fannin Jr.](https://www.espn.com/nfl/player/_/id/5083076/harold-fannin-jr) TE |",
+            "|[KC Concepcion](https://www.espn.com/nfl/player/_/id/4870653/kc-concepcion) WR |",
+            "|[Denzel Boston](https://www.espn.com/nfl/player/_/id/4832800/denzel-boston) WR |",
+            "|[Jerry Jeudy](https://www.espn.com/nfl/player/_/id/4241463/jerry-jeudy) WR |",
+            "|[Dylan Sampson](https://www.espn.com/nfl/player/_/id/5081397/dylan-sampson) RB |",
+            "|[Quinshon Judkins](https://www.espn.com/nfl/player/_/id/4685702/quinshon-judkins) RB |",
+            "|[Isaiah Bond](https://www.espn.com/nfl/player/_/id/4808839/isaiah-bond) WR |",
+            "|[Tylan Wallace](https://www.espn.com/nfl/player/_/id/4241424/tylan-wallace) WR |",
+            "|[Raheim Sanders](https://www.espn.com/nfl/player/_/id/4601080/raheim-sanders) RB |",
+            "|[Blake Whiteheart](https://www.espn.com/nfl/player/_/id/4362018/blake-whiteheart) TE |",
+            "|[Malachi Corley](https://www.espn.com/nfl/player/_/id/4613104/malachi-corley) WR |",
+            "|[Carsen Ryan](https://www.espn.com/nfl/player/_/id/4685540/carsen-ryan) TE |",
+            "|[Jaleel McLaughlin](https://www.espn.com/nfl/player/_/id/4722893/jaleel-mclaughlin) RB |",
+            "|Total |",
+            "|[GP](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/gamesPlayed/dir/desc) |[REC](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receptions/dir/desc) |[TGTS](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingTargets/dir/desc) |[YDS](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingYards/dir/asc) |[AVG](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/yardsPerReception/dir/desc) |[TD](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingTouchdowns/dir/desc) |[LNG](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/longReception/dir/desc) |[BIG](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingBigPlays/dir/desc) |[YDS/G](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingYardsPerGame/dir/desc) |[FUM](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingFumbles/dir/desc) |[LST](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingFumblesLost/dir/desc) |[YAC](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingYardsAfterCatch/dir/desc) |[FD](https://www.espn.com/nfl/team/stats/_/name/cle/table/receiving/sort/receivingFirstDowns/dir/desc) |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|13 |61 |85 |702 |11\\.5 |5 |39 |10 |54\\.0 |2 |2 |414 |34 |"
+          ],
+          "title": "Cleveland Browns 2026 NFL Regular Season Players Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "McCarthy\u2019s 2026 regular-season summary reports 1,760 passing yards and seven touchdown passes.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/gamelog/_/id/4433970/jj-mccarthy",
+          "excerpts": [
+            "|2026 Regular Season (NYG) / Date |2026 Regular Season (NYG) / OPP |2026 Regular Season (NYG) / Result |Passing / CMP |Passing / ATT |Passing / YDS |Passing / CMP% |Passing / AVG |Passing / TD ... |Sun 12/13 |@ [SEA](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks \"Team - Seattle Seahawks\") |[L ... |Regular Season Stats | | |133 |228 |1,760 |58\\.3 |7\\.7 |7 |6 |66 |21 |82\\.1 |55\\.6 |29 |157 |5\\.4 |0 |28 |"
+          ],
+          "title": "J.J. McCarthy 2026 Stats per Game - NFL - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.3",
+      "reasoning": "Nabers\u2019s 2026 regular-season stats report 78 receptions, 917 receiving yards, and three touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/gamelog/_/id/4595348/malik-nabers",
+          "excerpts": [
+            "2026 regular season stats REC 78 7th YDS 917 12th TD 3"
+          ],
+          "title": "Malik Nabers 2026 Stats per Game - NFL - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Browns recap reports their 27-13 Week 14 victory over Atlanta and identifies Cleveland as 8-5 in the AFC playoff race; the Week 15 playoff-picture report notes the club had won back-to-back games.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873110/lang/en/region/au",
+          "excerpts": [
+            "[Deion Sanders](https://apnews.com/hub/deion-sanders) leaned in to whisper something into his youngest son's ear after watching Shedeur guide the surging Browns to a clinical 27-13 win over [Atlanta](https://apnews.com/hub/atlanta-falcons) when Shedeur stopped him and [pointed to the microphone](https://x.com/Browns/status/2132228390468153694?a=0liVAJxZagFsWTj2xS4&s=20) hovering above them eager to eavesdrop.",
+            "\u201cYou don't see that right there?\" Shedeur Sanders said with a laugh, playfully pushing Deion back.",
+            "It wasn't the first time the younger Sanders made the right call on Sunday. Cleveland is also banking it won't be the last.",
+            "The player who found himself briefly buried on the depth chart as a rookie a year ago under former coach Kevin Stefanski showed Stefanski \u2014 now running things in Atlanta \u2014 how far he's come by completing 30 of 33 passes for 235 yards and a touchdown without an interception as the Browns (8-5) remained in the thick of the AFC playoff race with a month to go."
+          ],
+          "title": "Browns 27-13 Falcons (14 Dec, 2026) Game Recap - ESPN (AU)"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+          "excerpts": [
+            "**Trending up in the AFC after their Week 14 game:** [Cleveland Browns](https://www.espn.com/nfl/team/_/name/cle/cleveland-browns) After back-to-back wins, Cleveland has over a 50% chance of making the playoffs in our FPI projections. ... The Browns can keep it up with the third-easiest remaining schedule, per ESPN Analytics."
+          ],
+          "title": "2026 NFL playoff picture: Projections, odds in Week 14 - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The AFC North standings place Cincinnati at 9-4 and Cleveland at 8-5.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[Cincinnati Bengals Bengals](https://www.nfl.com/teams/cincinnati-bengals/) |9 |4 |0 |0.692 |357 |271 |86 |5 - 1 - 0 |4 - 3 - 0 |2 - 2 - 0 |0.500 |6 - 3 - 0 |0.667 |3 - 1 - 0 |1W |3 - 2 - 0 |",
+            "|[Cleveland Browns Browns](https://www.nfl.com/teams/cleveland-browns/) |8 |5 |0 |0.615 |255 |259 |-4 |6 - 1 - 0 |2 - 4 - 0 |3 - 1 - 0 |0.750 |5 - 4 - 0 |0.556 |3 - 1 - 0 |2W |3 - 2 - 0 |",
+            "|[Pittsburgh Steelers Steelers](https://www.nfl.com/teams/pittsburgh-steelers/) |8 |5 |0 |0.615 |263 |243 |20 |6 - 0 - 0 |2 - 5 - 0 |2 - 2 - 0 |0.500 |5 - 4 - 0 |0.556 |3 - 1 - 0 |1L |2 - 3 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Giants recap records the 38-10 loss at Seattle and states that New York has lost two straight.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) ."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The NFC East standings put the Giants above Washington; the accompanying recap states the lead is one game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|NFC EAST |W |L |T |PCT |PF |PA |Net Pts |Home |Road |Div |Pct |Conf |Pct |Non-Conf |Strk |Last 5 |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|[New York Giants Giants](https://www.nfl.com/teams/new-york-giants/) |7 |5 |1 |0.577 |293 |315 |-22 |4 - 3 - 0 |3 - 2 - 1 |2 - 1 - 1 |0.625 |3 - 5 - 1 |0.389 |4 - 0 - 0 |2L |2 - 3 - 0 |",
+            "|[Washington Commanders Commanders](https://www.nfl.com/teams/washington-commanders/) |6 |6 |1 |0.500 |287 |306 |-19 |4 - 2 - 1 |2 - 4 - 0 |2 - 2 - 1 |0.500 |4 - 4 - 1 |0.500 |2 - 2 - 0 |1W |4 - 1 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "game_was_played",
+      "matchup_notes",
+      "matchup_notes.0",
+      "matchup_notes.2",
+      "matchup_notes.3",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "players_to_watch.2",
+      "players_to_watch.3",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The Browns have won 2 straight, including a 27-13 win over Atlanta! Cleveland is 8-5 and visits the 7-5-1 Giants in New York. The Browns are in the playoff race, while the Giants have a slim NFC East lead. Giants QB J.J. McCarthy has 1,760 passing yards and 7 TDs. Watch Malik Nabers catch passes: He has 78 catches for 917 yards and 3 TDs!",
+    "big_words": [
+      {
+        "word": "slim",
+        "definition": "Small or narrow.",
+        "example": "Ethan\u2019s dog squeezed through a slim gap in the fence."
+      }
+    ],
+    "opener": "Start with one team's streak or last game.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1116,
+        "output": 142
+      }
+    ]
+  }
+}

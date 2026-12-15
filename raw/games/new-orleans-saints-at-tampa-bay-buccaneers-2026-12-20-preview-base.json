@@ -1,0 +1,379 @@
+{
+  "run_id": "trun_1714e31eeb204d32b80706ab4cb35cf8",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 190.3,
+  "input": {
+    "away_team": "New Orleans Saints",
+    "home_team": "Tampa Bay Buccaneers",
+    "game_date": "2026-12-20",
+    "season": 2026,
+    "week": 15
+  },
+  "content": {
+    "game_was_played": false,
+    "away_team": "New Orleans Saints",
+    "home_team": "Tampa Bay Buccaneers",
+    "away_record": "3-10",
+    "home_record": "5-8",
+    "players_to_watch": [
+      {
+        "name": "Chris Olave",
+        "team": "New Orleans Saints",
+        "stat_line": "1,004 receiving yards, 76 receptions, 2 TD"
+      },
+      {
+        "name": "Bucky Irving",
+        "team": "Tampa Bay Buccaneers",
+        "stat_line": "1,170 rushing yards, 247 carries, 10 TD"
+      }
+    ],
+    "matchup_notes": [
+      "New Orleans lost 52-35 at Carolina in Week 14 on Dec. 13 and entered Week 15 at 3-10.",
+      "Tampa Bay beat Baltimore 33-32 in Week 14 on Dec. 13 and entered Week 15 at 5-8.",
+      "Carolina quarterback Bryce Young threw for 312 yards and a career-high four touchdowns in the Week 14 win over New Orleans; Chuba Hubbard ran for 174 yards and three scores.",
+      "Tampa Bay\u2019s win at Baltimore ended on the final play, with Cade Otton catching a 10-yard touchdown pass from Baker Mayfield."
+    ],
+    "storyline": "This is a late-season NFC South divisional matchup, with Tampa Bay entering two wins ahead of New Orleans (5-8 to 3-10). The head-to-head result directly affects both teams\u2019 division records."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official schedules list the Saints at Buccaneers game for Sunday, December 20, while the current date is December 15; it is still upcoming.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/new-orleans-saints",
+          "excerpts": [
+            "### Week 15",
+            "* [Saints at Buccaneers, Sunday, December 20th, 1:00 PM, FOX](https://www.nfl.com/games/saints-at-buccaneers-2026-reg-15)",
+            "  LOCAL",
+            "  New Orleans Saints Team Logo SAINTS",
+            "  Tampa Bay Buccaneers Team Logo BUCCANEERS"
+          ],
+          "title": "NFL 2026 New Orleans Saints Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/tampa-bay-buccaneers",
+          "excerpts": [
+            "### Week 15",
+            "* [Saints at Buccaneers, Sunday, December 20th, 1:00 PM, FOX](https://www.nfl.com/games/saints-at-buccaneers-2026-reg-15)",
+            "  LOCAL",
+            "  New Orleans Saints Team Logo SAINTS",
+            "  Tampa Bay Buccaneers Team Logo BUCCANEERS"
+          ],
+          "title": "NFL 2026 Tampa Bay Buccaneers Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The Week 15 schedule identifies New Orleans as the Saints in the away-at-Tampa Bay matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/new-orleans-saints",
+          "excerpts": [
+            "### Week 15",
+            "* [Saints at Buccaneers, Sunday, December 20th, 1:00 PM, FOX](https://www.nfl.com/games/saints-at-buccaneers-2026-reg-15)",
+            "  LOCAL",
+            "  New Orleans Saints Team Logo SAINTS",
+            "  Tampa Bay Buccaneers Team Logo BUCCANEERS"
+          ],
+          "title": "NFL 2026 New Orleans Saints Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "Tampa Bay\u2019s official schedule lists the Saints at Buccaneers contest, identifying Tampa Bay as the home team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/tampa-bay-buccaneers",
+          "excerpts": [
+            "### Week 15",
+            "* [Saints at Buccaneers, Sunday, December 20th, 1:00 PM, FOX](https://www.nfl.com/games/saints-at-buccaneers-2026-reg-15)",
+            "  LOCAL",
+            "  New Orleans Saints Team Logo SAINTS",
+            "  Tampa Bay Buccaneers Team Logo BUCCANEERS"
+          ],
+          "title": "NFL 2026 Tampa Bay Buccaneers Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record",
+      "reasoning": "The Saints\u2019 completed Week 14 schedule entry lists New Orleans at 3-10 before its scheduled Week 15 game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/new-orleans-saints",
+          "excerpts": [
+            "* [Saints 35, Panthers 52, FINAL, Sunday, December 13th](https://www.nfl.com/games/saints-at-panthers-2026-reg-14)",
+            "  Final",
+            "  New Orleans Saints Team Logo SAINTS 3-10",
+            "  Hidden Score",
+            "  Carolina Panthers Team Logo PANTHERS 7-6"
+          ],
+          "title": "NFL 2026 New Orleans Saints Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The Buccaneers\u2019 completed Week 14 entry lists Tampa Bay at 5-8 before the upcoming Week 15 game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/tampa-bay-buccaneers",
+          "excerpts": [
+            "* [Buccaneers 33, Ravens 32, FINAL, Sunday, December 13th](https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14)",
+            "  Final",
+            "  Tampa Bay Buccaneers Team Logo BUCCANEERS 5-8",
+            "  Hidden Score",
+            "  Baltimore Ravens Team Logo RAVENS 4-9"
+          ],
+          "title": "NFL 2026 Tampa Bay Buccaneers Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The 2026 player-leader summaries show Chris Olave\u2019s receiving production and Bucky Irving\u2019s rushing production for their respective teams.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/no/new-orleans-saints",
+          "excerpts": [
+            "[## Passing Yards headshot fallback image ### Tyler Shough QB #6 2,633 TD 17 QBR 57.2](https://www.espn.com/nfl/player/_/id/4360689/tyler-shough)",
+            "[## Rushing Yards headshot fallback image ### Travis Etienne Jr. RB #3 383 CAR 84 TD 0](https://www.espn.com/nfl/player/_/id/4239996/travis-etienne-jr)",
+            "[## Receiving Yards headshot fallback image ### Chris Olave WR #12 1,004 REC 76 TD 2](https://www.espn.com/nfl/player/_/id/4361370/chris-olave)"
+          ],
+          "title": "New Orleans Saints Scores, Stats and Highlights - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers",
+          "excerpts": [
+            "[## Passing Yards Baker Mayfield ### Baker Mayfield QB #6 1,972 TD 11 QBR 46\\.8](https://www.espn.com/nfl/player/_/id/3052587/baker-mayfield)",
+            "[## Rushing Yards Bucky Irving ### Bucky Irving RB #7 1,170 CAR 247 TD 10](https://www.espn.com/nfl/player/_/id/4596448/bucky-irving)",
+            "[## Receiving Yards Emeka Egbuka ### Emeka Egbuka WR #2 466 REC 50 TD 3](https://www.espn.com/nfl/player/_/id/4567750/emeka-egbuka)"
+          ],
+          "title": "Tampa Bay Buccaneers Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The current official team schedules record both Week 14 outcomes and records. The recap passages add the standout Carolina offensive production and show that Tampa Bay\u2019s game-winning touchdown came on the final play.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/new-orleans-saints",
+          "excerpts": [
+            "* [Saints 35, Panthers 52, FINAL, Sunday, December 13th](https://www.nfl.com/games/saints-at-panthers-2026-reg-14)",
+            "  Final",
+            "  New Orleans Saints Team Logo SAINTS 3-10",
+            "  Hidden Score",
+            "  Carolina Panthers Team Logo PANTHERS 7-6"
+          ],
+          "title": "NFL 2026 New Orleans Saints Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/tampa-bay-buccaneers",
+          "excerpts": [
+            "* [Buccaneers 33, Ravens 32, FINAL, Sunday, December 13th](https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14)",
+            "  Final",
+            "  Tampa Bay Buccaneers Team Logo BUCCANEERS 5-8",
+            "  Hidden Score",
+            "  Baltimore Ravens Team Logo RAVENS 4-9"
+          ],
+          "title": "NFL 2026 Tampa Bay Buccaneers Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873115",
+          "excerpts": [
+            "Bryce Young and Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35 * * By AP Updated: Dec 13, 2026, 06:26 pm"
+          ],
+          "title": "Panthers 52-35 Saints (Dec 13, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873116/buccaneers-ravens",
+          "excerpts": [
+            "12 plays, 65 yards, 5:29 Touchdown 0:00 - 4th 33 TB 32 BAL Cade Otton 10 Yd pass from Baker Mayfield"
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The standings passage places New Orleans and Tampa Bay in the NFC South, and the latest official team schedules establish their pregame records. Together, these support the description of a divisional head-to-head with direct relevance to both teams\u2019 division records.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873134/saints-buccaneers",
+          "excerpts": [
+            "|NFC South |W |L |T |PCT |PF |PA |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+            "|[Carolina](https://www.espn.com/nfl/team/_/name/car/carolina-panthers) |6 |6 |0 |.500 |309 |319 |",
+            "|[Tampa Bay](https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers) |4 |8 |0 |.333 |263 |259 |",
+            "|[Atlanta](https://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) |3 |9 |0 |.250 |227 |306 |",
+            "|[New Orleans](https://www.espn.com/nfl/team/_/name/no/new-orleans-saints) |3 |9 |0 |.250 |244 |309 |"
+          ],
+          "title": "Saints vs. Buccaneers (Dec 20, 2026) Live Score - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/new-orleans-saints",
+          "excerpts": [
+            "* [Saints 35, Panthers 52, FINAL, Sunday, December 13th](https://www.nfl.com/games/saints-at-panthers-2026-reg-14)",
+            "  Final",
+            "  New Orleans Saints Team Logo SAINTS 3-10",
+            "  Hidden Score",
+            "  Carolina Panthers Team Logo PANTHERS 7-6"
+          ],
+          "title": "NFL 2026 New Orleans Saints Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/tampa-bay-buccaneers",
+          "excerpts": [
+            "* [Buccaneers 33, Ravens 32, FINAL, Sunday, December 13th](https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14)",
+            "  Final",
+            "  Tampa Bay Buccaneers Team Logo BUCCANEERS 5-8",
+            "  Hidden Score",
+            "  Baltimore Ravens Team Logo RAVENS 4-9"
+          ],
+          "title": "NFL 2026 Tampa Bay Buccaneers Schedule | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The Saints\u2019 2026 team-leader listing gives Chris Olave 1,004 receiving yards, 76 receptions and 2 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/no/new-orleans-saints",
+          "excerpts": [
+            "[## Passing Yards headshot fallback image ### Tyler Shough QB #6 2,633 TD 17 QBR 57.2](https://www.espn.com/nfl/player/_/id/4360689/tyler-shough)",
+            "[## Rushing Yards headshot fallback image ### Travis Etienne Jr. RB #3 383 CAR 84 TD 0](https://www.espn.com/nfl/player/_/id/4239996/travis-etienne-jr)",
+            "[## Receiving Yards headshot fallback image ### Chris Olave WR #12 1,004 REC 76 TD 2](https://www.espn.com/nfl/player/_/id/4361370/chris-olave)"
+          ],
+          "title": "New Orleans Saints Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The Buccaneers\u2019 2026 team-leader listing gives Bucky Irving 1,170 rushing yards, 247 carries and 10 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/tb/tampa-bay-buccaneers",
+          "excerpts": [
+            "[## Passing Yards Baker Mayfield ### Baker Mayfield QB #6 1,972 TD 11 QBR 46\\.8](https://www.espn.com/nfl/player/_/id/3052587/baker-mayfield)",
+            "[## Rushing Yards Bucky Irving ### Bucky Irving RB #7 1,170 CAR 247 TD 10](https://www.espn.com/nfl/player/_/id/4596448/bucky-irving)",
+            "[## Receiving Yards Emeka Egbuka ### Emeka Egbuka WR #2 466 REC 50 TD 3](https://www.espn.com/nfl/player/_/id/4567750/emeka-egbuka)"
+          ],
+          "title": "Tampa Bay Buccaneers Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The official schedule records New Orleans\u2019 52-35 Week 14 loss at Carolina and its 3-10 record afterward.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/new-orleans-saints",
+          "excerpts": [
+            "* [Saints 35, Panthers 52, FINAL, Sunday, December 13th](https://www.nfl.com/games/saints-at-panthers-2026-reg-14)",
+            "  Final",
+            "  New Orleans Saints Team Logo SAINTS 3-10",
+            "  Hidden Score",
+            "  Carolina Panthers Team Logo PANTHERS 7-6"
+          ],
+          "title": "NFL 2026 New Orleans Saints Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The official schedule records Tampa Bay\u2019s 33-32 Week 14 win over Baltimore and its 5-8 record afterward.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/tampa-bay-buccaneers",
+          "excerpts": [
+            "* [Buccaneers 33, Ravens 32, FINAL, Sunday, December 13th](https://www.nfl.com/games/buccaneers-at-ravens-2026-reg-14)",
+            "  Final",
+            "  Tampa Bay Buccaneers Team Logo BUCCANEERS 5-8",
+            "  Hidden Score",
+            "  Baltimore Ravens Team Logo RAVENS 4-9"
+          ],
+          "title": "NFL 2026 Tampa Bay Buccaneers Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The recap attributes 312 passing yards and four touchdowns to Bryce Young and 174 rushing yards with three touchdowns to Chuba Hubbard in Carolina\u2019s win.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873115",
+          "excerpts": [
+            "Bryce Young and Chuba Hubbard combine for 7 TDs as Panthers defeat Saints 52-35 * * By AP Updated: Dec 13, 2026, 06:26 pm"
+          ],
+          "title": "Panthers 52-35 Saints (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The play-by-play scoring detail shows Cade Otton\u2019s 10-yard touchdown reception from Baker Mayfield at 0:00 to finish the Tampa Bay win.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873116/buccaneers-ravens",
+          "excerpts": [
+            "12 plays, 65 yards, 5:29 Touchdown 0:00 - 4th 33 TB 32 BAL Cade Otton 10 Yd pass from Baker Mayfield"
+          ],
+          "title": "Buccaneers 33-32 Ravens (Dec 13, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "matchup_notes.2",
+      "matchup_notes.3",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Chris Olave has 1,004 receiving yards and 2 TDs this season! His 3-10 Saints visit the 5-8 Buccaneers in Tampa Bay. These rivals play in the NFC South. This game counts in their division race. Bucky Irving has 10 rushing TDs!",
+    "big_words": [
+      {
+        "word": "rivals",
+        "definition": "People or teams trying to beat each other.",
+        "example": "At the zoo, Omar and his sister are rivals in a penguin-counting contest."
+      }
+    ],
+    "opener": "Start with the star player to watch and his numbers this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1103,
+        "output": 116
+      }
+    ]
+  }
+}

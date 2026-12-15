@@ -1,0 +1,681 @@
+{
+  "run_id": "trun_bd5aff7f279040ea8651f23687e72945",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 136.7,
+  "input": {
+    "away_team": "Missouri State Bears",
+    "home_team": "Texas A&M Aggies",
+    "game_date": "2026-09-05",
+    "season": 2026,
+    "week": 1
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Missouri State Bears",
+    "home_team": "Texas A&M Aggies",
+    "away_score": 0,
+    "home_score": 50,
+    "away_record_after": "0-1",
+    "home_record_after": "1-0",
+    "top_performers": [
+      {
+        "name": "Marcel Reed",
+        "team": "Texas A&M Aggies",
+        "stat_line": "21 of 30, 233 passing yards, 2 TD, 0 INT"
+      },
+      {
+        "name": "Isaiah Horton",
+        "team": "Texas A&M Aggies",
+        "stat_line": "4 receptions, 76 yards, 1 TD"
+      },
+      {
+        "name": "Rueben Owens II",
+        "team": "Texas A&M Aggies",
+        "stat_line": "17 carries, 77 yards, 0 TD"
+      },
+      {
+        "name": "Mario Craver",
+        "team": "Texas A&M Aggies",
+        "stat_line": "5 receptions, 41 yards, 1 TD"
+      },
+      {
+        "name": "Carsyn Baker",
+        "team": "Texas A&M Aggies",
+        "stat_line": "7 carries, 52 yards, 1 TD"
+      }
+    ],
+    "key_plays": [
+      "Q1 9:32: Marcel Reed 15-yard TD pass to Isaiah Horton.",
+      "Q1 0:26: Jmariyae Robinson's muffed punt in the end zone resulted in a Texas A&M safety.",
+      "Q2 0:29: Marcel Reed 12-yard TD pass to Mario Craver.",
+      "Q3 9:56: Terry Bussey 10-yard TD run.",
+      "Q3 2:09: Jamarion Morrow 2-yard TD run."
+    ],
+    "tough_day": [
+      {
+        "name": "Skyler Locklear",
+        "team": "Missouri State Bears",
+        "stat_line": "8 of 17, 30 passing yards, 0 TD, 0 INT"
+      },
+      {
+        "name": "Missouri State offense",
+        "team": "Missouri State Bears",
+        "stat_line": "67 total yards, 4 first downs"
+      }
+    ],
+    "storyline": "No. 8 Texas A&M opened the season with a 50-0 shutout and moved to 1-0; Missouri State began its second FBS season at 0-1."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary marks Missouri State and Texas A&M with a final score, and the matchup listing also labels the game final.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604183",
+          "excerpts": [
+            "Missouri St. Texas A&M 0 FINAL 50 September 5th 2026 \\- Kyle Field, College Station, TX Missouri St. vs Texas A&M Football Game Summary - September 5, 2026 | NCAA.com FBS Football"
+          ],
+          "title": "Missouri St. vs Texas A&M Football Game Summary - September 5, 2026 | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/matchup/_/gameId/401856668",
+          "excerpts": [
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Missouri St](https://www.espn.com/college-football/team/_/id/2623/missouri-state-bears) MOST |0 |0 |0 |0 |0 |",
+            "|[Texas A&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) TA&M |9 |10 |14 |17 |50 |"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The matchup identifies Missouri State Bears as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup/_/gameId/401856668",
+          "excerpts": [
+            "[Missouri State Bears Missouri St MOST](https://www.espn.com/college-football/team/_/id/2623/missouri-state-bears)",
+            "0-1 , 0-1 Away",
+            "0",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Missouri St](https://www.espn.com/college-football/team/_/id/2623/missouri-state-bears) MOST |0 |0 |0 |0 |0 |"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The matchup identifies Texas A&M Aggies as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup/_/gameId/401856668",
+          "excerpts": [
+            "[](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies)",
+            "8",
+            "[Texas A&M Aggies Texas A&M TA&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies)",
+            "1-0 , 1-0 Home",
+            "50",
+            "# Missouri State Bears @ Texas A&M Aggies"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final score table shows Missouri State with zero points.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604183",
+          "excerpts": [
+            "Missouri St. Texas A&M 0 FINAL 50 September 5th 2026 \\- Kyle Field, College Station, TX Missouri St. vs Texas A&M Football Game Summary - September 5, 2026 | NCAA.com FBS Football"
+          ],
+          "title": "Missouri St. vs Texas A&M Football Game Summary - September 5, 2026 | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/matchup/_/gameId/401856668",
+          "excerpts": [
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Missouri St](https://www.espn.com/college-football/team/_/id/2623/missouri-state-bears) MOST |0 |0 |0 |0 |0 |",
+            "|[Texas A&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) TA&M |9 |10 |14 |17 |50 |"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final score table shows Texas A&M with 50 points.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604183",
+          "excerpts": [
+            "Missouri St. Texas A&M 0 FINAL 50 September 5th 2026 \\- Kyle Field, College Station, TX Missouri St. vs Texas A&M Football Game Summary - September 5, 2026 | NCAA.com FBS Football"
+          ],
+          "title": "Missouri St. vs Texas A&M Football Game Summary - September 5, 2026 | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/matchup/_/gameId/401856668",
+          "excerpts": [
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Missouri St](https://www.espn.com/college-football/team/_/id/2623/missouri-state-bears) MOST |0 |0 |0 |0 |0 |",
+            "|[Texas A&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) TA&M |9 |10 |14 |17 |50 |"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame matchup listing gives Missouri State a 0-1 record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup/_/gameId/401856668",
+          "excerpts": [
+            "[Missouri State Bears Missouri St MOST](https://www.espn.com/college-football/team/_/id/2623/missouri-state-bears)",
+            "0-1 , 0-1 Away"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame matchup listing gives Texas A&M a 1-0 record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup/_/gameId/401856668",
+          "excerpts": [
+            "8",
+            "[Texas A&M Aggies Texas A&M TA&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies)",
+            "1-0 , 1-0 Home"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box score lists the passing, rushing, and receiving production used for the selected leading Texas A&M performances.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856668",
+          "excerpts": [
+            "## Texas A&M Passing",
+            "| |",
+            "| --- |",
+            "|[Marcel Reed](https://www.espn.com/college-football/player/_/id/4870971/marcel-reed) \\#10 |",
+            "|[Brady Hart](https://www.espn.com/college-football/player/_/id/5295969/brady-hart) \\#13 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT | |",
+            "| --- | --- | --- | --- | --- |",
+            "|21/30 |233 |2 |0 | |",
+            "|4/8 |36 |1 |0 | |",
+            "|[Rueben Owens II](https://www.espn.com/college-football/player/_/id/4870934/rueben-owens-ii) \\#4 |",
+            "|[Carsyn Baker](https://www.espn.com/college-football/player/_/id/5199850/carsyn-baker) \\#5 |",
+            "|[KJ Edwards](https://www.espn.com/college-football/player/_/id/5158975/kj-edwards) \\#0 |",
+            "|[Jamarion Morrow](https://www.espn.com/college-football/player/_/id/5141561/jamarion-morrow) \\#2 |",
+            "|[Terry Bussey](https://www.espn.com/college-football/player/_/id/5079326/terry-bussey) \\#6 |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|17 |77 |0 |15 |",
+            "|7 |52 |1 |13 |",
+            "|5 |44 |0 |13 |",
+            "|8 |29 |1 |8 |",
+            "|7 |20 |0 |14 |",
+            "|2 |10 |1 |10 |",
+            "|1 |4 |0 |4 |",
+            "## Texas A&M Receiving",
+            "|[Isaiah Horton](https://www.espn.com/college-football/player/_/id/4685383/isaiah-horton) \\#7 |",
+            "|[Mario Craver](https://www.espn.com/college-football/player/_/id/5079345/mario-craver) \\#1 |",
+            "|[Kelshaun Johnson](https://www.espn.com/college-football/player/_/id/5164648/kelshaun-johnson) \\#11 |",
+            "|[Aaron Gregory](https://www.espn.com/college-football/player/_/id/5158998/aaron-gregory) \\#3 |",
+            "|[Ashton Bethel-Roman](https://www.espn.com/college-football/player/_/id/5139057/ashton-bethel-roman) \\#8 |",
+            "|[Micah Riley](https://www.espn.com/college-football/player/_/id/5081054/micah-riley) \\#88 |",
+            "|REC |YDS |TD |LONG | |",
+            "|4 |76 |1 |36 | |",
+            "|5 |41 |1 |12 | |",
+            "|3 |34 |0 |18 | |",
+            "|2 |25 |0 |18 | |",
+            "|3 |25 |0 |12 | |",
+            "|2 |22 |1 |15 | |"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The play-by-play gives the quarter, game clock, scorer or participants, and result for each selected scoring play.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856668",
+          "excerpts": [
+            "15-yd Touchdown Pass",
+            "9:32 - 1st",
+            "No Huddle-Shotgun #10 M.Reed pass complete short left to #7 I.Horton caught at MSU06, for 15 yards to the MSU00 TOUCHDOWN, clock 09:32, 1ST DOWN #24 D.Olano kick attempt good (H: #37 T.White, LS: #31 S.Freibaum)",
+            "Fumble Recovery",
+            "0:26 - 1st",
+            "\\#37 T.White punt 50 yards to the MSU06 #0 J.Robinson return for loss of 6 yards to the fumbled by #0 J.Robinson at recovered by MSU #6 N.Barrett at MSU00. Texas A&M SAFETY, clock 00:26",
+            "4th & 30 at TA&M 44",
+            "0:35 - 1st",
+            "\\#37 T.White punt 50 yards to the MSU06 #0 J.Robinson return for loss of 6 yards to the MSU06 fumbled by #0 J.Robinson at MSU06, Touchback. Texas A&M SAFETY, clock 00:26 PENALTY MSU Illegal Bat ( M.Miller)",
+            "Safety",
+            "Team Safety",
+            "12-yd Touchdown Pass",
+            "0:29 - 2nd",
+            "Mario Craver 12 Yd pass from Marcel Reed (David Olano Kick)",
+            "10-yd Touchdown Run",
+            "9:56 - 3rd",
+            "Terry Bussey 10 Yd Run (David Olano Kick)",
+            "2-yd Touchdown Run",
+            "2:09 - 3rd",
+            "Jamarion Morrow 2 Yd Run (David Olano Kick)"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The box score records Skyler Locklear's 30 passing yards and the Missouri State offense's 67 total yards and four first downs; the final table shows the shutout.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856668",
+          "excerpts": [
+            "## Missouri State Passing",
+            "| |",
+            "| --- |",
+            "|[Skyler Locklear](https://www.espn.com/college-football/player/_/id/5083042/skyler-locklear) \\#9 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT | |",
+            "| --- | --- | --- | --- | --- |",
+            "|8/17 |30 |0 |0 | |"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/matchup/_/gameId/401856668",
+          "excerpts": [
+            "|Statistics | | |",
+            "| --- | --- | --- |",
+            "|1st Downs |4 |35 |",
+            "|3rd down efficiency |1-10 |7-14 |",
+            "|4th down efficiency |1-2 |2-2 |",
+            "|Total Yards |67 |505 |",
+            "|Passing |30 |269 |",
+            "|Comp/Att |8/17 |25/38 |",
+            "|Yards per pass |1.8 |7.1 |",
+            "|Interceptions thrown |0 |0 |",
+            "|Rushing |37 |236 |",
+            "|Rushing Attempts |23 |47 |",
+            "|Yards per rush |1.6 |5.0 |",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Missouri St](https://www.espn.com/college-football/team/_/id/2623/missouri-state-bears) MOST |0 |0 |0 |0 |0 |",
+            "|[Texas A&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) TA&M |9 |10 |14 |17 |50 |"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap identifies Texas A&M as No. 8 and describes the 50-0 win; the postgame records show Texas A&M at 1-0 and Missouri State at 0-1, and the recap notes Missouri State was in its second FBS season.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856668",
+          "excerpts": [
+            "COLLEGE STATION, Texas -- \u2014 [Marcel Reed](http://www.espn.com/college-football/player/_/id/4870971/marcel-reed) threw for 233 yards and two touchdowns in just over three quarters to help [No. 8 Texas A&M](https://apnews.com/hub/ap-top-25-college-football-poll) roll to a 50-0 win over Missouri State on Saturday night.",
+            "Reed was replaced by [Brady Hart](http://www.espn.com/college-football/player/_/id/5295969/brady-hart) with about 13 minutes left and the Aggies up 40-0.",
+            "[Isaiah Horton](http://www.espn.com/college-football/player/_/id/4685383/isaiah-horton) , a transfer who played at Miami and Alabama, had four receptions for 76 yards. His first catch as an Aggie [was a 15-yard grab for a touchdown](https://x.com/AggieFootball/status/2096379179365199933?s=20) on the opening possession.",
+            "The Aggies thoroughly dominated the game despite not playing their best at times. Missouri State, which is in its second season in the FBS, was outgained 505-67 and had just four first downs to 35 by Texas A&M."
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/matchup/_/gameId/401856668",
+          "excerpts": [
+            "[Missouri State Bears Missouri St MOST](https://www.espn.com/college-football/team/_/id/2623/missouri-state-bears)",
+            "0-1 , 0-1 Away",
+            "8",
+            "[Texas A&M Aggies Texas A&M TA&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies)",
+            "1-0 , 1-0 Home"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The passing table lists Marcel Reed with 21 completions in 30 attempts, 233 yards, two touchdowns, and no interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856668",
+          "excerpts": [
+            "|[Marcel Reed](https://www.espn.com/college-football/player/_/id/4870971/marcel-reed) \\#10 |",
+            "|[Brady Hart](https://www.espn.com/college-football/player/_/id/5295969/brady-hart) \\#13 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT | |",
+            "| --- | --- | --- | --- | --- |",
+            "|21/30 |233 |2 |0 | |",
+            "|4/8 |36 |1 |0 | |"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The receiving table lists Isaiah Horton with four catches for 76 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856668",
+          "excerpts": [
+            "|[Isaiah Horton](https://www.espn.com/college-football/player/_/id/4685383/isaiah-horton) \\#7 |",
+            "|[Mario Craver](https://www.espn.com/college-football/player/_/id/5079345/mario-craver) \\#1 |",
+            "|[Terry Bussey](https://www.espn.com/college-football/player/_/id/5079326/terry-bussey) \\#6 |",
+            "|[Rueben Owens II](https://www.espn.com/college-football/player/_/id/4870934/rueben-owens-ii) \\#4 |",
+            "|[Kelshaun Johnson](https://www.espn.com/college-football/player/_/id/5164648/kelshaun-johnson) \\#11 |",
+            "|[Aaron Gregory](https://www.espn.com/college-football/player/_/id/5158998/aaron-gregory) \\#3 |",
+            "|[Jamarion Morrow](https://www.espn.com/college-football/player/_/id/5141561/jamarion-morrow) \\#2 |",
+            "|[Ashton Bethel-Roman](https://www.espn.com/college-football/player/_/id/5139057/ashton-bethel-roman) \\#8 |",
+            "|[Micah Riley](https://www.espn.com/college-football/player/_/id/5081054/micah-riley) \\#88 |",
+            "|[KJ Edwards](https://www.espn.com/college-football/player/_/id/5158975/kj-edwards) \\#0 |",
+            "|team |",
+            "|REC |YDS |TD |LONG | |",
+            "| --- | --- | --- | --- | --- |",
+            "|4 |76 |1 |36 | |",
+            "|5 |41 |1 |12 | |"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The rushing table lists Rueben Owens II with 17 carries for 77 yards and no touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856668",
+          "excerpts": [
+            "|[Rueben Owens II](https://www.espn.com/college-football/player/_/id/4870934/rueben-owens-ii) \\#4 |",
+            "|[Carsyn Baker](https://www.espn.com/college-football/player/_/id/5199850/carsyn-baker) \\#5 |",
+            "|[KJ Edwards](https://www.espn.com/college-football/player/_/id/5158975/kj-edwards) \\#0 |",
+            "|[Jamarion Morrow](https://www.espn.com/college-football/player/_/id/5141561/jamarion-morrow) \\#2 |",
+            "|[Marcel Reed](https://www.espn.com/college-football/player/_/id/4870971/marcel-reed) \\#10 |",
+            "|[Terry Bussey](https://www.espn.com/college-football/player/_/id/5079326/terry-bussey) \\#6 |",
+            "|[Brady Hart](https://www.espn.com/college-football/player/_/id/5295969/brady-hart) \\#13 |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|17 |77 |0 |15 |"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The receiving table lists Mario Craver with five catches for 41 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856668",
+          "excerpts": [
+            "|[Isaiah Horton](https://www.espn.com/college-football/player/_/id/4685383/isaiah-horton) \\#7 |",
+            "|[Mario Craver](https://www.espn.com/college-football/player/_/id/5079345/mario-craver) \\#1 |",
+            "|[Terry Bussey](https://www.espn.com/college-football/player/_/id/5079326/terry-bussey) \\#6 |",
+            "|[Rueben Owens II](https://www.espn.com/college-football/player/_/id/4870934/rueben-owens-ii) \\#4 |",
+            "|[Kelshaun Johnson](https://www.espn.com/college-football/player/_/id/5164648/kelshaun-johnson) \\#11 |",
+            "|[Aaron Gregory](https://www.espn.com/college-football/player/_/id/5158998/aaron-gregory) \\#3 |",
+            "|[Jamarion Morrow](https://www.espn.com/college-football/player/_/id/5141561/jamarion-morrow) \\#2 |",
+            "|[Ashton Bethel-Roman](https://www.espn.com/college-football/player/_/id/5139057/ashton-bethel-roman) \\#8 |",
+            "|[Micah Riley](https://www.espn.com/college-football/player/_/id/5081054/micah-riley) \\#88 |",
+            "|[KJ Edwards](https://www.espn.com/college-football/player/_/id/5158975/kj-edwards) \\#0 |",
+            "|team |",
+            "|REC |YDS |TD |LONG | |",
+            "| --- | --- | --- | --- | --- |",
+            "|4 |76 |1 |36 | |",
+            "|5 |41 |1 |12 | |"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The rushing table lists Carsyn Baker with seven carries for 52 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856668",
+          "excerpts": [
+            "|[Rueben Owens II](https://www.espn.com/college-football/player/_/id/4870934/rueben-owens-ii) \\#4 |",
+            "|[Carsyn Baker](https://www.espn.com/college-football/player/_/id/5199850/carsyn-baker) \\#5 |",
+            "|[KJ Edwards](https://www.espn.com/college-football/player/_/id/5158975/kj-edwards) \\#0 |",
+            "|[Jamarion Morrow](https://www.espn.com/college-football/player/_/id/5141561/jamarion-morrow) \\#2 |",
+            "|[Marcel Reed](https://www.espn.com/college-football/player/_/id/4870971/marcel-reed) \\#10 |",
+            "|[Terry Bussey](https://www.espn.com/college-football/player/_/id/5079326/terry-bussey) \\#6 |",
+            "|[Brady Hart](https://www.espn.com/college-football/player/_/id/5295969/brady-hart) \\#13 |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|17 |77 |0 |15 |",
+            "|7 |52 |1 |13 |"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The play-by-play records Reed's 15-yard touchdown pass to Horton at 9:32 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856668",
+          "excerpts": [
+            "15-yd Touchdown Pass",
+            "9:32 - 1st",
+            "No Huddle-Shotgun #10 M.Reed pass complete short left to #7 I.Horton caught at MSU06, for 15 yards to the MSU00 TOUCHDOWN, clock 09:32, 1ST DOWN #24 D.Olano kick attempt good (H: #37 T.White, LS: #31 S.Freibaum)"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The recap identifies Robinson's muffed punt and the play-by-play records a Texas A&M safety at 0:26 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856668",
+          "excerpts": [
+            "The Aggies had some hiccups with an offensive line which returned just one starter from last season. Reed was sacked twice and the group committed several penalties and didn\u2019t seem to be in sync at times.",
+            "[Jmariyae Robinson](http://www.espn.com/college-football/player/_/id/4837193/jmariyae-robinson) muffed a punt near the end of the first quarter and Missouri State kicked it out of the back of the end zone before the Aggies could jump on it, [resulting in a safety](https://x.com/AggieFootball/status/2096385928214315180?s=20) that made it 9-0."
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856668",
+          "excerpts": [
+            "Fumble Recovery",
+            "0:26 - 1st",
+            "\\#37 T.White punt 50 yards to the MSU06 #0 J.Robinson return for loss of 6 yards to the fumbled by #0 J.Robinson at recovered by MSU #6 N.Barrett at MSU00. Texas A&M SAFETY, clock 00:26",
+            "4th & 30 at TA&M 44",
+            "0:35 - 1st",
+            "\\#37 T.White punt 50 yards to the MSU06 #0 J.Robinson return for loss of 6 yards to the MSU06 fumbled by #0 J.Robinson at MSU06, Touchback. Texas A&M SAFETY, clock 00:26 PENALTY MSU Illegal Bat ( M.Miller)",
+            "Safety",
+            "Team Safety"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The play-by-play records Craver's 12-yard touchdown catch from Reed at 0:29 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856668",
+          "excerpts": [
+            "12-yd Touchdown Pass",
+            "0:29 - 2nd",
+            "Mario Craver 12 Yd pass from Marcel Reed (David Olano Kick)"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The play-by-play records Bussey's 10-yard touchdown run at 9:56 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856668",
+          "excerpts": [
+            "10-yd Touchdown Run",
+            "9:56 - 3rd",
+            "Terry Bussey 10 Yd Run (David Olano Kick)"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play records Morrow's 2-yard touchdown run at 2:09 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856668",
+          "excerpts": [
+            "2-yd Touchdown Run",
+            "2:09 - 3rd",
+            "Jamarion Morrow 2 Yd Run (David Olano Kick)"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The passing table lists Locklear at 8 of 17 for 30 yards, with no touchdowns or interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856668",
+          "excerpts": [
+            "|[Skyler Locklear](https://www.espn.com/college-football/player/_/id/5083042/skyler-locklear) \\#9 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT | |",
+            "| --- | --- | --- | --- | --- |",
+            "|8/17 |30 |0 |0 | |"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The team statistics list Missouri State at 67 total yards and four first downs, and the score table shows zero points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/matchup/_/gameId/401856668",
+          "excerpts": [
+            "|Statistics | | |",
+            "| --- | --- | --- |",
+            "|1st Downs |4 |35 |",
+            "|3rd down efficiency |1-10 |7-14 |",
+            "|4th down efficiency |1-2 |2-2 |",
+            "|Total Yards |67 |505 |",
+            "|Passing |30 |269 |",
+            "|Comp/Att |8/17 |25/38 |",
+            "|Yards per pass |1.8 |7.1 |",
+            "|Interceptions thrown |0 |0 |",
+            "|Rushing |37 |236 |",
+            "|Rushing Attempts |23 |47 |",
+            "|Yards per rush |1.6 |5.0 |",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Missouri St](https://www.espn.com/college-football/team/_/id/2623/missouri-state-bears) MOST |0 |0 |0 |0 |0 |",
+            "|[Texas A&M](https://www.espn.com/college-football/team/_/id/245/texas-am-aggies) TA&M |9 |10 |14 |17 |50 |"
+          ],
+          "title": "Texas A&M 50-0 Missouri State (Sep 5, 2026) Game Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_team",
+      "home_record_after",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0",
+      "tough_day.1"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Jamarion Morrow ran 2 yards for a touchdown as No. 8 Texas A&M rolled! The Aggies beat Missouri State 50-0 in Texas. Marcel Reed zipped touchdown passes to Isaiah Horton and Mario Craver. Terry Bussey ran 10 yards for another score. The Aggies held the Bears to 67 yards in the shutout. Texas A&M started its season 1-0.",
+    "big_words": [
+      {
+        "word": "shutout",
+        "definition": "A game where one team does not score.",
+        "example": "Mateo helped his team earn a shutout in the recess soccer game."
+      }
+    ],
+    "opener": "Start with how the game ended: the last big moment.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1368,
+        "output": 185
+      }
+    ]
+  }
+}

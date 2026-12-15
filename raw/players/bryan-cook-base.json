@@ -1,0 +1,139 @@
+{
+  "run_id": "trun_415f3f698c1f435bb24a8038fa0b6e85",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 96.5,
+  "input": {
+    "player": "Bryan Cook",
+    "team": "Cincinnati Bengals",
+    "position": "Safety",
+    "season": 2026
+  },
+  "content": {
+    "college": "Cincinnati",
+    "draft": "2022, round 2, pick 62",
+    "fun_facts": [
+      "Bryan Cook is a Cincinnati native and attended nearby Mount Healthy High School.",
+      "Bryan Cook began college at Howard University and later transferred to the University of Cincinnati.",
+      "In Cincinnati\u2019s 2021 College Football Playoff semifinal against Alabama, Bryan Cook intercepted a pass.",
+      "Bryan Cook was a member of two Super Bowl-winning Kansas City Chiefs teams, in 2022 and 2023."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The Bengals\u2019 official notes identify Cincinnati as the university where Bryan Cook played his final two college seasons, supporting Cincinnati as the last college he attended.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/bengals/wox3e2ctwuqv1krgc5f1",
+          "excerpts": [
+            "A Cincinnati native who played his final two collegiate seasons (2020-21) at the University of Cincinnati"
+          ],
+          "title": "CINCINNATI BENGALS (1-0) AT HOUSTON TEXANS (0-1)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL draft announcement identifies Bryan Cook as Kansas City\u2019s Round 2 selection in the 2022 draft and gives pick No. 62 overall.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/videos/chiefs-select-bryan-cook-with-no-62-pick-in-2022-draft",
+          "excerpts": [
+            "Chiefs select Bryan Cook with No. 62 pick in 2022 draft The Kansas City Chiefs select Cincinnati Bearcats safety Bryan Cook in Round 2 of the 2022 NFL Draft with the No. 62 overall pick."
+          ],
+          "title": "Kansas City Chiefs select safety Bryan Cook in Round 2 of the 2022 NFL Draft with the No. 62 overall pick"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited official team notes establish Bryan Cook\u2019s Cincinnati roots, local high school, college transfer path, and membership on two championship Chiefs teams. The College Football Playoff recap records Cook\u2019s interception in the Cincinnati-Alabama semifinal.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/bengals/wox3e2ctwuqv1krgc5f1",
+          "excerpts": [
+            "A Cincinnati native who played his final two collegiate seasons (2020-21) at the University of Cincinnati",
+            "Cook attended nearby Mount Healthy High School, then began his college career at Howard University before transferring to Cincinnati.",
+            "He was a member of two Super Bowl-winning Chiefs teams in 2022 and \u201923"
+          ],
+          "title": "CINCINNATI BENGALS (1-0) AT HOUSTON TEXANS (0-1)"
+        },
+        {
+          "url": "https://collegefootballplayoff.com/sports/2025/8/4/21-SF-Cotton-recap.aspx",
+          "excerpts": [
+            "Playoff Semifinal at the Goodyear Cotton Bowl Classic Recap Alabama Friday, December 31, 2021 | 2:30 p.m. CT No. 1 Alabama 27, No. 4 Cincinnati 6 AT&T Stadium | Arlington, Texas",
+            "Intercept: Bryan Cook, 1-0. **Alabama** \\- Punt: JoJo Earle, 2- -7; Slade Bolden, 2- -1; Kickoff: Jameson Williams, 1-15; Intercept: None."
+          ],
+          "title": "\n\tPlayoff Semifinal at the Goodyear Cotton Bowl Classic Recap - College Football Playoff\n"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The official team notes describe Bryan Cook as a Cincinnati native and say he attended nearby Mount Healthy High School.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/bengals/wox3e2ctwuqv1krgc5f1",
+          "excerpts": [
+            "A Cincinnati native who played his final two collegiate seasons (2020-21) at the University of Cincinnati",
+            "Cook attended nearby Mount Healthy High School, then began his college career at Howard University before transferring to Cincinnati."
+          ],
+          "title": "CINCINNATI BENGALS (1-0) AT HOUSTON TEXANS (0-1)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The official team notes say Bryan Cook began his college career at Howard University and then transferred to Cincinnati.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/bengals/wox3e2ctwuqv1krgc5f1",
+          "excerpts": [
+            "began his college career at Howard University before transferring to Cincinnati."
+          ],
+          "title": "CINCINNATI BENGALS (1-0) AT HOUSTON TEXANS (0-1)"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The official playoff recap identifies the game as the 2021 semifinal between Cincinnati and Alabama and lists Bryan Cook as making Cincinnati\u2019s interception.",
+      "citations": [
+        {
+          "url": "https://collegefootballplayoff.com/sports/2025/8/4/21-SF-Cotton-recap.aspx",
+          "excerpts": [
+            "Playoff Semifinal at the Goodyear Cotton Bowl Classic Recap Alabama Friday, December 31, 2021 | 2:30 p.m. CT No. 1 Alabama 27, No. 4 Cincinnati 6 AT&T Stadium | Arlington, Texas",
+            "Intercept: Bryan Cook, 1-0. **Alabama** \\- Punt: JoJo Earle, 2- -7; Slade Bolden, 2- -1; Kickoff: Jameson Williams, 1-15; Intercept: None."
+          ],
+          "title": "\n\tPlayoff Semifinal at the Goodyear Cotton Bowl Classic Recap - College Football Playoff\n"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The Bengals\u2019 official notes state that Bryan Cook was a member of two Super Bowl-winning Kansas City Chiefs teams in the 2022 and 2023 seasons.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/bengals/wox3e2ctwuqv1krgc5f1",
+          "excerpts": [
+            "He was a member of two Super Bowl-winning Chiefs teams in 2022 and \u201923"
+          ],
+          "title": "CINCINNATI BENGALS (1-0) AT HOUSTON TEXANS (0-1)"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [],
+    "off_allowlist_citations": []
+  }
+}

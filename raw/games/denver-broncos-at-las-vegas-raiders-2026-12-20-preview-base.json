@@ -1,0 +1,329 @@
+{
+  "run_id": "trun_1714e31eeb204d32afd844798f9f5241",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 72.3,
+  "input": {
+    "away_team": "Denver Broncos",
+    "home_team": "Las Vegas Raiders",
+    "game_date": "2026-12-20",
+    "season": 2026,
+    "week": 15
+  },
+  "content": {
+    "game_was_played": false,
+    "away_team": "Denver Broncos",
+    "home_team": "Las Vegas Raiders",
+    "away_record": "10-3",
+    "home_record": "5-8",
+    "players_to_watch": [
+      {
+        "name": "Bo Nix",
+        "team": "Denver Broncos",
+        "stat_line": "2,696 passing yards, 16 TD, 8 INT"
+      },
+      {
+        "name": "Fernando Mendoza",
+        "team": "Las Vegas Raiders",
+        "stat_line": "843 passing yards, 4 TD, 1 INT"
+      }
+    ],
+    "matchup_notes": [
+      "Denver is 10-3 and leads the AFC West by one game over Kansas City (9-4).",
+      "Las Vegas enters at 5-8 after losing 41-18 to the Chargers in Week 14.",
+      "Denver beat the Jets 24-22 in Week 14 on Wil Lutz\u2019s field goal as time expired.",
+      "Denver won the teams\u2019 first meeting this season, 38-24, on November 22."
+    ],
+    "storyline": "The matchup has AFC West stakes: Denver is one game ahead of Kansas City, and the division race remained a key focus heading into this Raiders game. Denver also won the teams\u2019 first meeting this season, 38-24."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official schedule lists this as Denver at Las Vegas in Week 15 on December 20. Since the requested game date is later than the current date of December 15, it had not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/denver-broncos",
+          "excerpts": [
+            "Week 15 [Broncos at Raiders, Sunday, December 20th, 4:25 PM, CBS](https://www.nfl.com/games/broncos-at-raiders-2026-reg-15) LOCAL Denver Broncos Team Logo BRONCOS Las Vegas Raiders Team Logo RAIDERS"
+          ],
+          "title": "NFL 2026 Denver Broncos Schedule | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game-center listing identifies Denver Broncos as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/broncos-at-raiders-2026-reg-15",
+          "excerpts": [
+            "Denver Broncos DEN Denver Broncos BRONCOS Denver Broncos DENVER BRONCOS 10-3 10 wins, 3 losses, 0 ties"
+          ],
+          "title": "Denver Broncos at Las Vegas Raiders 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game-center listing identifies Las Vegas Raiders as the home team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/broncos-at-raiders-2026-reg-15",
+          "excerpts": [
+            "Las Vegas Raiders LV Las Vegas Raiders RAIDERS Las Vegas Raiders LAS VEGAS RAIDERS 5-8 5 wins, 8 losses, 0 ties"
+          ],
+          "title": "Denver Broncos at Las Vegas Raiders 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record",
+      "reasoning": "The official game center lists Denver with ten wins and three losses before the scheduled Week 15 game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/broncos-at-raiders-2026-reg-15",
+          "excerpts": [
+            "10-3 10 wins, 3 losses, 0 ties"
+          ],
+          "title": "Denver Broncos at Las Vegas Raiders 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The official game center lists Las Vegas with five wins and eight losses before the scheduled Week 15 game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/broncos-at-raiders-2026-reg-15",
+          "excerpts": [
+            "5-8 5 wins, 8 losses, 0 ties"
+          ],
+          "title": "Denver Broncos at Las Vegas Raiders 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NFL roster identifies Bo Nix with Denver and Fernando Mendoza among the Raiders\u2019 offensive players. The NFL game-center team leaders list Nix at 2,696 passing yards, 16 touchdowns and 8 interceptions, and Mendoza at 843 yards, 4 touchdowns and 1 interception.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/denver-broncos/roster",
+          "excerpts": [
+            "|[Bo Nix](https://www.nfl.com/players/bo-nix/) |10 |QB |ACT |74 |217 |3 |Oregon |"
+          ],
+          "title": "Denver Broncos 2026 Player Roster | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/broncos-at-raiders-2026-reg-15",
+          "excerpts": [
+            "TEAM LEADERS PASSING [B. Nix 2696 YDS 61\\.5%CMP 16TD 8INT](https://www.nfl.com/players/bo-nix/stats)",
+            "TEAM LEADERS PASSING [B. Nix 2696 YDS 61\\.5%CMP 16TD 8INT](https://www.nfl.com/players/bo-nix/stats) PASSING [F. Mendoza 843 YDS 56\\.6%CMP 4TD 1INT](https://www.nfl.com/players/fernando-mendoza/stats)"
+          ],
+          "title": "Denver Broncos at Las Vegas Raiders 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/chargers/ghnws0mzrf2hpajot1s0",
+          "excerpts": [
+            "**LAS VEGAS RAIDERS (5-7) VS. LOS ANGELES CHARGERS (1-11)** **SUNDAY, DECEMBER 13, 2026 - 1:05 PM - ALLEGIANT STADIUM** **Presented by** **RAIDERS OFFENSE** **WR** 9 Jalen Nailor 19 Malik Benson 10 Dont'e Thornton Jr. **LT** 74 Kolton Miller 60 Charles Grant **LG** 70 Spencer Burford 77 Bryce Cabeldue **C** 65 Tyler Linderbaum **RG** 66 Trey Zuhn III 76 Caleb Rogers **RT** 71 DJ Glaze **TE** 89 Brock Bowers 87 Michael Mayer 80 Ian Thomas 84 Carter Runyon **WR** 1 Tre Tucker 18 Jack Bech 81 Dareke Young **QB** 15 Fernando Mendoza 12 Aidan O'Connell"
+          ],
+          "title": "Flip Card \u2014 Week 14 at Las Vegas"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited season coverage reports Denver\u2019s 10-3 mark and one-game lead over Kansas City, the Week 14 outcomes for both clubs, and Denver\u2019s 38-24 win over Las Vegas in their November meeting. Together these support the four current-season notes.",
+      "citations": [
+        {
+          "url": "https://fantasy-www.nfl.com/news/broncos-playoff-scenarios-why-week-15-will-be-pivotal-in-the-afc-west-race",
+          "excerpts": [
+            "Denver, at 10-3, is one full game ahead of the Chiefs (9-4) in the AFC West standings. Because the Broncos and Chiefs split their season series, the first tiebreaker should those teams finish with ... Both are 3-1 against AFC West teams, and both have games remaining against the Las Vegas Raiders and Los Angeles Chargers. That's why Sunday's game for the Broncos in Las Vegas is so pivotal."
+          ],
+          "title": "Broncos playoff scenarios: Why Week 15 will be pivotal in the AFC West race"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873118",
+          "excerpts": [
+            "Justin Herbert accounts for 4 TDs as Chargers beat Raiders 41-18 in Shane Day's play-calling debut * * By AP Dec 13, 2026, 07:23 pm Facebook Facebook Messenger Twitter Email LAS VEGAS -- \u2014 [Justin Herbert](http://www.espn.com/nfl/player/_/id/4038941/justin-herbert) passed for 272 yards and accounted for four touchdowns, and the Chargers' offense improved significantly under new play-caller Shane Day as Los Angeles rolled to a 41-18 victory over the [Las Vegas Raiders](http://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders) on Sunday. ... This loss ended any realistic shot the Raiders had at making the playoffs, even though their chances already were remote."
+          ],
+          "title": "Chargers 41-18 Raiders (Dec 13, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873112",
+          "excerpts": [
+            "[Denver Broncos Broncos DEN](https://www.espn.com/nfl/team/_/name/den/denver-broncos) 10-3 , 4-3 Away 24 10-3 , 4-3 Away Final | |1 |2 |3 |4 |T | |[Broncos](https://www.espn.com/nfl/team/_/name/den/denver-broncos) DEN |7 |3 |0 |14 |24 | ... Bo Nix sparks a frantic late rally as Broncos stun Jets 24-22 on last-second kick by Wil Lutz"
+          ],
+          "title": "Broncos 24-22 Jets (Dec 13, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873075",
+          "excerpts": [
+            "| |1 |2 |3 |4 |T | |[Raiders](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders) LV |0 |10 |7 |7 |24 | |[Broncos](https://www.espn.com/nfl/team/_/name/den/denver-broncos) DEN |3 |14 |7 |14 |38 |"
+          ],
+          "title": "Broncos 38-24 Raiders (Nov 22, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The NFL\u2019s December 14 coverage says Denver was one game ahead of Kansas City and describes the Raiders game as pivotal to the AFC West race. The teams\u2019 earlier 2026 result was a 38-24 Denver victory, adding a direct divisional rematch dimension.",
+      "citations": [
+        {
+          "url": "https://fantasy-www.nfl.com/news/broncos-playoff-scenarios-why-week-15-will-be-pivotal-in-the-afc-west-race",
+          "excerpts": [
+            "Denver, at 10-3, is one full game ahead of the Chiefs (9-4) in the AFC West standings. Because the Broncos and Chiefs split their season series, the first tiebreaker should those teams finish with ... Both are 3-1 against AFC West teams, and both have games remaining against the Las Vegas Raiders and Los Angeles Chargers. That's why Sunday's game for the Broncos in Las Vegas is so pivotal."
+          ],
+          "title": "Broncos playoff scenarios: Why Week 15 will be pivotal in the AFC West race"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873075",
+          "excerpts": [
+            "| |1 |2 |3 |4 |T | |[Raiders](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders) LV |0 |10 |7 |7 |24 | |[Broncos](https://www.espn.com/nfl/team/_/name/den/denver-broncos) DEN |3 |14 |7 |14 |38 |"
+          ],
+          "title": "Broncos 38-24 Raiders (Nov 22, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "Denver\u2019s roster lists Bo Nix, and the NFL game-center leader listing gives him 2,696 passing yards, 16 touchdowns and 8 interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/denver-broncos/roster",
+          "excerpts": [
+            "|[Bo Nix](https://www.nfl.com/players/bo-nix/) |10 |QB |ACT |74 |217 |3 |Oregon |"
+          ],
+          "title": "Denver Broncos 2026 Player Roster | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/games/broncos-at-raiders-2026-reg-15",
+          "excerpts": [
+            "TEAM LEADERS PASSING [B. Nix 2696 YDS 61\\.5%CMP 16TD 8INT](https://www.nfl.com/players/bo-nix/stats)"
+          ],
+          "title": "Denver Broncos at Las Vegas Raiders 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The Raiders offensive roster identifies Fernando Mendoza, and the NFL game-center leaders give him 843 passing yards, 4 touchdowns and 1 interception.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/chargers/ghnws0mzrf2hpajot1s0",
+          "excerpts": [
+            "**LAS VEGAS RAIDERS (5-7) VS. LOS ANGELES CHARGERS (1-11)** **SUNDAY, DECEMBER 13, 2026 - 1:05 PM - ALLEGIANT STADIUM** **Presented by** **RAIDERS OFFENSE** **WR** 9 Jalen Nailor 19 Malik Benson 10 Dont'e Thornton Jr. **LT** 74 Kolton Miller 60 Charles Grant **LG** 70 Spencer Burford 77 Bryce Cabeldue **C** 65 Tyler Linderbaum **RG** 66 Trey Zuhn III 76 Caleb Rogers **RT** 71 DJ Glaze **TE** 89 Brock Bowers 87 Michael Mayer 80 Ian Thomas 84 Carter Runyon **WR** 1 Tre Tucker 18 Jack Bech 81 Dareke Young **QB** 15 Fernando Mendoza 12 Aidan O'Connell"
+          ],
+          "title": "Flip Card \u2014 Week 14 at Las Vegas"
+        },
+        {
+          "url": "https://www.nfl.com/games/broncos-at-raiders-2026-reg-15",
+          "excerpts": [
+            "TEAM LEADERS PASSING [B. Nix 2696 YDS 61\\.5%CMP 16TD 8INT](https://www.nfl.com/players/bo-nix/stats) PASSING [F. Mendoza 843 YDS 56\\.6%CMP 4TD 1INT](https://www.nfl.com/players/fernando-mendoza/stats)"
+          ],
+          "title": "Denver Broncos at Las Vegas Raiders 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The NFL coverage states Denver was 10-3 and one game ahead of Kansas City at 9-4 entering Week 15.",
+      "citations": [
+        {
+          "url": "https://fantasy-www.nfl.com/news/broncos-playoff-scenarios-why-week-15-will-be-pivotal-in-the-afc-west-race",
+          "excerpts": [
+            "Denver, at 10-3, is one full game ahead of the Chiefs (9-4) in the AFC West standings. Because the Broncos and Chiefs split their season series, the first tiebreaker should those teams finish with ... Both are 3-1 against AFC West teams, and both have games remaining against the Las Vegas Raiders and Los Angeles Chargers. That's why Sunday's game for the Broncos in Las Vegas is so pivotal."
+          ],
+          "title": "Broncos playoff scenarios: Why Week 15 will be pivotal in the AFC West race"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The recap reports the Chargers\u2019 41-18 win over Las Vegas and states that the loss left the Raiders at 5-8.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873118",
+          "excerpts": [
+            "Justin Herbert accounts for 4 TDs as Chargers beat Raiders 41-18 in Shane Day's play-calling debut * * By AP Dec 13, 2026, 07:23 pm Facebook Facebook Messenger Twitter Email LAS VEGAS -- \u2014 [Justin Herbert](http://www.espn.com/nfl/player/_/id/4038941/justin-herbert) passed for 272 yards and accounted for four touchdowns, and the Chargers' offense improved significantly under new play-caller Shane Day as Los Angeles rolled to a 41-18 victory over the [Las Vegas Raiders](http://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders) on Sunday. ... This loss ended any realistic shot the Raiders had at making the playoffs, even though their chances already were remote."
+          ],
+          "title": "Chargers 41-18 Raiders (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The game recap lists Denver\u2019s 24-22 final score against the Jets and describes Wil Lutz\u2019s game-ending field goal.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873112",
+          "excerpts": [
+            "[Denver Broncos Broncos DEN](https://www.espn.com/nfl/team/_/name/den/denver-broncos) 10-3 , 4-3 Away 24 10-3 , 4-3 Away Final | |1 |2 |3 |4 |T | |[Broncos](https://www.espn.com/nfl/team/_/name/den/denver-broncos) DEN |7 |3 |0 |14 |24 | ... Bo Nix sparks a frantic late rally as Broncos stun Jets 24-22 on last-second kick by Wil Lutz"
+          ],
+          "title": "Broncos 24-22 Jets (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The 2026 recap\u2019s scoreboard shows Denver defeating Las Vegas 38-24 in their earlier meeting.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873075",
+          "excerpts": [
+            "| |1 |2 |3 |4 |T | |[Raiders](https://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders) LV |0 |10 |7 |7 |24 | |[Broncos](https://www.espn.com/nfl/team/_/name/den/denver-broncos) DEN |3 |14 |7 |14 |38 |"
+          ],
+          "title": "Broncos 38-24 Raiders (Nov 22, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "game_was_played",
+      "matchup_notes",
+      "matchup_notes.0",
+      "matchup_notes.1",
+      "matchup_notes.2",
+      "matchup_notes.3",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Denver beat the Jets 24-22 in its last game. Now the 10-3 Broncos play the 5-8 Raiders in Las Vegas! Denver has a narrow 1-game lead in the AFC West. Raiders quarterback Fernando Mendoza has 843 passing yards and 4 touchdowns. Watch Broncos quarterback Bo Nix throw: He has 2,696 passing yards and 16 touchdowns.",
+    "big_words": [
+      {
+        "word": "narrow",
+        "definition": "Small or close.",
+        "example": "At recess, Sofia kicked the soccer ball through a narrow gap."
+      }
+    ],
+    "opener": "Start with one team's streak or last game.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1065,
+        "output": 177
+      }
+    ]
+  }
+}

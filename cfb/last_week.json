@@ -1,77 +1,312 @@
 [
   {
-    "espn_id": "401869533",
-    "away_team": "Texas Tech Red Raiders",
-    "home_team": "Utah Utes",
-    "away_abbr": "TTU",
-    "home_abbr": "UTAH",
-    "away_id": "2641",
-    "home_id": "254",
-    "away_rank": 9,
-    "home_rank": 2,
-    "game_date": "2026-12-04",
-    "game_day": "Friday, Dec 4",
-    "paragraph": "Devon Dampier zips a 5-yard touchdown pass to Wayshawn Parker with 3 seconds left! No. 2 Utah tops No. 9 Texas Tech 34-33 in Arlington. Earlier, John Curry ran a pick-six 27 yards for Texas Tech. Utah trailed by 19 points, but Dampier sparked a comeback. He tossed a touchdown to Braden Pegan and ran for another. Utah's last touchdown sealed its first Big 12 title! The Utes stayed unbeaten and finished 13-0.",
-    "big_words": [
-      {
-        "word": "comeback",
-        "definition": "A win after being behind.",
-        "example": "Sofia made a comeback on her science project after her first model fell apart."
-      }
-    ],
-    "away_score": 33,
-    "home_score": 34,
-    "away_record": "11-2",
-    "home_record": "13-0"
-  },
-  {
-    "espn_id": "401869545",
-    "away_team": "Texas Longhorns",
-    "home_team": "Georgia Bulldogs",
-    "away_abbr": "TEX",
-    "home_abbr": "UGA",
-    "away_id": "251",
-    "home_id": "61",
-    "away_rank": 3,
-    "home_rank": 1,
-    "game_date": "2026-12-05",
-    "game_day": "Saturday, Dec 5",
-    "paragraph": "Gunner Stockton ran for 1 touchdown and threw for another as No. 1 Georgia beat No. 3 Texas 34-17 in Atlanta. First, Sacovie White-Helton raced 56 yards for a punt-return touchdown! Stockton then ran into the end zone and zipped a touchdown pass to Ethan Barbour. Texas got close when Arch Manning hit Ryan Wingo for a touchdown, making it 24-17. But Dwight Phillips Jr. dashed 9 yards for a Georgia touchdown! The win gave Georgia its third straight SEC championship and a 12-1 record.",
-    "big_words": [
-      {
-        "word": "championship",
-        "definition": "A title given to the winner of a big contest.",
-        "example": "Jamal built a block tower for the classroom building championship."
-      }
-    ],
-    "away_score": 17,
-    "home_score": 34,
-    "away_record": "10-3",
-    "home_record": "12-1"
-  },
-  {
-    "espn_id": "401858318",
-    "away_team": "Wake Forest Demon Deacons",
-    "home_team": "Miami Hurricanes",
-    "away_abbr": "WAKE",
-    "home_abbr": "MIA",
-    "away_id": "154",
-    "home_id": "2390",
+    "espn_id": "401858206",
+    "away_team": "Miami Hurricanes",
+    "home_team": "Stanford Cardinal",
+    "away_abbr": "MIA",
+    "home_abbr": "STAN",
+    "away_id": "2390",
+    "home_id": "24",
     "away_rank": 7,
+    "home_rank": null,
+    "game_date": "2026-09-04",
+    "game_day": "Friday, Sep 4",
+    "paragraph": "Darian Mensah zips a 47-yard touchdown pass to Malachi Toney! No. 7 Miami rolled past Stanford 45-6 in California. Toney caught 3 touchdown passes and set a Miami record with 234 receiving yards. Mensah threw 5 touchdown passes in his Miami debut. CharMar Brown also ran for a score. Miami made a powerful start to its season!",
+    "big_words": [
+      {
+        "word": "debut",
+        "definition": "The first time someone does something.",
+        "example": "Sofia made her debut at the science fair with a model volcano."
+      },
+      {
+        "word": "powerful",
+        "definition": "Having a lot of strength or force.",
+        "example": "Sofia built a powerful little fan for her science project."
+      }
+    ],
+    "away_score": 45,
+    "home_score": 6,
+    "away_record": "1-0",
+    "home_record": "1-1"
+  },
+  {
+    "espn_id": "401856664",
+    "away_team": "UTEP Miners",
+    "home_team": "Oklahoma Sooners",
+    "away_abbr": "UTEP",
+    "home_abbr": "OU",
+    "away_id": "2638",
+    "home_id": "201",
+    "away_rank": null,
+    "home_rank": 10,
+    "game_date": "2026-09-04",
+    "game_day": "Friday, Sep 4",
+    "paragraph": "John Mateer tossed 3 touchdown passes as No. 10 Oklahoma stomped UTEP 51-0! Lloyd Avant ran in the first touchdown from 1 yard out. Then Isaiah Sategna III zipped 88 yards for a punt-return touchdown! Mateer also hit Sategna, Rocky Beers, and Trell Harris for scores. Oklahoma scored on its first 8 possessions. The Sooners started their season 1-0 with a dominant win.",
+    "big_words": [
+      {
+        "word": "possessions",
+        "definition": "Times when a team has the ball.",
+        "example": "Jamal counted his possessions and found 20 red blocks."
+      },
+      {
+        "word": "dominant",
+        "definition": "Much stronger or better than the rest.",
+        "example": "Jamal's tall block tower was dominant among the tiny houses."
+      }
+    ],
+    "away_score": 0,
+    "home_score": 51,
+    "away_record": "0-1",
+    "home_record": "1-0"
+  },
+  {
+    "espn_id": "401858432",
+    "away_team": "Ball State Cardinals",
+    "home_team": "Ohio State Buckeyes",
+    "away_abbr": "BALL",
+    "home_abbr": "OSU",
+    "away_id": "2050",
+    "home_id": "194",
+    "away_rank": null,
+    "home_rank": 1,
+    "game_date": "2026-09-05",
+    "game_day": "Saturday, Sep 5",
+    "paragraph": "56 points lit up the day for No. 1 Ohio State in Ohio. The Buckeyes beat Ball State 56-3! Julian Sayin zipped a 48-yard touchdown pass to Jeremiah Smith. Sayin also ran for his first career touchdown on fourth-and-goal. Then Bo Jackson dashed 65 yards for another score! The win gave Ohio State a 1-0 start before a trip to No. 5 Texas.",
+    "big_words": [
+      {
+        "word": "career",
+        "definition": "The time someone spends doing a job or playing a sport.",
+        "example": "Hana hopes to be a park ranger when she starts her career."
+      }
+    ],
+    "away_score": 3,
+    "home_score": 56,
+    "away_record": "0-1",
+    "home_record": "1-0"
+  },
+  {
+    "espn_id": "401858433",
+    "away_team": "Boise State Broncos",
+    "home_team": "Oregon Ducks",
+    "away_abbr": "BOIS",
+    "home_abbr": "ORE",
+    "away_id": "68",
+    "home_id": "2483",
+    "away_rank": null,
+    "home_rank": 2,
+    "game_date": "2026-09-05",
+    "game_day": "Saturday, Sep 5",
+    "paragraph": "In Oregon, No. 2 Oregon and Boise State kicked off a new season. Maddux Madsen tossed 3 touchdown passes for the Broncos. Dante Moore fired 3 touchdown passes for the Ducks. His 62-yard strike to Dakorien Moore came in the fourth quarter! Oregon won 34-27. The Ducks stretched their home season-opening win streak to 16 games.",
+    "big_words": [
+      {
+        "word": "streak",
+        "definition": "A number of wins or events in a row.",
+        "example": "Diego kept his streak going by hitting the party pi\u00f1ata 3 times."
+      }
+    ],
+    "away_score": 27,
+    "home_score": 34,
+    "away_record": "0-1",
+    "home_record": "1-0"
+  },
+  {
+    "espn_id": "401856658",
+    "away_team": "Tennessee State Tigers",
+    "home_team": "Georgia Bulldogs",
+    "away_abbr": "TNST",
+    "home_abbr": "UGA",
+    "away_id": "2634",
+    "home_id": "61",
+    "away_rank": null,
+    "home_rank": 3,
+    "game_date": "2026-09-05",
+    "game_day": "Saturday, Sep 5",
+    "paragraph": "Who started fast? No. 3 Georgia did, with touchdowns on its first 5 drives! Nate Frazier raced 48 yards for a touchdown, then ran for another. Gunner Stockton tossed a 17-yard touchdown pass to Elyiss Williams. In Georgia, the Bulldogs rolled past Tennessee State 63-3. Ryan Montgomery later zipped a 54-yard touchdown pass to Jeremy Bell! The Bulldogs made a bold start to the season and moved to 1-0.",
+    "big_words": [
+      {
+        "word": "bold",
+        "definition": "Brave and ready to do something big.",
+        "example": "Ava made a bold guess about the tallest animal at the zoo."
+      }
+    ],
+    "away_score": 3,
+    "home_score": 63,
+    "away_record": "0-2",
+    "home_record": "1-0"
+  },
+  {
+    "espn_id": "401856667",
+    "away_team": "Texas State Bobcats",
+    "home_team": "Texas Longhorns",
+    "away_abbr": "TXST",
+    "home_abbr": "TEX",
+    "away_id": "326",
+    "home_id": "251",
+    "away_rank": null,
+    "home_rank": 5,
+    "game_date": "2026-09-05",
+    "game_day": "Saturday, Sep 5",
+    "paragraph": "The score said it all: No. 5 Texas 59, Texas State 7. Arch Manning tossed 4 touchdown passes as Texas cruised in Texas. Cam Coleman caught 2 of them! Ryan Wingo snagged another touchdown pass. Graceson Littleton also scored on a 59-yard fumble return! Texas is 1-0 and hosts No. 1 Ohio State next week.",
+    "big_words": [
+      {
+        "word": "cruised",
+        "definition": "Moved along easily.",
+        "example": "Kofi cruised through his spelling test, writing each word with a grin."
+      }
+    ],
+    "away_score": 7,
+    "home_score": 59,
+    "away_record": "0-1",
+    "home_record": "1-0"
+  },
+  {
+    "espn_id": "401858425",
+    "away_team": "North Texas Mean Green",
+    "home_team": "Indiana Hoosiers",
+    "away_abbr": "UNT",
+    "home_abbr": "IU",
+    "away_id": "249",
+    "home_id": "84",
+    "away_rank": null,
     "home_rank": 6,
-    "game_date": "2026-12-05",
-    "game_day": "Saturday, Dec 5",
-    "paragraph": "45 yards stood between Connor Calvert and the lead in Charlotte. He nailed the field goal to put No. 7 Wake Forest ahead of No. 6 Miami! Gio Lopez had tied the game with a 12-yard touchdown run. Then Wake Forest sacked Darian Mensah on fourth down to seal the 34-31 win! It was Wake Forest's 10th straight win and its first ACC title since 2006. The victory sent Wake Forest to the College Football Playoff with a first-round bye.",
+    "game_date": "2026-09-05",
+    "game_day": "Saturday, Sep 5",
+    "paragraph": "North Texas got a touchdown run from Jahiem White, but No. 6 Indiana took charge. In Indiana, the Hoosiers won 52-16! Josh Hoover threw 4 touchdown passes. Charlie Becker caught 2 of them, and Turbo Richard ran for 2 scores. The defending champion started its season 1-0. Indiana has now won 17 games in a row!",
+    "big_words": [
+      {
+        "word": "champion",
+        "definition": "A team or person that wins a big contest.",
+        "example": "Lily called her dog the champion after he caught the flying disc."
+      }
+    ],
+    "away_score": 16,
+    "home_score": 52,
+    "away_record": "0-1",
+    "home_record": "1-0"
+  },
+  {
+    "espn_id": "401856668",
+    "away_team": "Missouri State Bears",
+    "home_team": "Texas A&M Aggies",
+    "away_abbr": "MOST",
+    "home_abbr": "TA&M",
+    "away_id": "2623",
+    "home_id": "245",
+    "away_rank": null,
+    "home_rank": 8,
+    "game_date": "2026-09-05",
+    "game_day": "Saturday, Sep 5",
+    "paragraph": "Jamarion Morrow ran 2 yards for a touchdown as No. 8 Texas A&M rolled! The Aggies beat Missouri State 50-0 in Texas. Marcel Reed zipped touchdown passes to Isaiah Horton and Mario Craver. Terry Bussey ran 10 yards for another score. The Aggies held the Bears to 67 yards in the shutout. Texas A&M started its season 1-0.",
+    "big_words": [
+      {
+        "word": "shutout",
+        "definition": "A game where one team does not score.",
+        "example": "Mateo helped his team earn a shutout in the recess soccer game."
+      }
+    ],
+    "away_score": 0,
+    "home_score": 50,
+    "away_record": "0-1",
+    "home_record": "1-0"
+  },
+  {
+    "espn_id": "401856659",
+    "away_team": "Youngstown State Penguins",
+    "home_team": "Kentucky Wildcats",
+    "away_abbr": "YSU",
+    "home_abbr": "UK",
+    "away_id": "2754",
+    "home_id": "96",
+    "away_rank": null,
+    "home_rank": null,
+    "game_date": "2026-09-05",
+    "game_day": "Saturday, Sep 5",
+    "paragraph": "Kenny Minchey zips a 37-yard touchdown pass to Kenny Darby! Kentucky beat Youngstown State 45-13 in Kentucky. CJ Baxter ran for 2 touchdowns, including a 15-yard dash. Minchey tossed 4 touchdown passes in all. Beau Brungard found Lynn Wyche-El for a Youngstown State touchdown. The victory was Will Stein's first as Kentucky's head coach! Kentucky also won its 6th straight home opener.",
     "big_words": [
       {
         "word": "victory",
         "definition": "A win.",
-        "example": "Hana cheered after her victory in a camping trip race."
+        "example": "Zoe cheered for her victory when her garden's first tomato turned red."
       }
     ],
-    "away_score": 34,
-    "home_score": 31,
-    "away_record": "12-1",
-    "home_record": "11-2"
+    "away_score": 13,
+    "home_score": 45,
+    "away_record": "1-1",
+    "home_record": "1-0"
+  },
+  {
+    "espn_id": "401856637",
+    "away_team": "Florida Atlantic Owls",
+    "home_team": "Florida Gators",
+    "away_abbr": "FAU",
+    "home_abbr": "FLA",
+    "away_id": "2226",
+    "home_id": "57",
+    "away_rank": null,
+    "home_rank": null,
+    "game_date": "2026-09-05",
+    "game_day": "Saturday, Sep 5",
+    "paragraph": "Jadan Baugh rumbled for 160 yards and 3 touchdowns! His Florida Gators beat Florida Atlantic 66-21 in Florida. Aaron Philo zipped a 49-yard touchdown pass to Vernell Brown III. Philo also ran for a score. Baugh kept the Gators rolling with 2 more touchdown runs. Florida put on a spectacular show to start coach Jon Sumrall\u2019s time there. It was the Gators\u2019 highest-scoring season opener since 1994!",
+    "big_words": [
+      {
+        "word": "spectacular",
+        "definition": "Amazing to see.",
+        "example": "Ethan did a spectacular dance at the talent show."
+      }
+    ],
+    "away_score": 21,
+    "home_score": 66,
+    "away_record": "0-1",
+    "home_record": "1-0"
+  },
+  {
+    "espn_id": "401858438",
+    "away_team": "Wisconsin Badgers",
+    "home_team": "Notre Dame Fighting Irish",
+    "away_abbr": "WIS",
+    "home_abbr": "ND",
+    "away_id": "275",
+    "home_id": "87",
+    "away_rank": null,
+    "home_rank": 4,
+    "game_date": "2026-09-06",
+    "game_day": "Sunday, Sep 6",
+    "paragraph": "41 points lit up Green Bay as No. 4 Notre Dame beat Wisconsin 41-13! Notre Dame led 13-10 at halftime, then pulled away. Aneyas Williams ran for a touchdown in the third quarter. Soon, DJ McKinney raced 55 yards for a pick-six! CJ Carr later zipped a touchdown pass to Nolan James Jr. Notre Dame scored a touchdown on every second-half possession. The win gave Notre Dame a 1-0 start, while Wisconsin fell to 0-1.",
+    "big_words": [
+      {
+        "word": "possession",
+        "definition": "A turn with the ball.",
+        "example": "Nia took possession of the cookie tray and set it on the table."
+      }
+    ],
+    "away_score": 13,
+    "home_score": 41,
+    "away_record": "0-1",
+    "home_record": "1-0"
+  },
+  {
+    "espn_id": "401856661",
+    "away_team": "Louisville Cardinals",
+    "home_team": "Ole Miss Rebels",
+    "away_abbr": "LOU",
+    "home_abbr": "MISS",
+    "away_id": "97",
+    "home_id": "145",
+    "away_rank": 24,
+    "home_rank": 9,
+    "game_date": "2026-09-06",
+    "game_day": "Sunday, Sep 6",
+    "paragraph": "In Nashville, No. 9 Ole Miss and No. 24 Louisville chased their first win. Trinidad Chambliss zipped 2 touchdown passes to Deuce Alexander, each for 62 yards! Lincoln Kienholz ran for a touchdown to tie it at 38. The clock ran down. Then Lucas Carneiro made a clutch 48-yard field goal as time ran out! Ole Miss won 41-38 and started the season 1-0. Louisville fell to 0-1.",
+    "big_words": [
+      {
+        "word": "clutch",
+        "definition": "Great at an important moment.",
+        "example": "Omar made a clutch kick to reach the pool wall at his swimming lesson."
+      }
+    ],
+    "away_score": 38,
+    "home_score": 41,
+    "away_record": "0-1",
+    "home_record": "1-0"
   }
 ]

@@ -1,0 +1,450 @@
+{
+  "run_id": "trun_1714e31eeb204d32ad6251921d8f3ebc",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 187.9,
+  "input": {
+    "away_team": "Seattle Seahawks",
+    "home_team": "Philadelphia Eagles",
+    "game_date": "2026-12-19",
+    "season": 2026,
+    "week": 15
+  },
+  "content": {
+    "game_was_played": false,
+    "away_team": "Seattle Seahawks",
+    "home_team": "Philadelphia Eagles",
+    "away_record": "8-5",
+    "home_record": "4-9",
+    "players_to_watch": [
+      {
+        "name": "Emanuel Wilson",
+        "team": "Seattle Seahawks",
+        "stat_line": "562 rushing yards, 3 TD, 4.2 yards per carry"
+      },
+      {
+        "name": "DeVonta Smith",
+        "team": "Philadelphia Eagles",
+        "stat_line": "46 receptions, 611 receiving yards, 5 TD"
+      }
+    ],
+    "matchup_notes": [
+      "Seattle enters at 8-5 and Philadelphia at 4-9.",
+      "Seattle beat the New York Giants 38-10 in Week 14.",
+      "Philadelphia lost to the Indianapolis Colts 27-0 in Week 14.",
+      "Seattle averaged 24.2 points per game (10th); Philadelphia averaged 18.8 (29th)."
+    ],
+    "storyline": "The Week 15 game pairs an 8-5 Seattle team with a 4-9 Philadelphia team late in the regular season; Seattle has averaged 24.2 points per game compared with Philadelphia\u2019s 18.8."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL Week 15 schedule lists the Seahawks at the Eagles on Saturday, December 19. With the current date before that scheduled date, the game is still a preview.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "[Seahawks at Eagles, Saturday, December 19th, 5:00 PM, FOX](https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15) LOCAL Seattle Seahawks Team Logo SEAHAWKS Philadelphia Eagles Team Logo EAGLES"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game center identifies Seattle Seahawks as the visiting team in this Week 15 matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "Seattle Seahawks",
+            "SEA",
+            "SEAHAWKS",
+            "SEATTLE",
+            "8-5",
+            "8 wins, 5 losses, 0 ties",
+            "Philadelphia Eagles",
+            "PHI",
+            "EAGLES",
+            "PHILADELPHIA",
+            "4-9",
+            "4 wins, 9 losses, 0 ties"
+          ],
+          "title": "Seattle Seahawks at Philadelphia Eagles 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game center identifies Philadelphia Eagles as the home side in this matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "Seattle Seahawks",
+            "SEA",
+            "SEAHAWKS",
+            "SEATTLE",
+            "8-5",
+            "8 wins, 5 losses, 0 ties",
+            "Philadelphia Eagles",
+            "PHI",
+            "EAGLES",
+            "PHILADELPHIA",
+            "4-9",
+            "4 wins, 9 losses, 0 ties"
+          ],
+          "title": "Seattle Seahawks at Philadelphia Eagles 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record",
+      "reasoning": "The current game-center display gives Seattle an 8-5 record and specifies eight wins, five losses, and no ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "Seattle Seahawks",
+            "SEA",
+            "SEAHAWKS",
+            "SEATTLE",
+            "8-5",
+            "8 wins, 5 losses, 0 ties",
+            "Philadelphia Eagles",
+            "PHI",
+            "EAGLES",
+            "PHILADELPHIA",
+            "4-9",
+            "4 wins, 9 losses, 0 ties"
+          ],
+          "title": "Seattle Seahawks at Philadelphia Eagles 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The current game-center display gives Philadelphia a 4-9 record and specifies four wins, nine losses, and no ties.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "Seattle Seahawks",
+            "SEA",
+            "SEAHAWKS",
+            "SEATTLE",
+            "8-5",
+            "8 wins, 5 losses, 0 ties",
+            "Philadelphia Eagles",
+            "PHI",
+            "EAGLES",
+            "PHILADELPHIA",
+            "4-9",
+            "4 wins, 9 losses, 0 ties"
+          ],
+          "title": "Seattle Seahawks at Philadelphia Eagles 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The official matchup leaders list Emanuel Wilson for Seattle with 562 rushing yards, 135 attempts, three touchdowns, and a 4.2 average. DeVonta Smith\u2019s official 2026 season row identifies him with Philadelphia and lists 46 catches for 611 yards and five touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15",
+          "excerpts": [
+            "## TEAM LEADERS",
+            "PASSING",
+            "[S. Darnold 2060 YDS 63%CMP 17TD 11INT](https://www.nfl.com/players/sam-darnold/stats)",
+            "[J. Hurts 933 YDS 57.8%CMP 8TD 3INT](https://www.nfl.com/players/jalen-hurts/stats)",
+            "RUSHING",
+            "[E. Wilson 562 YDS 135ATT 3TD 4.2AVG](https://www.nfl.com/players/emanuel-wilson/stats)",
+            "[S. Barkley 521 YDS 114ATT 6TD 4.6AVG](https://www.nfl.com/players/saquon-barkley/stats)",
+            "RECEIVING",
+            "[J. Smith-Njigba 1548 YDS 95REC 14TD 16.3AVG](https://www.nfl.com/players/jaxon-smith-njigba/stats)",
+            "[D. Smith 611 YDS 46REC 5TD 13.3AVG](https://www.nfl.com/players/devonta-smith/stats)"
+          ],
+          "title": "Seattle Seahawks at Philadelphia Eagles 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/emanuel-wilson/stats/logs/2026",
+          "excerpts": [
+            "# Emanuel Wilson 2026 Logs Stats | NFL.com",
+            "# Emanuel Wilson",
+            "RB \u2022 \\#23",
+            "[Seattle Seahawks](https://www.nfl.com/teams/seattle-seahawks/)",
+            "### active",
+            "* [Info](https://www.nfl.com/players/emanuel-wilson/)",
+            "* [Stats](https://www.nfl.com/players/emanuel-wilson/stats)",
+            "Advertising"
+          ],
+          "title": "Emanuel Wilson 2026 Logs Stats | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/devonta-smith/stats",
+          "excerpts": [
+            "# DeVonta Smith Stats Summary | NFL.com",
+            "# DeVonta Smith",
+            "WR \u2022 \\#6",
+            "[Philadelphia Eagles](https://www.nfl.com/teams/philadelphia-eagles/)",
+            "|SEASON |TEAM |G |GS |REC |YDS |AVG |LNG |TD |ATT |YDS |AVG |LNG |TD |FUM |LOST |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|2021 |Philadelphia Eagles |17 |16 |64 |916 |14\\.3 |46 |5 | | | | | |1 |1 |",
+            "|2022 |Philadelphia Eagles |17 |17 |95 |1196 |12\\.6 |45 |7 | | | | | |1 |1 |",
+            "|2023 |Philadelphia Eagles |16 |16 |81 |1066 |13\\.2 |63 |7 | | | | | |1 |1 |",
+            "|2024 |Philadelphia Eagles |13 |13 |68 |833 |12\\.2 |49 |8 |1 |1 |1 |1 |0 | | |",
+            "|2025 |Philadelphia Eagles |17 |16 |77 |1008 |13\\.1 |79 |4 | | | | | | | |",
+            "|2026 |Philadelphia Eagles |8 |7 |46 |611 |13\\.3 |50 |5 | | | | | | | |"
+          ],
+          "title": "DeVonta Smith Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The evidence gives both teams\u2019 current records, Seattle\u2019s Week 14 win over the Giants, Philadelphia\u2019s Week 14 shutout loss to Indianapolis, and each team\u2019s current scoring average and rank.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "Seattle Seahawks",
+            "SEA",
+            "SEAHAWKS",
+            "SEATTLE",
+            "8-5",
+            "8 wins, 5 losses, 0 ties",
+            "Philadelphia Eagles",
+            "PHI",
+            "EAGLES",
+            "PHILADELPHIA",
+            "4-9",
+            "4 wins, 9 losses, 0 ties",
+            "[Week 14 Wk 14 vs versus New York Giants Logo GIANTS W Win 10-38 10 to 38 points Watch Replay Replay Button](https://www.nfl.com/games/giants-at-seahawks-2026-reg-14?active-tab=watch) [Week 13 Wk 13 vs versus Dallas Cowboys Logo COWBOYS W Win 10-36 10 to 36 points Watch Replay Replay Button](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13?active-tab=watch) [Week 12 Wk 12 @ at San Francisco 49ers Logo 49ERS L Loss 17-20 17 to 20 points Watch Replay Replay Button](https://www.nfl.com/games/seahawks-at-49ers-2026-reg-12?active-tab=watch)",
+            "## REGULAR SEASON AT A GLANCE",
+            "Seattle Seahawks, POINTS PER GAME, 24.2, ranked 10th.",
+            "24.2",
+            "10TH",
+            "POINTS PER GAME",
+            "Philadelphia Eagles, POINTS PER GAME, 18.8, ranked 29th.",
+            "18.8"
+          ],
+          "title": "Seattle Seahawks at Philadelphia Eagles 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/games/eagles-at-giants-2026-reg-18",
+          "excerpts": [
+            "[Week 14 Wk 14 vs versus Indianapolis Colts Logo COLTS L Loss 27-0 27 to 0 points Watch Replay Replay Button](https://www.nfl.com/games/colts-at-eagles-2026-reg-14?active-tab=watch) [Week 13 Wk 13 @ at Arizona Cardinals Logo CARDINALS L Loss 38-39 38 to 39 points Watch Replay Replay"
+          ],
+          "title": "Philadelphia Eagles at New York Giants 2026 REG 18 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The official game center establishes the contrasting records and points-per-game figures used to explain the late-season context of the matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "Seattle Seahawks",
+            "SEA",
+            "SEAHAWKS",
+            "SEATTLE",
+            "8-5",
+            "8 wins, 5 losses, 0 ties",
+            "Philadelphia Eagles",
+            "PHI",
+            "EAGLES",
+            "PHILADELPHIA",
+            "4-9",
+            "4 wins, 9 losses, 0 ties",
+            "## REGULAR SEASON AT A GLANCE",
+            "Seattle Seahawks, POINTS PER GAME, 24.2, ranked 10th.",
+            "24.2",
+            "10TH",
+            "POINTS PER GAME",
+            "Philadelphia Eagles, POINTS PER GAME, 18.8, ranked 29th.",
+            "18.8"
+          ],
+          "title": "Seattle Seahawks at Philadelphia Eagles 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The matchup leader information gives Wilson\u2019s Seattle rushing production, while his player profile confirms his full name and team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15",
+          "excerpts": [
+            "## TEAM LEADERS",
+            "PASSING",
+            "[S. Darnold 2060 YDS 63%CMP 17TD 11INT](https://www.nfl.com/players/sam-darnold/stats)",
+            "[J. Hurts 933 YDS 57.8%CMP 8TD 3INT](https://www.nfl.com/players/jalen-hurts/stats)",
+            "RUSHING",
+            "[E. Wilson 562 YDS 135ATT 3TD 4.2AVG](https://www.nfl.com/players/emanuel-wilson/stats)",
+            "[S. Barkley 521 YDS 114ATT 6TD 4.6AVG](https://www.nfl.com/players/saquon-barkley/stats)",
+            "RECEIVING",
+            "[J. Smith-Njigba 1548 YDS 95REC 14TD 16.3AVG](https://www.nfl.com/players/jaxon-smith-njigba/stats)",
+            "[D. Smith 611 YDS 46REC 5TD 13.3AVG](https://www.nfl.com/players/devonta-smith/stats)"
+          ],
+          "title": "Seattle Seahawks at Philadelphia Eagles 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/emanuel-wilson/stats/logs/2026",
+          "excerpts": [
+            "# Emanuel Wilson 2026 Logs Stats | NFL.com",
+            "# Emanuel Wilson",
+            "RB \u2022 \\#23",
+            "[Seattle Seahawks](https://www.nfl.com/teams/seattle-seahawks/)",
+            "### active",
+            "* [Info](https://www.nfl.com/players/emanuel-wilson/)",
+            "* [Stats](https://www.nfl.com/players/emanuel-wilson/stats)",
+            "Advertising"
+          ],
+          "title": "Emanuel Wilson 2026 Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "Smith\u2019s player profile identifies him with Philadelphia, and his 2026 season row provides his receptions, receiving yards, and touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/devonta-smith/stats",
+          "excerpts": [
+            "# DeVonta Smith Stats Summary | NFL.com",
+            "# DeVonta Smith",
+            "WR \u2022 \\#6",
+            "[Philadelphia Eagles](https://www.nfl.com/teams/philadelphia-eagles/)",
+            "|SEASON |TEAM |G |GS |REC |YDS |AVG |LNG |TD |ATT |YDS |AVG |LNG |TD |FUM |LOST |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|2021 |Philadelphia Eagles |17 |16 |64 |916 |14\\.3 |46 |5 | | | | | |1 |1 |",
+            "|2022 |Philadelphia Eagles |17 |17 |95 |1196 |12\\.6 |45 |7 | | | | | |1 |1 |",
+            "|2023 |Philadelphia Eagles |16 |16 |81 |1066 |13\\.2 |63 |7 | | | | | |1 |1 |",
+            "|2024 |Philadelphia Eagles |13 |13 |68 |833 |12\\.2 |49 |8 |1 |1 |1 |1 |0 | | |",
+            "|2025 |Philadelphia Eagles |17 |16 |77 |1008 |13\\.1 |79 |4 | | | | | | | |",
+            "|2026 |Philadelphia Eagles |8 |7 |46 |611 |13\\.3 |50 |5 | | | | | | | |"
+          ],
+          "title": "DeVonta Smith Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The official matchup display gives Seattle\u2019s 8-5 and Philadelphia\u2019s 4-9 records.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "Seattle Seahawks",
+            "SEA",
+            "SEAHAWKS",
+            "SEATTLE",
+            "8-5",
+            "8 wins, 5 losses, 0 ties",
+            "Philadelphia Eagles",
+            "PHI",
+            "EAGLES",
+            "PHILADELPHIA",
+            "4-9",
+            "4 wins, 9 losses, 0 ties"
+          ],
+          "title": "Seattle Seahawks at Philadelphia Eagles 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Week 14 results list records Seattle\u2019s 38-10 victory over the Giants.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15",
+          "excerpts": [
+            "[Week 14 Wk 14 vs versus New York Giants Logo GIANTS W Win 10-38 10 to 38 points Watch Replay Replay Button](https://www.nfl.com/games/giants-at-seahawks-2026-reg-14?active-tab=watch) [Week 13 Wk 13 vs versus Dallas Cowboys Logo COWBOYS W Win 10-36 10 to 36 points Watch Replay Replay Button](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13?active-tab=watch) [Week 12 Wk 12 @ at San Francisco 49ers Logo 49ERS L Loss 17-20 17 to 20 points Watch Replay Replay Button](https://www.nfl.com/games/seahawks-at-49ers-2026-reg-12?active-tab=watch)"
+          ],
+          "title": "Seattle Seahawks at Philadelphia Eagles 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Week 14 results list records Philadelphia\u2019s 27-0 loss to the Colts.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/eagles-at-giants-2026-reg-18",
+          "excerpts": [
+            "[Week 14 Wk 14 vs versus Indianapolis Colts Logo COLTS L Loss 27-0 27 to 0 points Watch Replay Replay Button](https://www.nfl.com/games/colts-at-eagles-2026-reg-14?active-tab=watch) [Week 13 Wk 13 @ at Arizona Cardinals Logo CARDINALS L Loss 38-39 38 to 39 points Watch Replay Replay"
+          ],
+          "title": "Philadelphia Eagles at New York Giants 2026 REG 18 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The game-center comparison lists Seattle at 24.2 points per game, ranked 10th, and Philadelphia at 18.8, ranked 29th.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/seahawks-at-eagles-2026-reg-15",
+          "excerpts": [
+            "## REGULAR SEASON AT A GLANCE",
+            "Seattle Seahawks",
+            "Philadelphia Eagles",
+            "Seattle Seahawks, POINTS PER GAME, 24.2, ranked 10th.",
+            "24.2",
+            "10TH",
+            "POINTS PER GAME",
+            "Philadelphia Eagles, POINTS PER GAME, 18.8, ranked 29th.",
+            "18.8"
+          ],
+          "title": "Seattle Seahawks at Philadelphia Eagles 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Seattle can add a win to its 8-5 record! The Seahawks visit the 4-9 Eagles in Philadelphia on Saturday. Seattle\u2019s Emanuel Wilson has 562 rushing yards and 3 TDs this season. Philadelphia\u2019s DeVonta Smith has 611 receiving yards and 5 TDs. Watch this exciting matchup: Wilson\u2019s runs and Smith\u2019s catches!",
+    "big_words": [
+      {
+        "word": "exciting",
+        "definition": "Making you feel happy and full of energy.",
+        "example": "Kofi had an exciting time baking chocolate chip cookies."
+      }
+    ],
+    "opener": "Start with what is at stake in the standings.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1025,
+        "output": 237
+      }
+    ]
+  }
+}

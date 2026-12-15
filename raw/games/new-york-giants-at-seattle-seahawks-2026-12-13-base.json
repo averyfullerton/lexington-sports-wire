@@ -1,0 +1,1322 @@
+{
+  "run_id": "trun_64eebd575c4945058bab946cf53af0d9",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 332.4,
+  "input": {
+    "away_team": "New York Giants",
+    "home_team": "Seattle Seahawks",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "New York Giants",
+    "home_team": "Seattle Seahawks",
+    "away_score": 10,
+    "home_score": 38,
+    "away_record_after": "7-5-1",
+    "home_record_after": "8-5",
+    "top_performers": [
+      {
+        "name": "Sam Darnold",
+        "team": "Seattle Seahawks",
+        "stat_line": "14 of 18, 234 yards, 5 TD, 0 INT"
+      },
+      {
+        "name": "Jaxon Smith-Njigba",
+        "team": "Seattle Seahawks",
+        "stat_line": "7 receptions, 171 yards, 3 TD"
+      },
+      {
+        "name": "Zach Charbonnet",
+        "team": "Seattle Seahawks",
+        "stat_line": "65 rushing yards, 1 receiving TD"
+      },
+      {
+        "name": "Isaiah Likely",
+        "team": "New York Giants",
+        "stat_line": "7 receptions, 66 yards, 1 TD"
+      }
+    ],
+    "key_plays": [
+      "Q1 11:05: Irvin Charles blocked and recovered the Giants' punt.",
+      "Q1 8:12: Sam Darnold 6-yard TD pass to Zach Charbonnet.",
+      "Q2 1:04: Sam Darnold 2-yard TD pass to Cooper Kupp.",
+      "Q3 10:00: Sam Darnold 11-yard TD pass to Jaxon Smith-Njigba.",
+      "Q4 12:45: Sam Darnold 89-yard TD pass to Jaxon Smith-Njigba."
+    ],
+    "tough_day": [
+      {
+        "name": "J.J. McCarthy",
+        "team": "New York Giants",
+        "stat_line": "1 INT; sacked 6 times for 47 yards"
+      },
+      {
+        "name": "Jameis Winston",
+        "team": "New York Giants",
+        "stat_line": "1 INT"
+      }
+    ],
+    "storyline": "Seattle moved into position for the final NFC wild-card spot after the Rams lost, while New York lost a second straight and its NFC East lead over Washington shrank to one game. Sam Darnold's five touchdown passes tied a Seahawks franchise record, and Jaxon Smith-Njigba tied Doug Baldwin's single-season franchise record with 14 touchdown receptions."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary lists the Giants and Seahawks with their quarter-by-quarter totals and the final score, and the ESPN game recap marks the matchup Final.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac413167-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: New York Giants 7 3 0 0 0 10",
+            "HOME: Seattle Seahawks 7 10 14 7 0 38",
+            "**1 2 3 4 OT Total**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants)",
+            "[New York Giants Giants NYG](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants)",
+            "7-5-1 , 3-2-1 Away",
+            "10",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Giants](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants) NYG |7 |3 |0 |0 |10 |",
+            "|[Seahawks](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) SEA |7 |10 |14 |7 |38 |",
+            "[](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks)",
+            "[Seattle Seahawks Seahawks SEA](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks)",
+            "8-5 , 6-2 Home",
+            "38"
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official summary identifies New York as the visitor, and the postgame score table labels the away side Giants.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac413167-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: New York Giants 7 3 0 0 0 10",
+            "HOME: Seattle Seahawks 7 10 14 7 0 38",
+            "**1 2 3 4 OT Total**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants)",
+            "[New York Giants Giants NYG](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants)",
+            "7-5-1 , 3-2-1 Away",
+            "10",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Giants](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants) NYG |7 |3 |0 |0 |10 |",
+            "|[Seahawks](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) SEA |7 |10 |14 |7 |38 |",
+            "[](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks)",
+            "[Seattle Seahawks Seahawks SEA](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks)",
+            "8-5 , 6-2 Home",
+            "38"
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official summary identifies Seattle as the home team, and the postgame score table labels the home side Seahawks.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac413167-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: New York Giants 7 3 0 0 0 10",
+            "HOME: Seattle Seahawks 7 10 14 7 0 38",
+            "**1 2 3 4 OT Total**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants)",
+            "[New York Giants Giants NYG](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants)",
+            "7-5-1 , 3-2-1 Away",
+            "10",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Giants](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants) NYG |7 |3 |0 |0 |10 |",
+            "|[Seahawks](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) SEA |7 |10 |14 |7 |38 |",
+            "[](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks)",
+            "[Seattle Seahawks Seahawks SEA](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks)",
+            "8-5 , 6-2 Home",
+            "38"
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final game summary gives New York 10 points; the recap score table independently shows the Giants finishing with 10.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac413167-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: New York Giants 7 3 0 0 0 10",
+            "HOME: Seattle Seahawks 7 10 14 7 0 38",
+            "**1 2 3 4 OT Total**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants)",
+            "[New York Giants Giants NYG](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants)",
+            "7-5-1 , 3-2-1 Away",
+            "10",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Giants](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants) NYG |7 |3 |0 |0 |10 |",
+            "|[Seahawks](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) SEA |7 |10 |14 |7 |38 |",
+            "[](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks)",
+            "[Seattle Seahawks Seahawks SEA](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks)",
+            "8-5 , 6-2 Home",
+            "38"
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final game summary gives Seattle 38 points; the recap score table independently shows the Seahawks finishing with 38.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac413167-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: New York Giants 7 3 0 0 0 10",
+            "HOME: Seattle Seahawks 7 10 14 7 0 38",
+            "**1 2 3 4 OT Total**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants)",
+            "[New York Giants Giants NYG](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants)",
+            "7-5-1 , 3-2-1 Away",
+            "10",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Giants](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants) NYG |7 |3 |0 |0 |10 |",
+            "|[Seahawks](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) SEA |7 |10 |14 |7 |38 |",
+            "[](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks)",
+            "[Seattle Seahawks Seahawks SEA](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks)",
+            "8-5 , 6-2 Home",
+            "38"
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame team panel shows New York at 7-5-1, and the recap reports that same record after the loss.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants)",
+            "[New York Giants Giants NYG](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants)",
+            "7-5-1 , 3-2-1 Away",
+            "10",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Giants](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants) NYG |7 |3 |0 |0 |10 |",
+            "|[Seahawks](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) SEA |7 |10 |14 |7 |38 |",
+            "[](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks)",
+            "[Seattle Seahawks Seahawks SEA](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks)",
+            "8-5 , 6-2 Home",
+            "38",
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame team panel and recap list Seattle at 8-5 following the win.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants)",
+            "[New York Giants Giants NYG](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants)",
+            "7-5-1 , 3-2-1 Away",
+            "10",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Giants](https://www.espn.com/nfl/team/_/name/nyg/new-york-giants) NYG |7 |3 |0 |0 |10 |",
+            "|[Seahawks](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) SEA |7 |10 |14 |7 |38 |",
+            "[](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks)",
+            "[Seattle Seahawks Seahawks SEA](https://www.espn.com/nfl/team/_/name/sea/seattle-seahawks)",
+            "8-5 , 6-2 Home",
+            "38",
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official individual-statistics tables give Darnold's passing line, Smith-Njigba's receiving production, Charbonnet's rushing and receiving contributions, and Likely's receiving numbers; the recap corroborates the featured performances and names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac413167-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "24 100 4.2 28 0 Total 30 136 4.5 47 0 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "J.McCarthy 166 1 30 17 6/47 1 69.6 S.Darnold 234 5 18 14 2/12 0 158.3 **89** 32",
+            "J.Winston 0 0 1 0 0/0 1 0.0 J.Milroe 0 0 1 0 0/0 0 39.6 0 0",
+            "19 234 5 14 2/12 0 154.4 17 166 1 31 6/47 2 54.0 Total Total 89 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "I.Likely 66 9.4 1 7 12 J.Smith-Njigba 171 24.4 3 7 9 **89 19**",
+            "M.Nabers 66 9.4 0 7 9 Z.Charbonnet 24 12.0 1 2 2 18 32",
+            "X.Gipson 20 20.0 0 1 1 R.Shaheed 17 8.5 0 2 2 9 20",
+            "T.Tracy 7 7.0 0 1 1 A.Barner 10 10.0 0 1 2 10 7",
+            "C.Skattebo 7 7.0 0 1 1 E.Saubert 10 10.0 0 1 1 10 7",
+            "M.Fields 0 0.0 0 0 4 C.Kupp 2 2.0 1 1 1 **2** 0",
+            "T.Fidone 0 0.0 0 0 1 E.Wilson 0 0.0 0 0 1 0 0",
+            "D.Mooney 0 0.0 0 0 1 N.Kallerup 0 0.0 0 0 1 0 0",
+            "17 166 9.8 32 1 Total 30 14 234 16.7 89 5 Total 19",
+            "### **National Football League Game Summary**",
+            "**New York Giants Seattle Seahawks**",
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "C.Skattebo 45 4.1 0 11 12 E.Wilson 72 7.2 0 10 47",
+            "J.McCarthy 35 17.5 0 2 28 Z.Charbonnet 65 3.6 0 18 12",
+            "D.Singletary 13 3.3 0 4 6 V.Jones -1 -0.5 0 2 1",
+            "T.Tracy 5 1.3 0 4 4",
+            "X.Gipson 1 1.0 0 1 1",
+            "J.Winston 1 1.0 0 1 1",
+            "P.Ricard 0 0.0 0 1 0",
+            "**INTERCEPTIONS NO YDS LG TD AVG INTERCEPTIONS NO YDS LG TD AVG**",
+            "R.Thomas 0 0.0 0 1 0",
+            "E.Jones 0 0.0 0 1 0",
+            "Total 0 0 0 0 0 Total 0 0.0 0 0 2",
+            "**PUNTING YDS LG NO AVG TB IN20 NET PUNTING YDS LG NO AVG TB IN20 NET**",
+            "J.Stout 143 52 3 47.7 0 0 22.3 M.Dickson 96 52 2 48.0 0 1 48.0",
+            "[BLOCKED] 0 0 1 0.0 0 0 0.0",
+            "Total 143 52 4 35.8 0 0 22.3 Total 96 52 2 48.0 0 1 48.0",
+            "**PUNT RETURNS NO YDS LG TD AVG PUNT RETURNS NO YDS LG TD AVG FC FC**",
+            "X.Gipson 0 0.0 0 0 R.Shaheed 54 18.0 0 3 0 1 39 0",
+            "[DOWNED] 0 0.0 0 1 0 0",
+            "Total 0 0.0 0 0 0 Total 54 18.0 39 0 3 0 1",
+            "**KICKOFF RETURNS NO YDS LG TD AVG KICKOFF RETURNS NO YDS LG TD AVG FC FC**",
+            "X.Gipson 107 26.8 0 4 R.Shaheed 49 49.0 0 1 0 0 49 29",
+            "C.Hood 55 27.5 0 2 T.Horton 23 23.0 0 1 0 0 23 31",
+            "Total 162 27.0 31 0 6 Total 72 36.0 49 0 2 0 0",
+            "**FUMBLES FUM YDS FORCED TD OWN-REC OPP-REC YDS TD OUT-BDS**",
+            "**New York Giants**",
+            "**LOST**",
+            "J.Winston 0 0 0 1 0 0 1 0 0 0",
+            "C.Hood 0 0 0 1 0 0 0 0 0 0",
+            "J.McCarthy 0 0 0 1 0 0 0 0 0 0",
+            "B.Hudson 0 0 0 0 0 0 1 0 0 0",
+            "N.Jones 0 0 0 0 0 0 1 0 0 0",
+            "Total 0 0 0 3 0 0 3 0 0 0",
+            "**Seattle Seahawks**",
+            "V.Jones 0 0 0 0 0 0 0 1 0 0",
+            "R.Mills 0 0 0 0 0 0 0 1 0 0",
+            "## **Final Individual Statistics**",
+            "**New York Giants vs Seattle Seahawks**",
+            "**12/13/2026 at Lumen Field**",
+            "Total 0 0 0 0 0 0 0 2 0 0",
+            "**Scoring Plays**",
+            "**Regular Defensive Plays Special Teams Misc New York Giants**",
+            "New York Giants Seattle Seahawks",
+            "TIME OF POSSESSION PERIOD SCORES",
+            "7 3 = 10 7 10 = 17",
+            "20:26 9:34",
+            "Giants Seahawks",
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Seahawks Z.Charbonnet 6 yd. pass from S.Darnold (J.Myers kick) (6-29, 2:43) 0 7 1 8:12",
+            "Giants I.Likely 19 yd. pass from J.McCarthy (D.Zvada kick) (10-70, 6:36) 7 7 1 1:36",
+            "Seahawks J.Myers 30 yd. Field Goal (8-37, 3:41) 7 10 2 12:55",
+            "Seahawks C.Kupp 2 yd. pass from S.Darnold (J.Myers kick) (5-20, 1:37) 7 17 2 1:04",
+            "Giants D.Zvada 25 yd. Field Goal (8-60, 1:04) 10 17 2 0:00",
+            "11 7 **TOTAL FIRST DOWNS**",
+            "5 - 4 - 2 1 - 5 - 1 First Downs Rushing-Passing-by Penalty",
+            "4-8-50.0% 2-4-50.0% **THIRD DOWN EFFICIENCY**",
+            "178 99 **TOTAL NET YARDS**",
+            "35 21 Total Offensive Plays",
+            "77 45 **NET YARDS RUSHING**",
+            "101 54 **NET YARDS PASSING**",
+            "117 54 Gross Yards Passing"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The play-by-play gives the quarter, clock, and descriptions for the punt block and the selected touchdown passes; the recap supplies full player names where the play log abbreviates them.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873121",
+          "excerpts": [
+            "Blocked Punt",
+            "11:05 - 1st",
+            "J.Stout punt is BLOCKED by I.Charles, Center-B.Mann, RECOVERED by SEA-I.Charles at NYG 32. I.Charles pushed ob at NYG 29 for 3 yards (T.Nubin).",
+            "4th & 15 at NYG 47",
+            "Touchdown",
+            "6 plays, 29 yards, 2:43",
+            "0",
+            "NYG",
+            "7",
+            "SEA",
+            "Incompletion",
+            "10:55 - 1st",
+            "S.Darnold pass incomplete short left to A.Barner.",
+            "1st & 10 at NYG 29",
+            "1-yd Run",
+            "10:52 - 1st",
+            "(Shotgun) Z.Charbonnet up the middle to NYG 28 for 1 yard (M.McFadden; A.Carter).",
+            "2nd & 10 at NYG 29",
+            "10-yd Pass",
+            "10:07 - 1st",
+            "(Shotgun) S.Darnold pass short right to A.Barner to NYG 18 for 10 yards (A.Washington).",
+            "3rd & 9 at NYG 28",
+            "4-yd Run",
+            "9:19 - 1st",
+            "Z.Charbonnet left end to NYG 14 for 4 yards (A.Reese). PENALTY on NYG-B.Jamison-Travis, Defensive Holding, 5 yards, enforced at NYG 14.",
+            "1st & 10 at NYG 18",
+            "3-yd Run",
+            "9:00 - 1st",
+            "Z.Charbonnet right end to NYG 6 for 3 yards (A.Reese).",
+            "1st & Goal at NYG 9",
+            "6-yd Touchdown Pass",
+            "8:12 - 1st",
+            "S.Darnold pass short middle to Z.Charbonnet for 6 yards, TOUCHDOWN. J.Myers extra point is GOOD, Center-J.Bobenmoyer, Holder-M.Dickson.",
+            "2nd & Goal at NYG 6",
+            "(1:07 - 2nd) Timeout #2 by NYG at 01:07.",
+            "2-yd Touchdown Pass",
+            "1:04 - 2nd",
+            "(Shotgun) S.Darnold pass short right to C.Kupp to NYG 1 for 1 yard (P.Adebo). The Replay Official reviewed the short of the goal line ruling, and the play was REVERSED. (Shotgun) S.Darnold pass short right to C.Kupp for 2 yards, TOUCHDOWN. J.Myers extra point is GOOD, Center-J.Bobenmoyer, Holder-M.Dickson.",
+            "2nd & 4 at NYG 12",
+            "11-yd Touchdown Pass",
+            "10:00 - 3rd",
+            "(Shotgun) S.Darnold pass short right to J.Smith-Njigba for 11 yards, TOUCHDOWN. J.Myers extra point is GOOD, Center-J.Bobenmoyer, Holder-M.Dickson.",
+            "89-yd Touchdown Pass",
+            "12:45 - 4th",
+            "S.Darnold pass deep left to J.Smith-Njigba for 89 yards, TOUCHDOWN. J.Myers extra point is GOOD, Center-J.Bobenmoyer, Holder-M.Dickson."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "## New York Giants @ Seattle Seahawks",
+            "* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873121/giants-seahawks)",
+            "* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873121)",
+            "* [Box Score](https://www.espn.com/nfl/boxscore/_/gameId/401873121)",
+            "* [Play-by-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873121)",
+            "* [Team Stats](https://www.espn.com/nfl/matchup/_/gameId/401873121)",
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873121)",
+            "# Jaxon Smith-Njigba catches 3 of Sam Darnold's 5 TD passes as Seahawks rout Giants 38-10",
+            "0:58",
+            "## How the Giants loss to Seahawks affects NFC East battle",
+            "* * *",
+            "By AP",
+            "Updated: Dec 14, 2026, 02:47 am",
+            "Facebook Facebook Messenger Twitter Email",
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter.",
+            "\u201cAt the end of the day, we didn\u2019t do enough to play, you know, great football against a great football team,\u201d McCarthy said. \u201cIt starts with myself. I need to find better ways to keep the offense moving.\u201d",
+            "The Giants became the fourth team held to 10 points or fewer at Lumen Field this season, joining the Cowboys, Chiefs and Patriots.",
+            "\u201cThis defense, we\u2019re finding our stride, and we don\u2019t care,\u201d Seahawks linebacker [Ernest Jones IV](http://www.espn.com/nfl/player/_/id/4362851/ernest-jones-iv) said. \u201cWhoever steps out there, we our goal is to stop you.\u201d",
+            "Darnold's last TD pass was his longest. On the first play of Seattle\u2019s eighth drive, he [found Smith-Njigba downfield](https://x.com/NFL/status/2132265520187539633) for an 89-yard score, the longest reception of the receiver\u2019s career.",
+            "\u201cRan my favorite route, you know, just throw it up there,\u201d Smith-Njigba said.",
+            "All of Smith-Njigba's touchdowns came in the second half after he had just one reception before halftime. It was his second game this season with at least 150 yards receiving and three TDs, making him the fourth player in NFL history to do that and the first since Jerry Rice in 1986, [according to ESPN](https://x.com/ESPNInsights/status/2132270049583112228) .",
+            "It was the second blowout win in six days for Seattle after Monday night's [36-10 win over Dallas](https://apnews.com/article/cowboys-seahawks-score-94bb96ccc7ed6fd3cd9d8a2a15b6e8e6) . This time, the Seahawks' special teams provided an early spark.",
+            "On the Giants\u2019 opening drive, McCarthy faced third-and-6 when cornerback [Devon Witherspoon](http://www.espn.com/nfl/player/_/id/4575431/devon-witherspoon) bolted through the middle of the offensive line for his third sack of the season.",
+            "\u201cWe play a certain style that nobody wants to play,\u201d Witherspoon said.",
+            "Charles blocked Jordan Stout\u2019s punt and Seattle recovered at the New York 29-yard line. The Seahawks capitalized when Darnold delivered a shovel pass to [Zach Charbonnet](http://www.espn.com/nfl/player/_/id/4426385/zach-charbonnet) for a 6-yard touchdown.",
+            "With the Giants trailing 10-7, [Dominic Zvada](http://www.espn.com/nfl/player/_/id/5082424/dominic-zvada) 's 47-yard field goal attempt missed wide left.",
+            "Shaheed's long kickoff return after the Giants tied the game in the first quarter set up the Seahawks in New York territory, and [Jason Myers](http://www.espn.com/nfl/player/_/id/2473037/jason-myers) kicked a 30-yard field goal.",
+            "With less than three minutes remaining before halftime, Shaheed's punt return set up Seattle at the Giants 20. Four plays later, Darnold\u2019s pass on third-and-goal from the 2 was batted into the air by Giants defensive tackle D.J. Reader, but [Cooper Kupp](http://www.espn.com/nfl/player/_/id/2977187/cooper-kupp) caught it for a touchdown, giving Seattle a 17-7 lead.",
+            "Shaheed finished with 103 return yards.",
+            "\u201cWe saw on film, especially on punts, that they kind of squeeze, and we try to get a lot of boundary returns to the open field, and we were able to pop one,\u201d Shaheed said. \u201cJust staying prepared for those moments.\u201d",
+            "On Seattle\u2019s opening drive of the second half, Darnold completed all four of his passes, three to Smith-Njigba. Darnold placed the ball where only Smith-Njigba could grab it in the end zone with cornerback [Dru Phillips](http://www.espn.com/nfl/player/_/id/4431321/dru-phillips) draped all over him, giving Seattle a 24-10 lead.",
+            "After looking at times like they might miss the playoffs, the Super Bowl champion Seahawks are hitting their stride.",
+            "\u201cDecember is the most important time of the year,\u201d defensive lineman Byron Murphy said. \u201cIt is not the playoffs but it is playoff football. Every game matters.\u201d",
+            "Injuries",
+            "Giants: None reported.",
+            "Seahawks: Charles suffered a concussion and safety [Ty Okada](http://www.espn.com/nfl/player/_/id/4247808/ty-okada) injured a knee.",
+            "Up next",
+            "Giants: Host Cleveland next Sunday.",
+            "Seahawks: At Philadelphia on Saturday.",
+            "\\------",
+            "[See AP\u2019s full NFL coverage here](https://apnews.com/hub/nfl)"
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The individual passing table records McCarthy's interception and six sacks for 47 yards, while the recap reports Winston's end-zone interception after he replaced McCarthy.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac413167-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "24 100 4.2 28 0 Total 30 136 4.5 47 0 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "J.McCarthy 166 1 30 17 6/47 1 69.6 S.Darnold 234 5 18 14 2/12 0 158.3 **89** 32",
+            "J.Winston 0 0 1 0 0/0 1 0.0 J.Milroe 0 0 1 0 0/0 0 39.6 0 0",
+            "19 234 5 14 2/12 0 154.4 17 166 1 31 6/47 2 54.0 Total Total 89 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "I.Likely 66 9.4 1 7 12 J.Smith-Njigba 171 24.4 3 7 9 **89 19**",
+            "M.Nabers 66 9.4 0 7 9 Z.Charbonnet 24 12.0 1 2 2 18 32",
+            "X.Gipson 20 20.0 0 1 1 R.Shaheed 17 8.5 0 2 2 9 20",
+            "T.Tracy 7 7.0 0 1 1 A.Barner 10 10.0 0 1 2 10 7",
+            "C.Skattebo 7 7.0 0 1 1 E.Saubert 10 10.0 0 1 1 10 7",
+            "M.Fields 0 0.0 0 0 4 C.Kupp 2 2.0 1 1 1 **2** 0",
+            "T.Fidone 0 0.0 0 0 1 E.Wilson 0 0.0 0 0 1 0 0",
+            "D.Mooney 0 0.0 0 0 1 N.Kallerup 0 0.0 0 0 1 0 0",
+            "17 166 9.8 32 1 Total 30 14 234 16.7 89 5 Total 19"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states Seattle's wild-card position after the Rams' loss, New York's two-game losing streak and narrowed division lead, Darnold's franchise-record-tying five TD passes, and Smith-Njigba's franchise record tie for single-season touchdown receptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The passing row gives Darnold's 14 completions on 18 attempts, 234 yards, five touchdowns and no interceptions; the recap confirms the five-score performance.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac413167-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "24 100 4.2 28 0 Total 30 136 4.5 47 0 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "J.McCarthy 166 1 30 17 6/47 1 69.6 S.Darnold 234 5 18 14 2/12 0 158.3 **89** 32",
+            "J.Winston 0 0 1 0 0/0 1 0.0 J.Milroe 0 0 1 0 0/0 0 39.6 0 0",
+            "19 234 5 14 2/12 0 154.4 17 166 1 31 6/47 2 54.0 Total Total 89 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "I.Likely 66 9.4 1 7 12 J.Smith-Njigba 171 24.4 3 7 9 **89 19**",
+            "M.Nabers 66 9.4 0 7 9 Z.Charbonnet 24 12.0 1 2 2 18 32",
+            "X.Gipson 20 20.0 0 1 1 R.Shaheed 17 8.5 0 2 2 9 20",
+            "T.Tracy 7 7.0 0 1 1 A.Barner 10 10.0 0 1 2 10 7",
+            "C.Skattebo 7 7.0 0 1 1 E.Saubert 10 10.0 0 1 1 10 7",
+            "M.Fields 0 0.0 0 0 4 C.Kupp 2 2.0 1 1 1 **2** 0",
+            "T.Fidone 0 0.0 0 0 1 E.Wilson 0 0.0 0 0 1 0 0",
+            "D.Mooney 0 0.0 0 0 1 N.Kallerup 0 0.0 0 0 1 0 0",
+            "17 166 9.8 32 1 Total 30 14 234 16.7 89 5 Total 19"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The receiving row and recap report Smith-Njigba's seven catches for 171 yards, and the recap says he caught three of Darnold's touchdown passes.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac413167-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "24 100 4.2 28 0 Total 30 136 4.5 47 0 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "J.McCarthy 166 1 30 17 6/47 1 69.6 S.Darnold 234 5 18 14 2/12 0 158.3 **89** 32",
+            "J.Winston 0 0 1 0 0/0 1 0.0 J.Milroe 0 0 1 0 0/0 0 39.6 0 0",
+            "19 234 5 14 2/12 0 154.4 17 166 1 31 6/47 2 54.0 Total Total 89 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "I.Likely 66 9.4 1 7 12 J.Smith-Njigba 171 24.4 3 7 9 **89 19**",
+            "M.Nabers 66 9.4 0 7 9 Z.Charbonnet 24 12.0 1 2 2 18 32",
+            "X.Gipson 20 20.0 0 1 1 R.Shaheed 17 8.5 0 2 2 9 20",
+            "T.Tracy 7 7.0 0 1 1 A.Barner 10 10.0 0 1 2 10 7",
+            "C.Skattebo 7 7.0 0 1 1 E.Saubert 10 10.0 0 1 1 10 7",
+            "M.Fields 0 0.0 0 0 4 C.Kupp 2 2.0 1 1 1 **2** 0",
+            "T.Fidone 0 0.0 0 0 1 E.Wilson 0 0.0 0 0 1 0 0",
+            "D.Mooney 0 0.0 0 0 1 N.Kallerup 0 0.0 0 0 1 0 0",
+            "17 166 9.8 32 1 Total 30 14 234 16.7 89 5 Total 19"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The official individual statistics show Charbonnet with 65 rushing yards, and the opening scoring play records his receiving touchdown; the recap identifies him by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac413167-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "### **National Football League Game Summary**",
+            "**New York Giants Seattle Seahawks**",
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "C.Skattebo 45 4.1 0 11 12 E.Wilson 72 7.2 0 10 47",
+            "J.McCarthy 35 17.5 0 2 28 Z.Charbonnet 65 3.6 0 18 12",
+            "D.Singletary 13 3.3 0 4 6 V.Jones -1 -0.5 0 2 1",
+            "T.Tracy 5 1.3 0 4 4",
+            "X.Gipson 1 1.0 0 1 1",
+            "J.Winston 1 1.0 0 1 1",
+            "P.Ricard 0 0.0 0 1 0",
+            "24 100 4.2 28 0 Total 30 136 4.5 47 0 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "J.McCarthy 166 1 30 17 6/47 1 69.6 S.Darnold 234 5 18 14 2/12 0 158.3 **89** 32",
+            "J.Winston 0 0 1 0 0/0 1 0.0 J.Milroe 0 0 1 0 0/0 0 39.6 0 0",
+            "19 234 5 14 2/12 0 154.4 17 166 1 31 6/47 2 54.0 Total Total 89 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "I.Likely 66 9.4 1 7 12 J.Smith-Njigba 171 24.4 3 7 9 **89 19**",
+            "M.Nabers 66 9.4 0 7 9 Z.Charbonnet 24 12.0 1 2 2 18 32",
+            "X.Gipson 20 20.0 0 1 1 R.Shaheed 17 8.5 0 2 2 9 20",
+            "T.Tracy 7 7.0 0 1 1 A.Barner 10 10.0 0 1 2 10 7",
+            "C.Skattebo 7 7.0 0 1 1 E.Saubert 10 10.0 0 1 1 10 7",
+            "M.Fields 0 0.0 0 0 4 C.Kupp 2 2.0 1 1 1 **2** 0",
+            "T.Fidone 0 0.0 0 0 1 E.Wilson 0 0.0 0 0 1 0 0",
+            "D.Mooney 0 0.0 0 0 1 N.Kallerup 0 0.0 0 0 1 0 0",
+            "17 166 9.8 32 1 Total 30 14 234 16.7 89 5 Total 19",
+            "**INTERCEPTIONS NO YDS LG TD AVG INTERCEPTIONS NO YDS LG TD AVG**",
+            "R.Thomas 0 0.0 0 1 0",
+            "E.Jones 0 0.0 0 1 0",
+            "Total 0 0 0 0 0 Total 0 0.0 0 0 2",
+            "**PUNTING YDS LG NO AVG TB IN20 NET PUNTING YDS LG NO AVG TB IN20 NET**",
+            "J.Stout 143 52 3 47.7 0 0 22.3 M.Dickson 96 52 2 48.0 0 1 48.0",
+            "[BLOCKED] 0 0 1 0.0 0 0 0.0",
+            "Total 143 52 4 35.8 0 0 22.3 Total 96 52 2 48.0 0 1 48.0",
+            "**PUNT RETURNS NO YDS LG TD AVG PUNT RETURNS NO YDS LG TD AVG FC FC**",
+            "X.Gipson 0 0.0 0 0 R.Shaheed 54 18.0 0 3 0 1 39 0",
+            "[DOWNED] 0 0.0 0 1 0 0",
+            "Total 0 0.0 0 0 0 Total 54 18.0 39 0 3 0 1",
+            "**KICKOFF RETURNS NO YDS LG TD AVG KICKOFF RETURNS NO YDS LG TD AVG FC FC**",
+            "X.Gipson 107 26.8 0 4 R.Shaheed 49 49.0 0 1 0 0 49 29",
+            "C.Hood 55 27.5 0 2 T.Horton 23 23.0 0 1 0 0 23 31",
+            "Total 162 27.0 31 0 6 Total 72 36.0 49 0 2 0 0",
+            "**FUMBLES FUM YDS FORCED TD OWN-REC OPP-REC YDS TD OUT-BDS**",
+            "**New York Giants**",
+            "**LOST**",
+            "J.Winston 0 0 0 1 0 0 1 0 0 0",
+            "C.Hood 0 0 0 1 0 0 0 0 0 0",
+            "J.McCarthy 0 0 0 1 0 0 0 0 0 0",
+            "B.Hudson 0 0 0 0 0 0 1 0 0 0",
+            "N.Jones 0 0 0 0 0 0 1 0 0 0",
+            "Total 0 0 0 3 0 0 3 0 0 0",
+            "**Seattle Seahawks**",
+            "V.Jones 0 0 0 0 0 0 0 1 0 0",
+            "R.Mills 0 0 0 0 0 0 0 1 0 0",
+            "## **Final Individual Statistics**",
+            "**New York Giants vs Seattle Seahawks**",
+            "**12/13/2026 at Lumen Field**",
+            "Total 0 0 0 0 0 0 0 2 0 0"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873121",
+          "excerpts": [
+            "Blocked Punt",
+            "11:05 - 1st",
+            "J.Stout punt is BLOCKED by I.Charles, Center-B.Mann, RECOVERED by SEA-I.Charles at NYG 32. I.Charles pushed ob at NYG 29 for 3 yards (T.Nubin).",
+            "4th & 15 at NYG 47",
+            "Touchdown",
+            "6 plays, 29 yards, 2:43",
+            "0",
+            "NYG",
+            "7",
+            "SEA",
+            "Incompletion",
+            "10:55 - 1st",
+            "S.Darnold pass incomplete short left to A.Barner.",
+            "1st & 10 at NYG 29",
+            "1-yd Run",
+            "10:52 - 1st",
+            "(Shotgun) Z.Charbonnet up the middle to NYG 28 for 1 yard (M.McFadden; A.Carter).",
+            "2nd & 10 at NYG 29",
+            "10-yd Pass",
+            "10:07 - 1st",
+            "(Shotgun) S.Darnold pass short right to A.Barner to NYG 18 for 10 yards (A.Washington).",
+            "3rd & 9 at NYG 28",
+            "4-yd Run",
+            "9:19 - 1st",
+            "Z.Charbonnet left end to NYG 14 for 4 yards (A.Reese). PENALTY on NYG-B.Jamison-Travis, Defensive Holding, 5 yards, enforced at NYG 14.",
+            "1st & 10 at NYG 18",
+            "3-yd Run",
+            "9:00 - 1st",
+            "Z.Charbonnet right end to NYG 6 for 3 yards (A.Reese).",
+            "1st & Goal at NYG 9",
+            "6-yd Touchdown Pass",
+            "8:12 - 1st",
+            "S.Darnold pass short middle to Z.Charbonnet for 6 yards, TOUCHDOWN. J.Myers extra point is GOOD, Center-J.Bobenmoyer, Holder-M.Dickson."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "## New York Giants @ Seattle Seahawks",
+            "* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873121/giants-seahawks)",
+            "* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873121)",
+            "* [Box Score](https://www.espn.com/nfl/boxscore/_/gameId/401873121)",
+            "* [Play-by-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873121)",
+            "* [Team Stats](https://www.espn.com/nfl/matchup/_/gameId/401873121)",
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873121)",
+            "# Jaxon Smith-Njigba catches 3 of Sam Darnold's 5 TD passes as Seahawks rout Giants 38-10",
+            "0:58",
+            "## How the Giants loss to Seahawks affects NFC East battle",
+            "* * *",
+            "By AP",
+            "Updated: Dec 14, 2026, 02:47 am",
+            "Facebook Facebook Messenger Twitter Email",
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter.",
+            "\u201cAt the end of the day, we didn\u2019t do enough to play, you know, great football against a great football team,\u201d McCarthy said. \u201cIt starts with myself. I need to find better ways to keep the offense moving.\u201d",
+            "The Giants became the fourth team held to 10 points or fewer at Lumen Field this season, joining the Cowboys, Chiefs and Patriots.",
+            "\u201cThis defense, we\u2019re finding our stride, and we don\u2019t care,\u201d Seahawks linebacker [Ernest Jones IV](http://www.espn.com/nfl/player/_/id/4362851/ernest-jones-iv) said. \u201cWhoever steps out there, we our goal is to stop you.\u201d",
+            "Darnold's last TD pass was his longest. On the first play of Seattle\u2019s eighth drive, he [found Smith-Njigba downfield](https://x.com/NFL/status/2132265520187539633) for an 89-yard score, the longest reception of the receiver\u2019s career.",
+            "\u201cRan my favorite route, you know, just throw it up there,\u201d Smith-Njigba said.",
+            "All of Smith-Njigba's touchdowns came in the second half after he had just one reception before halftime. It was his second game this season with at least 150 yards receiving and three TDs, making him the fourth player in NFL history to do that and the first since Jerry Rice in 1986, [according to ESPN](https://x.com/ESPNInsights/status/2132270049583112228) .",
+            "It was the second blowout win in six days for Seattle after Monday night's [36-10 win over Dallas](https://apnews.com/article/cowboys-seahawks-score-94bb96ccc7ed6fd3cd9d8a2a15b6e8e6) . This time, the Seahawks' special teams provided an early spark.",
+            "On the Giants\u2019 opening drive, McCarthy faced third-and-6 when cornerback [Devon Witherspoon](http://www.espn.com/nfl/player/_/id/4575431/devon-witherspoon) bolted through the middle of the offensive line for his third sack of the season.",
+            "\u201cWe play a certain style that nobody wants to play,\u201d Witherspoon said.",
+            "Charles blocked Jordan Stout\u2019s punt and Seattle recovered at the New York 29-yard line. The Seahawks capitalized when Darnold delivered a shovel pass to [Zach Charbonnet](http://www.espn.com/nfl/player/_/id/4426385/zach-charbonnet) for a 6-yard touchdown.",
+            "With the Giants trailing 10-7, [Dominic Zvada](http://www.espn.com/nfl/player/_/id/5082424/dominic-zvada) 's 47-yard field goal attempt missed wide left.",
+            "Shaheed's long kickoff return after the Giants tied the game in the first quarter set up the Seahawks in New York territory, and [Jason Myers](http://www.espn.com/nfl/player/_/id/2473037/jason-myers) kicked a 30-yard field goal.",
+            "With less than three minutes remaining before halftime, Shaheed's punt return set up Seattle at the Giants 20. Four plays later, Darnold\u2019s pass on third-and-goal from the 2 was batted into the air by Giants defensive tackle D.J. Reader, but [Cooper Kupp](http://www.espn.com/nfl/player/_/id/2977187/cooper-kupp) caught it for a touchdown, giving Seattle a 17-7 lead.",
+            "Shaheed finished with 103 return yards.",
+            "\u201cWe saw on film, especially on punts, that they kind of squeeze, and we try to get a lot of boundary returns to the open field, and we were able to pop one,\u201d Shaheed said. \u201cJust staying prepared for those moments.\u201d",
+            "On Seattle\u2019s opening drive of the second half, Darnold completed all four of his passes, three to Smith-Njigba. Darnold placed the ball where only Smith-Njigba could grab it in the end zone with cornerback [Dru Phillips](http://www.espn.com/nfl/player/_/id/4431321/dru-phillips) draped all over him, giving Seattle a 24-10 lead.",
+            "After looking at times like they might miss the playoffs, the Super Bowl champion Seahawks are hitting their stride.",
+            "\u201cDecember is the most important time of the year,\u201d defensive lineman Byron Murphy said. \u201cIt is not the playoffs but it is playoff football. Every game matters.\u201d",
+            "Injuries",
+            "Giants: None reported.",
+            "Seahawks: Charles suffered a concussion and safety [Ty Okada](http://www.espn.com/nfl/player/_/id/4247808/ty-okada) injured a knee.",
+            "Up next",
+            "Giants: Host Cleveland next Sunday.",
+            "Seahawks: At Philadelphia on Saturday.",
+            "\\------",
+            "[See AP\u2019s full NFL coverage here](https://apnews.com/hub/nfl)"
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The receiving table records Likely's seven catches, 66 yards and a touchdown; the recap identifies Likely as the receiver of New York's scoring pass.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac413167-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "24 100 4.2 28 0 Total 30 136 4.5 47 0 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "J.McCarthy 166 1 30 17 6/47 1 69.6 S.Darnold 234 5 18 14 2/12 0 158.3 **89** 32",
+            "J.Winston 0 0 1 0 0/0 1 0.0 J.Milroe 0 0 1 0 0/0 0 39.6 0 0",
+            "19 234 5 14 2/12 0 154.4 17 166 1 31 6/47 2 54.0 Total Total 89 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "I.Likely 66 9.4 1 7 12 J.Smith-Njigba 171 24.4 3 7 9 **89 19**",
+            "M.Nabers 66 9.4 0 7 9 Z.Charbonnet 24 12.0 1 2 2 18 32",
+            "X.Gipson 20 20.0 0 1 1 R.Shaheed 17 8.5 0 2 2 9 20",
+            "T.Tracy 7 7.0 0 1 1 A.Barner 10 10.0 0 1 2 10 7",
+            "C.Skattebo 7 7.0 0 1 1 E.Saubert 10 10.0 0 1 1 10 7",
+            "M.Fields 0 0.0 0 0 4 C.Kupp 2 2.0 1 1 1 **2** 0",
+            "T.Fidone 0 0.0 0 0 1 E.Wilson 0 0.0 0 0 1 0 0",
+            "D.Mooney 0 0.0 0 0 1 N.Kallerup 0 0.0 0 0 1 0 0",
+            "17 166 9.8 32 1 Total 30 14 234 16.7 89 5 Total 19",
+            "**Scoring Plays**",
+            "**Regular Defensive Plays Special Teams Misc New York Giants**",
+            "**New York Giants Seattle Seahawks**",
+            "New York Giants Seattle Seahawks",
+            "TIME OF POSSESSION PERIOD SCORES",
+            "7 3 = 10 7 10 = 17",
+            "20:26 9:34",
+            "Giants Seahawks",
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Seahawks Z.Charbonnet 6 yd. pass from S.Darnold (J.Myers kick) (6-29, 2:43) 0 7 1 8:12",
+            "Giants I.Likely 19 yd. pass from J.McCarthy (D.Zvada kick) (10-70, 6:36) 7 7 1 1:36",
+            "Seahawks J.Myers 30 yd. Field Goal (8-37, 3:41) 7 10 2 12:55",
+            "Seahawks C.Kupp 2 yd. pass from S.Darnold (J.Myers kick) (5-20, 1:37) 7 17 2 1:04",
+            "Giants D.Zvada 25 yd. Field Goal (8-60, 1:04) 10 17 2 0:00",
+            "11 7 **TOTAL FIRST DOWNS**",
+            "5 - 4 - 2 1 - 5 - 1 First Downs Rushing-Passing-by Penalty",
+            "4-8-50.0% 2-4-50.0% **THIRD DOWN EFFICIENCY**",
+            "178 99 **TOTAL NET YARDS**",
+            "35 21 Total Offensive Plays",
+            "77 45 **NET YARDS RUSHING**",
+            "101 54 **NET YARDS PASSING**",
+            "117 54 Gross Yards Passing"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The play log records the punt block and recovery at 11:05 in the first quarter; the recap identifies the blocker as Irvin Charles.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873121",
+          "excerpts": [
+            "Blocked Punt",
+            "11:05 - 1st",
+            "J.Stout punt is BLOCKED by I.Charles, Center-B.Mann, RECOVERED by SEA-I.Charles at NYG 32. I.Charles pushed ob at NYG 29 for 3 yards (T.Nubin).",
+            "4th & 15 at NYG 47",
+            "Touchdown",
+            "6 plays, 29 yards, 2:43",
+            "0",
+            "NYG",
+            "7",
+            "SEA",
+            "Incompletion",
+            "10:55 - 1st",
+            "S.Darnold pass incomplete short left to A.Barner.",
+            "1st & 10 at NYG 29",
+            "1-yd Run",
+            "10:52 - 1st",
+            "(Shotgun) Z.Charbonnet up the middle to NYG 28 for 1 yard (M.McFadden; A.Carter).",
+            "2nd & 10 at NYG 29",
+            "10-yd Pass",
+            "10:07 - 1st",
+            "(Shotgun) S.Darnold pass short right to A.Barner to NYG 18 for 10 yards (A.Washington).",
+            "3rd & 9 at NYG 28",
+            "4-yd Run",
+            "9:19 - 1st",
+            "Z.Charbonnet left end to NYG 14 for 4 yards (A.Reese). PENALTY on NYG-B.Jamison-Travis, Defensive Holding, 5 yards, enforced at NYG 14.",
+            "1st & 10 at NYG 18",
+            "3-yd Run",
+            "9:00 - 1st",
+            "Z.Charbonnet right end to NYG 6 for 3 yards (A.Reese).",
+            "1st & Goal at NYG 9",
+            "6-yd Touchdown Pass",
+            "8:12 - 1st",
+            "S.Darnold pass short middle to Z.Charbonnet for 6 yards, TOUCHDOWN. J.Myers extra point is GOOD, Center-J.Bobenmoyer, Holder-M.Dickson."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The play log records Darnold's six-yard touchdown pass to Charbonnet at 8:12 in the first quarter, and the recap supplies their full names.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873121",
+          "excerpts": [
+            "Blocked Punt",
+            "11:05 - 1st",
+            "J.Stout punt is BLOCKED by I.Charles, Center-B.Mann, RECOVERED by SEA-I.Charles at NYG 32. I.Charles pushed ob at NYG 29 for 3 yards (T.Nubin).",
+            "4th & 15 at NYG 47",
+            "Touchdown",
+            "6 plays, 29 yards, 2:43",
+            "0",
+            "NYG",
+            "7",
+            "SEA",
+            "Incompletion",
+            "10:55 - 1st",
+            "S.Darnold pass incomplete short left to A.Barner.",
+            "1st & 10 at NYG 29",
+            "1-yd Run",
+            "10:52 - 1st",
+            "(Shotgun) Z.Charbonnet up the middle to NYG 28 for 1 yard (M.McFadden; A.Carter).",
+            "2nd & 10 at NYG 29",
+            "10-yd Pass",
+            "10:07 - 1st",
+            "(Shotgun) S.Darnold pass short right to A.Barner to NYG 18 for 10 yards (A.Washington).",
+            "3rd & 9 at NYG 28",
+            "4-yd Run",
+            "9:19 - 1st",
+            "Z.Charbonnet left end to NYG 14 for 4 yards (A.Reese). PENALTY on NYG-B.Jamison-Travis, Defensive Holding, 5 yards, enforced at NYG 14.",
+            "1st & 10 at NYG 18",
+            "3-yd Run",
+            "9:00 - 1st",
+            "Z.Charbonnet right end to NYG 6 for 3 yards (A.Reese).",
+            "1st & Goal at NYG 9",
+            "6-yd Touchdown Pass",
+            "8:12 - 1st",
+            "S.Darnold pass short middle to Z.Charbonnet for 6 yards, TOUCHDOWN. J.Myers extra point is GOOD, Center-J.Bobenmoyer, Holder-M.Dickson."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter.",
+            "## New York Giants @ Seattle Seahawks",
+            "* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873121/giants-seahawks)",
+            "* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873121)",
+            "* [Box Score](https://www.espn.com/nfl/boxscore/_/gameId/401873121)",
+            "* [Play-by-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873121)",
+            "* [Team Stats](https://www.espn.com/nfl/matchup/_/gameId/401873121)",
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873121)",
+            "# Jaxon Smith-Njigba catches 3 of Sam Darnold's 5 TD passes as Seahawks rout Giants 38-10",
+            "0:58",
+            "## How the Giants loss to Seahawks affects NFC East battle",
+            "* * *",
+            "By AP",
+            "Updated: Dec 14, 2026, 02:47 am",
+            "Facebook Facebook Messenger Twitter Email",
+            "\u201cAt the end of the day, we didn\u2019t do enough to play, you know, great football against a great football team,\u201d McCarthy said. \u201cIt starts with myself. I need to find better ways to keep the offense moving.\u201d",
+            "The Giants became the fourth team held to 10 points or fewer at Lumen Field this season, joining the Cowboys, Chiefs and Patriots.",
+            "\u201cThis defense, we\u2019re finding our stride, and we don\u2019t care,\u201d Seahawks linebacker [Ernest Jones IV](http://www.espn.com/nfl/player/_/id/4362851/ernest-jones-iv) said. \u201cWhoever steps out there, we our goal is to stop you.\u201d",
+            "Darnold's last TD pass was his longest. On the first play of Seattle\u2019s eighth drive, he [found Smith-Njigba downfield](https://x.com/NFL/status/2132265520187539633) for an 89-yard score, the longest reception of the receiver\u2019s career.",
+            "\u201cRan my favorite route, you know, just throw it up there,\u201d Smith-Njigba said.",
+            "All of Smith-Njigba's touchdowns came in the second half after he had just one reception before halftime. It was his second game this season with at least 150 yards receiving and three TDs, making him the fourth player in NFL history to do that and the first since Jerry Rice in 1986, [according to ESPN](https://x.com/ESPNInsights/status/2132270049583112228) .",
+            "It was the second blowout win in six days for Seattle after Monday night's [36-10 win over Dallas](https://apnews.com/article/cowboys-seahawks-score-94bb96ccc7ed6fd3cd9d8a2a15b6e8e6) . This time, the Seahawks' special teams provided an early spark.",
+            "On the Giants\u2019 opening drive, McCarthy faced third-and-6 when cornerback [Devon Witherspoon](http://www.espn.com/nfl/player/_/id/4575431/devon-witherspoon) bolted through the middle of the offensive line for his third sack of the season.",
+            "\u201cWe play a certain style that nobody wants to play,\u201d Witherspoon said.",
+            "Charles blocked Jordan Stout\u2019s punt and Seattle recovered at the New York 29-yard line. The Seahawks capitalized when Darnold delivered a shovel pass to [Zach Charbonnet](http://www.espn.com/nfl/player/_/id/4426385/zach-charbonnet) for a 6-yard touchdown.",
+            "With the Giants trailing 10-7, [Dominic Zvada](http://www.espn.com/nfl/player/_/id/5082424/dominic-zvada) 's 47-yard field goal attempt missed wide left.",
+            "Shaheed's long kickoff return after the Giants tied the game in the first quarter set up the Seahawks in New York territory, and [Jason Myers](http://www.espn.com/nfl/player/_/id/2473037/jason-myers) kicked a 30-yard field goal.",
+            "With less than three minutes remaining before halftime, Shaheed's punt return set up Seattle at the Giants 20. Four plays later, Darnold\u2019s pass on third-and-goal from the 2 was batted into the air by Giants defensive tackle D.J. Reader, but [Cooper Kupp](http://www.espn.com/nfl/player/_/id/2977187/cooper-kupp) caught it for a touchdown, giving Seattle a 17-7 lead.",
+            "Shaheed finished with 103 return yards.",
+            "\u201cWe saw on film, especially on punts, that they kind of squeeze, and we try to get a lot of boundary returns to the open field, and we were able to pop one,\u201d Shaheed said. \u201cJust staying prepared for those moments.\u201d",
+            "On Seattle\u2019s opening drive of the second half, Darnold completed all four of his passes, three to Smith-Njigba. Darnold placed the ball where only Smith-Njigba could grab it in the end zone with cornerback [Dru Phillips](http://www.espn.com/nfl/player/_/id/4431321/dru-phillips) draped all over him, giving Seattle a 24-10 lead.",
+            "After looking at times like they might miss the playoffs, the Super Bowl champion Seahawks are hitting their stride.",
+            "\u201cDecember is the most important time of the year,\u201d defensive lineman Byron Murphy said. \u201cIt is not the playoffs but it is playoff football. Every game matters.\u201d",
+            "Injuries",
+            "Giants: None reported.",
+            "Seahawks: Charles suffered a concussion and safety [Ty Okada](http://www.espn.com/nfl/player/_/id/4247808/ty-okada) injured a knee.",
+            "Up next",
+            "Giants: Host Cleveland next Sunday.",
+            "Seahawks: At Philadelphia on Saturday.",
+            "\\------",
+            "[See AP\u2019s full NFL coverage here](https://apnews.com/hub/nfl)"
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The second-quarter play log records Darnold's two-yard touchdown pass at 1:04; the recap identifies the receiver as Cooper Kupp.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873121",
+          "excerpts": [
+            "2nd & Goal at NYG 6",
+            "(1:07 - 2nd) Timeout #2 by NYG at 01:07.",
+            "2-yd Touchdown Pass",
+            "1:04 - 2nd",
+            "(Shotgun) S.Darnold pass short right to C.Kupp to NYG 1 for 1 yard (P.Adebo). The Replay Official reviewed the short of the goal line ruling, and the play was REVERSED. (Shotgun) S.Darnold pass short right to C.Kupp for 2 yards, TOUCHDOWN. J.Myers extra point is GOOD, Center-J.Bobenmoyer, Holder-M.Dickson."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter.",
+            "## New York Giants @ Seattle Seahawks",
+            "* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873121/giants-seahawks)",
+            "* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873121)",
+            "* [Box Score](https://www.espn.com/nfl/boxscore/_/gameId/401873121)",
+            "* [Play-by-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873121)",
+            "* [Team Stats](https://www.espn.com/nfl/matchup/_/gameId/401873121)",
+            "* [Videos](https://www.espn.com/nfl/video/_/gameId/401873121)",
+            "# Jaxon Smith-Njigba catches 3 of Sam Darnold's 5 TD passes as Seahawks rout Giants 38-10",
+            "0:58",
+            "## How the Giants loss to Seahawks affects NFC East battle",
+            "* * *",
+            "By AP",
+            "Updated: Dec 14, 2026, 02:47 am",
+            "Facebook Facebook Messenger Twitter Email",
+            "\u201cAt the end of the day, we didn\u2019t do enough to play, you know, great football against a great football team,\u201d McCarthy said. \u201cIt starts with myself. I need to find better ways to keep the offense moving.\u201d",
+            "The Giants became the fourth team held to 10 points or fewer at Lumen Field this season, joining the Cowboys, Chiefs and Patriots.",
+            "\u201cThis defense, we\u2019re finding our stride, and we don\u2019t care,\u201d Seahawks linebacker [Ernest Jones IV](http://www.espn.com/nfl/player/_/id/4362851/ernest-jones-iv) said. \u201cWhoever steps out there, we our goal is to stop you.\u201d",
+            "Darnold's last TD pass was his longest. On the first play of Seattle\u2019s eighth drive, he [found Smith-Njigba downfield](https://x.com/NFL/status/2132265520187539633) for an 89-yard score, the longest reception of the receiver\u2019s career.",
+            "\u201cRan my favorite route, you know, just throw it up there,\u201d Smith-Njigba said.",
+            "All of Smith-Njigba's touchdowns came in the second half after he had just one reception before halftime. It was his second game this season with at least 150 yards receiving and three TDs, making him the fourth player in NFL history to do that and the first since Jerry Rice in 1986, [according to ESPN](https://x.com/ESPNInsights/status/2132270049583112228) .",
+            "It was the second blowout win in six days for Seattle after Monday night's [36-10 win over Dallas](https://apnews.com/article/cowboys-seahawks-score-94bb96ccc7ed6fd3cd9d8a2a15b6e8e6) . This time, the Seahawks' special teams provided an early spark.",
+            "On the Giants\u2019 opening drive, McCarthy faced third-and-6 when cornerback [Devon Witherspoon](http://www.espn.com/nfl/player/_/id/4575431/devon-witherspoon) bolted through the middle of the offensive line for his third sack of the season.",
+            "\u201cWe play a certain style that nobody wants to play,\u201d Witherspoon said.",
+            "Charles blocked Jordan Stout\u2019s punt and Seattle recovered at the New York 29-yard line. The Seahawks capitalized when Darnold delivered a shovel pass to [Zach Charbonnet](http://www.espn.com/nfl/player/_/id/4426385/zach-charbonnet) for a 6-yard touchdown.",
+            "With the Giants trailing 10-7, [Dominic Zvada](http://www.espn.com/nfl/player/_/id/5082424/dominic-zvada) 's 47-yard field goal attempt missed wide left.",
+            "Shaheed's long kickoff return after the Giants tied the game in the first quarter set up the Seahawks in New York territory, and [Jason Myers](http://www.espn.com/nfl/player/_/id/2473037/jason-myers) kicked a 30-yard field goal.",
+            "With less than three minutes remaining before halftime, Shaheed's punt return set up Seattle at the Giants 20. Four plays later, Darnold\u2019s pass on third-and-goal from the 2 was batted into the air by Giants defensive tackle D.J. Reader, but [Cooper Kupp](http://www.espn.com/nfl/player/_/id/2977187/cooper-kupp) caught it for a touchdown, giving Seattle a 17-7 lead.",
+            "Shaheed finished with 103 return yards.",
+            "\u201cWe saw on film, especially on punts, that they kind of squeeze, and we try to get a lot of boundary returns to the open field, and we were able to pop one,\u201d Shaheed said. \u201cJust staying prepared for those moments.\u201d",
+            "On Seattle\u2019s opening drive of the second half, Darnold completed all four of his passes, three to Smith-Njigba. Darnold placed the ball where only Smith-Njigba could grab it in the end zone with cornerback [Dru Phillips](http://www.espn.com/nfl/player/_/id/4431321/dru-phillips) draped all over him, giving Seattle a 24-10 lead.",
+            "After looking at times like they might miss the playoffs, the Super Bowl champion Seahawks are hitting their stride.",
+            "\u201cDecember is the most important time of the year,\u201d defensive lineman Byron Murphy said. \u201cIt is not the playoffs but it is playoff football. Every game matters.\u201d",
+            "Injuries",
+            "Giants: None reported.",
+            "Seahawks: Charles suffered a concussion and safety [Ty Okada](http://www.espn.com/nfl/player/_/id/4247808/ty-okada) injured a knee.",
+            "Up next",
+            "Giants: Host Cleveland next Sunday.",
+            "Seahawks: At Philadelphia on Saturday.",
+            "\\------",
+            "[See AP\u2019s full NFL coverage here](https://apnews.com/hub/nfl)"
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The third-quarter play log gives the 10:00, 11-yard touchdown pass from Darnold to Jaxon Smith-Njigba; the recap gives both full names.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873121",
+          "excerpts": [
+            "2nd & 4 at NYG 12",
+            "11-yd Touchdown Pass",
+            "10:00 - 3rd",
+            "(Shotgun) S.Darnold pass short right to J.Smith-Njigba for 11 yards, TOUCHDOWN. J.Myers extra point is GOOD, Center-J.Bobenmoyer, Holder-M.Dickson."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The fourth-quarter play log gives the 12:45, 89-yard touchdown pass from Darnold to Smith-Njigba, and the recap identifies the players by full name.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873121",
+          "excerpts": [
+            "89-yd Touchdown Pass",
+            "12:45 - 4th",
+            "S.Darnold pass deep left to J.Smith-Njigba for 89 yards, TOUCHDOWN. J.Myers extra point is GOOD, Center-J.Bobenmoyer, Holder-M.Dickson."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The passing statistics include McCarthy's interception and six sacks for 47 yards, and the recap confirms those struggles during his appearance.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac413167-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "24 100 4.2 28 0 Total 30 136 4.5 47 0 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "J.McCarthy 166 1 30 17 6/47 1 69.6 S.Darnold 234 5 18 14 2/12 0 158.3 **89** 32",
+            "J.Winston 0 0 1 0 0/0 1 0.0 J.Milroe 0 0 1 0 0/0 0 39.6 0 0",
+            "19 234 5 14 2/12 0 154.4 17 166 1 31 6/47 2 54.0 Total Total 89 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "I.Likely 66 9.4 1 7 12 J.Smith-Njigba 171 24.4 3 7 9 **89 19**",
+            "M.Nabers 66 9.4 0 7 9 Z.Charbonnet 24 12.0 1 2 2 18 32",
+            "X.Gipson 20 20.0 0 1 1 R.Shaheed 17 8.5 0 2 2 9 20",
+            "T.Tracy 7 7.0 0 1 1 A.Barner 10 10.0 0 1 2 10 7",
+            "C.Skattebo 7 7.0 0 1 1 E.Saubert 10 10.0 0 1 1 10 7",
+            "M.Fields 0 0.0 0 0 4 C.Kupp 2 2.0 1 1 1 **2** 0",
+            "T.Fidone 0 0.0 0 0 1 E.Wilson 0 0.0 0 0 1 0 0",
+            "D.Mooney 0 0.0 0 0 1 N.Kallerup 0 0.0 0 0 1 0 0",
+            "17 166 9.8 32 1 Total 30 14 234 16.7 89 5 Total 19"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The passing table records an interception for Winston, and the recap says his late pass was intercepted in the end zone.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac413167-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "24 100 4.2 28 0 Total 30 136 4.5 47 0 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "J.McCarthy 166 1 30 17 6/47 1 69.6 S.Darnold 234 5 18 14 2/12 0 158.3 **89** 32",
+            "J.Winston 0 0 1 0 0/0 1 0.0 J.Milroe 0 0 1 0 0/0 0 39.6 0 0",
+            "19 234 5 14 2/12 0 154.4 17 166 1 31 6/47 2 54.0 Total Total 89 32",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "I.Likely 66 9.4 1 7 12 J.Smith-Njigba 171 24.4 3 7 9 **89 19**",
+            "M.Nabers 66 9.4 0 7 9 Z.Charbonnet 24 12.0 1 2 2 18 32",
+            "X.Gipson 20 20.0 0 1 1 R.Shaheed 17 8.5 0 2 2 9 20",
+            "T.Tracy 7 7.0 0 1 1 A.Barner 10 10.0 0 1 2 10 7",
+            "C.Skattebo 7 7.0 0 1 1 E.Saubert 10 10.0 0 1 1 10 7",
+            "M.Fields 0 0.0 0 0 4 C.Kupp 2 2.0 1 1 1 **2** 0",
+            "T.Fidone 0 0.0 0 0 1 E.Wilson 0 0.0 0 0 1 0 0",
+            "D.Mooney 0 0.0 0 0 1 N.Kallerup 0 0.0 0 0 1 0 0",
+            "17 166 9.8 32 1 Total 30 14 234 16.7 89 5 Total 19"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873121",
+          "excerpts": [
+            "SEATTLE -- \u2014 [Jaxon Smith-Njigba](http://www.espn.com/nfl/player/_/id/4430878/jaxon-smith-njigba) caught three of [Sam Darnold](http://www.espn.com/nfl/player/_/id/3912547/sam-darnold) 's five touchdown passes, and the [Seattle Seahawks](http://www.espn.com/nfl/team/_/name/sea/seattle-seahawks) rolled to a 38-10 win over the [New York Giants](http://www.espn.com/nfl/team/_/name/nyg/new-york-giants) on Sunday.",
+            "Smith-Njigba finished with seven catches for 171 yards and tied Doug Baldwin\u2019s single-season franchise record with 14 touchdown receptions. His second and third TDs prompted chants of \u201cMVP!\u201d by fans at Lumen Field.",
+            "\u201cThis is like I said, championship football, and put us up against anybody, and that\u2019s how we feel,\u201d Smith-Njigba said. \u201cWe\u2019re going to go out there and win the game. We have that confidence.\u201d",
+            "Darnold completed 14 of 18 passes for 234 yards and had a perfect passer rating of 158.3 for the first time in his career. He did not commit a turnover for a second straight game. His five TD passes matched a Seahawks franchise record and Darnold's career best; he also threw for five scores on Dec. 8, 2024, when he led the [Minnesota Vikings](http://www.espn.com/nfl/team/_/name/min/minnesota-vikings) to a 42-21 victory over the [Atlanta Falcons](http://www.espn.com/nfl/team/_/name/atl/atlanta-falcons) .",
+            "\u201cJust a baller,\u201d Smith-Njigba said. \u201cHe preaches whatever it takes, and he lives by that.\u201d",
+            "The Seahawks (8-5) moved into position for the final NFC wild-card spot after the [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) [lost at San Francisco](https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781) . The Giants (7-5-1) have lost two straight and their lead in the NFC East over Washington [shrank to one game](https://apnews.com/article/giants-nfc-east-playoffs-9fdb68b890919814b4e2d8bc7adfdcdd) .",
+            "[Rashid Shaheed](http://www.espn.com/nfl/player/_/id/4032473/rashid-shaheed) had a 49-yard kickoff return and a 39-yard punt return that set up 10 points for Seattle, and Irvin Charles blocked a punt that led to the Seahawks\u2019 opening touchdown.",
+            "Giants quarterback [J.J. McCarthy](http://www.espn.com/nfl/player/_/id/4433970/jj-mccarthy) matched Seattle\u2019s early touchdown by connecting with tight end [Isaiah Likely](http://www.espn.com/nfl/player/_/id/4361050/isaiah-likely) for a 19-yard score, but New York struggled the rest of the way. McCarthy was sacked six times and threw an interception before he was relieved by [Jameis Winston](http://www.espn.com/nfl/player/_/id/2969939/jameis-winston) , who was picked off in the end zone late in the fourth quarter."
+          ],
+          "title": "Seahawks 38-10 Giants (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "home_record_after",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.2",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0",
+      "tough_day.1"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Who ruled in Seattle? The Seahawks did, beating the Giants 38-10! Irvin Charles blocked and recovered a Giants punt early. Sam Darnold threw 5 touchdown passes, tying a team record. Jaxon Smith-Njigba caught 3, including an 89-yard score. Seattle soared into position for the final NFC wild-card spot. The Giants\u2019 NFC East lead over Washington shrank to 1 game.",
+    "big_words": [
+      {
+        "word": "soared",
+        "definition": "Rose or moved up high.",
+        "example": "Ethan\u2019s kite soared above the trees on his camping trip."
+      }
+    ],
+    "opener": "Start with a short question a fan might ask, then answer it.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1251,
+        "output": 211
+      }
+    ]
+  }
+}

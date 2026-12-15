@@ -1,0 +1,545 @@
+{
+  "run_id": "trun_1714e31eeb204d328cd0a28c49d89959",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 97.7,
+  "input": {
+    "away_team": "San Francisco 49ers",
+    "home_team": "Los Angeles Chargers",
+    "game_date": "2026-12-17",
+    "season": 2026,
+    "week": 15
+  },
+  "content": {
+    "game_was_played": false,
+    "away_team": "San Francisco 49ers",
+    "home_team": "Los Angeles Chargers",
+    "away_record": "12-1",
+    "home_record": "2-11",
+    "players_to_watch": [
+      {
+        "name": "Brock Purdy",
+        "team": "San Francisco 49ers",
+        "stat_line": "3,149 passing yards, 29 TD, 5 INT"
+      },
+      {
+        "name": "Christian McCaffrey",
+        "team": "San Francisco 49ers",
+        "stat_line": "787 rushing yards, 11 TD"
+      },
+      {
+        "name": "Justin Herbert",
+        "team": "Los Angeles Chargers",
+        "stat_line": "2,312 passing yards, 11 TD, 14 INT"
+      },
+      {
+        "name": "Omarion Hampton",
+        "team": "Los Angeles Chargers",
+        "stat_line": "764 rushing yards, 6 TD"
+      }
+    ],
+    "matchup_notes": [
+      "San Francisco beat the Rams 27-12 in Week 14, clinching the NFC West and becoming the first team to clinch a playoff berth this season.",
+      "Los Angeles beat the Raiders 41-18 in Week 14; it was Shane Day\u2019s debut as play-caller, and Justin Herbert accounted for four touchdowns.",
+      "The NFL\u2019s Week 15 game-center comparison lists San Francisco first in scoring at 30.5 points per game and the Chargers 31st at 17.8.",
+      "The game is scheduled for Thursday, Dec. 17, at 8:15 p.m. at SoFi Stadium."
+    ],
+    "storyline": "San Francisco has already secured the NFC West and a playoff berth, while still pursuing the NFC\u2019s top seed and first-round bye; the Chargers had already been eliminated from playoff contention."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official Week 15 schedule lists this matchup for December 17, 2026. Because the supplied current date is December 15, the scheduled game has not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "### Thursday Night Football",
+            "* [49ers at Chargers, Thursday, December 17th, 8:15 PM, PRIME](https://www.nfl.com/games/49ers-at-chargers-2026-reg-15)",
+            "  LOCAL",
+            "  San Francisco 49ers Team Logo 49ERS",
+            "  Los Angeles Chargers Team Logo CHARGERS"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game-center listing names the San Francisco 49ers as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-chargers-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "San Francisco 49ers",
+            "SF",
+            "49ERS",
+            "SAN FRANCISCO",
+            "12-1",
+            "12 wins, 1 loss, 0 ties",
+            "Los Angeles Chargers",
+            "LAC",
+            "CHARGERS",
+            "LOS ANGELES",
+            "2-11",
+            "2 wins, 11 losses, 0 ties",
+            "Prime Video network icon"
+          ],
+          "title": "San Francisco 49ers at Los Angeles Chargers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game-center listing names the Los Angeles Chargers as the home team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-chargers-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "San Francisco 49ers",
+            "SF",
+            "49ERS",
+            "SAN FRANCISCO",
+            "12-1",
+            "12 wins, 1 loss, 0 ties",
+            "Los Angeles Chargers",
+            "LAC",
+            "CHARGERS",
+            "LOS ANGELES",
+            "2-11",
+            "2 wins, 11 losses, 0 ties",
+            "Prime Video network icon"
+          ],
+          "title": "San Francisco 49ers at Los Angeles Chargers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record",
+      "reasoning": "The game-center listing gives San Francisco a 12-1 record before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-chargers-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "San Francisco 49ers",
+            "SF",
+            "49ERS",
+            "SAN FRANCISCO",
+            "12-1",
+            "12 wins, 1 loss, 0 ties",
+            "Los Angeles Chargers",
+            "LAC",
+            "CHARGERS",
+            "LOS ANGELES",
+            "2-11",
+            "2 wins, 11 losses, 0 ties",
+            "Prime Video network icon"
+          ],
+          "title": "San Francisco 49ers at Los Angeles Chargers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game-center listing gives Los Angeles a 2-11 record before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-chargers-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "San Francisco 49ers",
+            "SF",
+            "49ERS",
+            "SAN FRANCISCO",
+            "12-1",
+            "12 wins, 1 loss, 0 ties",
+            "Los Angeles Chargers",
+            "LAC",
+            "CHARGERS",
+            "LOS ANGELES",
+            "2-11",
+            "2 wins, 11 losses, 0 ties",
+            "Prime Video network icon"
+          ],
+          "title": "San Francisco 49ers at Los Angeles Chargers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The official game-center team-leader panel supplies season passing and rushing totals for the listed players on both teams. The stats are presented in the 2026 regular-season matchup context.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-chargers-2026-reg-15",
+          "excerpts": [
+            "## TEAM LEADERS",
+            "PASSING",
+            "[B. Purdy 3149 YDS 71.3%CMP 29TD 5INT](https://www.nfl.com/players/brock-purdy/stats)",
+            "[J. Herbert 2312 YDS 62.8%CMP 11TD 14INT](https://www.nfl.com/players/justin-herbert/stats)",
+            "RUSHING",
+            "[C. McCaffrey 787 YDS 171ATT 11TD 4.6AVG](https://www.nfl.com/players/christian-mccaffrey/stats)",
+            "[O. Hampton 764 YDS 192ATT 6TD 4AVG](https://www.nfl.com/players/omarion-hampton/stats)",
+            "RECEIVING",
+            "[G. Kittle 724 YDS 55REC 10TD 13.2AVG](https://www.nfl.com/players/george-kittle/stats)",
+            "[A. McConkey 533 YDS 36REC 4TD 14.8AVG](https://www.nfl.com/players/ladd-mcconkey/stats)"
+          ],
+          "title": "San Francisco 49ers at Los Angeles Chargers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited game recaps report each team\u2019s Week 14 result and the Chargers\u2019 play-calling debut; the matchup page gives the teams\u2019 scoring ranks and averages; the official schedule states the date, kickoff time, and venue.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873120",
+          "excerpts": [
+            "# The 49ers clinch the NFC West with a 27-12 victory over the Rams",
+            "* * *",
+            "By AP",
+            "Updated: Dec 13, 2027, 08:58 pm",
+            "Facebook Facebook Messenger Twitter Email",
+            "SANTA CLARA, Calif. -- \u2014 The [](https://apnews.com/hub/san-francisco-49ers) [San Francisco 49ers](http://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) knocked off their first goals for the season with plenty of time to spare, clinching the NFC West with four weeks remaining. Next up is wrapping up the No. 1 seed and making a long playoff run.",
+            "[Brock Purdy](http://www.espn.com/nfl/player/_/id/4361741/brock-purdy) threw two touchdown passes and the 49ers became the first team to clinch a playoff berth with a 27-12 victory over the [](https://apnews.com/hub/los-angeles-rams) [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) on Sunday.",
+            "\u201cIt comes pretty early in the season, so we have a few games left,\u201d left tackle [Trent Williams](http://www.espn.com/nfl/player/_/id/13241/trent-williams) said. \u201cIt\u2019s sweet to be able to put these shirts and hats on, but it will be short-lived.\u201d",
+            "A season that began with the Rams as the favorites to win the Super Bowl and Seattle as defending Super Bowl champions will go into the postseason with the 49ers (12-1) as NFC West champions and possibly the No. 1 seed.",
+            "San Francisco is off to its best start to a season since 1990 and remains one game ahead of Chicago in the race for the first-round bye in the NFC. The Niners clinched the division with four games remaining in the season for the first time since 2011.",
+            "\u201cIt\u2019s real hard, especially with some real good teams in this division,\u201d coach Kyle Shanahan said. \u201cI\u2019m real proud of the guys for that. It feels good, but it\u2019s definitely not our goal. It\u2019s always nice to do that, though. Guarantee that we\u2019re in there, guarantee that we get to play a game at Levi\u2019s, which is huge. Now, the next goal is to get that bye week.\u201d"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873118",
+          "excerpts": [
+            "# Justin Herbert accounts for 4 TDs as Chargers beat Raiders 41-18 in Shane Day's play-calling debut",
+            "0:43",
+            "## Justin Herbert puts on a show with 4 TDs in Las Vegas",
+            "* * *",
+            "By AP",
+            "Updated: Dec 14, 2026, 01:57 am",
+            "Facebook Facebook Messenger Twitter Email",
+            "LAS VEGAS -- \u2014 Chargers coach Jim Harbaugh deflected questions about whether he should have made Shane Day the play-caller earlier in the season.",
+            "The switch seemed to make all the difference Sunday, when [Los Angeles](https://apnews.com/hub/los-angeles-chargers) looked like a different offense and team.",
+            "[Justin Herbert](http://www.espn.com/nfl/player/_/id/4038941/justin-herbert) passed for 272 yards and accounted for four touchdowns as Los Angeles rolled to a 41-18 victory over the [Las Vegas Raiders](http://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders) .",
+            "The Chargers (2-11) scored touchdowns on their first three drives with Day calling the plays after reaching the end zone just twice in their previous 22 series. Day replaced offensive coordinator Mike McDaniel, [who was fired Monday](https://apnews.com/article/mike-mcdaniel-chargers-fired-9976d3f7e3c60d2ffd28a74badc74e2d?utm--source=copy&utm--medium=share) after just 12 games.",
+            "\u201cShane called a great game,\u201d Harbaugh said. \u201cAll the offensive coaches and players, they really rallied. I saw it during the week \u2014 Wednesday, Thursday was better, Friday was even better. To see that come to fruition in the game was really good.\u201d",
+            "LA's season-high scoring total suggested that perhaps Harbaugh should have made the switch even sooner. The Chargers took a 21-6 halftime lead on Herbert's TD passes of 19 yards to [Ladd McConkey](http://www.espn.com/nfl/player/_/id/4612826/ladd-mcconkey) and [70 yards to](https://x.com/NFL/status/2132226959661007178) [Quentin Johnston](http://www.espn.com/nfl/player/_/id/4429025/quentin-johnston) , with the QB adding a 1-yard sneak for a score. Herbert threw a 17-yard scoring pass to tight end [Oronde Gadsden](http://www.espn.com/nfl/player/_/id/4595342/oronde-gadsden) in the fourth quarter.",
+            "This looked more like the Herbert who shredded NFL defenses in prior seasons and not the player who's been out of rhythm all year. This was his first game passing for three touchdowns since Oct. 23, 2025, against Minnesota, and it was the Chargers' highest-scoring game since they also produced 41 points on Dec. 5, 2021, against Cincinnati.",
+            "When not going to the air, Herbert also made plays with his feet, rushing for a team-high 57 yards.",
+            "Herbert has been successful in the past under Day, making the Pro Bowl in 2021 and 2025 with him as the quarterbacks coach. Day also helped Herbert post his career high in passing yards in 2022.",
+            "Day and Herbert also unlocked something in Johnston, who caught five passes for 136 yards. He entered the game with 18 receptions for 316 yards and a TD.",
+            "\u201c(Day has) put the work in and he gave us a good game plan,\u201d Herbert said. \u201cWe went out there and executed it and made the plays that we needed to. It was really good to see us converting so many third downs and staying on the field, and that\u2019s always going to lead to an efficient offensive day.\u201d",
+            "Los Angeles was 10 of 13 on third down, setting the tone on the first drive, when the Chargers converted a pair on the way to a touchdown.",
+            "The Chargers' defense also made [Fernando Mendoza](http://www.espn.com/nfl/player/_/id/4837248/fernando-mendoza) and the Raiders' offense look out of sorts, especially in the red zone. Mendoza, the No. 1 overall pick in this year's NFL draft, completed 17 of 33 passes for 211 yards. He was sacked five times, upping his total 22 in four starts.",
+            "\u201cThere were a couple of times today I was able to throw the ball away, which is better than in previous weeks,\u201d Mendoza said. \u201cThe offensive line's blocking great, and I've got to get the ball out quicker. You can't have the sack total. It's really tough to have that and win the football game.\u201d"
+          ],
+          "title": "Chargers 41-18 Raiders (Dec 13, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/games/49ers-at-chargers-2026-reg-15",
+          "excerpts": [
+            "San Francisco 49ers, POINTS PER GAME, 30.5, ranked 1st.",
+            "30.5",
+            "1ST",
+            "POINTS PER GAME",
+            "Los Angeles Chargers, POINTS PER GAME, 17.8, ranked 31st.",
+            "17.8",
+            "31ST",
+            "San Francisco 49ers, YARDS PER GAME, 389, ranked 2nd.",
+            "389",
+            "2ND",
+            "YARDS PER GAME",
+            "Los Angeles Chargers, YARDS PER GAME, 292.8, ranked 29th.",
+            "292.8",
+            "29TH"
+          ],
+          "title": "San Francisco 49ers at Los Angeles Chargers 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "### Thursday Night Football",
+            "* [49ers at Chargers, Thursday, December 17th, 8:15 PM, PRIME](https://www.nfl.com/games/49ers-at-chargers-2026-reg-15)",
+            "  LOCAL",
+            "  San Francisco 49ers Team Logo 49ERS",
+            "  Los Angeles Chargers Team Logo CHARGERS"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The 49ers recap says the team clinched its division and playoff place and describes its remaining pursuit of the NFC top seed and bye. The season analysis reports that Los Angeles had already been eliminated from playoff contention.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873120",
+          "excerpts": [
+            "# The 49ers clinch the NFC West with a 27-12 victory over the Rams",
+            "* * *",
+            "By AP",
+            "Updated: Dec 13, 2027, 08:58 pm",
+            "Facebook Facebook Messenger Twitter Email",
+            "SANTA CLARA, Calif. -- \u2014 The [](https://apnews.com/hub/san-francisco-49ers) [San Francisco 49ers](http://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) knocked off their first goals for the season with plenty of time to spare, clinching the NFC West with four weeks remaining. Next up is wrapping up the No. 1 seed and making a long playoff run.",
+            "[Brock Purdy](http://www.espn.com/nfl/player/_/id/4361741/brock-purdy) threw two touchdown passes and the 49ers became the first team to clinch a playoff berth with a 27-12 victory over the [](https://apnews.com/hub/los-angeles-rams) [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) on Sunday.",
+            "\u201cIt comes pretty early in the season, so we have a few games left,\u201d left tackle [Trent Williams](http://www.espn.com/nfl/player/_/id/13241/trent-williams) said. \u201cIt\u2019s sweet to be able to put these shirts and hats on, but it will be short-lived.\u201d",
+            "A season that began with the Rams as the favorites to win the Super Bowl and Seattle as defending Super Bowl champions will go into the postseason with the 49ers (12-1) as NFC West champions and possibly the No. 1 seed.",
+            "San Francisco is off to its best start to a season since 1990 and remains one game ahead of Chicago in the race for the first-round bye in the NFC. The Niners clinched the division with four games remaining in the season for the first time since 2011.",
+            "\u201cIt\u2019s real hard, especially with some real good teams in this division,\u201d coach Kyle Shanahan said. \u201cI\u2019m real proud of the guys for that. It feels good, but it\u2019s definitely not our goal. It\u2019s always nice to do that, though. Guarantee that we\u2019re in there, guarantee that we get to play a game at Levi\u2019s, which is huge. Now, the next goal is to get that bye week.\u201d"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50715453/nfl-power-rankings-week-14-x-factors-final-stretch",
+          "excerpts": [
+            "After an exciting [Week 13 slate](https://www.espn.com/nfl/schedule) , there are only five weeks left in the regular season. At this point, the Chargers, Dolphins and Titans have already been eliminated from playoff contention. Meanwhile, the 49ers and Bills are the front-runners for the No."
+          ],
+          "title": "2026 NFL Power Rankings: How 32 teams stack up for Week 14 - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The game-center leader panel identifies Brock Purdy as San Francisco\u2019s passing leader and lists his passing yards, touchdowns, and interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-chargers-2026-reg-15",
+          "excerpts": [
+            "## TEAM LEADERS",
+            "PASSING",
+            "[B. Purdy 3149 YDS 71.3%CMP 29TD 5INT](https://www.nfl.com/players/brock-purdy/stats)",
+            "[J. Herbert 2312 YDS 62.8%CMP 11TD 14INT](https://www.nfl.com/players/justin-herbert/stats)",
+            "RUSHING",
+            "[C. McCaffrey 787 YDS 171ATT 11TD 4.6AVG](https://www.nfl.com/players/christian-mccaffrey/stats)",
+            "[O. Hampton 764 YDS 192ATT 6TD 4AVG](https://www.nfl.com/players/omarion-hampton/stats)",
+            "RECEIVING",
+            "[G. Kittle 724 YDS 55REC 10TD 13.2AVG](https://www.nfl.com/players/george-kittle/stats)",
+            "[A. McConkey 533 YDS 36REC 4TD 14.8AVG](https://www.nfl.com/players/ladd-mcconkey/stats)"
+          ],
+          "title": "San Francisco 49ers at Los Angeles Chargers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The game-center leader panel identifies Christian McCaffrey as San Francisco\u2019s rushing leader and lists his rushing yards and touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-chargers-2026-reg-15",
+          "excerpts": [
+            "## TEAM LEADERS",
+            "PASSING",
+            "[B. Purdy 3149 YDS 71.3%CMP 29TD 5INT](https://www.nfl.com/players/brock-purdy/stats)",
+            "[J. Herbert 2312 YDS 62.8%CMP 11TD 14INT](https://www.nfl.com/players/justin-herbert/stats)",
+            "RUSHING",
+            "[C. McCaffrey 787 YDS 171ATT 11TD 4.6AVG](https://www.nfl.com/players/christian-mccaffrey/stats)",
+            "[O. Hampton 764 YDS 192ATT 6TD 4AVG](https://www.nfl.com/players/omarion-hampton/stats)",
+            "RECEIVING",
+            "[G. Kittle 724 YDS 55REC 10TD 13.2AVG](https://www.nfl.com/players/george-kittle/stats)",
+            "[A. McConkey 533 YDS 36REC 4TD 14.8AVG](https://www.nfl.com/players/ladd-mcconkey/stats)"
+          ],
+          "title": "San Francisco 49ers at Los Angeles Chargers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "The game-center leader panel identifies Justin Herbert as Los Angeles\u2019s passing leader and lists his passing yards, touchdowns, and interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-chargers-2026-reg-15",
+          "excerpts": [
+            "## TEAM LEADERS",
+            "PASSING",
+            "[B. Purdy 3149 YDS 71.3%CMP 29TD 5INT](https://www.nfl.com/players/brock-purdy/stats)",
+            "[J. Herbert 2312 YDS 62.8%CMP 11TD 14INT](https://www.nfl.com/players/justin-herbert/stats)",
+            "RUSHING",
+            "[C. McCaffrey 787 YDS 171ATT 11TD 4.6AVG](https://www.nfl.com/players/christian-mccaffrey/stats)",
+            "[O. Hampton 764 YDS 192ATT 6TD 4AVG](https://www.nfl.com/players/omarion-hampton/stats)",
+            "RECEIVING",
+            "[G. Kittle 724 YDS 55REC 10TD 13.2AVG](https://www.nfl.com/players/george-kittle/stats)",
+            "[A. McConkey 533 YDS 36REC 4TD 14.8AVG](https://www.nfl.com/players/ladd-mcconkey/stats)"
+          ],
+          "title": "San Francisco 49ers at Los Angeles Chargers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.3",
+      "reasoning": "The game-center leader panel identifies Omarion Hampton as Los Angeles\u2019s rushing leader and lists his rushing yards and touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-chargers-2026-reg-15",
+          "excerpts": [
+            "## TEAM LEADERS",
+            "PASSING",
+            "[B. Purdy 3149 YDS 71.3%CMP 29TD 5INT](https://www.nfl.com/players/brock-purdy/stats)",
+            "[J. Herbert 2312 YDS 62.8%CMP 11TD 14INT](https://www.nfl.com/players/justin-herbert/stats)",
+            "RUSHING",
+            "[C. McCaffrey 787 YDS 171ATT 11TD 4.6AVG](https://www.nfl.com/players/christian-mccaffrey/stats)",
+            "[O. Hampton 764 YDS 192ATT 6TD 4AVG](https://www.nfl.com/players/omarion-hampton/stats)",
+            "RECEIVING",
+            "[G. Kittle 724 YDS 55REC 10TD 13.2AVG](https://www.nfl.com/players/george-kittle/stats)",
+            "[A. McConkey 533 YDS 36REC 4TD 14.8AVG](https://www.nfl.com/players/ladd-mcconkey/stats)"
+          ],
+          "title": "San Francisco 49ers at Los Angeles Chargers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The 49ers recap states the 27-12 Week 14 win and that it clinched the NFC West and the first playoff berth.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873120",
+          "excerpts": [
+            "# The 49ers clinch the NFC West with a 27-12 victory over the Rams",
+            "* * *",
+            "By AP",
+            "Updated: Dec 13, 2027, 08:58 pm",
+            "Facebook Facebook Messenger Twitter Email",
+            "SANTA CLARA, Calif. -- \u2014 The [](https://apnews.com/hub/san-francisco-49ers) [San Francisco 49ers](http://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) knocked off their first goals for the season with plenty of time to spare, clinching the NFC West with four weeks remaining. Next up is wrapping up the No. 1 seed and making a long playoff run.",
+            "[Brock Purdy](http://www.espn.com/nfl/player/_/id/4361741/brock-purdy) threw two touchdown passes and the 49ers became the first team to clinch a playoff berth with a 27-12 victory over the [](https://apnews.com/hub/los-angeles-rams) [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) on Sunday.",
+            "\u201cIt comes pretty early in the season, so we have a few games left,\u201d left tackle [Trent Williams](http://www.espn.com/nfl/player/_/id/13241/trent-williams) said. \u201cIt\u2019s sweet to be able to put these shirts and hats on, but it will be short-lived.\u201d",
+            "A season that began with the Rams as the favorites to win the Super Bowl and Seattle as defending Super Bowl champions will go into the postseason with the 49ers (12-1) as NFC West champions and possibly the No. 1 seed.",
+            "San Francisco is off to its best start to a season since 1990 and remains one game ahead of Chicago in the race for the first-round bye in the NFC. The Niners clinched the division with four games remaining in the season for the first time since 2011.",
+            "\u201cIt\u2019s real hard, especially with some real good teams in this division,\u201d coach Kyle Shanahan said. \u201cI\u2019m real proud of the guys for that. It feels good, but it\u2019s definitely not our goal. It\u2019s always nice to do that, though. Guarantee that we\u2019re in there, guarantee that we get to play a game at Levi\u2019s, which is huge. Now, the next goal is to get that bye week.\u201d"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Chargers recap states the 41-18 Week 14 win, identifies it as Shane Day\u2019s play-calling debut, and reports that Herbert accounted for four touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873118",
+          "excerpts": [
+            "# Justin Herbert accounts for 4 TDs as Chargers beat Raiders 41-18 in Shane Day's play-calling debut",
+            "0:43",
+            "## Justin Herbert puts on a show with 4 TDs in Las Vegas",
+            "* * *",
+            "By AP",
+            "Updated: Dec 14, 2026, 01:57 am",
+            "Facebook Facebook Messenger Twitter Email",
+            "LAS VEGAS -- \u2014 Chargers coach Jim Harbaugh deflected questions about whether he should have made Shane Day the play-caller earlier in the season.",
+            "The switch seemed to make all the difference Sunday, when [Los Angeles](https://apnews.com/hub/los-angeles-chargers) looked like a different offense and team.",
+            "[Justin Herbert](http://www.espn.com/nfl/player/_/id/4038941/justin-herbert) passed for 272 yards and accounted for four touchdowns as Los Angeles rolled to a 41-18 victory over the [Las Vegas Raiders](http://www.espn.com/nfl/team/_/name/lv/las-vegas-raiders) .",
+            "The Chargers (2-11) scored touchdowns on their first three drives with Day calling the plays after reaching the end zone just twice in their previous 22 series. Day replaced offensive coordinator Mike McDaniel, [who was fired Monday](https://apnews.com/article/mike-mcdaniel-chargers-fired-9976d3f7e3c60d2ffd28a74badc74e2d?utm--source=copy&utm--medium=share) after just 12 games.",
+            "\u201cShane called a great game,\u201d Harbaugh said. \u201cAll the offensive coaches and players, they really rallied. I saw it during the week \u2014 Wednesday, Thursday was better, Friday was even better. To see that come to fruition in the game was really good.\u201d",
+            "LA's season-high scoring total suggested that perhaps Harbaugh should have made the switch even sooner. The Chargers took a 21-6 halftime lead on Herbert's TD passes of 19 yards to [Ladd McConkey](http://www.espn.com/nfl/player/_/id/4612826/ladd-mcconkey) and [70 yards to](https://x.com/NFL/status/2132226959661007178) [Quentin Johnston](http://www.espn.com/nfl/player/_/id/4429025/quentin-johnston) , with the QB adding a 1-yard sneak for a score. Herbert threw a 17-yard scoring pass to tight end [Oronde Gadsden](http://www.espn.com/nfl/player/_/id/4595342/oronde-gadsden) in the fourth quarter.",
+            "This looked more like the Herbert who shredded NFL defenses in prior seasons and not the player who's been out of rhythm all year. This was his first game passing for three touchdowns since Oct. 23, 2025, against Minnesota, and it was the Chargers' highest-scoring game since they also produced 41 points on Dec. 5, 2021, against Cincinnati.",
+            "When not going to the air, Herbert also made plays with his feet, rushing for a team-high 57 yards.",
+            "Herbert has been successful in the past under Day, making the Pro Bowl in 2021 and 2025 with him as the quarterbacks coach. Day also helped Herbert post his career high in passing yards in 2022.",
+            "Day and Herbert also unlocked something in Johnston, who caught five passes for 136 yards. He entered the game with 18 receptions for 316 yards and a TD.",
+            "\u201c(Day has) put the work in and he gave us a good game plan,\u201d Herbert said. \u201cWe went out there and executed it and made the plays that we needed to. It was really good to see us converting so many third downs and staying on the field, and that\u2019s always going to lead to an efficient offensive day.\u201d",
+            "Los Angeles was 10 of 13 on third down, setting the tone on the first drive, when the Chargers converted a pair on the way to a touchdown.",
+            "The Chargers' defense also made [Fernando Mendoza](http://www.espn.com/nfl/player/_/id/4837248/fernando-mendoza) and the Raiders' offense look out of sorts, especially in the red zone. Mendoza, the No. 1 overall pick in this year's NFL draft, completed 17 of 33 passes for 211 yards. He was sacked five times, upping his total 22 in four starts.",
+            "\u201cThere were a couple of times today I was able to throw the ball away, which is better than in previous weeks,\u201d Mendoza said. \u201cThe offensive line's blocking great, and I've got to get the ball out quicker. You can't have the sack total. It's really tough to have that and win the football game.\u201d"
+          ],
+          "title": "Chargers 41-18 Raiders (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The NFL matchup comparison gives San Francisco\u2019s 30.5 points per game and first-place rank, and Los Angeles\u2019s 17.8 points per game and 31st-place rank.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/49ers-at-chargers-2026-reg-15",
+          "excerpts": [
+            "San Francisco 49ers, POINTS PER GAME, 30.5, ranked 1st.",
+            "30.5",
+            "1ST",
+            "POINTS PER GAME",
+            "Los Angeles Chargers, POINTS PER GAME, 17.8, ranked 31st.",
+            "17.8",
+            "31ST",
+            "San Francisco 49ers, YARDS PER GAME, 389, ranked 2nd.",
+            "389",
+            "2ND",
+            "YARDS PER GAME",
+            "Los Angeles Chargers, YARDS PER GAME, 292.8, ranked 29th.",
+            "292.8",
+            "29TH"
+          ],
+          "title": "San Francisco 49ers at Los Angeles Chargers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The official Week 15 schedule lists the Thursday date, kickoff time, teams, and venue.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "### Thursday Night Football",
+            "* [49ers at Chargers, Thursday, December 17th, 8:15 PM, PRIME](https://www.nfl.com/games/49ers-at-chargers-2026-reg-15)",
+            "  LOCAL",
+            "  San Francisco 49ers Team Logo 49ERS",
+            "  Los Angeles Chargers Team Logo CHARGERS"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "game_was_played",
+      "matchup_notes",
+      "matchup_notes.0",
+      "matchup_notes.1",
+      "matchup_notes.2",
+      "matchup_notes.3",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "players_to_watch.2",
+      "players_to_watch.3",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Brock Purdy has 3,149 passing yards and 29 TDs this season! His 12-1 San Francisco 49ers play the 2-11 Los Angeles Chargers in Los Angeles on Thursday. San Francisco is eager to grab the NFC\u2019s top seed. Chargers QB Justin Herbert has 2,312 passing yards and 11 TDs. The 49ers score 30.5 points per game.",
+    "big_words": [
+      {
+        "word": "eager",
+        "definition": "Excited and ready for something.",
+        "example": "Ava was eager to open her birthday gifts."
+      }
+    ],
+    "opener": "Start with the star player to watch and his numbers this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1161,
+        "output": 182
+      }
+    ]
+  }
+}

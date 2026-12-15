@@ -1,0 +1,313 @@
+{
+  "run_id": "trun_1714e31eeb204d328b341db0a362fed6",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 64.7,
+  "input": {
+    "away_team": "Indianapolis Colts",
+    "home_team": "Tennessee Titans",
+    "game_date": "2026-12-20",
+    "season": 2026,
+    "week": 15
+  },
+  "content": {
+    "game_was_played": false,
+    "away_team": "Indianapolis Colts",
+    "home_team": "Tennessee Titans",
+    "away_record": "4-9",
+    "home_record": "2-11",
+    "players_to_watch": [
+      {
+        "name": "Jonathan Taylor",
+        "team": "Indianapolis Colts",
+        "stat_line": "1,000 rushing yards, 10 TD"
+      },
+      {
+        "name": "Cam Ward",
+        "team": "Tennessee Titans",
+        "stat_line": "2,756 passing yards, 15 TD"
+      },
+      {
+        "name": "Tony Pollard",
+        "team": "Tennessee Titans",
+        "stat_line": "980 rushing yards, 7 TD"
+      }
+    ],
+    "matchup_notes": [
+      "The Colts shut out the Eagles 27-0 in Week 14.",
+      "The Titans lost 31-24 to the Lions in Week 14.",
+      "After Week 14, Indianapolis was 4-9 and Tennessee was 2-11 in the AFC South.",
+      "Tennessee won the teams\u2019 first meeting this season, 26-20, on October 18."
+    ],
+    "storyline": "This is a late-season AFC South rematch: Tennessee won the first meeting 26-20, and Indianapolis enters at 4-9 while Tennessee is 2-11."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists Indianapolis at Tennessee on Sunday, December 20. Since the game date is still ahead, the matchup has not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/indianapolis-colts",
+          "excerpts": [
+            "[Colts at Titans, Sunday, December 20th, 1:00 PM, CBS](https://www.nfl.com/games/colts-at-titans-2026-reg-15) LOCAL Indianapolis Colts Team Logo COLTS Tennessee Titans Team Logo TITANS"
+          ],
+          "title": "NFL 2026 Indianapolis Colts Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The scheduled Week 15 matchup identifies Indianapolis as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/indianapolis-colts",
+          "excerpts": [
+            "[Colts at Titans, Sunday, December 20th, 1:00 PM, CBS](https://www.nfl.com/games/colts-at-titans-2026-reg-15) LOCAL Indianapolis Colts Team Logo COLTS"
+          ],
+          "title": "NFL 2026 Indianapolis Colts Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The schedule identifies Tennessee as the home team for this matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/indianapolis-colts",
+          "excerpts": [
+            "[Colts at Titans, Sunday, December 20th, 1:00 PM, CBS](https://www.nfl.com/games/colts-at-titans-2026-reg-15) LOCAL Indianapolis Colts Team Logo COLTS Tennessee Titans Team Logo TITANS"
+          ],
+          "title": "NFL 2026 Indianapolis Colts Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record",
+      "reasoning": "The current AFC South standings show Indianapolis with four wins and nine losses before the scheduled game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "Indianapolis Colts Colts](https://www.nfl.com/teams/indianapolis-colts/) |4 |9 |0"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The current AFC South standings show Tennessee with two wins and eleven losses before the scheduled game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "Tennessee Titans Titans](https://www.nfl.com/teams/tennessee-titans/) |2 |11 |0"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The current player leader summaries identify Taylor and Pollard as the rushing leaders, with their rushing yardage and touchdowns, and Ward as Tennessee\u2019s passing leader with his passing yards and touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts",
+          "excerpts": [
+            "Daniel Jones QB #6 1,974 TD 7 QBR 29\\.6](https://www.espn.com/nfl/player/_/id/3917792/daniel-jones) [## Rushing Yards headshot fallback image ### Jonathan Taylor RB #28 1,000 CAR 240 TD 10"
+          ],
+          "title": "Indianapolis Colts Scores, Stats and Highlights - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/ten/tennessee-titans",
+          "excerpts": [
+            "[## Passing Yards headshot fallback image ### Cam Ward QB #1 2,756 TD 15 QBR 62\\.3](https://www.espn.com/nfl/player/_/id/4688380/cam-ward) [## Rushing Yards Tony Pollard ### Tony Pollard RB #20 980 CAR 238 TD 7](https://www.espn.com/nfl/player/_/id/3916148/tony-pollard)"
+          ],
+          "title": "Tennessee Titans Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The results list shows Indianapolis defeated Philadelphia 27-0 and Tennessee lost to Detroit 31-24 in Week 14. The standings list their current 4-9 and 2-11 records, and the schedule reports Tennessee\u2019s 26-20 win over Indianapolis on October 18.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Detroit Lions 31, Tennessee Titans 24 Chicago Bears 29, Miami Dolphins 23 Denver Broncos 24, New York Jets 22 Indianapolis Colts 27. Philadelphia Eagles 0"
+          ],
+          "title": "2026 NFL season, Week 14: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "Indianapolis Colts Colts](https://www.nfl.com/teams/indianapolis-colts/) |4 |9 |0 |0\\.308 |268 |331 |\\-63 |2 - 4 - 0 |2 - 5 - 0 |1 - 3 - 0 |0\\.250 |2 - 6 - 0 |0\\.250 |2 - 3 - 0 |1W |2 - 3 - 0 | |[Tennessee Titans Titans"
+          ],
+          "title": "2026 NFL Division Standings"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/indianapolis-colts",
+          "excerpts": [
+            "[Titans 26, Colts 20, FINAL, Sunday, October 18th](https://www.nfl.com/games/titans-at-colts-2026-reg-6)"
+          ],
+          "title": "NFL 2026 Indianapolis Colts Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The first meeting this season ended in a Tennessee win, while the current standings give Indianapolis a 4-9 record and Tennessee a 2-11 record, establishing the context for the divisional rematch.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/indianapolis-colts",
+          "excerpts": [
+            "Titans 26, Colts 20, FINAL, Sunday, October 18th"
+          ],
+          "title": "NFL 2026 Indianapolis Colts Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "Indianapolis Colts Colts](https://www.nfl.com/teams/indianapolis-colts/) |4 |9 |0 |0\\.308 |268 |331 |\\-63 |2 - 4 - 0 |2 - 5 - 0 |1 - 3 - 0 |0\\.250 |2 - 6 - 0 |0\\.250 |2 - 3 - 0 |1W |2 - 3 - 0 | |[Tennessee Titans Titans"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The player leader summary names Jonathan Taylor as the Colts rushing leader and reports 1,000 rushing yards and 10 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/ind/indianapolis-colts",
+          "excerpts": [
+            "Daniel Jones QB #6 1,974 TD 7 QBR 29\\.6](https://www.espn.com/nfl/player/_/id/3917792/daniel-jones) [## Rushing Yards headshot fallback image ### Jonathan Taylor RB #28 1,000 CAR 240 TD 10"
+          ],
+          "title": "Indianapolis Colts Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The Titans leader summary lists Cam Ward with 2,756 passing yards and 15 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/ten/tennessee-titans",
+          "excerpts": [
+            "[## Passing Yards headshot fallback image ### Cam Ward QB #1 2,756 TD 15 QBR 62\\.3](https://www.espn.com/nfl/player/_/id/4688380/cam-ward) [## Rushing Yards Tony Pollard ### Tony Pollard RB #20 980 CAR 238 TD 7](https://www.espn.com/nfl/player/_/id/3916148/tony-pollard)"
+          ],
+          "title": "Tennessee Titans Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "The Titans leader summary lists Tony Pollard with 980 rushing yards and seven touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/team/_/name/ten/tennessee-titans",
+          "excerpts": [
+            "[## Passing Yards headshot fallback image ### Cam Ward QB #1 2,756 TD 15 QBR 62\\.3](https://www.espn.com/nfl/player/_/id/4688380/cam-ward) [## Rushing Yards Tony Pollard ### Tony Pollard RB #20 980 CAR 238 TD 7](https://www.espn.com/nfl/player/_/id/3916148/tony-pollard)"
+          ],
+          "title": "Tennessee Titans Scores, Stats and Highlights - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Week 14 results list records the Colts\u2019 27-0 win over Philadelphia.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Indianapolis Colts 27. Philadelphia Eagles 0"
+          ],
+          "title": "2026 NFL season, Week 14: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Week 14 results list records Tennessee\u2019s 31-24 loss to Detroit.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Detroit Lions 31, Tennessee Titans 24"
+          ],
+          "title": "2026 NFL season, Week 14: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The AFC South standings list Indianapolis at 4-9 and Tennessee at 2-11.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "Indianapolis Colts Colts](https://www.nfl.com/teams/indianapolis-colts/) |4 |9 |0 |0\\.308 |268 |331 |\\-63 |2 - 4 - 0 |2 - 5 - 0 |1 - 3 - 0 |0\\.250 |2 - 6 - 0 |0\\.250 |2 - 3 - 0 |1W |2 - 3 - 0 | |[Tennessee Titans Titans"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The schedule records Tennessee\u2019s 26-20 final win over Indianapolis on October 18.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/indianapolis-colts",
+          "excerpts": [
+            "[Titans 26, Colts 20, FINAL, Sunday, October 18th](https://www.nfl.com/games/titans-at-colts-2026-reg-6)"
+          ],
+          "title": "NFL 2026 Indianapolis Colts Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "players_to_watch.2"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "On Sunday, Dec 20, the Colts visit the Titans in Tennessee. The Colts are 4-9, and the Titans are 2-11. This AFC South rematch could be thrilling: Tennessee won the first game 26-20! Colts back Jonathan Taylor has 1,000 rushing yards and 10 TDs. Can Titans QB Cam Ward add to his 15 passing TDs?",
+    "big_words": [
+      {
+        "word": "thrilling",
+        "definition": "Very exciting",
+        "example": "Zoe made a thrilling first sale at her lemonade stand."
+      }
+    ],
+    "opener": "Start by setting the scene: where the game is and when.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1052,
+        "output": 260
+      }
+    ]
+  }
+}

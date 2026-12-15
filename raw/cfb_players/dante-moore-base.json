@@ -1,0 +1,108 @@
+{
+  "run_id": "trun_1d63cf7e4268416e907e04379d1bc925",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 51.7,
+  "input": {
+    "player": "Dante Moore",
+    "team": "Oregon Ducks",
+    "position": "Quarterback",
+    "season": 2026
+  },
+  "content": {
+    "hometown": null,
+    "high_school": null,
+    "fun_facts": [
+      "Dante Moore is a quarterback for the Oregon Ducks.",
+      "Dante Moore completed the main story mode of Grand Theft Auto VI shortly after the game was released on Nov. 19.",
+      "Dante Moore shared his game-completion screen on his Instagram story.",
+      "Dante Moore gave Grand Theft Auto VI a 9/10 in a short review."
+    ]
+  },
+  "basis": [
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited ESPN passages identify Moore as Oregon\u2019s quarterback, report that he completed GTA VI\u2019s main story after its Nov. 19 release, say he showed the completion on Instagram, and include his 9/10 reaction.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50656676/dante-moore-gta-vi-oregon-quarterback",
+          "excerpts": [
+            "[Oregon](https://www.espn.com/college-football/team/_/id/2483/oregon-ducks) quarterback [Dante Moore](https://www.espn.com/college-football/player/_/id/4870921/dante-moore) has had plenty of time on his hands this fall after his college football season with the Ducks ended prematurely due to a concussion suffered [in a game](https://www.espn.com/college-football/story/_/id/50047952/oregon-quarterback-dante-moore-sustains-concussion-hit-usc) against [USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans) .",
+            "Moore revealed on his Instagram story Monday that he had completed the main story mode of the long-awaited video game, which was released Nov. 19 -- no easy feat given GTA VI's complexity.",
+            "Oregon quarterback Dante Moore took to his Instagram story to show off his completion of GTA VI. dantemoore/Instagram",
+            "\"Yikes,\" he wrote. \"9/10.\""
+          ],
+          "title": "Dante Moore beat GTA VI within two weeks of release - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The passage identifies Dante Moore as the Oregon quarterback.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50656676/dante-moore-gta-vi-oregon-quarterback",
+          "excerpts": [
+            "[Oregon](https://www.espn.com/college-football/team/_/id/2483/oregon-ducks) quarterback [Dante Moore](https://www.espn.com/college-football/player/_/id/4870921/dante-moore) has had plenty of time on his hands this fall after his college football season with the Ducks ended prematurely due to a concussion suffered [in a game](https://www.espn.com/college-football/story/_/id/50047952/oregon-quarterback-dante-moore-sustains-concussion-hit-usc) against [USC](https://www.espn.com/college-football/team/_/id/30/usc-trojans) ."
+          ],
+          "title": "Dante Moore beat GTA VI within two weeks of release - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The passage says Moore completed the game\u2019s main story mode and gives the game\u2019s Nov. 19 release date, supporting that he finished it shortly after release.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50656676/dante-moore-gta-vi-oregon-quarterback",
+          "excerpts": [
+            "Moore revealed on his Instagram story Monday that he had completed the main story mode of the long-awaited video game, which was released Nov. 19 -- no easy feat given GTA VI's complexity."
+          ],
+          "title": "Dante Moore beat GTA VI within two weeks of release - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The passage states that Moore used his Instagram story to show his completion of GTA VI.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50656676/dante-moore-gta-vi-oregon-quarterback",
+          "excerpts": [
+            "Oregon quarterback Dante Moore took to his Instagram story to show off his completion of GTA VI. dantemoore/Instagram"
+          ],
+          "title": "Dante Moore beat GTA VI within two weeks of release - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The passage contains Moore\u2019s 9/10 rating.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50656676/dante-moore-gta-vi-oregon-quarterback",
+          "excerpts": [
+            "\"Yikes,\" he wrote. \"9/10.\""
+          ],
+          "title": "Dante Moore beat GTA VI within two weeks of release - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3"
+    ],
+    "off_allowlist_citations": []
+  }
+}

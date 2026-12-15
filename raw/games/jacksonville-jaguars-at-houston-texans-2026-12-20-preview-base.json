@@ -1,0 +1,296 @@
+{
+  "run_id": "trun_1714e31eeb204d32a0a6acdfeca97e46",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 68.7,
+  "input": {
+    "away_team": "Jacksonville Jaguars",
+    "home_team": "Houston Texans",
+    "game_date": "2026-12-20",
+    "season": 2026,
+    "week": 15
+  },
+  "content": {
+    "game_was_played": false,
+    "away_team": "Jacksonville Jaguars",
+    "home_team": "Houston Texans",
+    "away_record": "9-4",
+    "home_record": "5-8",
+    "players_to_watch": [
+      {
+        "name": "Trevor Lawrence",
+        "team": "Jacksonville Jaguars",
+        "stat_line": "3,167 passing yards, 23 TD, 11 INT"
+      },
+      {
+        "name": "C.J. Stroud",
+        "team": "Houston Texans",
+        "stat_line": "3,240 passing yards, 25 TD, 5 INT"
+      }
+    ],
+    "matchup_notes": [
+      "Jacksonville is first in the AFC South at 9-4, while Houston is second at 5-8.",
+      "The Jaguars beat the Steelers 27-9 in Week 14.",
+      "The Texans lost to the Commanders 22-19 in overtime in Week 14.",
+      "J.K. Dobbins made his Jaguars debut against Pittsburgh, rushing for 47 yards on nine carries."
+    ],
+    "storyline": "Jacksonville can clinch its second consecutive AFC South title with a win in Houston; the Jaguars entered the game four games ahead of the Texans in the division."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official Jacksonville schedule lists the Houston game for Sunday, December 20, while the current date is December 15, so the game is still upcoming.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/schedule",
+          "excerpts": [
+            "**WEEK 15** \u00b7 Sun 12/20 \u00b7 1:00 PM EST AT Texans Houston Texans CBS47 \u2022 PARAMOUNT+ 1010XL | 92.5 FM | 99.9 FM Reliant Stadium"
+          ],
+          "title": "Jaguars 2026 Schedule | Jacksonville Jaguars - Jaguars.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The NFL game center identifies Jacksonville as one of the two teams in this Week 15 matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jaguars-at-texans-2026-reg-15",
+          "excerpts": [
+            "Jacksonville Jaguars JAX Jacksonville Jaguars JAGUARS Jacksonville Jaguars JACKSONVILLE JAGUARS 8-4 8 wins, 4 losses, 0 ties"
+          ],
+          "title": "Jacksonville Jaguars at Houston Texans 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The NFL game center identifies Houston as the other team and lists it in the home matchup position.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jaguars-at-texans-2026-reg-15",
+          "excerpts": [
+            "Houston Texans HOU Houston Texans TEXANS Houston Texans HOUSTON TEXANS 5-7 5 wins, 7 losses, 0 ties"
+          ],
+          "title": "Jacksonville Jaguars at Houston Texans 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record",
+      "reasoning": "The NFL standings list Jacksonville with nine wins and four losses in the AFC South before the scheduled game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|AFC SOUTH |W |L |T |PCT |PF |PA |Net Pts |Home |Road |Div |Pct |Conf |Pct |Non-Conf |Strk |Last 5 | ... |[Jacksonville Jaguars Jaguars](https://www.nfl.com/teams/jacksonville-jaguars/) |9 |4 |0 |0\\.692 |360 |223 |137 |6 - 1 - 0 |3 - 3 - 0 |3 - 1 - 0 |0\\.750 |8 - 2 - 0 |0\\.800 |1 - 2 - 0 |1W |3 - 2 - 0 | |[Houston Texans Texans](https://www.nfl.com/teams/houston-texans/) |5 |8 |0"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The NFL standings list Houston with five wins and eight losses in the AFC South before the scheduled game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|AFC SOUTH |W |L |T |PCT |PF |PA |Net Pts |Home |Road |Div |Pct |Conf |Pct |Non-Conf |Strk |Last 5 | ... |[Jacksonville Jaguars Jaguars](https://www.nfl.com/teams/jacksonville-jaguars/) |9 |4 |0 |0\\.692 |360 |223 |137 |6 - 1 - 0 |3 - 3 - 0 |3 - 1 - 0 |0\\.750 |8 - 2 - 0 |0\\.800 |1 - 2 - 0 |1W |3 - 2 - 0 | |[Houston Texans Texans](https://www.nfl.com/teams/houston-texans/) |5 |8 |0"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NFL player-stat records identify Lawrence with Jacksonville and Stroud with Houston and report the passing-yard, touchdown, and interception totals used for each stat line. The figures are treated as season-to-date totals; player-stat reporting can lag a game, so the precise cutoff is a minor uncertainty.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/stats/player-stats/",
+          "excerpts": [
+            "|[Trevor Lawrence](https://www.nfl.com/players/trevor-lawrence/) |3167 |7\\.9 |403 |256 |63\\.5 |23 |11 |95\\.4 |155 |38\\.5 |44 |5 |52 |20 |170 |"
+          ],
+          "title": "NFL 2026 Player Stats | passing Stats | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/c-j-stroud/stats",
+          "excerpts": [
+            "|2026 |Houston Texans |12 |12 |273 |428 |3240 |7\\.6 |25 |5 |27 |164 |101\\.4 |36 |177 |4\\.9 |1 |4 |2 |"
+          ],
+          "title": "C.J. Stroud Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The standings give the division order and records. Week 14 coverage reports Jacksonville\u2019s 27-9 win over Pittsburgh, Houston\u2019s 22-19 overtime loss to Washington, and Dobbins\u2019 47 rushing yards on nine carries in his Jaguars debut.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|AFC SOUTH |W |L |T |PCT |PF |PA |Net Pts |Home |Road |Div |Pct |Conf |Pct |Non-Conf |Strk |Last 5 | ... |[Jacksonville Jaguars Jaguars](https://www.nfl.com/teams/jacksonville-jaguars/) |9 |4 |0 |0\\.692 |360 |223 |137 |6 - 1 - 0 |3 - 3 - 0 |3 - 1 - 0 |0\\.750 |8 - 2 - 0 |0\\.800 |1 - 2 - 0 |1W |3 - 2 - 0 | |[Houston Texans Texans](https://www.nfl.com/teams/houston-texans/) |5 |8 |0"
+          ],
+          "title": "2026 NFL Division Standings"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873123",
+          "excerpts": [
+            "Final | |1 |2 |3 |4 |T | |[Steelers](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) PIT |3 |3 |3 |0 |9 | |[Jaguars](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) JAX |3 |14 |3 |7 |27"
+          ],
+          "title": "Jaguars 27-9 Steelers (Dec 14, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873113/texans-commanders",
+          "excerpts": [
+            "## Jayden Daniels and the Commanders lean on rushing attack to beat the Texans 22-19 in overtime"
+          ],
+          "title": "Commanders 22-19 Texans (Dec 13, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50771972/2026-nfl-week-14-pittsburgh-steelers-jacksonville-jaguars",
+          "excerpts": [
+            "The Jaguars (9-4) did it by rushing for 128 yards against the NFL's top-ranked run defense, including 47 yards by [J.K. Dobbins](https://www.espn.com/nfl/player/_/id/4241985/jk-dobbins) in his Jaguars debut"
+          ],
+          "title": "Jags dominate Steelers, move to brink of AFC South title - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The Jaguars\u2019 Week 14 report explicitly states both the four-game division lead and that beating Houston in Houston would clinch a second consecutive division title.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "The Jaguars (9-4) lead the South by four games over the Houston Texans (5-8). **The Jaguars can clinch their second consecutive division title \u2013 their third in the last five seasons \u2013 with a victory over the Texans in Houston Sunday."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The NFL passing-stat row names Trevor Lawrence and gives the 2026 passing totals used in his stat line.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/stats/player-stats/",
+          "excerpts": [
+            "|[Trevor Lawrence](https://www.nfl.com/players/trevor-lawrence/) |3167 |7\\.9 |403 |256 |63\\.5 |23 |11 |95\\.4 |155 |38\\.5 |44 |5 |52 |20 |170 |"
+          ],
+          "title": "NFL 2026 Player Stats | passing Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The NFL season-stat row identifies C.J. Stroud with Houston and states his passing yards, touchdowns, and interceptions.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/c-j-stroud/stats",
+          "excerpts": [
+            "|2026 |Houston Texans |12 |12 |273 |428 |3240 |7\\.6 |25 |5 |27 |164 |101\\.4 |36 |177 |4\\.9 |1 |4 |2 |"
+          ],
+          "title": "C.J. Stroud Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The NFL standings list Jacksonville at 9-4 and Houston at 5-8 in the AFC South, establishing their positions and records.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|AFC SOUTH |W |L |T |PCT |PF |PA |Net Pts |Home |Road |Div |Pct |Conf |Pct |Non-Conf |Strk |Last 5 | ... |[Jacksonville Jaguars Jaguars](https://www.nfl.com/teams/jacksonville-jaguars/) |9 |4 |0 |0\\.692 |360 |223 |137 |6 - 1 - 0 |3 - 3 - 0 |3 - 1 - 0 |0\\.750 |8 - 2 - 0 |0\\.800 |1 - 2 - 0 |1W |3 - 2 - 0 | |[Houston Texans Texans](https://www.nfl.com/teams/houston-texans/) |5 |8 |0"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The final score table shows Jacksonville beating Pittsburgh 27-9 in Week 14.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873123",
+          "excerpts": [
+            "Final | |1 |2 |3 |4 |T | |[Steelers](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) PIT |3 |3 |3 |0 |9 | |[Jaguars](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) JAX |3 |14 |3 |7 |27"
+          ],
+          "title": "Jaguars 27-9 Steelers (Dec 14, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The Week 14 game recap headline reports the Commanders\u2019 22-19 overtime win over Houston.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873113/texans-commanders",
+          "excerpts": [
+            "## Jayden Daniels and the Commanders lean on rushing attack to beat the Texans 22-19 in overtime"
+          ],
+          "title": "Commanders 22-19 Texans (Dec 13, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The report states that Dobbins ran for 47 yards in his Jaguars debut.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50771972/2026-nfl-week-14-pittsburgh-steelers-jacksonville-jaguars",
+          "excerpts": [
+            "The Jaguars (9-4) did it by rushing for 128 yards against the NFL's top-ranked run defense, including 47 yards by [J.K. Dobbins](https://www.espn.com/nfl/player/_/id/4241985/jk-dobbins) in his Jaguars debut"
+          ],
+          "title": "Jags dominate Steelers, move to brink of AFC South title - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes",
+      "matchup_notes.2",
+      "matchup_notes.3",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "3,240 passing yards belong to C.J. Stroud this season! He also has 25 TDs. His 5-8 Houston Texans host the 9-4 Jacksonville Jaguars in Houston. Jaguars QB Trevor Lawrence has 3,167 passing yards and 23 TDs. The Jaguars can seal their second straight AFC South title with a win!",
+    "big_words": [
+      {
+        "word": "seal",
+        "definition": "To make something final or certain.",
+        "example": "Priya hopes to seal a spot in the talent show by singing her best."
+      }
+    ],
+    "opener": "Start with a striking number from this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1037,
+        "output": 278
+      }
+    ]
+  }
+}

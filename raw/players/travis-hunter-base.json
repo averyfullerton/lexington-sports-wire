@@ -1,0 +1,177 @@
+{
+  "run_id": "trun_415f3f698c1f435ba9adaf632977cf64",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 95.5,
+  "input": {
+    "player": "Travis Hunter",
+    "team": "Jacksonville Jaguars",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "college": "Colorado",
+    "draft": "2025, round 1, pick 2",
+    "fun_facts": [
+      "Travis Hunter grew up in West Palm Beach, Florida, then moved to Suwanee, Georgia, where he attended high school.",
+      "At Collins Hill High School, Travis Hunter tied a state record with 46 career touchdown receptions.",
+      "At Colorado, Travis Hunter played both wide receiver and cornerback, and he won the 2024 Heisman Trophy.",
+      "In 2024, Travis Hunter became the first player to win both the Chuck Bednarik Award for top defender and the Fred Biletnikoff Award for top receiver.",
+      "Travis Hunter enjoys fishing and video games away from football."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The Jaguars player profile identifies Colorado as Travis Hunter\u2019s college, which supports Colorado as the last college listed for him.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/team/players-roster/travis-hunter",
+          "excerpts": [
+            "**College:** Colorado"
+          ],
+          "title": "Travis Hunter"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The Jaguars profile states that Travis Hunter was drafted by Jacksonville in the first round, second overall, in the 2025 draft.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/team/players-roster/travis-hunter",
+          "excerpts": [
+            "* Originally drafted by Jacksonville in the first round (second overall) of the 2025 draft"
+          ],
+          "title": "Travis Hunter"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited accounts report Travis Hunter\u2019s childhood locations, his high-school receiving-touchdown record, his two-way college role and Heisman win, his distinction of winning the top receiver and defender awards in the same year, and his interests in fishing and video games.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/41013483/colorado-travis-hunter-deion-sanders-encore",
+          "excerpts": [
+            "Hunter grew up in West Palm Beach, Florida, before moving to Suwanee, Georgia, where he attended high school. His lifestyle stems from an environment he describes as \"pretty bad.\" Staying in meant staying out of trouble.",
+            "He puts his life into buckets: football, school, fishing, video games and spending time with Lenee. Football requires much of Hunter's time and energy -- especially to excel at two positions on opposite sides of the ball -- but his discipline not to deviate from the other areas keeps him grounded.",
+            "\"I literally wake up, go do my football stuff, get my recovery in and I'm back at home,\" he said. \"Football, school, fishing and playing my video game. That's it.\""
+          ],
+          "title": "Colorado Buffaloes star Travis Hunter's plan for an encore - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/42922307/travis-hunter-college-football-colorado-heisman-trophy-favorite",
+          "excerpts": [
+            "As a senior, Hunter missed five games because of an ankle injury. He returned in time for the state playoffs, helping Collins Hill win its first state title with a 24-8 victory against Milton High in December 2021. Hunter had 10 catches for 153 yards and one touchdown and forced a fumble on defense. He tied a state record with 46 career touchdown receptions."
+          ],
+          "title": "Travis Hunter's rise to Heisman Trophy favorite - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/41752213/travis-hunter-notable-two-way-college-football-players",
+          "excerpts": [
+            "[Travis Hunter](https://www.espn.com/college-football/player/_/id/4685415/travis-hunter) made history at [Colorado](https://www.espn.com/college-football/team/_/id/38/colorado-buffaloes) by playing virtually every snap on offense and defense. The 6-foot-1, 185-pound two-way player became one of the most talked-about players in [college football](https://www.espn.com/college-football/) for his dynamic play at wide receiver and cornerback. In 2024, Hunter [won the Heisman Trophy](https://www.espn.com/college-football/story/_/id/42973895/colorado-two-way-star-travis-hunter-wins-heisman-trophy) .",
+            "A former five-star recruit from Suwanee, Georgia, Hunter was [ESPN's No. 1-ranked athlete](https://www.espn.com/college-sports/football/recruiting/player/_/id/240868/travis-hunter) coming out of high school. While he likely could have played at most any college, Hunter elected to play first at [Jackson State](https://www.espn.com/college-football/team/_/id/2296/jackson-state-tigers) and then in Boulder. The reason: to learn and grow under one of the greatest football players and most versatile athletes in history -- [Deion Sanders](https://www.espn.com/nfl/player/_/id/49/deion-sanders) ."
+          ],
+          "title": "Travis Hunter among notable two-way college football players - ESPN"
+        },
+        {
+          "url": "https://www.jaguars.com/news/k000238-no-2-overall-wr-db-travis-hunter-is-the-selection",
+          "excerpts": [
+            "Hunter (6-feet-1, 185 pounds), who played two seasons at Colorado and entered the draft as an early-entry junior, won the Heisman Trophy in 2024. He also won the Walter Camp Award and was the Associated Press College Football Player of the Year.",
+            "He won the Chuck Bednarik Award for college football's best defensive player and the Fred Biletnikoff Award for college football's best wide receiver in 2024 \u2013 becoming the first player to win both awards."
+          ],
+          "title": "Jaguars Select Travis Hunter in 2025 NFL Draft"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The account says Travis Hunter grew up in West Palm Beach and later moved to Suwanee, where he attended high school.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/41013483/colorado-travis-hunter-deion-sanders-encore",
+          "excerpts": [
+            "Hunter grew up in West Palm Beach, Florida, before moving to Suwanee, Georgia, where he attended high school. His lifestyle stems from an environment he describes as \"pretty bad.\" Staying in meant staying out of trouble."
+          ],
+          "title": "Colorado Buffaloes star Travis Hunter's plan for an encore - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The account says Travis Hunter tied a state record with 46 career touchdown receptions at Collins Hill.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/42922307/travis-hunter-college-football-colorado-heisman-trophy-favorite",
+          "excerpts": [
+            "As a senior, Hunter missed five games because of an ankle injury. He returned in time for the state playoffs, helping Collins Hill win its first state title with a 24-8 victory against Milton High in December 2021. Hunter had 10 catches for 153 yards and one touchdown and forced a fumble on defense. He tied a state record with 46 career touchdown receptions."
+          ],
+          "title": "Travis Hunter's rise to Heisman Trophy favorite - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The account describes Hunter as a Colorado two-way player at wide receiver and cornerback and states that he won the 2024 Heisman Trophy.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/41752213/travis-hunter-notable-two-way-college-football-players",
+          "excerpts": [
+            "[Travis Hunter](https://www.espn.com/college-football/player/_/id/4685415/travis-hunter) made history at [Colorado](https://www.espn.com/college-football/team/_/id/38/colorado-buffaloes) by playing virtually every snap on offense and defense. The 6-foot-1, 185-pound two-way player became one of the most talked-about players in [college football](https://www.espn.com/college-football/) for his dynamic play at wide receiver and cornerback. In 2024, Hunter [won the Heisman Trophy](https://www.espn.com/college-football/story/_/id/42973895/colorado-two-way-star-travis-hunter-wins-heisman-trophy) .",
+            "A former five-star recruit from Suwanee, Georgia, Hunter was [ESPN's No. 1-ranked athlete](https://www.espn.com/college-sports/football/recruiting/player/_/id/240868/travis-hunter) coming out of high school. While he likely could have played at most any college, Hunter elected to play first at [Jackson State](https://www.espn.com/college-football/team/_/id/2296/jackson-state-tigers) and then in Boulder. The reason: to learn and grow under one of the greatest football players and most versatile athletes in history -- [Deion Sanders](https://www.espn.com/nfl/player/_/id/49/deion-sanders) ."
+          ],
+          "title": "Travis Hunter among notable two-way college football players - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The Jaguars account identifies the Bednarik as the best-defender award and the Biletnikoff as the best-receiver award, and says Hunter was the first to win both.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/k000238-no-2-overall-wr-db-travis-hunter-is-the-selection",
+          "excerpts": [
+            "Hunter (6-feet-1, 185 pounds), who played two seasons at Colorado and entered the draft as an early-entry junior, won the Heisman Trophy in 2024. He also won the Walter Camp Award and was the Associated Press College Football Player of the Year.",
+            "He won the Chuck Bednarik Award for college football's best defensive player and the Fred Biletnikoff Award for college football's best wide receiver in 2024 \u2013 becoming the first player to win both awards."
+          ],
+          "title": "Jaguars Select Travis Hunter in 2025 NFL Draft"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The account lists fishing and video games among the activities Hunter enjoys outside football.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/41013483/colorado-travis-hunter-deion-sanders-encore",
+          "excerpts": [
+            "He puts his life into buckets: football, school, fishing, video games and spending time with Lenee. Football requires much of Hunter's time and energy -- especially to excel at two positions on opposite sides of the ball -- but his discipline not to deviate from the other areas keeps him grounded.",
+            "\"I literally wake up, go do my football stuff, get my recovery in and I'm back at home,\" he said. \"Football, school, fishing and playing my video game. That's it.\""
+          ],
+          "title": "Colorado Buffaloes star Travis Hunter's plan for an encore - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

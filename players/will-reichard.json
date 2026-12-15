@@ -1,0 +1,60 @@
+{
+  "name": "Will Reichard",
+  "espn_id": "4567104",
+  "team": "Minnesota Vikings",
+  "team_abbr": "MIN",
+  "number": "16",
+  "position": "Place Kicker",
+  "position_abbr": "PK",
+  "college": "Alabama",
+  "experience": 3,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "Will scored 547 points at Alabama, the most ever in college football at the time.",
+    "Will made a school-record 84 field goals and 295 extra points at Alabama.",
+    "Will picked Alabama even though he was not a fan while growing up."
+  ],
+  "stats": {
+    "kind": "kicking",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Field goals",
+      "FG %",
+      "Longest",
+      "Points"
+    ],
+    "rows": [
+      [
+        "2024",
+        "MIN",
+        "13",
+        "24-30",
+        "80.0",
+        "58",
+        "110"
+      ],
+      [
+        "2025",
+        "MIN",
+        "17",
+        "33-35",
+        "94.3",
+        "62",
+        "130"
+      ],
+      [
+        "2026",
+        "MIN",
+        "13",
+        "28-33",
+        "84.8",
+        "57",
+        "106"
+      ]
+    ]
+  }
+}

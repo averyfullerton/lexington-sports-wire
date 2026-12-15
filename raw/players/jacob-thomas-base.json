@@ -1,0 +1,204 @@
+{
+  "run_id": "trun_415f3f698c1f435b90e1fec475b08c02",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 112.9,
+  "input": {
+    "player": "Jacob Thomas",
+    "team": "Minnesota Vikings",
+    "position": "Safety",
+    "season": 2026
+  },
+  "content": {
+    "college": "James Madison",
+    "draft": "Undrafted",
+    "fun_facts": [
+      "Jacob Thomas is from Ashburn, Virginia, and attended Stone Bridge High School.",
+      "At James Madison, Jacob Thomas played in four seasons from 2022 through 2025 and finished his college career with 200 tackles and five interceptions.",
+      "In his 2025 James Madison season, Jacob Thomas recorded 35 solo tackles, one forced fumble, two interceptions and seven passes defended.",
+      "In a 2026 Vikings win over the Patriots, Jacob Thomas made a game-sealing interception off a deflected pass with 38 seconds left."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The player biography identifies James Madison as Jacob Thomas\u2019s college.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/bio/_/id/5082397/jacob-thomas",
+          "excerpts": [
+            "College [James Madison](https://www.espn.com/college-football/team/_/id/256/james-madison-dukes)"
+          ],
+          "title": "Jacob Thomas Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL account explicitly describes Jacob Thomas as an undrafted rookie.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/vikings-patriots-on-thursday-night-football-what-we-learned-from-minnesota-s-10-9-win",
+          "excerpts": [
+            "1. **Minnesota\u2019s latest defensive masterpiece.** Through three starting quarterbacks and 13 games, Minnesota has hung its hat and its aspirations on defense. Once more, Vikings defensive supremacy carried Minnesota to victory. In the grasp of [Jacob Thomas](https://www.nfl.com/players/jacob-thomas) , the Vikings cradled triumph, as the undrafted rookie [secured an interception](https://www.nfl.com/videos/can-t-miss-play-game-sealing-int-jacob-thomas-snags-devito-s-deflected-pass-to-ice-vikes-10th-win-of-26) off a deflection on a [Tommy DeVito](https://www.nfl.com/players/tommy-devito) pass with 38 seconds left to play. It concluded another masterpiece for defensive coordinator Brian Flores\u2019 unit and wrapped up what was a Thursday night defensive donnybrook in which the Patriots were willing combatants. Thomas\u2019 pick was Minnesota\u2019s second takeaway, while New England forced three [Kirk Cousins](https://www.nfl.com/players/kirk-cousins) turnovers, the underlying culprit in the Vikings escaping with a one-point win despite outgaining the Patriots, 323-192, in the total yards department. The Vikings were as effective as always, though a little less ravenous. Entering with a ridiculous league-high 70.6% blitz rate, Minnesota blitzed DeVito on \u201cjust\u201d 40.5% of his dropbacks, seemingly confident the forever underdog wasn\u2019t going to make it pay if it rushed four. Flores was correct. DeVito was sacked three times, held to a 48.5 completion percentage and pressured 37.8% of the time -- shy of the Vikings' league-best 45.4%. New England rarely established an offensive rhythm, held to a meager 193 yards and three field goals. [Blake Cashman](https://www.nfl.com/players/blake-cashman) returned from injury to post a team-high eight tackles, a sack and four QB pressures. It was perfect timing with the Vikings playing for the first time without [Andrew Van Ginkel](https://www.nfl.com/players/andrew-van-ginkel) , who\u2019s now out for the season. Eleven Vikings tallied QB pressures, per Next Gen Stats. As has become commonplace, the Vikings' defense got contributions from all over and DeVito was the worse for it. This is the second time this season Minnesota has won with 10 or fewer points, becoming the first team to win multiple times in a season when scoring 10 points or less since the 2016 Rams. Minnesota\u2019s unfortunately in the NFL\u2019s toughest division -- the NFC North. But Minnesota fortunately possesses a defense overflowing with wreakers of havoc who have fostered a 99% playoff probability after Thursday\u2019s exercise in dominance."
+          ],
+          "title": "Vikings-Patriots on 'Thursday Night Football': What We Learned from Minnesota's 10-9 win | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The sources establish Jacob Thomas\u2019s hometown and high school, his four JMU seasons and career totals, his 2025 statistics, and a late game-sealing interception during the 2026 NFL season.",
+      "citations": [
+        {
+          "url": "https://www.pro-football-reference.com/players/T/ThomJa08.htm",
+          "excerpts": [
+            "**Born:** [May 30](https://www.pro-football-reference.com/friv/birthdays.cgi?month=5&day=30) , 2004 in Ashburn, [VA](https://www.pro-football-reference.com/friv/birthplaces.cgi?country=USA&state=VA) (Age: 22-168d)",
+            "**College** : [James Madison](https://www.pro-football-reference.com/schools/jamesmadison/) ( [College Stats](https://www.sports-reference.com/cfb/players/jacob-thomas-1.html) )",
+            "**High School** : [Stone Bridge](https://www.pro-football-reference.com/schools/high_schools.cgi?id=93c0b2d5) ( [VA](https://www.pro-football-reference.com/schools/high_schools.cgi?hs_state=VA) )"
+          ],
+          "title": "Jacob Thomas Stats, Height, Weight, Position, Draft, College | Pro-Football-Reference.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/stats/_/id/5082397/jacob-thomas",
+          "excerpts": [
+            "## Stats",
+            "Defense",
+            "|season |Team |",
+            "| --- | --- |",
+            "|2022 |JMU [JMU](https://www.espn.com/college-football/team/_/id/256/james-madison-dukes) |",
+            "|2023 |JMU [JMU](https://www.espn.com/college-football/team/_/id/256/james-madison-dukes) |",
+            "|2024 |JMU [JMU](https://www.espn.com/college-football/team/_/id/256/james-madison-dukes) |",
+            "|2025 |JMU [JMU](https://www.espn.com/college-football/team/_/id/256/james-madison-dukes) |",
+            "|Career | |",
+            "|TOT |SOLO |AST |PD |SACK |FF |INT |YDS |TD |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|2 |2 |0 |0 |0 |0 |0 |0 |0 |",
+            "|54 |29 |25 |6 |0 |0 |0 |0 |0 |",
+            "|73 |35 |38 |3 |0\\.5 |0 |3 |80 |0 |",
+            "|71 |35 |36 |7 |2 |1 |2 |32 |0 |",
+            "|200 |101 |99 |16 |2\\.5 |1 |5 |112 |0 |",
+            "### Glossary",
+            "## 2025 season stats",
+            "* SOLO",
+            "  35",
+            "* FF",
+            "  1",
+            "* INT",
+            "  2",
+            "* PD",
+            "  7"
+          ],
+          "title": "Jacob Thomas Career Stats - NCAAF - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/vikings-patriots-on-thursday-night-football-what-we-learned-from-minnesota-s-10-9-win",
+          "excerpts": [
+            "# Vikings-Patriots on 'Thursday Night Football': What We Learned from Minnesota's 10-9 win",
+            "1. **Minnesota\u2019s latest defensive masterpiece.** Through three starting quarterbacks and 13 games, Minnesota has hung its hat and its aspirations on defense. Once more, Vikings defensive supremacy carried Minnesota to victory. In the grasp of [Jacob Thomas](https://www.nfl.com/players/jacob-thomas) , the Vikings cradled triumph, as the undrafted rookie [secured an interception](https://www.nfl.com/videos/can-t-miss-play-game-sealing-int-jacob-thomas-snags-devito-s-deflected-pass-to-ice-vikes-10th-win-of-26) off a deflection on a [Tommy DeVito](https://www.nfl.com/players/tommy-devito) pass with 38 seconds left to play. It concluded another masterpiece for defensive coordinator Brian Flores\u2019 unit and wrapped up what was a Thursday night defensive donnybrook in which the Patriots were willing combatants. Thomas\u2019 pick was Minnesota\u2019s second takeaway, while New England forced three [Kirk Cousins](https://www.nfl.com/players/kirk-cousins) turnovers, the underlying culprit in the Vikings escaping with a one-point win despite outgaining the Patriots, 323-192, in the total yards department. The Vikings were as effective as always, though a little less ravenous. Entering with a ridiculous league-high 70.6% blitz rate, Minnesota blitzed DeVito on \u201cjust\u201d 40.5% of his dropbacks, seemingly confident the forever underdog wasn\u2019t going to make it pay if it rushed four. Flores was correct. DeVito was sacked three times, held to a 48.5 completion percentage and pressured 37.8% of the time -- shy of the Vikings' league-best 45.4%. New England rarely established an offensive rhythm, held to a meager 193 yards and three field goals. [Blake Cashman](https://www.nfl.com/players/blake-cashman) returned from injury to post a team-high eight tackles, a sack and four QB pressures. It was perfect timing with the Vikings playing for the first time without [Andrew Van Ginkel](https://www.nfl.com/players/andrew-van-ginkel) , who\u2019s now out for the season. Eleven Vikings tallied QB pressures, per Next Gen Stats. As has become commonplace, the Vikings' defense got contributions from all over and DeVito was the worse for it. This is the second time this season Minnesota has won with 10 or fewer points, becoming the first team to win multiple times in a season when scoring 10 points or less since the 2016 Rams. Minnesota\u2019s unfortunately in the NFL\u2019s toughest division -- the NFC North. But Minnesota fortunately possesses a defense overflowing with wreakers of havoc who have fostered a 99% playoff probability after Thursday\u2019s exercise in dominance."
+          ],
+          "title": "Vikings-Patriots on 'Thursday Night Football': What We Learned from Minnesota's 10-9 win | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The biographical record gives Ashburn, Virginia as his birthplace and lists Stone Bridge as his high school.",
+      "citations": [
+        {
+          "url": "https://www.pro-football-reference.com/players/T/ThomJa08.htm",
+          "excerpts": [
+            "**Born:** [May 30](https://www.pro-football-reference.com/friv/birthdays.cgi?month=5&day=30) , 2004 in Ashburn, [VA](https://www.pro-football-reference.com/friv/birthplaces.cgi?country=USA&state=VA) (Age: 22-168d)",
+            "**College** : [James Madison](https://www.pro-football-reference.com/schools/jamesmadison/) ( [College Stats](https://www.sports-reference.com/cfb/players/jacob-thomas-1.html) )",
+            "**High School** : [Stone Bridge](https://www.pro-football-reference.com/schools/high_schools.cgi?id=93c0b2d5) ( [VA](https://www.pro-football-reference.com/schools/high_schools.cgi?hs_state=VA) )"
+          ],
+          "title": "Jacob Thomas Stats, Height, Weight, Position, Draft, College | Pro-Football-Reference.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The season table lists Jacob Thomas at James Madison from 2022 through 2025 and shows career totals of 200 tackles and five interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/stats/_/id/5082397/jacob-thomas",
+          "excerpts": [
+            "## Stats",
+            "Defense",
+            "|season |Team |",
+            "| --- | --- |",
+            "|2022 |JMU [JMU](https://www.espn.com/college-football/team/_/id/256/james-madison-dukes) |",
+            "|2023 |JMU [JMU](https://www.espn.com/college-football/team/_/id/256/james-madison-dukes) |",
+            "|2024 |JMU [JMU](https://www.espn.com/college-football/team/_/id/256/james-madison-dukes) |",
+            "|2025 |JMU [JMU](https://www.espn.com/college-football/team/_/id/256/james-madison-dukes) |",
+            "|Career | |",
+            "|TOT |SOLO |AST |PD |SACK |FF |INT |YDS |TD |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|2 |2 |0 |0 |0 |0 |0 |0 |0 |",
+            "|54 |29 |25 |6 |0 |0 |0 |0 |0 |",
+            "|73 |35 |38 |3 |0\\.5 |0 |3 |80 |0 |",
+            "|71 |35 |36 |7 |2 |1 |2 |32 |0 |",
+            "|200 |101 |99 |16 |2\\.5 |1 |5 |112 |0 |",
+            "### Glossary"
+          ],
+          "title": "Jacob Thomas Career Stats - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The 2025 season statistics report 35 solo tackles, one forced fumble, two interceptions and seven passes defended.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/stats/_/id/5082397/jacob-thomas",
+          "excerpts": [
+            "## 2025 season stats",
+            "* SOLO",
+            "  35",
+            "* FF",
+            "  1",
+            "* INT",
+            "  2",
+            "* PD",
+            "  7"
+          ],
+          "title": "Jacob Thomas Career Stats - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The NFL report identifies the game as a 10-9 Vikings win over the Patriots and says Jacob Thomas intercepted a deflected pass with 38 seconds remaining to secure the victory.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/vikings-patriots-on-thursday-night-football-what-we-learned-from-minnesota-s-10-9-win",
+          "excerpts": [
+            "# Vikings-Patriots on 'Thursday Night Football': What We Learned from Minnesota's 10-9 win",
+            "1. **Minnesota\u2019s latest defensive masterpiece.** Through three starting quarterbacks and 13 games, Minnesota has hung its hat and its aspirations on defense. Once more, Vikings defensive supremacy carried Minnesota to victory. In the grasp of [Jacob Thomas](https://www.nfl.com/players/jacob-thomas) , the Vikings cradled triumph, as the undrafted rookie [secured an interception](https://www.nfl.com/videos/can-t-miss-play-game-sealing-int-jacob-thomas-snags-devito-s-deflected-pass-to-ice-vikes-10th-win-of-26) off a deflection on a [Tommy DeVito](https://www.nfl.com/players/tommy-devito) pass with 38 seconds left to play. It concluded another masterpiece for defensive coordinator Brian Flores\u2019 unit and wrapped up what was a Thursday night defensive donnybrook in which the Patriots were willing combatants. Thomas\u2019 pick was Minnesota\u2019s second takeaway, while New England forced three [Kirk Cousins](https://www.nfl.com/players/kirk-cousins) turnovers, the underlying culprit in the Vikings escaping with a one-point win despite outgaining the Patriots, 323-192, in the total yards department. The Vikings were as effective as always, though a little less ravenous. Entering with a ridiculous league-high 70.6% blitz rate, Minnesota blitzed DeVito on \u201cjust\u201d 40.5% of his dropbacks, seemingly confident the forever underdog wasn\u2019t going to make it pay if it rushed four. Flores was correct. DeVito was sacked three times, held to a 48.5 completion percentage and pressured 37.8% of the time -- shy of the Vikings' league-best 45.4%. New England rarely established an offensive rhythm, held to a meager 193 yards and three field goals. [Blake Cashman](https://www.nfl.com/players/blake-cashman) returned from injury to post a team-high eight tackles, a sack and four QB pressures. It was perfect timing with the Vikings playing for the first time without [Andrew Van Ginkel](https://www.nfl.com/players/andrew-van-ginkel) , who\u2019s now out for the season. Eleven Vikings tallied QB pressures, per Next Gen Stats. As has become commonplace, the Vikings' defense got contributions from all over and DeVito was the worse for it. This is the second time this season Minnesota has won with 10 or fewer points, becoming the first team to win multiple times in a season when scoring 10 points or less since the 2016 Rams. Minnesota\u2019s unfortunately in the NFL\u2019s toughest division -- the NFC North. But Minnesota fortunately possesses a defense overflowing with wreakers of havoc who have fostered a 99% playoff probability after Thursday\u2019s exercise in dominance."
+          ],
+          "title": "Vikings-Patriots on 'Thursday Night Football': What We Learned from Minnesota's 10-9 win | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "draft",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3"
+    ],
+    "off_allowlist_citations": []
+  }
+}

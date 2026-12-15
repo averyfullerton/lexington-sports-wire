@@ -1,0 +1,196 @@
+{
+  "run_id": "trun_1d63cf7e4268416ea74cb4db29dd6902",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 77.3,
+  "input": {
+    "player": "Josh Hoover",
+    "team": "Indiana Hoosiers",
+    "position": "Quarterback",
+    "season": 2026
+  },
+  "content": {
+    "hometown": "Heath, Texas",
+    "high_school": "Rockwall-Heath High School",
+    "fun_facts": [
+      "At age 2, Josh Hoover wore a Dallas Cowboys outfit.",
+      "As a child, Josh Hoover and his brother Caleb threw footballs around the house so much that they broke lamps.",
+      "Josh Hoover was also a high-end baseball prospect before choosing football.",
+      "Josh Hoover has a horse, a goat, and a couple of steers in Fort Worth.",
+      "Josh Hoover taught himself to rope, and cowboy boots are part of his usual attire.",
+      "Josh Hoover set TCU\u2019s single-season passing-yard record with 3,949 yards."
+    ]
+  },
+  "basis": [
+    {
+      "field": "hometown",
+      "reasoning": "ESPN\u2019s recruiting profile identifies Josh Hoover\u2019s hometown as Heath, Texas.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/243015/josh-hoover",
+          "excerpts": [
+            "* Hometown [Heath, Texas](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/50/hometown/5014/class/2022)",
+            "* School [Rockwall-Heath High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2022/highschool/16485)",
+            "* Position [Quarterback: Pocket Passer](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/position/QB-PP/class/2022)"
+          ],
+          "title": "Josh Hoover Quarterback: Pocket Passer Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "ESPN\u2019s recruiting profile lists Rockwall-Heath High School as Josh Hoover\u2019s school.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/243015/josh-hoover",
+          "excerpts": [
+            "* Hometown [Heath, Texas](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/50/hometown/5014/class/2022)",
+            "* School [Rockwall-Heath High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2022/highschool/16485)",
+            "* Position [Quarterback: Pocket Passer](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/position/QB-PP/class/2022)"
+          ],
+          "title": "Josh Hoover Quarterback: Pocket Passer Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The ESPN profile describes Hoover\u2019s livestock, roping, cowboy attire, childhood football antics, baseball potential, and TCU passing-yard record, supporting the listed biographical facts.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/45709881/tcu-qb-josh-hoover-right-home-cowtown",
+          "excerpts": [
+            "FRISCO, Texas -- [TCU](https://www.espn.com/college-football/team/_/id/2628/tcu-horned-frogs) quarterback [Josh Hoover](http://www.espn.com/college-football/player/_/id/4685401/josh-hoover) has a horse, a goat and a couple of steers that he \"feeds out\" in Fort Worth.",
+            "Hoover taught himself to rope, will occasionally wear spurs and has already broken the news to his parents that the area known as \"Cowtown\" will be where he settles later in life. Cowboy boots, after all, are part of his normal attire.",
+            "\"Going to Dallas is kind of overwhelming for me sometimes,\" he told ESPN with a smile at Big 12 media days. \"All the traffic and all that. So Fort Worth's good. It's slower, and it's just a cool town. It's kind of a Western-type town, too. Kind of fits.\"",
+            "There are few better fits in college football than TCU and Hoover, who set the single-season school mark for passing yards with 3,949 yards last season. He has 42 touchdown passes in a career that has seen 19 starts, including six wins in the final seven games last year.",
+            "Hoover grew up in a competitive family, as his brother, Caleb, is a baseball player committed to South Carolina, who began his career at Oklahoma State. His sister, Hannah, is a television sports reporter at the ABC affiliate in Oklahoma City.",
+            "Josh Hoover had a [Dallas Cowboys](https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys) outfit at age 2 and his and Caleb's childhood left a stream of broken lamps from footballs flying around the house. (Josh was a high-end baseball prospect, too, but ultimately chose football.)",
+            "Hoover's father, Alex, played linebacker at Colorado State and briefly in the NFL. Josh Hoover didn't think much of his father's offensive playcalling in youth football, saying that defensive coaches are \"too excitable\" to call offensive plays, recommending another assistant coach relay them in. \"By fifth grade,\" laughs Alex Hoover, \"it doesn't matter what I called, he was checking it.\"",
+            "The Hoovers didn't grow up on a ranch in Heath, Texas, but Josh said his mom's family is from West Texas, which is where his affinity for wide-open spaces comes from. He did make clear the injury risk of riding and roping has made that an activity he'll focus on later in life."
+          ],
+          "title": "TCU QB Josh Hoover right at home in Cowtown - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The passage says Josh Hoover wore a Dallas Cowboys outfit at age 2.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/45709881/tcu-qb-josh-hoover-right-home-cowtown",
+          "excerpts": [
+            "Hoover grew up in a competitive family, as his brother, Caleb, is a baseball player committed to South Carolina, who began his career at Oklahoma State. His sister, Hannah, is a television sports reporter at the ABC affiliate in Oklahoma City.",
+            "Josh Hoover had a [Dallas Cowboys](https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys) outfit at age 2 and his and Caleb's childhood left a stream of broken lamps from footballs flying around the house. (Josh was a high-end baseball prospect, too, but ultimately chose football.)",
+            "Hoover's father, Alex, played linebacker at Colorado State and briefly in the NFL. Josh Hoover didn't think much of his father's offensive playcalling in youth football, saying that defensive coaches are \"too excitable\" to call offensive plays, recommending another assistant coach relay them in. \"By fifth grade,\" laughs Alex Hoover, \"it doesn't matter what I called, he was checking it.\"",
+            "The Hoovers didn't grow up on a ranch in Heath, Texas, but Josh said his mom's family is from West Texas, which is where his affinity for wide-open spaces comes from. He did make clear the injury risk of riding and roping has made that an activity he'll focus on later in life."
+          ],
+          "title": "TCU QB Josh Hoover right at home in Cowtown - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The passage says Josh and his brother Caleb broke lamps as footballs flew around the house during childhood.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/45709881/tcu-qb-josh-hoover-right-home-cowtown",
+          "excerpts": [
+            "Hoover grew up in a competitive family, as his brother, Caleb, is a baseball player committed to South Carolina, who began his career at Oklahoma State. His sister, Hannah, is a television sports reporter at the ABC affiliate in Oklahoma City.",
+            "Josh Hoover had a [Dallas Cowboys](https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys) outfit at age 2 and his and Caleb's childhood left a stream of broken lamps from footballs flying around the house. (Josh was a high-end baseball prospect, too, but ultimately chose football.)",
+            "Hoover's father, Alex, played linebacker at Colorado State and briefly in the NFL. Josh Hoover didn't think much of his father's offensive playcalling in youth football, saying that defensive coaches are \"too excitable\" to call offensive plays, recommending another assistant coach relay them in. \"By fifth grade,\" laughs Alex Hoover, \"it doesn't matter what I called, he was checking it.\"",
+            "The Hoovers didn't grow up on a ranch in Heath, Texas, but Josh said his mom's family is from West Texas, which is where his affinity for wide-open spaces comes from. He did make clear the injury risk of riding and roping has made that an activity he'll focus on later in life."
+          ],
+          "title": "TCU QB Josh Hoover right at home in Cowtown - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The passage says Josh Hoover was a high-end baseball prospect but ultimately chose football.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/45709881/tcu-qb-josh-hoover-right-home-cowtown",
+          "excerpts": [
+            "Hoover grew up in a competitive family, as his brother, Caleb, is a baseball player committed to South Carolina, who began his career at Oklahoma State. His sister, Hannah, is a television sports reporter at the ABC affiliate in Oklahoma City.",
+            "Josh Hoover had a [Dallas Cowboys](https://www.espn.com/nfl/team/_/name/dal/dallas-cowboys) outfit at age 2 and his and Caleb's childhood left a stream of broken lamps from footballs flying around the house. (Josh was a high-end baseball prospect, too, but ultimately chose football.)",
+            "Hoover's father, Alex, played linebacker at Colorado State and briefly in the NFL. Josh Hoover didn't think much of his father's offensive playcalling in youth football, saying that defensive coaches are \"too excitable\" to call offensive plays, recommending another assistant coach relay them in. \"By fifth grade,\" laughs Alex Hoover, \"it doesn't matter what I called, he was checking it.\"",
+            "The Hoovers didn't grow up on a ranch in Heath, Texas, but Josh said his mom's family is from West Texas, which is where his affinity for wide-open spaces comes from. He did make clear the injury risk of riding and roping has made that an activity he'll focus on later in life."
+          ],
+          "title": "TCU QB Josh Hoover right at home in Cowtown - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The passage says Hoover has a horse, a goat, and a couple of steers in Fort Worth.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/45709881/tcu-qb-josh-hoover-right-home-cowtown",
+          "excerpts": [
+            "FRISCO, Texas -- [TCU](https://www.espn.com/college-football/team/_/id/2628/tcu-horned-frogs) quarterback [Josh Hoover](http://www.espn.com/college-football/player/_/id/4685401/josh-hoover) has a horse, a goat and a couple of steers that he \"feeds out\" in Fort Worth.",
+            "Hoover taught himself to rope, will occasionally wear spurs and has already broken the news to his parents that the area known as \"Cowtown\" will be where he settles later in life. Cowboy boots, after all, are part of his normal attire.",
+            "\"Going to Dallas is kind of overwhelming for me sometimes,\" he told ESPN with a smile at Big 12 media days. \"All the traffic and all that. So Fort Worth's good. It's slower, and it's just a cool town. It's kind of a Western-type town, too. Kind of fits.\"",
+            "There are few better fits in college football than TCU and Hoover, who set the single-season school mark for passing yards with 3,949 yards last season. He has 42 touchdown passes in a career that has seen 19 starts, including six wins in the final seven games last year."
+          ],
+          "title": "TCU QB Josh Hoover right at home in Cowtown - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The passage says Hoover taught himself to rope and that cowboy boots are part of his normal attire.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/45709881/tcu-qb-josh-hoover-right-home-cowtown",
+          "excerpts": [
+            "FRISCO, Texas -- [TCU](https://www.espn.com/college-football/team/_/id/2628/tcu-horned-frogs) quarterback [Josh Hoover](http://www.espn.com/college-football/player/_/id/4685401/josh-hoover) has a horse, a goat and a couple of steers that he \"feeds out\" in Fort Worth.",
+            "Hoover taught himself to rope, will occasionally wear spurs and has already broken the news to his parents that the area known as \"Cowtown\" will be where he settles later in life. Cowboy boots, after all, are part of his normal attire.",
+            "\"Going to Dallas is kind of overwhelming for me sometimes,\" he told ESPN with a smile at Big 12 media days. \"All the traffic and all that. So Fort Worth's good. It's slower, and it's just a cool town. It's kind of a Western-type town, too. Kind of fits.\"",
+            "There are few better fits in college football than TCU and Hoover, who set the single-season school mark for passing yards with 3,949 yards last season. He has 42 touchdown passes in a career that has seen 19 starts, including six wins in the final seven games last year."
+          ],
+          "title": "TCU QB Josh Hoover right at home in Cowtown - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.5",
+      "reasoning": "The passage says Hoover set TCU\u2019s single-season passing-yard mark at 3,949 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/45709881/tcu-qb-josh-hoover-right-home-cowtown",
+          "excerpts": [
+            "FRISCO, Texas -- [TCU](https://www.espn.com/college-football/team/_/id/2628/tcu-horned-frogs) quarterback [Josh Hoover](http://www.espn.com/college-football/player/_/id/4685401/josh-hoover) has a horse, a goat and a couple of steers that he \"feeds out\" in Fort Worth.",
+            "Hoover taught himself to rope, will occasionally wear spurs and has already broken the news to his parents that the area known as \"Cowtown\" will be where he settles later in life. Cowboy boots, after all, are part of his normal attire.",
+            "\"Going to Dallas is kind of overwhelming for me sometimes,\" he told ESPN with a smile at Big 12 media days. \"All the traffic and all that. So Fort Worth's good. It's slower, and it's just a cool town. It's kind of a Western-type town, too. Kind of fits.\"",
+            "There are few better fits in college football than TCU and Hoover, who set the single-season school mark for passing yards with 3,949 yards last season. He has 42 touchdown passes in a career that has seen 19 starts, including six wins in the final seven games last year."
+          ],
+          "title": "TCU QB Josh Hoover right at home in Cowtown - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "fun_facts.5",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

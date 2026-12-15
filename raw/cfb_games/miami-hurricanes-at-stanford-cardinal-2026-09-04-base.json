@@ -1,0 +1,574 @@
+{
+  "run_id": "trun_bd5aff7f279040eab218ca71bb1a226d",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 163.8,
+  "input": {
+    "away_team": "Miami Hurricanes",
+    "home_team": "Stanford Cardinal",
+    "game_date": "2026-09-04",
+    "season": 2026,
+    "week": 1
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Miami Hurricanes",
+    "home_team": "Stanford Cardinal",
+    "away_score": 45,
+    "home_score": 6,
+    "away_record_after": "1-0",
+    "home_record_after": "1-1",
+    "top_performers": [
+      {
+        "name": "Darian Mensah",
+        "team": "Miami Hurricanes",
+        "stat_line": "27 of 30, 401 yards, 5 TD, 0 INT"
+      },
+      {
+        "name": "Malachi Toney",
+        "team": "Miami Hurricanes",
+        "stat_line": "12 receptions, 234 yards, 3 TD"
+      },
+      {
+        "name": "Cooper Barkate",
+        "team": "Miami Hurricanes",
+        "stat_line": "4 receptions, 67 yards, 1 TD"
+      },
+      {
+        "name": "Daylyn Upshaw",
+        "team": "Miami Hurricanes",
+        "stat_line": "3 receptions, 30 yards, 1 TD"
+      },
+      {
+        "name": "CharMar Brown",
+        "team": "Miami Hurricanes",
+        "stat_line": "8 carries, 37 yards, 1 TD"
+      }
+    ],
+    "key_plays": [
+      "Q1 12:07: Malachi Toney 23-yard TD reception from Darian Mensah",
+      "Q1 2:53: Malachi Toney 2-yard TD reception from Darian Mensah",
+      "Q2 7:52: CharMar Brown 5-yard TD run",
+      "Q2 1:55: Daylyn Upshaw 5-yard TD reception from Darian Mensah",
+      "Q3 5:24: Malachi Toney 47-yard TD reception from Darian Mensah"
+    ],
+    "tough_day": [
+      {
+        "name": "Davis Warren",
+        "team": "Stanford Cardinal",
+        "stat_line": "21 of 41, 214 yards, 0 TD, 0 INT"
+      }
+    ],
+    "storyline": "Miami opened its season with a 45-6 win. Darian Mensah threw five touchdown passes in his Miami debut, and Malachi Toney set a Miami single-game receiving record with 234 yards."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NCAA game summary identifies the September 4, 2026 Miami\u2013Stanford matchup and marks the 45\u20136 result final.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604107/scoring-summary",
+          "excerpts": [
+            "Miami (FL) MIAMI (0-0) Miami (FL) Stanford STAN (1-0) Stanford 45 FINAL 6 \u2039 Return to live video football How the updated College Football Playoff format will work in 2026-27 Video How the updated College Football Playoff format will work in 2026-27 Miami (FL) vs Stanford Football Game Summary - September 4, 2026 | NCAA.com FBS Football | |1 |2 |3 |4 | | |Miami (FL) |14 |14 |14 |3 |45 | |Stanford |3 |3 |0 |0 |6 |"
+          ],
+          "title": "Scoring Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The box-score heading names Miami Hurricanes as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858206",
+          "excerpts": [
+            "# Miami Hurricanes @ Stanford Cardinal"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The box-score heading places Stanford Cardinal after the at-sign, identifying it as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858206",
+          "excerpts": [
+            "# Miami Hurricanes @ Stanford Cardinal"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official game summary shows Miami with a final total of 45.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604107/scoring-summary",
+          "excerpts": [
+            "Miami (FL) MIAMI (0-0) Miami (FL) Stanford STAN (1-0) Stanford 45 FINAL 6 \u2039 Return to live video football How the updated College Football Playoff format will work in 2026-27 Video How the updated College Football Playoff format will work in 2026-27 Miami (FL) vs Stanford Football Game Summary - September 4, 2026 | NCAA.com FBS Football | |1 |2 |3 |4 | | |Miami (FL) |14 |14 |14 |3 |45 | |Stanford |3 |3 |0 |0 |6 |"
+          ],
+          "title": "Scoring Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official game summary shows Stanford with a final total of 6.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604107/scoring-summary",
+          "excerpts": [
+            "Miami (FL) MIAMI (0-0) Miami (FL) Stanford STAN (1-0) Stanford 45 FINAL 6 \u2039 Return to live video football How the updated College Football Playoff format will work in 2026-27 Video How the updated College Football Playoff format will work in 2026-27 Miami (FL) vs Stanford Football Game Summary - September 4, 2026 | NCAA.com FBS Football | |1 |2 |3 |4 | | |Miami (FL) |14 |14 |14 |3 |45 | |Stanford |3 |3 |0 |0 |6 |"
+          ],
+          "title": "Scoring Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The scoreboard presents Miami at 1-0 after the final and Stanford at 1-1, so Miami\u2019s postgame overall record was 1-0.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858206",
+          "excerpts": [
+            "1-0 , 1-0 ACC",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) MIA |14 |14 |14 |3 |45 |",
+            "|[Stanford](https://www.espn.com/college-football/team/_/id/24/stanford-cardinal) STAN |3 |3 |0 |0 |6 |",
+            "[](https://www.espn.com/college-football/team/_/id/24/stanford-cardinal)",
+            "[Stanford Cardinal Stanford STAN](https://www.espn.com/college-football/team/_/id/24/stanford-cardinal)",
+            "1-1 , 0-1 ACC"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The scoreboard labels Stanford 1-1 after the final, establishing its postgame overall record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858206",
+          "excerpts": [
+            "1-0 , 1-0 ACC",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) MIA |14 |14 |14 |3 |45 |",
+            "|[Stanford](https://www.espn.com/college-football/team/_/id/24/stanford-cardinal) STAN |3 |3 |0 |0 |6 |",
+            "[](https://www.espn.com/college-football/team/_/id/24/stanford-cardinal)",
+            "[Stanford Cardinal Stanford STAN](https://www.espn.com/college-football/team/_/id/24/stanford-cardinal)",
+            "1-1 , 0-1 ACC"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box score supplies Mensah\u2019s passing totals, Brown\u2019s rushing totals, and the listed Miami receivers\u2019 catches, yards and touchdowns; these are the strongest scoring and production lines in the game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858206",
+          "excerpts": [
+            "|[Darian Mensah](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah) \\#10 |",
+            "|[Luke Nickel](https://www.espn.com/college-football/player/_/id/5141605/luke-nickel) \\#5 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|27/30 |401 |5 |0 |",
+            "|[Mark Fletcher Jr.](https://www.espn.com/college-football/player/_/id/4870736/mark-fletcher-jr) \\#4 |",
+            "|[CharMar Brown](https://www.espn.com/college-football/player/_/id/5156998/charmar-brown) \\#6 |",
+            "|[Javian Mallory](https://www.espn.com/college-football/player/_/id/5160496/javian-mallory) \\#21 |",
+            "|[Girard Pringle Jr.](https://www.espn.com/college-football/player/_/id/5164331/girard-pringle-jr) \\#0 |",
+            "|Team |",
+            "|CAR |YDS |TD |LONG |",
+            "|13 |40 |0 |10 |",
+            "|8 |37 |1 |9 |",
+            "|[Malachi Toney](https://www.espn.com/college-football/player/_/id/5159175/malachi-toney) \\#1 |",
+            "|[Cooper Barkate](https://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) \\#18 |",
+            "|[Joshua Moore](https://www.espn.com/college-football/player/_/id/5141593/joshua-moore) \\#3 |",
+            "|[Daylyn Upshaw](https://www.espn.com/college-football/player/_/id/5164365/daylyn-upshaw) \\#7 |",
+            "|[Somourian Wingo](https://www.espn.com/college-football/player/_/id/5200381/somourian-wingo) \\#12 |",
+            "|[Elija Lofton](https://www.espn.com/college-football/player/_/id/5079503/elija-lofton) \\#9 |",
+            "|[Gavin Mueller](https://www.espn.com/college-football/player/_/id/5276674/gavin-mueller) \\#87 |",
+            "|[Milan Parris](https://www.espn.com/college-football/player/_/id/5211183/milan-parris) \\#19 |",
+            "|REC |YDS |TD |LONG |",
+            "|12 |234 |3 |48 |",
+            "|4 |67 |1 |34 |",
+            "|3 |36 |0 |17 |",
+            "|3 |30 |1 |14 |",
+            "|2 |27 |0 |16 |",
+            "|1 |14 |0 |14 |"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The play-by-play identifies each selected touchdown, its quarter and clock time, scorer and scoring pass or run, in chronological order.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858206",
+          "excerpts": [
+            "23-yd Touchdown Pass",
+            "12:07 - 1st",
+            "Malachi Toney 23 Yd pass from Darian Mensah (Jake Weinberg Kick)",
+            "2-yd Touchdown Pass",
+            "2:53 - 1st",
+            "D. Mensah pass to Ma. Toney for 2 yds, for a TD (J. Weinberg KICK) #22 J.Weinberg kick attempt good (H: #94 D.Joyce, LS: #46 A.Booker)",
+            "1st & Goal at STAN 2",
+            "5-yd Touchdown Run",
+            "7:52 - 2nd",
+            "CharMar Brown 5 Yd Run (Jake Weinberg Kick)",
+            "5-yd Touchdown Pass",
+            "1:55 - 2nd",
+            "Daylyn Upshaw 5 Yd pass from Darian Mensah (Jake Weinberg Kick)",
+            "47-yd Touchdown Pass",
+            "5:24 - 3rd",
+            "Malachi Toney 47 Yd pass from Darian Mensah (Jake Weinberg Kick)"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The box score records Davis Warren\u2019s 21 completions on 41 attempts, 214 passing yards, and no touchdowns or interceptions; Stanford did not score a touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858206",
+          "excerpts": [
+            "|[Davis Warren](https://www.espn.com/college-football/player/_/id/4878681/davis-warren) \\#8 |",
+            "|[Michael Mitchell Jr.](https://www.espn.com/college-football/player/_/id/5211073/michael-mitchell-jr) \\#9 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|21/41 |214 |0 |0 |"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states that Miami won its season opener, Mensah threw five touchdowns in his Miami debut, and Toney\u2019s 234 receiving yards set the school record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858206",
+          "excerpts": [
+            "Mensah threw five touchdown passes in his Miami debut, Toney set a school-record with 234 yards receiving and the seventh-ranked Hurricanes opened their season with an 45-6 victory over Stanford on Friday night.",
+            "\u201cI was just eager to get on the field,\u201d said Mensah, who transferred this offseason from Duke. \u201cIt\u2019s been a long offseason. It took a lot to get to where I\u2019m at today so I was just was ready to go.\u201d",
+            "Mensah and Toney connected on touchdown passes on the first two drives of the game for Miami (1-0, 1-0 Atlantic Coast Conference) and then again on a 47-yarder in the third quarter that set the school record. Eddie Brown had 220 yards receiving in 1984 against Boston College in what was known as the \u201cHail Flutie\u201d game.",
+            "\u201cIt means a lot knowing how many greats played at this university,\u201d Toney said. \"For me to be the player to break that record and set a new one, it just means a whole lot.",
+            "Mensah took little time to show the impact he could have on the Hurricanes by throwing a 48-yard pass to Toney on his first snap to set the tone against Stanford (1-1, 0-1).",
+            "Mensah capped that drive with a 23-yard touchdown pass to Toney and the two connected on a 2-yard score on the next possession with Toney punctuating both TDs with a Heisman pose for the Hurricanes fans in that corner of the stadium.",
+            "\u201cYou couldn\u2019t draw it up any better,\u201d Mensah said. \u201cIf you got one on one, if you\u2019re leaving No. 1 one on one, that\u2019s a problem. So just seeing that pre-snap just made it that much easier for me. ... You want to go out and punch a team in the mouth.\"",
+            "Mensah added another touchdown pass to [Daylyn Upshaw](http://www.espn.com/college-football/player/_/id/5164562/jeremy-caspe) in the second quarter, a 34-yarder to [Cooper Barkate](http://www.espn.com/college-football/player/_/id/4804881/rashad-mckenzie) in the third and the deep strike to Toney. He finished 27 for 30 for 401 yards, setting records for the most yards and TDs in a debut for Miami."
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The box score lists Darian Mensah and his completions, passing yards, touchdowns and interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858206",
+          "excerpts": [
+            "|[Darian Mensah](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah) \\#10 |",
+            "|[Luke Nickel](https://www.espn.com/college-football/player/_/id/5141605/luke-nickel) \\#5 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|27/30 |401 |5 |0 |"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The receiving table lists Malachi Toney with 12 catches, 234 yards and three touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858206",
+          "excerpts": [
+            "|[Malachi Toney](https://www.espn.com/college-football/player/_/id/5159175/malachi-toney) \\#1 |",
+            "|[Cooper Barkate](https://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) \\#18 |",
+            "|[Joshua Moore](https://www.espn.com/college-football/player/_/id/5141593/joshua-moore) \\#3 |",
+            "|[Daylyn Upshaw](https://www.espn.com/college-football/player/_/id/5164365/daylyn-upshaw) \\#7 |",
+            "|[Somourian Wingo](https://www.espn.com/college-football/player/_/id/5200381/somourian-wingo) \\#12 |",
+            "|[Elija Lofton](https://www.espn.com/college-football/player/_/id/5079503/elija-lofton) \\#9 |",
+            "|[Mark Fletcher Jr.](https://www.espn.com/college-football/player/_/id/4870736/mark-fletcher-jr) \\#4 |",
+            "|[Javian Mallory](https://www.espn.com/college-football/player/_/id/5160496/javian-mallory) \\#21 |",
+            "|[Gavin Mueller](https://www.espn.com/college-football/player/_/id/5276674/gavin-mueller) \\#87 |",
+            "|[Milan Parris](https://www.espn.com/college-football/player/_/id/5211183/milan-parris) \\#19 |",
+            "|team |",
+            "|REC |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|12 |234 |3 |48 |"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The receiving table lists Cooper Barkate with four catches, 67 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858206",
+          "excerpts": [
+            "|[Cooper Barkate](https://www.espn.com/college-football/player/_/id/4804878/cooper-barkate) \\#18 |",
+            "|[Joshua Moore](https://www.espn.com/college-football/player/_/id/5141593/joshua-moore) \\#3 |",
+            "|[Daylyn Upshaw](https://www.espn.com/college-football/player/_/id/5164365/daylyn-upshaw) \\#7 |",
+            "|[Somourian Wingo](https://www.espn.com/college-football/player/_/id/5200381/somourian-wingo) \\#12 |",
+            "|[Elija Lofton](https://www.espn.com/college-football/player/_/id/5079503/elija-lofton) \\#9 |",
+            "|[Mark Fletcher Jr.](https://www.espn.com/college-football/player/_/id/4870736/mark-fletcher-jr) \\#4 |",
+            "|[Javian Mallory](https://www.espn.com/college-football/player/_/id/5160496/javian-mallory) \\#21 |",
+            "|[Gavin Mueller](https://www.espn.com/college-football/player/_/id/5276674/gavin-mueller) \\#87 |",
+            "|[Milan Parris](https://www.espn.com/college-football/player/_/id/5211183/milan-parris) \\#19 |",
+            "|team |",
+            "|REC |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|12 |234 |3 |48 |",
+            "|4 |67 |1 |34 |"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The receiving table lists Daylyn Upshaw with three catches, 30 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858206",
+          "excerpts": [
+            "|[Daylyn Upshaw](https://www.espn.com/college-football/player/_/id/5164365/daylyn-upshaw) \\#7 |",
+            "|[Somourian Wingo](https://www.espn.com/college-football/player/_/id/5200381/somourian-wingo) \\#12 |",
+            "|[Elija Lofton](https://www.espn.com/college-football/player/_/id/5079503/elija-lofton) \\#9 |",
+            "|[Mark Fletcher Jr.](https://www.espn.com/college-football/player/_/id/4870736/mark-fletcher-jr) \\#4 |",
+            "|[Javian Mallory](https://www.espn.com/college-football/player/_/id/5160496/javian-mallory) \\#21 |",
+            "|[Gavin Mueller](https://www.espn.com/college-football/player/_/id/5276674/gavin-mueller) \\#87 |",
+            "|[Milan Parris](https://www.espn.com/college-football/player/_/id/5211183/milan-parris) \\#19 |",
+            "|team |",
+            "|REC |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|12 |234 |3 |48 |",
+            "|4 |67 |1 |34 |",
+            "|3 |36 |0 |17 |",
+            "|3 |30 |1 |14 |"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The rushing table lists CharMar Brown with eight carries for 37 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858206",
+          "excerpts": [
+            "|[CharMar Brown](https://www.espn.com/college-football/player/_/id/5156998/charmar-brown) \\#6 |",
+            "|[Javian Mallory](https://www.espn.com/college-football/player/_/id/5160496/javian-mallory) \\#21 |",
+            "|[Girard Pringle Jr.](https://www.espn.com/college-football/player/_/id/5164331/girard-pringle-jr) \\#0 |",
+            "|[Darian Mensah](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah) \\#10 |",
+            "|Team |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|13 |40 |0 |10 |",
+            "|8 |37 |1 |9 |"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The play-by-play records Toney\u2019s 23-yard touchdown reception from Mensah at 12:07 in the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858206",
+          "excerpts": [
+            "23-yd Touchdown Pass",
+            "12:07 - 1st",
+            "Malachi Toney 23 Yd pass from Darian Mensah (Jake Weinberg Kick)"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The play-by-play records Toney\u2019s 2-yard touchdown reception from Mensah at 2:53 in the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858206",
+          "excerpts": [
+            "2-yd Touchdown Pass",
+            "2:53 - 1st",
+            "D. Mensah pass to Ma. Toney for 2 yds, for a TD (J. Weinberg KICK) #22 J.Weinberg kick attempt good (H: #94 D.Joyce, LS: #46 A.Booker)",
+            "1st & Goal at STAN 2"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The play-by-play records Brown\u2019s 5-yard touchdown run at 7:52 in the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858206",
+          "excerpts": [
+            "5-yd Touchdown Run",
+            "7:52 - 2nd",
+            "CharMar Brown 5 Yd Run (Jake Weinberg Kick)"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The play-by-play records Upshaw\u2019s 5-yard touchdown reception from Mensah at 1:55 in the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858206",
+          "excerpts": [
+            "5-yd Touchdown Pass",
+            "1:55 - 2nd",
+            "Daylyn Upshaw 5 Yd pass from Darian Mensah (Jake Weinberg Kick)"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play records Toney\u2019s 47-yard touchdown reception from Mensah at 5:24 in the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858206",
+          "excerpts": [
+            "47-yd Touchdown Pass",
+            "5:24 - 3rd",
+            "Malachi Toney 47 Yd pass from Darian Mensah (Jake Weinberg Kick)"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The box score gives Warren\u2019s passing line, and the recap notes that Stanford could not get into the end zone.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858206",
+          "excerpts": [
+            "|[Davis Warren](https://www.espn.com/college-football/player/_/id/4878681/davis-warren) \\#8 |",
+            "|[Michael Mitchell Jr.](https://www.espn.com/college-football/player/_/id/5211073/michael-mitchell-jr) \\#9 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|21/41 |214 |0 |0 |"
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858206",
+          "excerpts": [
+            "[Davis Warren](http://www.espn.com/college-football/player/_/id/4878775/anthony-smith) threw for 214 yards for Stanford but couldn't get the Cardinal in the end zone after leading them to a 37-27 win over Hawaii in his Cardinal debut last week."
+          ],
+          "title": "Miami 45-6 Stanford (Sep 4, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_team",
+      "home_record_after",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Darian Mensah zips a 47-yard touchdown pass to Malachi Toney! No. 7 Miami rolled past Stanford 45-6 in California. Toney caught 3 touchdown passes and set a Miami record with 234 receiving yards. Mensah threw 5 touchdown passes in his Miami debut. CharMar Brown also ran for a score. Miami made a powerful start to its season!",
+    "big_words": [
+      {
+        "word": "debut",
+        "definition": "The first time someone does something.",
+        "example": "Sofia made her debut at the science fair with a model volcano."
+      },
+      {
+        "word": "powerful",
+        "definition": "Having a lot of strength or force.",
+        "example": "Sofia built a powerful little fan for her science project."
+      }
+    ],
+    "opener": "Start with the single biggest play, told as action, as if it is happening now.",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1305,
+        "output": 160
+      },
+      {
+        "input": 1485,
+        "output": 159
+      }
+    ]
+  }
+}

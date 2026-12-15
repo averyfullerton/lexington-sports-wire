@@ -1,0 +1,168 @@
+{
+  "run_id": "trun_1d63cf7e4268416e97271d6e027db996",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 114.4,
+  "input": {
+    "player": "CJ Baxter",
+    "team": "Kentucky Wildcats",
+    "position": "Running Back",
+    "season": 2026
+  },
+  "content": {
+    "hometown": "Boynton Beach, Florida",
+    "high_school": "Edgewater",
+    "fun_facts": [
+      "At Edgewater, CJ Baxter piled up 3,826 rushing yards and 57 rushing touchdowns in his high-school career.",
+      "CJ Baxter opened one high-school season with six straight 100-yard rushing games, including four games over 200 yards.",
+      "As a true freshman at Texas, CJ Baxter earned Freshman All-American recognition and became the first true freshman running back to start for the Longhorns since Ricky Williams in 1995.",
+      "In 2026, CJ Baxter rushed for 149 yards in a game that featured Kentucky\u2019s first-ever trio of 100-yard running backs; he also broke off a 53-yard run.",
+      "Off the field, CJ Baxter says he listens to Adele and is good at cooking."
+    ]
+  },
+  "basis": [
+    {
+      "field": "hometown",
+      "reasoning": "Kentucky\u2019s official roster profile lists Boynton Beach, Fla. as CJ Baxter\u2019s hometown; this gives the hometown and state.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/sports/football/roster/player/cj-baxter",
+          "excerpts": [
+            "* Hometown Boynton Beach, Fla.",
+            "* High school Edgewater"
+          ],
+          "title": "CJ Baxter \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The same official roster profile identifies Edgewater in its high-school field.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/sports/football/roster/player/cj-baxter",
+          "excerpts": [
+            "* Hometown Boynton Beach, Fla.",
+            "* High school Edgewater"
+          ],
+          "title": "CJ Baxter \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "Kentucky\u2019s official roster gives Baxter\u2019s high-school totals and streak, his freshman honors and Texas starting milestone, and his personal interests; an official Kentucky game recap reports his 149-yard outing, the school\u2019s three-running-back milestone, and his long run.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/sports/football/roster/player/cj-baxter",
+          "excerpts": [
+            "\u2022 Rushed for 3,826 yards and 57 touchdowns on 495 carries (7.7 ypc), while catching 17 passes for 246 yards (14.5 ypr) and one touchdown and compiling over 4,000 all-purpose yards during 39 career games  ",
+            "\u2022 Opened the year with six-straight 100-yard rushing games, including four of 200-plus  ",
+            "\u2022 A second-team Freshman All-American honoree by The Athletic  ",
+            "\u2022 Tabbed Freshman All-America Honorable Mention by College Football Network  ",
+            "\u2022 Started at running back in the season-opening victory over Rice, rushing five times for 38 yards including a 32-yard run  ",
+            "\u2022 Became the first true freshman running back to start for the Longhorns since Ricky Williams in 1995  ",
+            "\u2022 Had a career day at Iowa State establishing bests with 20 carries for 117 yards, his first 100-yard rushing game  ",
+            "\u2022 One thing most people don\u2019t know him is that he listens to Adele  ",
+            "\u2022 Besides playing football and other sports, he\u2019s also good at cooking  "
+          ],
+          "title": "CJ Baxter \u2013 UK Athletics"
+        },
+        {
+          "url": "https://ukathletics.com/news/2026/09/26/three-headed-rush-attack-propels-cats",
+          "excerpts": [
+            "But the Cats did one better. On Saturday, for just the second time in school history, Kentucky had three 100-yard rushers in a game. On Oct. 3, 2020 in a 42-41 loss to Ole Miss, Rodriguez had 133 yards rushing, Terry Wilson had 129 and A.J. Rose added 117.",
+            "Kentucky had three players rush for at least 100 yards in Saturday\u2019s win. C.J. Baxter had a season-high 149 yards on 16 carries, including a touchdown. Jason Patterson, who ripped off a 75-yard touchdown rush, had 12 carries for 137 yards and three scores. Jovante Barnes came in late and made the most of his eight carries, rushing for 100 yards and a score. That marks the first time UK has ever had three running backs rush for 100 yards in a single game.",
+            "All three backs had explosive plays on Saturday. In addition to Patterson\u2019s long touchdown run, Baxter had a 53-yard rush and Barnes had a 39-yard scamper."
+          ],
+          "title": "Three-Headed Rush Attack Propels Cats \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The official roster states that Baxter had 3,826 rushing yards and 57 touchdowns over his high-school career.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/sports/football/roster/player/cj-baxter",
+          "excerpts": [
+            "\u2022 Rushed for 3,826 yards and 57 touchdowns on 495 carries (7.7 ypc), while catching 17 passes for 246 yards (14.5 ypr) and one touchdown and compiling over 4,000 all-purpose yards during 39 career games  "
+          ],
+          "title": "CJ Baxter \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The roster profile says he began the year with six straight 100-yard rushing games, four of them exceeding 200 yards.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/sports/football/roster/player/cj-baxter",
+          "excerpts": [
+            "\u2022 Opened the year with six-straight 100-yard rushing games, including four of 200-plus  "
+          ],
+          "title": "CJ Baxter \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The roster profile records his Freshman All-American recognition and says he was Texas\u2019s first true-freshman running back starter since Ricky Williams in 1995.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/sports/football/roster/player/cj-baxter",
+          "excerpts": [
+            "\u2022 A second-team Freshman All-American honoree by The Athletic  ",
+            "\u2022 Tabbed Freshman All-America Honorable Mention by College Football Network  ",
+            "\u2022 Started at running back in the season-opening victory over Rice, rushing five times for 38 yards including a 32-yard run  ",
+            "\u2022 Became the first true freshman running back to start for the Longhorns since Ricky Williams in 1995  ",
+            "\u2022 Had a career day at Iowa State establishing bests with 20 carries for 117 yards, his first 100-yard rushing game  "
+          ],
+          "title": "CJ Baxter \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "Kentucky\u2019s game recap reports Baxter\u2019s 149 rushing yards and 53-yard run, and says it was the first time Kentucky had three running backs each reach 100 yards in a game.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/09/26/three-headed-rush-attack-propels-cats",
+          "excerpts": [
+            "But the Cats did one better. On Saturday, for just the second time in school history, Kentucky had three 100-yard rushers in a game. On Oct. 3, 2020 in a 42-41 loss to Ole Miss, Rodriguez had 133 yards rushing, Terry Wilson had 129 and A.J. Rose added 117.",
+            "Kentucky had three players rush for at least 100 yards in Saturday\u2019s win. C.J. Baxter had a season-high 149 yards on 16 carries, including a touchdown. Jason Patterson, who ripped off a 75-yard touchdown rush, had 12 carries for 137 yards and three scores. Jovante Barnes came in late and made the most of his eight carries, rushing for 100 yards and a score. That marks the first time UK has ever had three running backs rush for 100 yards in a single game.",
+            "All three backs had explosive plays on Saturday. In addition to Patterson\u2019s long touchdown run, Baxter had a 53-yard rush and Barnes had a 39-yard scamper."
+          ],
+          "title": "Three-Headed Rush Attack Propels Cats \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "In the player-profile section, Baxter says he listens to Adele and is good at cooking.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/sports/football/roster/player/cj-baxter",
+          "excerpts": [
+            "\u2022 One thing most people don\u2019t know him is that he listens to Adele  ",
+            "\u2022 Besides playing football and other sports, he\u2019s also good at cooking  "
+          ],
+          "title": "CJ Baxter \u2013 UK Athletics"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [],
+    "off_allowlist_citations": []
+  }
+}

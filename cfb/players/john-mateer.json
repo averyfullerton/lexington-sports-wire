@@ -1,0 +1,78 @@
+{
+  "name": "John Mateer",
+  "espn_id": "4915980",
+  "team": "Oklahoma Sooners",
+  "team_abbr": "OU",
+  "number": "10",
+  "position": "Quarterback",
+  "position_abbr": "QB",
+  "college": null,
+  "experience": null,
+  "class_year": "Senior",
+  "hometown": "Little Elm, TX",
+  "league": "cfb",
+  "fun_facts": [
+    "John set two passing records in high school.",
+    "John scored 44 touchdowns at Washington State in 2024.",
+    "John set an Oklahoma quarterback record with 392 passing yards in his first game."
+  ],
+  "stats": {
+    "kind": "passing",
+    "columns": [
+      "Season",
+      "Team",
+      "Completions",
+      "Attempts",
+      "Yards",
+      "TDs",
+      "INTs"
+    ],
+    "rows": [
+      [
+        "2022",
+        "WSU",
+        "2",
+        "2",
+        "32",
+        "1",
+        "0"
+      ],
+      [
+        "2023",
+        "WSU",
+        "13",
+        "17",
+        "235",
+        "2",
+        "1"
+      ],
+      [
+        "2024",
+        "WSU",
+        "224",
+        "347",
+        "3,139",
+        "29",
+        "7"
+      ],
+      [
+        "2025",
+        "OU",
+        "247",
+        "397",
+        "2,885",
+        "14",
+        "11"
+      ],
+      [
+        "2026",
+        "OU",
+        "240",
+        "363",
+        "2,680",
+        "19",
+        "10"
+      ]
+    ]
+  }
+}

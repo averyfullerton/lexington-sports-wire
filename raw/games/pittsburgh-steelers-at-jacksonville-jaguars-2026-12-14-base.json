@@ -1,0 +1,643 @@
+{
+  "run_id": "trun_64eebd575c494505b0021105116ece40",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 240.6,
+  "input": {
+    "away_team": "Pittsburgh Steelers",
+    "home_team": "Jacksonville Jaguars",
+    "game_date": "2026-12-14",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Pittsburgh Steelers",
+    "home_team": "Jacksonville Jaguars",
+    "away_score": 9,
+    "home_score": 27,
+    "away_record_after": "8-5",
+    "home_record_after": "9-4",
+    "top_performers": [
+      {
+        "name": "Bhayshul Tuten",
+        "team": "Jacksonville Jaguars",
+        "stat_line": "20 carries, 79 yards, 1 TD"
+      },
+      {
+        "name": "Jakobi Meyers",
+        "team": "Jacksonville Jaguars",
+        "stat_line": "9 receptions, 88 yards, 1 TD"
+      },
+      {
+        "name": "J.K. Dobbins",
+        "team": "Jacksonville Jaguars",
+        "stat_line": "9 carries, 47 yards, 1 TD"
+      },
+      {
+        "name": "DK Metcalf",
+        "team": "Pittsburgh Steelers",
+        "stat_line": "3 receptions, 91 yards"
+      },
+      {
+        "name": "Travis Hunter",
+        "team": "Jacksonville Jaguars",
+        "stat_line": "1 interception, 28-yard return"
+      }
+    ],
+    "key_plays": [
+      "Q2 6:53: J.K. Dobbins 8-yard touchdown run",
+      "Q2 1:07: Bhayshul Tuten 5-yard touchdown run",
+      "Q4 9:05: Travis Hunter intercepts Mason Rudolph and returns it 28 yards to the Pittsburgh 7",
+      "Q4 7:30: Trevor Lawrence 5-yard touchdown pass to Jakobi Meyers"
+    ],
+    "tough_day": [
+      {
+        "name": "Mason Rudolph",
+        "team": "Pittsburgh Steelers",
+        "stat_line": "19 of 30, 231 yards, 0 TD, 1 INT; sacked 3 times for 17 yards"
+      },
+      {
+        "name": "Pittsburgh Steelers offense",
+        "team": "Pittsburgh Steelers",
+        "stat_line": "9 first downs, 0 touchdowns; stopped on fourth down 3 times in the fourth quarter"
+      }
+    ],
+    "storyline": "Jacksonville improved to 9-4 and extended its streak to nine consecutive regular-season home wins, leading the AFC South by four games. Pittsburgh fell to 8-5, one game behind Cincinnati in the AFC North."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The matchup recap labels the game final and provides the completed score. The official NFL game summary independently gives the score by quarter and identifies the game date.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873123",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) [Pittsburgh Steelers Steelers PIT](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) 8-5 , 2-5 Away 9 8-5 , 2-5 Away Final | |1 |2 |3 |4 |T | |[Steelers](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) PIT |3 |3 |3 |0 |9 | |[Jaguars](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) JAX |3 |14 |3 |7 |27 | [](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) [Jacksonville Jaguars Jaguars JAX](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) 9-4 , 6-1 Home 27 9-4 , 6-1 Home Pittsburgh Steelers @ Jacksonville Jaguars"
+          ],
+          "title": "Jaguars 27-9 Steelers (Dec 14, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Pittsburgh Steelers 3 3 3 0 0 9",
+            "HOME: Jacksonville Jaguars 3 14 3 7 0 27",
+            "**1 2 3 4 OT Total**",
+            "Replay Official: Stine, Kevin (0)",
+            "**Game Day Weather**",
+            "**Field Goals (made ( ) & missed)**",
+            "**Scoring Plays**",
+            "Paid Attendance: 43,060 Time: 2:52",
+            "Date: Monday, 12/14/2026"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game summary names Pittsburgh as the visiting team in the matchup.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Pittsburgh Steelers at Jacksonville Jaguars** Start Time: 8:15 PM EST",
+            "at EverBank Stadium, Jacksonville, FL"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary identifies Jacksonville as the home team in the matchup.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Pittsburgh Steelers at Jacksonville Jaguars** Start Time: 8:15 PM EST",
+            "at EverBank Stadium, Jacksonville, FL"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final score table lists Pittsburgh with nine points, and the official game summary independently lists the visitor score as nine.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873123",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) [Pittsburgh Steelers Steelers PIT](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) 8-5 , 2-5 Away 9 8-5 , 2-5 Away Final | |1 |2 |3 |4 |T | |[Steelers](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) PIT |3 |3 |3 |0 |9 | |[Jaguars](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) JAX |3 |14 |3 |7 |27 |"
+          ],
+          "title": "Jaguars 27-9 Steelers (Dec 14, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Pittsburgh Steelers 3 3 3 0 0 9",
+            "HOME: Jacksonville Jaguars 3 14 3 7 0 27"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final score table lists Jacksonville with 27 points, and the official game summary independently lists the home score as 27.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873123",
+          "excerpts": [
+            "| |1 |2 |3 |4 |T | |[Steelers](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) PIT |3 |3 |3 |0 |9 | |[Jaguars](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) JAX |3 |14 |3 |7 |27 | [](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) [Jacksonville Jaguars Jaguars JAX](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) 9-4 , 6-1 Home 27 9-4 , 6-1 Home Pittsburgh Steelers @ Jacksonville Jaguars"
+          ],
+          "title": "Jaguars 27-9 Steelers (Dec 14, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Pittsburgh Steelers 3 3 3 0 0 9",
+            "HOME: Jacksonville Jaguars 3 14 3 7 0 27"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame report states that Pittsburgh finished at 8-5 and was one game behind Cincinnati in its division.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "The Jaguars (9-4) lead the South by four games over the Houston Texans (5-8). **The Jaguars can clinch their second consecutive division title \u2013 their third in the last five seasons \u2013 with a victory over the Texans in Houston Sunday.**",
+            "The Steelers (8-5) are a game behind the Cincinnati Bengals (9-4) in the AFC North."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame report states Jacksonville\u2019s 9-4 record after the win and its four-game lead in the AFC South.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "The Jaguars (9-4) lead the South by four games over the Houston Texans (5-8). **The Jaguars can clinch their second consecutive division title \u2013 their third in the last five seasons \u2013 with a victory over the Texans in Houston Sunday.**",
+            "The Steelers (8-5) are a game behind the Cincinnati Bengals (9-4) in the AFC North."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official individual-statistics table supplies the rushing, receiving, and interception production. The team report gives full names and corroborates key Jacksonville performances. These are the game\u2019s most prominent statistical contributions.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "J.Warren 42 3.2 0 13 8 B.Tuten 79 4.0 1 20 17",
+            "R.Dowdle 8 1.3 0 6 7 J.Dobbins 47 5.2 1 9 17",
+            "M.Rudolph 6 3.0 0 2 6 T.Lawrence 2 0.3 0 7 12",
+            "21 56 2.7 8 0 Total 36 128 3.6 17 2 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "M.Rudolph 231 0 30 19 3/17 1 73.1 T.Lawrence 175 1 28 17 0/0 1 75.7 24 54",
+            "28 175 1 17 0/0 1 75.7 19 231 0 30 3/17 1 73.1 Total Total 24 54",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "P.Freiermuth 52 13.0 0 4 4 J.Meyers 88 9.8 1 9 12 24 33",
+            "D.Metcalf 91 30.3 0 3 6 J.Cameron 49 9.8 0 5 6 24 54",
+            "G.Bernard 26 8.7 0 3 4 N.Boerkircher 17 17.0 0 1 1 17 20",
+            "J.Warren 22 7.3 0 3 5 L.Allen 11 11.0 0 1 1 11 17",
+            "R.Dowdle 7 2.3 0 3 3 Bri.Thomas 10 10.0 0 1 4 10 6",
+            "R.Wilson 20 20.0 0 1 1 B.Strange 0 0.0 0 0 1 0 20",
+            "M.Pittman 7 7.0 0 1 1 B.Tuten 0 0.0 0 0 1 0 7",
+            "D.Washington 6 6.0 0 1 2 6",
+            "19 231 12.2 54 0 Total 26 17 175 10.3 24 1 Total 26",
+            "**INTERCEPTIONS NO YDS LG TD AVG INTERCEPTIONS NO YDS LG TD AVG**",
+            "C.Heyward 7 7.0 0 1 T.Hunter 28 28.0 0 1 28 7",
+            "Total 7 7.0 7 0 1 Total 28 28.0 28 0 1"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "Quarterback [Trevor Lawrence](https://www.jaguars.com/team/players-roster/trevor-lawrence/ \"Trevor Lawrence\") threw a late touchdown, and [J.K. Dobbins](https://www.jaguars.com/team/players-roster/j-k-dobbins/ \"J.K. Dobbins\") and [Bhayshul Tuten](https://www.jaguars.com/team/players-roster/bhayshul-tuten/ \"Bhayshul Tuten\") ran for touchdowns, with a steady offense complementing a strong defense as the [AFC South-leading Jaguars pulled steadily away for a 27-9 rain-soaked victory over the Pittsburgh Steelers](https://www.jaguars.com/game-day/2026/reg-week14/steelers-at-jaguars/) in front of 43,060 at EverBank Stadium on Monday.",
+            "**\"The cool thing about tonight was the response in game was what we talked about all throughout the course of the week,\"** [Head Coach Liam Coen](https://www.jaguars.com/team/coaches-roster/liam-coen) said.",
+            "The Jaguars on Monday overcame early deficits of 3-0 and 6-3, taking a 17-6 halftime lead and shutting out the Steelers after Pittsburgh converted an early second-half field goal.",
+            "> \"I'm very proud of the way the guys played tonight,\" Coen said.",
+            "> ",
+            ">",
+            "Cornerback [Travis Hunter](https://www.jaguars.com/team/players-roster/travis-hunter/ \"Travis Hunter\") 's fourth-quarter interception \u2013 his third of the season \u2013 led to Lawrence's 5-yard touchdown pass to wide receiver [Jakobi Meyers](https://www.jaguars.com/team/players-roster/jakobi-meyers/ \"Jakobi Meyers\") , giving the Jaguars their final margin of victory and securing their second victory in three games.",
+            "The Jaguars held the Steelers to nine first downs and no touchdowns, stopping the Steelers on fourth down three times in the fourth quarter.",
+            "> \"The defensive staff put together a phenomenal plan,\" Coen said. \"The players were extremely prepared throughout the course of the week. They had a really good week of practice. We swarmed to the football.\"",
+            "Lawrence, who sustained a concussion during the game and therefore did not speak to the media afterward, completed 17 of 28 passes for 175 yards and a touchdown with an interception.",
+            "> \"He played tough,\" Coen said. \"I thought he played really tough. He responded the right way, and I thought he was extremely accurate with the elements as well.\"",
+            "The Jaguars \u2013 who won a ninth consecutive regular-season game in Jacksonville \u2013 outrushed the Steelers, 125-56, with the Steelers entering the game ranked No. 1 in the NFL in run defense.",
+            "> \"That's a good football team, that's a physical football team. To hold them to 56 yards rushing and to run it that way - I'm very proud of the way the guys played tonight.\"  ",
+            ">   ",
+            "> Coach Coen on [\\#PITvsJAX](https://x.com/hashtag/PITvsJAX?src=hash&ref_src=twsrc%5Etfw) [pic.twitter.com/k479e5FY6h](https://t.co/k479e5FY6h)",
+            "> \u2014 Jacksonville Jaguars (@Jaguars) [December 15, 2026](https://x.com/Jaguars/status/2132694742634995974?ref_src=twsrc%5Etfw)",
+            "The Jaguars (9-4) lead the South by four games over the Houston Texans (5-8). **The Jaguars can clinch their second consecutive division title \u2013 their third in the last five seasons \u2013 with a victory over the Texans in Houston Sunday.**",
+            "The Steelers (8-5) are a game behind the Cincinnati Bengals (9-4) in the AFC North.",
+            "Dobbins, signed as a free agent last Monday, rushed for 47 yards on nine carries, and his touchdown run gave the Jaguars their first lead. Tuten, who missed the last two games with a foot/ankle issue, rushed for 79 yards on 20 carries and his touchdown gave the Jaguars a 17-6 halftime lead.",
+            "The Jaguars won their two previous prime-time games in Coen's two seasons \u2013 31-28 at home over the Kansas City Chiefs last season and 33-10 at the Baltimore Ravens earlier this season.",
+            "The victory came in the Jaguars' third game in four weeks against a team that entered the weekend leading its division. The Jaguars lost to the NFC East-leading New York Giants in Week 11 and lost to the Chicago Bears last week.",
+            "The Jaguars registered three sacks Monday \u2013 two by defensive end [Travon Walker](https://www.jaguars.com/team/players-roster/travon-walker/ \"Travon Walker\") and one by defensive end [Josh Hines-Allen](https://www.jaguars.com/team/players-roster/josh-allen/ \"Josh Hines-Allen\") . Hunter's interception was their lone takeaway.",
+            "* Steelers kicker Chris Boswell's 32-yard field goal capped a seven-play, 25-yard drive for a 3-0 Steelers lead with 7:08 remaining in the first quarter. Steelers linebacker Alex Highsmith set up the drive when he recovered a fumble on a lateral by Lawrence, with Pittsburgh taking possession at the Jaguars 39. Jaguars kicker [Cam Little](https://www.jaguars.com/team/players-roster/cam-little/ \"Cam Little\") capped the ensuing possession \u2013 an 11-play, 62-yard drive \u2013 with a 28-yard field goal to tie the game 3-3 with 2:17 remaining in the first quarter.",
+            "* Boswell's 36-yard field goal capped a nine-play, 54-yard drive for a 6-3 Steelers lead with 12:04 remaining in the second quarter \u2013 a possession keyed by a 54-yard pass from Rudolph to wide receiver D.K. Metcalf for first-and-10 at the Jaguars 20. Dobbins' 8-yard run capped an eight-play, 70-yard drive on the ensuing possession for a 10-6 Jaguars lead with 6:53 remaining in the second quarter. That snapped a streak of 14 drives without a touchdown for the Jaguars, the longest such streak in Coen's two seasons with the team. Tuten's 5-yard run on the ensuing series capped a 10-play, 78-yard drive for a 17-6 Jaguars lead with 1:07 remaining in the first half."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring summary records the second-quarter touchdowns; the official play-by-play records Hunter\u2019s interception and the ensuing Lawrence-to-Meyers touchdown. The team report confirms the full names and the takeaway-to-score sequence.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "C.Boswell (32) (36) (54) C.Little (28) (22)",
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Steelers C.Boswell 32 yd. Field Goal (7-25, 2:52) 3 0 1 7:05",
+            "Jaguars C.Little 28 yd. Field Goal (11-62, 4:52) 3 3 1 2:13",
+            "Steelers C.Boswell 36 yd. Field Goal (9-54, 5:12) 6 3 2 12:01",
+            "Jaguars J.Dobbins 8 yd. run (C.Little kick) (8-70, 5:08) 6 10 2 6:53",
+            "Jaguars B.Tuten 5 yd. run (C.Little kick) (10-78, 4:42) 6 17 2 1:07",
+            "Steelers C.Boswell 54 yd. Field Goal (8-33, 4:11) 9 17 3 10:49",
+            "Jaguars C.Little 22 yd. Field Goal (15-62, 9:57) 9 20 3 0:52",
+            "Jaguars J.Meyers 5 yd. pass from T.Lawrence (C.Little kick) (3-7, 1:30) 9 27 4 7:27",
+            "(9:05) (Shotgun) M.Rudolph pass short right intended for G.Bernard INTERCEPTED by T.Hunter at PIT 35. T.Hunter ran ob at PIT 7 for 28 yards (R.Dowdle; M.Rudolph).",
+            "2-9-PIT 34",
+            "**Jacksonville Jaguars at 8:57**",
+            "(8:57) B.Tuten up the middle to PIT 8 for -1 yards (P.Queen, Y.Black). 1-7-PIT 7",
+            "(8:15) (Shotgun) B.Tuten up the middle to PIT 5 for 3 yards (C.Heyward; K.Benton). 2-8-PIT 8",
+            "**(7:30) (Shotgun) T.Lawrence pass short middle to J.Meyers for 5 yards, TOUCHDOWN.** 3-5-PIT 5 P19",
+            "C.Little extra point is GOOD, Center-R.Matiscik, Holder-L.Cooke."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "Cornerback [Travis Hunter](https://www.jaguars.com/team/players-roster/travis-hunter/ \"Travis Hunter\") 's fourth-quarter interception \u2013 his third of the season \u2013 led to Lawrence's 5-yard touchdown pass to wide receiver [Jakobi Meyers](https://www.jaguars.com/team/players-roster/jakobi-meyers/ \"Jakobi Meyers\") , giving the Jaguars their final margin of victory and securing their second victory in three games."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The final passing line records Rudolph\u2019s completions, yards, interceptions, and sacks. The postgame report states that Pittsburgh had nine first downs, no touchdowns, and was stopped on fourth down three times in the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "M.Rudolph 231 0 30 19 3/17 1 73.1 T.Lawrence 175 1 28 17 0/0 1 75.7 24 54",
+            "28 175 1 17 0/0 1 75.7 19 231 0 30 3/17 1 73.1 Total Total 24 54"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "The Jaguars held the Steelers to nine first downs and no touchdowns, stopping the Steelers on fourth down three times in the fourth quarter."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873123",
+          "excerpts": [
+            "The Steelers failed to score a touchdown for the first time in Mason Rudolph\u2019s three starts since replacing [Aaron Rodgers](http://www.espn.com/nfl/player/_/id/8439/aaron-rodgers) . Rudolph was under intense pressure throughout."
+          ],
+          "title": "Jaguars 27-9 Steelers (Dec 14, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The postgame account states Jacksonville\u2019s nine-game home winning streak and four-game division lead, and says Pittsburgh finished one game behind Cincinnati.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "The Jaguars \u2013 who won a ninth consecutive regular-season game in Jacksonville \u2013 outrushed the Steelers, 125-56, with the Steelers entering the game ranked No. 1 in the NFL in run defense.",
+            "> \"That's a good football team, that's a physical football team. To hold them to 56 yards rushing and to run it that way - I'm very proud of the way the guys played tonight.\"  ",
+            ">   ",
+            "> Coach Coen on [\\#PITvsJAX](https://x.com/hashtag/PITvsJAX?src=hash&ref_src=twsrc%5Etfw) [pic.twitter.com/k479e5FY6h](https://t.co/k479e5FY6h)",
+            "> ",
+            "> \u2014 Jacksonville Jaguars (@Jaguars) [December 15, 2026](https://x.com/Jaguars/status/2132694742634995974?ref_src=twsrc%5Etfw)",
+            "The Jaguars (9-4) lead the South by four games over the Houston Texans (5-8). **The Jaguars can clinch their second consecutive division title \u2013 their third in the last five seasons \u2013 with a victory over the Texans in Houston Sunday.**",
+            "The Steelers (8-5) are a game behind the Cincinnati Bengals (9-4) in the AFC North."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The official statistics show Tuten with 20 carries for 79 yards and a rushing touchdown; the team report corroborates his name and totals.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "J.Warren 42 3.2 0 13 8 B.Tuten 79 4.0 1 20 17",
+            "R.Dowdle 8 1.3 0 6 7 J.Dobbins 47 5.2 1 9 17",
+            "M.Rudolph 6 3.0 0 2 6 T.Lawrence 2 0.3 0 7 12",
+            "21 56 2.7 8 0 Total 36 128 3.6 17 2 Total"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "Dobbins, signed as a free agent last Monday, rushed for 47 yards on nine carries, and his touchdown run gave the Jaguars their first lead. Tuten, who missed the last two games with a foot/ankle issue, rushed for 79 yards on 20 carries and his touchdown gave the Jaguars a 17-6 halftime lead."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The receiving table records Meyers\u2019 nine catches, 88 yards, and touchdown; the report identifies him as the receiver of Lawrence\u2019s scoring pass.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "P.Freiermuth 52 13.0 0 4 4 J.Meyers 88 9.8 1 9 12 24 33",
+            "D.Metcalf 91 30.3 0 3 6 J.Cameron 49 9.8 0 5 6 24 54"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "Cornerback [Travis Hunter](https://www.jaguars.com/team/players-roster/travis-hunter/ \"Travis Hunter\") 's fourth-quarter interception \u2013 his third of the season \u2013 led to Lawrence's 5-yard touchdown pass to wide receiver [Jakobi Meyers](https://www.jaguars.com/team/players-roster/jakobi-meyers/ \"Jakobi Meyers\") , giving the Jaguars their final margin of victory and securing their second victory in three games."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The rushing table and postgame report record Dobbins\u2019 47 yards on nine carries and a touchdown.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "J.Warren 42 3.2 0 13 8 B.Tuten 79 4.0 1 20 17",
+            "R.Dowdle 8 1.3 0 6 7 J.Dobbins 47 5.2 1 9 17",
+            "M.Rudolph 6 3.0 0 2 6 T.Lawrence 2 0.3 0 7 12",
+            "21 56 2.7 8 0 Total 36 128 3.6 17 2 Total"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "Dobbins, signed as a free agent last Monday, rushed for 47 yards on nine carries, and his touchdown run gave the Jaguars their first lead. Tuten, who missed the last two games with a foot/ankle issue, rushed for 79 yards on 20 carries and his touchdown gave the Jaguars a 17-6 halftime lead."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The receiving table credits Metcalf with three catches for 91 yards; the game report identifies the Steelers receiver by roster name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "P.Freiermuth 52 13.0 0 4 4 J.Meyers 88 9.8 1 9 12 24 33",
+            "D.Metcalf 91 30.3 0 3 6 J.Cameron 49 9.8 0 5 6 24 54"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "* Steelers kicker Chris Boswell's 32-yard field goal capped a seven-play, 25-yard drive for a 3-0 Steelers lead with 7:08 remaining in the first quarter. Steelers linebacker Alex Highsmith set up the drive when he recovered a fumble on a lateral by Lawrence, with Pittsburgh taking possession at the Jaguars 39. Jaguars kicker [Cam Little](https://www.jaguars.com/team/players-roster/cam-little/ \"Cam Little\") capped the ensuing possession \u2013 an 11-play, 62-yard drive \u2013 with a 28-yard field goal to tie the game 3-3 with 2:17 remaining in the first quarter.",
+            "* Boswell's 36-yard field goal capped a nine-play, 54-yard drive for a 6-3 Steelers lead with 12:04 remaining in the second quarter \u2013 a possession keyed by a 54-yard pass from Rudolph to wide receiver D.K. Metcalf for first-and-10 at the Jaguars 20. Dobbins' 8-yard run capped an eight-play, 70-yard drive on the ensuing possession for a 10-6 Jaguars lead with 6:53 remaining in the second quarter. That snapped a streak of 14 drives without a touchdown for the Jaguars, the longest such streak in Coen's two seasons with the team. Tuten's 5-yard run on the ensuing series capped a 10-play, 78-yard drive for a 17-6 Jaguars lead with 1:07 remaining in the first half."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The official interception statistics record Hunter\u2019s interception and 28 return yards, and the Jaguars report identifies the player and importance of the takeaway.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**INTERCEPTIONS NO YDS LG TD AVG INTERCEPTIONS NO YDS LG TD AVG**",
+            "C.Heyward 7 7.0 0 1 T.Hunter 28 28.0 0 1 28 7",
+            "Total 7 7.0 7 0 1 Total 28 28.0 28 0 1"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "Cornerback [Travis Hunter](https://www.jaguars.com/team/players-roster/travis-hunter/ \"Travis Hunter\") 's fourth-quarter interception \u2013 his third of the season \u2013 led to Lawrence's 5-yard touchdown pass to wide receiver [Jakobi Meyers](https://www.jaguars.com/team/players-roster/jakobi-meyers/ \"Jakobi Meyers\") , giving the Jaguars their final margin of victory and securing their second victory in three games."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records Dobbins\u2019 eight-yard touchdown run at 6:53 of the second quarter; the team report confirms his roster name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Jaguars J.Dobbins 8 yd. run (C.Little kick) (8-70, 5:08) 6 10 2 6:53"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "Dobbins, signed as a free agent last Monday, rushed for 47 yards on nine carries, and his touchdown run gave the Jaguars their first lead. Tuten, who missed the last two games with a foot/ankle issue, rushed for 79 yards on 20 carries and his touchdown gave the Jaguars a 17-6 halftime lead."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records Tuten\u2019s five-yard touchdown run at 1:07 of the second quarter, and the team report confirms his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Jaguars B.Tuten 5 yd. run (C.Little kick) (10-78, 4:42) 6 17 2 1:07"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "Dobbins, signed as a free agent last Monday, rushed for 47 yards on nine carries, and his touchdown run gave the Jaguars their first lead. Tuten, who missed the last two games with a foot/ankle issue, rushed for 79 yards on 20 carries and his touchdown gave the Jaguars a 17-6 halftime lead."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The play-by-play records Hunter intercepting Rudolph and returning the ball 28 yards to Pittsburgh\u2019s seven-yard line; the team report gives Hunter\u2019s full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(9:05) (Shotgun) M.Rudolph pass short right intended for G.Bernard INTERCEPTED by T.Hunter at PIT 35. T.Hunter ran ob at PIT 7 for 28 yards (R.Dowdle; M.Rudolph).",
+            "2-9-PIT 34"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "Cornerback [Travis Hunter](https://www.jaguars.com/team/players-roster/travis-hunter/ \"Travis Hunter\") 's fourth-quarter interception \u2013 his third of the season \u2013 led to Lawrence's 5-yard touchdown pass to wide receiver [Jakobi Meyers](https://www.jaguars.com/team/players-roster/jakobi-meyers/ \"Jakobi Meyers\") , giving the Jaguars their final margin of victory and securing their second victory in three games."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The play-by-play records Lawrence\u2019s five-yard touchdown pass to Meyers, and the team report identifies both players by name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**(7:30) (Shotgun) T.Lawrence pass short middle to J.Meyers for 5 yards, TOUCHDOWN.** 3-5-PIT 5 P19",
+            "C.Little extra point is GOOD, Center-R.Matiscik, Holder-L.Cooke."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "Cornerback [Travis Hunter](https://www.jaguars.com/team/players-roster/travis-hunter/ \"Travis Hunter\") 's fourth-quarter interception \u2013 his third of the season \u2013 led to Lawrence's 5-yard touchdown pass to wide receiver [Jakobi Meyers](https://www.jaguars.com/team/players-roster/jakobi-meyers/ \"Jakobi Meyers\") , giving the Jaguars their final margin of victory and securing their second victory in three games."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The passing statistics show Rudolph completed 19 of 30 passes for 231 yards with one interception and was sacked three times for 17 yards; the recap identifies him as Mason Rudolph.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797308131/gamecenter/ac413b2b-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "M.Rudolph 231 0 30 19 3/17 1 73.1 T.Lawrence 175 1 28 17 0/0 1 75.7 24 54",
+            "28 175 1 17 0/0 1 75.7 19 231 0 30 3/17 1 73.1 Total Total 24 54"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873123",
+          "excerpts": [
+            "The Steelers failed to score a touchdown for the first time in Mason Rudolph\u2019s three starts since replacing [Aaron Rodgers](http://www.espn.com/nfl/player/_/id/8439/aaron-rodgers) . Rudolph was under intense pressure throughout."
+          ],
+          "title": "Jaguars 27-9 Steelers (Dec 14, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The team report states Pittsburgh had nine first downs, no touchdowns, and was stopped on fourth down three times in the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://www.jaguars.com/news/game-report-2026-week-14-jaguars-27-steelers-9",
+          "excerpts": [
+            "The Jaguars held the Steelers to nine first downs and no touchdowns, stopping the Steelers on fourth down three times in the fourth quarter."
+          ],
+          "title": "Game Report: Jacksonville Jaguars 27, Pittsburgh Steelers 9"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "auto_corrections": [
+    {
+      "from": "D.K. Metcalf",
+      "to": "DK Metcalf",
+      "source": "ESPN box score"
+    }
+  ],
+  "recap": {
+    "paragraph": "The Steelers could not find the end zone in Jacksonville. The Jaguars took charge and won 27-9! J.K. Dobbins and Bhayshul Tuten ran for touchdowns in the second quarter. Travis Hunter made a crucial pick and ran back 28 yards. Then Trevor Lawrence zipped a touchdown pass to Jakobi Meyers! Jacksonville leads the AFC South by 4 games and has won 9 straight regular-season home games.",
+    "big_words": [
+      {
+        "word": "crucial",
+        "definition": "Very important.",
+        "example": "Omar's map was crucial for finding the lions at the zoo."
+      }
+    ],
+    "opener": "Start with the losing team's side of the story, then turn to the winners.",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1264,
+        "output": 136
+      },
+      {
+        "input": 1421,
+        "output": 132
+      }
+    ]
+  }
+}

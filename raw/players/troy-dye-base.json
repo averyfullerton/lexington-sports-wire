@@ -1,0 +1,187 @@
+{
+  "run_id": "trun_415f3f698c1f435bbb68b907bd3b30ce",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 56.4,
+  "input": {
+    "player": "Troy Dye",
+    "team": "Los Angeles Chargers",
+    "position": "Linebacker",
+    "season": 2026
+  },
+  "content": {
+    "college": "Oregon",
+    "draft": "2020, round 4, pick 132",
+    "fun_facts": [
+      "Troy Dye was born in Norco, California, and attended Norco High after transferring from Corona Centennial.",
+      "In his first career start at Oregon, Troy Dye made 11 tackles, including 4.5 tackles for loss and a sack, and earned Pac-12 Defensive Player of the Week honors.",
+      "Troy Dye led Oregon in tackles in all four of his college seasons.",
+      "In the 2017 Las Vegas Bowl against Boise State, Troy Dye recovered a fumble and returned it 86 yards for a touchdown.",
+      "Troy Dye\u2019s study habits and detailed knowledge of the defensive playbook helped him make an early impact at Oregon."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The NFL player profile identifies Troy Dye as a Los Angeles Chargers linebacker and lists Oregon as his college.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/troy-dye",
+          "excerpts": [
+            "Troy Dye LB \u2022 \\#43 [Los Angeles Chargers](https://www.nfl.com/teams/los-angeles-chargers/)",
+            "College Oregon"
+          ],
+          "title": "Troy Dye Stats, News and Video - LB | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL draft tracker lists Troy Dye at overall pick 132 on its Round 4 page, and ESPN\u2019s player profile independently gives his draft as 2020, Round 4, pick 132.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/draft/tracker/2020/rounds/4",
+          "excerpts": [
+            "PICK 26 (132) TEAMVikings PLAYER TROY DYE LB OREGON SR Senior"
+          ],
+          "title": "2020 NFL Draft Picks - Round 4 | NFL.com "
+        },
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4038946/troy-dye",
+          "excerpts": [
+            "Draft Info 2020: Rd 4, Pk 132 (MIN)"
+          ],
+          "title": "Troy Dye Biography - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The biographical excerpts establish Dye\u2019s birthplace and high-school path. The Oregon game report records his standout first start and weekly honor, while NFL draft coverage notes his four-year team-leading tackle streak. ESPN\u2019s 2017 Las Vegas Bowl account documents his 86-yard fumble-return score. Another ESPN report credits his study habits and command of the defensive playbook with his early college impact.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4038946/troy-dye",
+          "excerpts": [
+            "Experience 7th Season Birthplace Norco, CA"
+          ],
+          "title": "Troy Dye Biography - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/blog/pac12/post/_/id/103366/troy-dye-using-familiar-and-familial-template-to-get-early-playing-time",
+          "excerpts": [
+            "[Print](https://www.espn.com/blog/pac12/print?id=103366) When Tony Dye was playing at UCLA and in the NFL from 2008 to 2014, he never got a chance to see his younger brother [Troy Dye](https://www.espn.com/college-football/player/_/id/4038946/troy-dye) \\-- now a freshman linebacker at Oregon -- play football. ... Following Tony's playing career, he returned home to coach Troy as a junior and senior at Norco (California) High School, first as a defensive backs coach, then as the defensive coordinator. Troy had transferred to Norco from Corona Centennial.",
+            "In his first career start on Saturday, Troy registered 11 tackles (including 4.5 tackles for loss and one sack) against UC Davis, a performance that earned him the Pac-12 defensive player of the week honors. But even louder than his stat line was a simple sentiment that he had shown as a junior at Norco -- knowledge of the defensive playbook inside and out.",
+            "Troy Dye's study habits have helped him make an impact early in his Oregon career. Brian Murphy/Icon Sportswire ... Tony knew that knowledge was what had gotten him reps as a true freshman at UCLA. As Troy progressed as a high school player, Tony knew the knowledge could be what got Troy on the field early in college, too. In his first career start on Saturday, Troy registered 11 tackles (including 4.5 tackles for loss and one sack) against UC Davis, a performance that earned him the Pac-12 defensive player of the week honors. But even louder than his stat line was a simple sentiment that he had shown as a junior at Norco -- knowledge of the defensive playbook inside and out."
+          ],
+          "title": "Oregon Ducks' Troy Dye using familiar template for early playing time - ESPN - Pac-12 Blog- ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/2020-nfl-draft-final-quick-snap-grades-for-all-32-teams-0ap3000001111711",
+          "excerpts": [
+            "130), Oregon LB [Troy Dye](https://www.nfl.com/prospects/troy-dye?id=32194459-4530-5092-a5b4-c72f08356d17) (No. 132), Temple CB [Harrison Hand](https://www.nfl.com/prospects/harrison-hand?id=32194841-4e08-7670-8c75-613df27ebdb4) (No. 169), Miami WR [K.J. ... Dye is a rare guy who led his college team in tackles for four years -- his selection addresses a position of need, as well."
+          ],
+          "title": "2020 NFL Draft: Final quick-snap grades for all 32 teams | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/400953323/boise-st-oregon",
+          "excerpts": [
+            "25 Boise State beats Oregon 38-28 in Las Vegas Bowl Cedrick Wilson caught 10 passes for 221 yards and a touchdown, Kekaula Kaniho returned an interception 53 yards for a score and No. ... 0 ORE Cedrick Wilson 26 Yd pass from Brett Rypien (Haden Hoggarth Kick) 3 plays, 32 yards, 1:17 2nd Quarter Boise State Broncos Field Goal 8:59 - 2nd 17 BSU 0 ORE ... 4 plays, 25 yards, 0:54 Oregon Ducks Touchdown 0:37 - 2nd 24 BSU 7 ORE Troy Dye 86 Yd Fumble Return (Aidan Schneider Kick)"
+          ],
+          "title": "Boise State 38-28 Oregon (Dec 16, 2017) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The biography gives Norco, California, as Troy Dye\u2019s birthplace, and the high-school account says he transferred from Corona Centennial to Norco.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4038946/troy-dye",
+          "excerpts": [
+            "Experience 7th Season Birthplace Norco, CA"
+          ],
+          "title": "Troy Dye Biography - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/blog/pac12/post/_/id/103366/troy-dye-using-familiar-and-familial-template-to-get-early-playing-time",
+          "excerpts": [
+            "[Print](https://www.espn.com/blog/pac12/print?id=103366) When Tony Dye was playing at UCLA and in the NFL from 2008 to 2014, he never got a chance to see his younger brother [Troy Dye](https://www.espn.com/college-football/player/_/id/4038946/troy-dye) \\-- now a freshman linebacker at Oregon -- play football. ... Following Tony's playing career, he returned home to coach Troy as a junior and senior at Norco (California) High School, first as a defensive backs coach, then as the defensive coordinator. Troy had transferred to Norco from Corona Centennial."
+          ],
+          "title": "Oregon Ducks' Troy Dye using familiar template for early playing time - ESPN - Pac-12 Blog- ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The report says Troy Dye recorded 11 tackles, 4.5 tackles for loss, and one sack in his first career start and received Pac-12 defensive player of the week honors.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/blog/pac12/post/_/id/103366/troy-dye-using-familiar-and-familial-template-to-get-early-playing-time",
+          "excerpts": [
+            "In his first career start on Saturday, Troy registered 11 tackles (including 4.5 tackles for loss and one sack) against UC Davis, a performance that earned him the Pac-12 defensive player of the week honors. But even louder than his stat line was a simple sentiment that he had shown as a junior at Norco -- knowledge of the defensive playbook inside and out."
+          ],
+          "title": "Oregon Ducks' Troy Dye using familiar template for early playing time - ESPN - Pac-12 Blog- ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "NFL draft coverage describes Troy Dye as having led his college team in tackles for four years.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2020-nfl-draft-final-quick-snap-grades-for-all-32-teams-0ap3000001111711",
+          "excerpts": [
+            "130), Oregon LB [Troy Dye](https://www.nfl.com/prospects/troy-dye?id=32194459-4530-5092-a5b4-c72f08356d17) (No. 132), Temple CB [Harrison Hand](https://www.nfl.com/prospects/harrison-hand?id=32194841-4e08-7670-8c75-613df27ebdb4) (No. 169), Miami WR [K.J. ... Dye is a rare guy who led his college team in tackles for four years -- his selection addresses a position of need, as well."
+          ],
+          "title": "2020 NFL Draft: Final quick-snap grades for all 32 teams | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The Las Vegas Bowl game account records Troy Dye\u2019s 86-yard fumble-return touchdown against Boise State.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/400953323/boise-st-oregon",
+          "excerpts": [
+            "25 Boise State beats Oregon 38-28 in Las Vegas Bowl Cedrick Wilson caught 10 passes for 221 yards and a touchdown, Kekaula Kaniho returned an interception 53 yards for a score and No. ... 0 ORE Cedrick Wilson 26 Yd pass from Brett Rypien (Haden Hoggarth Kick) 3 plays, 32 yards, 1:17 2nd Quarter Boise State Broncos Field Goal 8:59 - 2nd 17 BSU 0 ORE ... 4 plays, 25 yards, 0:54 Oregon Ducks Touchdown 0:37 - 2nd 24 BSU 7 ORE Troy Dye 86 Yd Fumble Return (Aidan Schneider Kick)"
+          ],
+          "title": "Boise State 38-28 Oregon (Dec 16, 2017) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The article credits Dye\u2019s study habits with helping him make an early impact and describes his knowledge of the defensive playbook as thorough.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/blog/pac12/post/_/id/103366/troy-dye-using-familiar-and-familial-template-to-get-early-playing-time",
+          "excerpts": [
+            "Troy Dye's study habits have helped him make an impact early in his Oregon career. Brian Murphy/Icon Sportswire ... Tony knew that knowledge was what had gotten him reps as a true freshman at UCLA. As Troy progressed as a high school player, Tony knew the knowledge could be what got Troy on the field early in college, too. In his first career start on Saturday, Troy registered 11 tackles (including 4.5 tackles for loss and one sack) against UC Davis, a performance that earned him the Pac-12 defensive player of the week honors. But even louder than his stat line was a simple sentiment that he had shown as a junior at Norco -- knowledge of the defensive playbook inside and out."
+          ],
+          "title": "Oregon Ducks' Troy Dye using familiar template for early playing time - ESPN - Pac-12 Blog- ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

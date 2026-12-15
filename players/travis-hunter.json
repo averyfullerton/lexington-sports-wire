@@ -1,0 +1,51 @@
+{
+  "name": "Travis Hunter",
+  "espn_id": "4685415",
+  "team": "Jacksonville Jaguars",
+  "team_abbr": "JAX",
+  "number": "12",
+  "position": "Wide Receiver",
+  "position_abbr": "WR",
+  "college": "Colorado",
+  "experience": 2,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "Travis tied a state record with 46 touchdown catches in high school.",
+    "Travis played wide receiver and cornerback in college and won the 2024 Heisman Trophy.",
+    "Travis was the first to win both top defender and top receiver awards in college."
+  ],
+  "stats": {
+    "kind": "receiving",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Catches",
+      "Yards",
+      "TDs",
+      "Longest"
+    ],
+    "rows": [
+      [
+        "2025",
+        "JAX",
+        "7",
+        "28",
+        "298",
+        "1",
+        "44"
+      ],
+      [
+        "2026",
+        "JAX",
+        "13",
+        "12",
+        "123",
+        "1",
+        "26"
+      ]
+    ]
+  }
+}

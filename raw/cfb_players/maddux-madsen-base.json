@@ -1,0 +1,174 @@
+{
+  "run_id": "trun_1d63cf7e4268416eaa7e88a2811da2b6",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 180.2,
+  "input": {
+    "player": "Maddux Madsen",
+    "team": "Boise State Broncos",
+    "position": "Quarterback",
+    "season": 2026
+  },
+  "content": {
+    "hometown": "American Fork, Utah",
+    "high_school": "American Fork High School",
+    "fun_facts": [
+      "Maddux Madsen is from American Fork, Utah, and played at American Fork High School.",
+      "In Boise State\u2019s 2025 Mountain West title game, Maddux Madsen accounted for four first-half touchdowns: one 10-yard run and three touchdown passes.",
+      "Against Oregon State in November 2026, Maddux Madsen set a career best with 371 passing yards and threw four touchdown passes.",
+      "In Boise State\u2019s 2026 Pac-12 championship win, Maddux Madsen threw for 183 yards and added 31 rushing yards."
+    ]
+  },
+  "basis": [
+    {
+      "field": "hometown",
+      "reasoning": "Maddux Madsen\u2019s ESPN recruiting profile directly lists American Fork, Utah as his hometown.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/247561/maddux-madsen",
+          "excerpts": [
+            "* Hometown [American Fork, Utah](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/51/hometown/1587/class/2022)"
+          ],
+          "title": "Maddux Madsen Quarterback: Pocket Passer Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The player-specific profile identifies American Fork High School as the school Maddux Madsen attended.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/247561/maddux-madsen",
+          "excerpts": [
+            "* School [American Fork High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2022/highschool/266)"
+          ],
+          "title": "Maddux Madsen Quarterback: Pocket Passer Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited profile supports Madsen\u2019s hometown and school. ESPN\u2019s account of Boise State\u2019s 2025 title game describes his four first-half touchdowns and how he scored them. A 2026 game report records his career-best passing performance against Oregon State, and the championship report gives his passing and rushing totals in Boise State\u2019s Pac-12 title win.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/247561/maddux-madsen",
+          "excerpts": [
+            "* Hometown [American Fork, Utah](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/51/hometown/1587/class/2022)",
+            "* School [American Fork High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2022/highschool/266)"
+          ],
+          "title": "Maddux Madsen Quarterback: Pocket Passer Recruiting Profile - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/47218504/boise-states-takes-unlv-3rd-straight-mountain-west-crown",
+          "excerpts": [
+            "BOISE, Idaho -- [Maddux Madsen](https://www.espn.com/college-football/player/_/id/4870513/maddux-madsen) delivered four first-half touchdowns as [Boise State](https://www.espn.com/college-football/team/_/id/68/boise-state-broncos) claimed its third straight Mountain West Conference championship, overpowering [UNLV](https://www.espn.com/college-football/team/_/id/2439/unlv-rebels) [38-21](https://www.espn.com/college-football/game/_/gameId/401777326/unlv-boise-st) on Saturday in the final title game the Broncos will play before leaving for the rebuilt Pac-12 in 2026.",
+            "Madsen tore through the Rebels early. He stacked up 196 total yards in the first half, opening with a 10-yard keeper and adding touchdown throws to [Dylan Riley](https://www.espn.com/college-football/player/_/id/5146712/dylan-riley) , [Cameron Bates](https://www.espn.com/college-football/player/_/id/5157187/cameron-bates) and [Malik Sherrod](https://www.espn.com/college-football/player/_/id/4607267/malik-sherrod) as the Broncos (9-4) built a 28-14 lead. Sherrod's 39-yard score came one snap after a UNLV fumble.",
+            "UNLV (10-3), in its first season under \\\\coach Dan Mullen, fought back behind quarterback [Anthony Colandrea](https://www.espn.com/college-football/player/_/id/5044387/anthony-colandrea) . He led a 95-yard march capped by his 5-yard touchdown run and later found [Troy Omeire](https://www.espn.com/college-football/player/_/id/4430827/troy-omeire) from 11 yards out to keep the Rebels within two scores at the half. [JoJo Earle](https://www.espn.com/college-football/player/_/id/4432694/jojo-earle) 's 7-yard run cut the deficit to 28-21 late in the third.",
+            "The Broncos forced three consecutive stops to open the fourth quarter and turned a 78-yard drive into [Sire Gaines](https://www.espn.com/college-football/player/_/id/5147379/sire-gaines) ' 1-yard touchdown run for a 35-21 cushion with 13:21 left. [Colton Boomer](https://www.espn.com/college-football/player/_/id/5085396/colton-boomer) 's 50-yard field goal sealed the margin.",
+            "Madsen finished with 289 passing yards, while the Broncos outgained UNLV 460-409 and never trailed."
+          ],
+          "title": "Boise State takes down UNLV for 3rd straight Mountain West crown - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50486399/boise-state-outlasts-oregon-state-host-pac-12-title-game",
+          "excerpts": [
+            "BOISE, Idaho -- [Rasean Jones](https://www.espn.com/college-football/player/_/id/5290573/rasean-jones) caught 11 passes for 230 yards and three touchdowns to help No. 24 Boise State outlast Oregon State 46-41 on Saturday night and wrap up the host spot in the Pac-12 championship game Dec. 4.",
+            "[Maddux Madsen](https://www.espn.com/college-football/player/_/id/4870513/maddux-madsen) , who missed the previous game with an injury, was 23-of-32 for a career-best 371 yards and four touchdowns to help the Broncos (9-1, 6-0 Pac-12, No. 24 CFP) win their ninth straight game.",
+            "Jones had his third consecutive 100-yard game, gaining a career-best 134 yards in the first half alone. He had the fifth-best game receiving total in Boise State history."
+          ],
+          "title": "Boise State outlasts Oregon State, to host Pac-12 title game - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50689784/boise-state-secures-pac-12-championship-likely-cfp-berth",
+          "excerpts": [
+            "Gaines, Boise State's second-leading rusher in the regular season, was selected the game MVP. He had 105 rushing yards on a career-high 26 carries.",
+            "[Maddux Madsen](https://www.espn.com/college-football/player/_/id/4870513/maddux-madsen) was 15-of-29 for 183 yards with an interception, adding 31 rushing yards for the Broncos, who claimed their 18th conference championship since moving up to the FBS in 1996 and their first in the Pac-12. [Jayden Virgin-Morgan](https://www.espn.com/college-football/player/_/id/5091748/jayden-virgin-morgan) had a pair of sacks for Boise State, the first allowed by the Aztecs since Oct. 24.",
+            "San Diego State's [Javion Kinnard](https://www.espn.com/college-football/player/_/id/5254150/javion-kinnard) had 117 rushing yards and scored on a 1-yard touchdown run with 2:38 remaining. Starting quarterback [Stone Saunders](https://www.espn.com/college-football/player/_/id/5141664/stone-saunders) was 8-of-20 for 83 yards with an interception."
+          ],
+          "title": "Boise State secures Pac-12 championship, likely CFP berth - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The player-specific profile names both Madsen\u2019s hometown and his high school.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/247561/maddux-madsen",
+          "excerpts": [
+            "* Hometown [American Fork, Utah](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/51/hometown/1587/class/2022)",
+            "* School [American Fork High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2022/highschool/266)"
+          ],
+          "title": "Maddux Madsen Quarterback: Pocket Passer Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The game report says Madsen delivered four first-half touchdowns and specifies a 10-yard keeper plus touchdown passes to three receivers.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/47218504/boise-states-takes-unlv-3rd-straight-mountain-west-crown",
+          "excerpts": [
+            "BOISE, Idaho -- [Maddux Madsen](https://www.espn.com/college-football/player/_/id/4870513/maddux-madsen) delivered four first-half touchdowns as [Boise State](https://www.espn.com/college-football/team/_/id/68/boise-state-broncos) claimed its third straight Mountain West Conference championship, overpowering [UNLV](https://www.espn.com/college-football/team/_/id/2439/unlv-rebels) [38-21](https://www.espn.com/college-football/game/_/gameId/401777326/unlv-boise-st) on Saturday in the final title game the Broncos will play before leaving for the rebuilt Pac-12 in 2026.",
+            "Madsen tore through the Rebels early. He stacked up 196 total yards in the first half, opening with a 10-yard keeper and adding touchdown throws to [Dylan Riley](https://www.espn.com/college-football/player/_/id/5146712/dylan-riley) , [Cameron Bates](https://www.espn.com/college-football/player/_/id/5157187/cameron-bates) and [Malik Sherrod](https://www.espn.com/college-football/player/_/id/4607267/malik-sherrod) as the Broncos (9-4) built a 28-14 lead. Sherrod's 39-yard score came one snap after a UNLV fumble.",
+            "UNLV (10-3), in its first season under \\\\coach Dan Mullen, fought back behind quarterback [Anthony Colandrea](https://www.espn.com/college-football/player/_/id/5044387/anthony-colandrea) . He led a 95-yard march capped by his 5-yard touchdown run and later found [Troy Omeire](https://www.espn.com/college-football/player/_/id/4430827/troy-omeire) from 11 yards out to keep the Rebels within two scores at the half. [JoJo Earle](https://www.espn.com/college-football/player/_/id/4432694/jojo-earle) 's 7-yard run cut the deficit to 28-21 late in the third.",
+            "The Broncos forced three consecutive stops to open the fourth quarter and turned a 78-yard drive into [Sire Gaines](https://www.espn.com/college-football/player/_/id/5147379/sire-gaines) ' 1-yard touchdown run for a 35-21 cushion with 13:21 left. [Colton Boomer](https://www.espn.com/college-football/player/_/id/5085396/colton-boomer) 's 50-yard field goal sealed the margin.",
+            "Madsen finished with 289 passing yards, while the Broncos outgained UNLV 460-409 and never trailed."
+          ],
+          "title": "Boise State takes down UNLV for 3rd straight Mountain West crown - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The Oregon State game report identifies 371 passing yards as a career best and records four touchdown passes for Madsen.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50486399/boise-state-outlasts-oregon-state-host-pac-12-title-game",
+          "excerpts": [
+            "BOISE, Idaho -- [Rasean Jones](https://www.espn.com/college-football/player/_/id/5290573/rasean-jones) caught 11 passes for 230 yards and three touchdowns to help No. 24 Boise State outlast Oregon State 46-41 on Saturday night and wrap up the host spot in the Pac-12 championship game Dec. 4.",
+            "[Maddux Madsen](https://www.espn.com/college-football/player/_/id/4870513/maddux-madsen) , who missed the previous game with an injury, was 23-of-32 for a career-best 371 yards and four touchdowns to help the Broncos (9-1, 6-0 Pac-12, No. 24 CFP) win their ninth straight game.",
+            "Jones had his third consecutive 100-yard game, gaining a career-best 134 yards in the first half alone. He had the fifth-best game receiving total in Boise State history."
+          ],
+          "title": "Boise State outlasts Oregon State, to host Pac-12 title game - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The championship report states Boise State claimed its first Pac-12 title and reports Madsen\u2019s 183 passing yards and 31 rushing yards in the game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50689784/boise-state-secures-pac-12-championship-likely-cfp-berth",
+          "excerpts": [
+            "Gaines, Boise State's second-leading rusher in the regular season, was selected the game MVP. He had 105 rushing yards on a career-high 26 carries.",
+            "[Maddux Madsen](https://www.espn.com/college-football/player/_/id/4870513/maddux-madsen) was 15-of-29 for 183 yards with an interception, adding 31 rushing yards for the Broncos, who claimed their 18th conference championship since moving up to the FBS in 1996 and their first in the Pac-12. [Jayden Virgin-Morgan](https://www.espn.com/college-football/player/_/id/5091748/jayden-virgin-morgan) had a pair of sacks for Boise State, the first allowed by the Aztecs since Oct. 24.",
+            "San Diego State's [Javion Kinnard](https://www.espn.com/college-football/player/_/id/5254150/javion-kinnard) had 117 rushing yards and scored on a 1-yard touchdown run with 2:38 remaining. Starting quarterback [Stone Saunders](https://www.espn.com/college-football/player/_/id/5141664/stone-saunders) was 8-of-20 for 83 yards with an interception."
+          ],
+          "title": "Boise State secures Pac-12 championship, likely CFP berth - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

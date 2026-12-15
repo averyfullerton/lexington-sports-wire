@@ -1,0 +1,948 @@
+{
+  "run_id": "trun_bd5aff7f279040ea8f50e4f81c8b4330",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 138.5,
+  "input": {
+    "away_team": "Boise State Broncos",
+    "home_team": "Oregon Ducks",
+    "game_date": "2026-09-05",
+    "season": 2026,
+    "week": 1
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Boise State Broncos",
+    "home_team": "Oregon Ducks",
+    "away_score": 27,
+    "home_score": 34,
+    "away_record_after": "0-1",
+    "home_record_after": "1-0",
+    "top_performers": [
+      {
+        "name": "Dante Moore",
+        "team": "Oregon Ducks",
+        "stat_line": "28/37, 378 yards, 3 TD, 0 INT"
+      },
+      {
+        "name": "Maddux Madsen",
+        "team": "Boise State Broncos",
+        "stat_line": "15/29, 181 yards, 3 TD, 0 INT"
+      },
+      {
+        "name": "Jeremiah McClellan",
+        "team": "Oregon Ducks",
+        "stat_line": "6 receptions, 150 yards, 1 TD"
+      },
+      {
+        "name": "Dakorien Moore",
+        "team": "Oregon Ducks",
+        "stat_line": "6 receptions, 93 yards, 1 TD"
+      },
+      {
+        "name": "Jordon Davison",
+        "team": "Oregon Ducks",
+        "stat_line": "12 carries, 90 yards, 1 TD"
+      }
+    ],
+    "key_plays": [
+      "Q1 8:37: Maddux Madsen 13-yard TD pass to Cam Bates",
+      "Q2 10:14: Maddux Madsen 38-yard TD pass to Sire Gaines",
+      "Q2 0:19: Dante Moore 27-yard TD pass to Jamari Johnson",
+      "Q3 5:36: Dante Moore 8-yard TD pass to Jeremiah McClellan",
+      "Q4 7:51: Dante Moore 62-yard TD pass to Dakorien Moore"
+    ],
+    "tough_day": [
+      {
+        "name": "Evan Stewart",
+        "team": "Oregon Ducks",
+        "stat_line": "1 fumble lost"
+      }
+    ],
+    "storyline": "No. 2 Oregon opened the season with a 34\u201327 win over Boise State. The Ducks extended their Autzen Stadium season-opening win streak to 16 and their home nonconference win streak to 39, the longest in the nation."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NCAA game summary identifies the September 5, 2026 matchup and marks the score FINAL, establishing that the game was completed.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604288",
+          "excerpts": [
+            "Boise St.",
+            "Oregon",
+            "27 FINAL 34",
+            "September 5th 2026"
+          ],
+          "title": "Boise St. vs Oregon Football Game Summary - September 5, 2026 | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The box-score matchup header names Boise State Broncos as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858433",
+          "excerpts": [
+            "# Boise State Broncos @ Oregon Ducks"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The box-score matchup header names Oregon Ducks as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858433",
+          "excerpts": [
+            "# Boise State Broncos @ Oregon Ducks"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The NCAA final line lists Boise State at 27 points.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604288",
+          "excerpts": [
+            "Boise St.",
+            "Oregon",
+            "27 FINAL 34",
+            "September 5th 2026"
+          ],
+          "title": "Boise St. vs Oregon Football Game Summary - September 5, 2026 | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The NCAA final line lists Oregon at 34 points.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6604288",
+          "excerpts": [
+            "Boise St.",
+            "Oregon",
+            "27 FINAL 34",
+            "September 5th 2026"
+          ],
+          "title": "Boise St. vs Oregon Football Game Summary - September 5, 2026 | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The ESPN final-game listing shows Boise State at 0-1 after the result.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858433",
+          "excerpts": [
+            "[](https://www.espn.com/college-football/team/_/id/68/boise-state-broncos) [Boise State Broncos Boise St BOIS](https://www.espn.com/college-football/team/_/id/68/boise-state-broncos) 0-1 , 0-1 Away 27 0-1 , 0-1 Away"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The ESPN final-game listing shows Oregon at 1-0 after the result.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858433",
+          "excerpts": [
+            "1-0 , 1-0 Home 34 1-0 , 1-0 Home Boise State Broncos @ Oregon Ducks"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box score provides the passing, rushing, and receiving totals supporting the five listed performances.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858433",
+          "excerpts": [
+            "# Boise State Broncos @ Oregon Ducks",
+            "* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401858433/boise-st-oregon)",
+            "* [Recap](https://www.espn.com/college-football/recap/_/gameId/401858433)",
+            "* [Box Score](https://www.espn.com/college-football/boxscore/_/gameId/401858433)",
+            "* [Play-by-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401858433)",
+            "* [Team Stats](https://www.espn.com/college-football/matchup/_/gameId/401858433)",
+            "* [Videos](https://www.espn.com/college-football/video/_/gameId/401858433)",
+            "Boise State Overview Oregon",
+            "## Boise State Passing",
+            "| |",
+            "| --- |",
+            "|[Maddux Madsen](https://www.espn.com/college-football/player/_/id/4870513/maddux-madsen) \\#4 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|15/29 |181 |3 |0 |",
+            "## Oregon Passing",
+            "|[Dante Moore](https://www.espn.com/college-football/player/_/id/4870921/dante-moore) \\#5 |",
+            "|[Evan Stewart](https://www.espn.com/college-football/player/_/id/4685565/evan-stewart) \\#7 |",
+            "|28/37 |378 |3 |0 |",
+            "|0/1 |0 |0 |0 |",
+            "|28/38 |378 |3 |0 |",
+            "## Boise State Rushing",
+            "|[Dylan Riley](https://www.espn.com/college-football/player/_/id/5146712/dylan-riley) \\#0 |",
+            "|[Sire Gaines](https://www.espn.com/college-football/player/_/id/5147379/sire-gaines) \\#26 |",
+            "|Team |",
+            "|CAR |YDS |TD |LONG |",
+            "|17 |50 |0 |7 |",
+            "|11 |39 |0 |9 |",
+            "|7 |5 |0 |6 |",
+            "|1 |-1 |0 |0 |",
+            "|36 |93 |0 |9 |",
+            "## Oregon Rushing",
+            "|[Jordon Davison](https://www.espn.com/college-football/player/_/id/5141423/jordon-davison) \\#0 |",
+            "|[Dierre Hill Jr.](https://www.espn.com/college-football/player/_/id/5141499/dierre-hill-jr) \\#6 |",
+            "|12 |90 |1 |40 |",
+            "|10 |36 |0 |10 |",
+            "|1 |-2 |0 |0 |",
+            "|2 |-5 |0 |2 |",
+            "|25 |119 |1 |40 |",
+            "## Boise State Receiving",
+            "|[Rasean Jones](https://www.espn.com/college-football/player/_/id/5290573/rasean-jones) \\#19 |",
+            "|[Matt Wagner](https://www.espn.com/college-football/player/_/id/5080888/matt-wagner) \\#88 |",
+            "|[Cam Bates](https://www.espn.com/college-football/player/_/id/5157187/cam-bates) \\#3 |",
+            "|[Ben Ford](https://www.espn.com/college-football/player/_/id/4714341/ben-ford) \\#82 |",
+            "|REC |YDS |TD |LONG |",
+            "|4 |76 |0 |23 |",
+            "|2 |44 |1 |38 |",
+            "|4 |27 |1 |8 |",
+            "|2 |15 |1 |13 |",
+            "|1 |8 |0 |8 |",
+            "|1 |6 |0 |6 |",
+            "|1 |5 |0 |5 |",
+            "|15 |181 |3 |38 |",
+            "## Oregon Receiving",
+            "|[Jeremiah McClellan](https://www.espn.com/college-football/player/_/id/5079519/jeremiah-mcclellan) \\#3 |",
+            "|[Dakorien Moore](https://www.espn.com/college-football/player/_/id/5141586/dakorien-moore) \\#1 |",
+            "|[Jamari Johnson](https://www.espn.com/college-football/player/_/id/4922988/jamari-johnson) \\#9 |",
+            "|6 |150 |1 |51 |",
+            "|6 |93 |1 |62 |",
+            "|8 |72 |0 |39 |",
+            "|4 |57 |1 |27 |",
+            "|3 |6 |0 |12 |",
+            "|1 |0 |0 |0 |",
+            "|28 |378 |3 |62 |"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The play-by-play gives the quarter, time, scoring action, and players for the listed touchdowns, in chronological order.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858433",
+          "excerpts": [
+            "1st & 10 at ORE 16",
+            "13-yd Touchdown Pass",
+            "8:37 - 1st",
+            "38-yd Touchdown Pass",
+            "10:14 - 2nd",
+            "Shotgun #4 M.Madsen pass complete short left to #26 S.Gaines caught at ORE33, for 38 yards to the ORE00 TOUCHDOWN, clock 10:14, 1ST DOWN #48 C.Moore kick attempt good (H: #15 Z.Martinez, LS: #61 C.Kellow)",
+            "1st & 10 at ORE 38",
+            "27-yd Touchdown Pass",
+            "0:19 - 2nd",
+            "Jamari Johnson 27 Yd pass from Dante Moore (Gage Hurych Kick)",
+            "1st & 10 at BOIS 27",
+            "2nd & 8 at BOIS 25",
+            "8-yd Touchdown Pass",
+            "5:36 - 3rd",
+            "Shotgun #5 D.Moore pass complete short left to #3 J.McClellan caught at BSU06, for 8 yards to the BSU00 TOUCHDOWN, clock 05:36 #97 G.Hurych kick attempt good (H: #39 B.Ettridge, LS: #71 R.Todd)",
+            "1st & Goal at BOIS 8",
+            "34",
+            "ORE",
+            "62-yd Touchdown Pass",
+            "7:51 - 4th",
+            "Shotgun #5 D.Moore pass complete deep middle to #1 D.Moore caught at BSU42, for 62 yards to the BSU00 TOUCHDOWN, clock 07:51, 1ST DOWN #97 G.Hurych kick attempt good (H: #39 B.Ettridge, LS: #71 R.Todd)"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The box score records Evan Stewart with one fumble lost, and the recap says his muffed punt was recovered by Boise State.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858433",
+          "excerpts": [
+            "## Boise State Fumbles",
+            "| |",
+            "| --- |",
+            "|[Arthur de Boachie](https://www.espn.com/college-football/player/_/id/5240766/arthur-de-boachie) \\#29 |",
+            "|team |",
+            "|FUM |LOST |REC |",
+            "| --- | --- | --- |",
+            "|0 |0 |1 |",
+            "## Oregon Fumbles",
+            "|[Evan Stewart](https://www.espn.com/college-football/player/_/id/4685565/evan-stewart) \\#7 |",
+            "|1 |1 |0 |"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858433",
+          "excerpts": [
+            "Boise State, which went into the game as 24 1/2 point underdogs, scored on the first series of the game, with Madsen hitting [Cam Bates](http://www.espn.com/college-football/player/_/id/5157187/cam-bates) with a 13-yard scoring pass to cap an 11-play, 75-yard drive. The Ducks tied it on [Jordon Davison](http://www.espn.com/college-football/player/_/id/5141423/jordon-davison) 's 1-yard dive early in the second quarter.",
+            "After [Evan Stewart](http://www.espn.com/college-football/player/_/id/4685565/evan-stewart) muffed a punt and the Broncos recovered, [Sire Gaines](http://www.espn.com/college-football/player/_/id/5147379/sire-gaines) scored on a 37-yard reception to give Boise State the lead again. [Canaan Moore](http://www.espn.com/college-football/player/_/id/5305874/canaan-moore) added a 29-yard field goal to extend it with 2:48 left before halftime.",
+            "With 19 seconds left, Dante Moore found [Jamari Johnson](http://www.espn.com/college-football/player/_/id/4922988/jamari-johnson) with a 27-yard pass to close the game to 17-14 at the break.",
+            "The half was reminiscent of the last meeting between the teams in 2024. The Ducks fell behind 20-14 at halftime but pulled out a 37-34 win with a field goal as time expired.",
+            "After [Gage Hurych](http://www.espn.com/college-football/player/_/id/5192414/gage-hurych) 's 26-yard field goal, Oregon went ahead on [Jeremiah McClellan](http://www.espn.com/college-football/player/_/id/5079519/jeremiah-mcclellan) 's 8-yard TD catch. But the Broncos tied it up again before the end of the third quarter on Madsen's 7-yard scoring pass to [Matt Wagner](http://www.espn.com/college-football/player/_/id/2989691/matt-wagner) .",
+            "Hurych and Canaan Moore traded field goals in the fourth quarter before Dakorien Moore's touchdown.",
+            "\u201cYou put your all into something, you put all the chips on the table, and you come up short \u2014 it hurts,\u201d said Broncos coach Spencer Danielson. \u201cYou put your toe in and you've got your eyes other places, you can walk away easier because you can make excuses. We're not going to make any excuses. We've got to find a way to be better.\"",
+            "Pac-12 Connection"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states Oregon was ranked No. 2, won its season opener, and gives the season-opening and home nonconference winning streaks.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858433",
+          "excerpts": [
+            "## No. 2 Oregon survives scare vs. Boise State, pulls out win",
+            "* * *",
+            "By AP",
+            "Sep 6, 2026, 03:11 pm",
+            "Facebook Facebook Messenger Twitter Email",
+            "EUGENE, Ore. -- \u2014 [Dante Moore](http://www.espn.com/college-football/player/_/id/4870921/dante-moore) threw for 378 yards and three touchdowns, and [No. 2 Oregon](https://apnews.com/hub/oregon-ducks-football) overcame a slow start to down resilient Boise State 34-27 in the season opener for both teams on Saturday.",
+            "After trading field goals to tie the game at 27 in the fourth quarter, [Dakorien Moore](http://www.espn.com/college-football/player/_/id/5141586/dakorien-moore) scored on a 62-yard reception to give the Ducks the lead for good with 7:51 left to play.",
+            "Oregon has won 16 straight season openers at Autzen Stadium. The Ducks have 39 straight wins at home against nonconference opponents, the longest streak in the nation.",
+            "\u201cI think, you know, we\u2019ve learned a lot this offseason. There\u2019s been times our practice where the offense has started super slow, and coach (Dan) Lanning said, 'Hey, it\u2019s adversity. What you gonna do?' So it all just comes back to how we respond,\u201d Dante Moore said.",
+            "He opted to stay at Oregon after throwing for 3,565 yards and 30 touchdowns last season when the Ducks went 13-2.",
+            "Oregon was hurt by 10 penalties for 90 yards, but had 497 total yards on offense comparted to Boise State's 274.",
+            "\u201cWe won the game with total yards and some situations, but we didn\u2019t really win the critical situations,\u201d Lanning said. \u201cThey won some of those critical situations. They played better in special teams than us today. They did better on fourth down. We kind of gave them an opportunity, a chance to hang around.\u201d",
+            "Boise State returned quarterback in [Maddux Madsen](http://www.espn.com/college-football/player/_/id/4870513/maddux-madsen) , who threw for 181 yards and three scores in the opener after finishing last season with 2,334 yards passing and 18 touchdowns.",
+            "The Broncos, who join the rebuilt Pac-12 this year, went 9-5 last season in the Mountain West and fell to Washington 38-10 in the LA Bowl.",
+            "Boise State, which went into the game as 24 1/2 point underdogs, scored on the first series of the game, with Madsen hitting [Cam Bates](http://www.espn.com/college-football/player/_/id/5157187/cam-bates) with a 13-yard scoring pass to cap an 11-play, 75-yard drive. The Ducks tied it on [Jordon Davison](http://www.espn.com/college-football/player/_/id/5141423/jordon-davison) 's 1-yard dive early in the second quarter.",
+            "After [Evan Stewart](http://www.espn.com/college-football/player/_/id/4685565/evan-stewart) muffed a punt and the Broncos recovered, [Sire Gaines](http://www.espn.com/college-football/player/_/id/5147379/sire-gaines) scored on a 37-yard reception to give Boise State the lead again. [Canaan Moore](http://www.espn.com/college-football/player/_/id/5305874/canaan-moore) added a 29-yard field goal to extend it with 2:48 left before halftime.",
+            "With 19 seconds left, Dante Moore found [Jamari Johnson](http://www.espn.com/college-football/player/_/id/4922988/jamari-johnson) with a 27-yard pass to close the game to 17-14 at the break."
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The box-score player table gives this performer\u2019s game statistics.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858433",
+          "excerpts": [
+            "# Boise State Broncos @ Oregon Ducks",
+            "* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401858433/boise-st-oregon)",
+            "* [Recap](https://www.espn.com/college-football/recap/_/gameId/401858433)",
+            "* [Box Score](https://www.espn.com/college-football/boxscore/_/gameId/401858433)",
+            "* [Play-by-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401858433)",
+            "* [Team Stats](https://www.espn.com/college-football/matchup/_/gameId/401858433)",
+            "* [Videos](https://www.espn.com/college-football/video/_/gameId/401858433)",
+            "Boise State Overview Oregon",
+            "## Boise State Passing",
+            "| |",
+            "| --- |",
+            "|[Maddux Madsen](https://www.espn.com/college-football/player/_/id/4870513/maddux-madsen) \\#4 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|15/29 |181 |3 |0 |",
+            "## Oregon Passing",
+            "|[Dante Moore](https://www.espn.com/college-football/player/_/id/4870921/dante-moore) \\#5 |",
+            "|[Evan Stewart](https://www.espn.com/college-football/player/_/id/4685565/evan-stewart) \\#7 |",
+            "|28/37 |378 |3 |0 |",
+            "|0/1 |0 |0 |0 |",
+            "|28/38 |378 |3 |0 |",
+            "## Boise State Rushing",
+            "|[Dylan Riley](https://www.espn.com/college-football/player/_/id/5146712/dylan-riley) \\#0 |",
+            "|[Sire Gaines](https://www.espn.com/college-football/player/_/id/5147379/sire-gaines) \\#26 |",
+            "|Team |",
+            "|CAR |YDS |TD |LONG |",
+            "|17 |50 |0 |7 |",
+            "|11 |39 |0 |9 |",
+            "|7 |5 |0 |6 |",
+            "|1 |-1 |0 |0 |",
+            "|36 |93 |0 |9 |",
+            "## Oregon Rushing",
+            "|[Jordon Davison](https://www.espn.com/college-football/player/_/id/5141423/jordon-davison) \\#0 |",
+            "|[Dierre Hill Jr.](https://www.espn.com/college-football/player/_/id/5141499/dierre-hill-jr) \\#6 |",
+            "|12 |90 |1 |40 |",
+            "|10 |36 |0 |10 |",
+            "|1 |-2 |0 |0 |",
+            "|2 |-5 |0 |2 |",
+            "|25 |119 |1 |40 |",
+            "## Boise State Receiving",
+            "|[Rasean Jones](https://www.espn.com/college-football/player/_/id/5290573/rasean-jones) \\#19 |",
+            "|[Matt Wagner](https://www.espn.com/college-football/player/_/id/5080888/matt-wagner) \\#88 |",
+            "|[Cam Bates](https://www.espn.com/college-football/player/_/id/5157187/cam-bates) \\#3 |",
+            "|[Ben Ford](https://www.espn.com/college-football/player/_/id/4714341/ben-ford) \\#82 |",
+            "|REC |YDS |TD |LONG |",
+            "|4 |76 |0 |23 |",
+            "|2 |44 |1 |38 |",
+            "|4 |27 |1 |8 |",
+            "|2 |15 |1 |13 |",
+            "|1 |8 |0 |8 |",
+            "|1 |6 |0 |6 |",
+            "|1 |5 |0 |5 |",
+            "|15 |181 |3 |38 |",
+            "## Oregon Receiving",
+            "|[Jeremiah McClellan](https://www.espn.com/college-football/player/_/id/5079519/jeremiah-mcclellan) \\#3 |",
+            "|[Dakorien Moore](https://www.espn.com/college-football/player/_/id/5141586/dakorien-moore) \\#1 |",
+            "|[Jamari Johnson](https://www.espn.com/college-football/player/_/id/4922988/jamari-johnson) \\#9 |",
+            "|6 |150 |1 |51 |",
+            "|6 |93 |1 |62 |",
+            "|8 |72 |0 |39 |",
+            "|4 |57 |1 |27 |",
+            "|3 |6 |0 |12 |",
+            "|1 |0 |0 |0 |",
+            "|28 |378 |3 |62 |"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The box-score player table gives this performer\u2019s game statistics.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858433",
+          "excerpts": [
+            "# Boise State Broncos @ Oregon Ducks",
+            "* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401858433/boise-st-oregon)",
+            "* [Recap](https://www.espn.com/college-football/recap/_/gameId/401858433)",
+            "* [Box Score](https://www.espn.com/college-football/boxscore/_/gameId/401858433)",
+            "* [Play-by-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401858433)",
+            "* [Team Stats](https://www.espn.com/college-football/matchup/_/gameId/401858433)",
+            "* [Videos](https://www.espn.com/college-football/video/_/gameId/401858433)",
+            "Boise State Overview Oregon",
+            "## Boise State Passing",
+            "| |",
+            "| --- |",
+            "|[Maddux Madsen](https://www.espn.com/college-football/player/_/id/4870513/maddux-madsen) \\#4 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|15/29 |181 |3 |0 |",
+            "## Oregon Passing",
+            "|[Dante Moore](https://www.espn.com/college-football/player/_/id/4870921/dante-moore) \\#5 |",
+            "|[Evan Stewart](https://www.espn.com/college-football/player/_/id/4685565/evan-stewart) \\#7 |",
+            "|28/37 |378 |3 |0 |",
+            "|0/1 |0 |0 |0 |",
+            "|28/38 |378 |3 |0 |",
+            "## Boise State Rushing",
+            "|[Dylan Riley](https://www.espn.com/college-football/player/_/id/5146712/dylan-riley) \\#0 |",
+            "|[Sire Gaines](https://www.espn.com/college-football/player/_/id/5147379/sire-gaines) \\#26 |",
+            "|Team |",
+            "|CAR |YDS |TD |LONG |",
+            "|17 |50 |0 |7 |",
+            "|11 |39 |0 |9 |",
+            "|7 |5 |0 |6 |",
+            "|1 |-1 |0 |0 |",
+            "|36 |93 |0 |9 |",
+            "## Oregon Rushing",
+            "|[Jordon Davison](https://www.espn.com/college-football/player/_/id/5141423/jordon-davison) \\#0 |",
+            "|[Dierre Hill Jr.](https://www.espn.com/college-football/player/_/id/5141499/dierre-hill-jr) \\#6 |",
+            "|12 |90 |1 |40 |",
+            "|10 |36 |0 |10 |",
+            "|1 |-2 |0 |0 |",
+            "|2 |-5 |0 |2 |",
+            "|25 |119 |1 |40 |",
+            "## Boise State Receiving",
+            "|[Rasean Jones](https://www.espn.com/college-football/player/_/id/5290573/rasean-jones) \\#19 |",
+            "|[Matt Wagner](https://www.espn.com/college-football/player/_/id/5080888/matt-wagner) \\#88 |",
+            "|[Cam Bates](https://www.espn.com/college-football/player/_/id/5157187/cam-bates) \\#3 |",
+            "|[Ben Ford](https://www.espn.com/college-football/player/_/id/4714341/ben-ford) \\#82 |",
+            "|REC |YDS |TD |LONG |",
+            "|4 |76 |0 |23 |",
+            "|2 |44 |1 |38 |",
+            "|4 |27 |1 |8 |",
+            "|2 |15 |1 |13 |",
+            "|1 |8 |0 |8 |",
+            "|1 |6 |0 |6 |",
+            "|1 |5 |0 |5 |",
+            "|15 |181 |3 |38 |",
+            "## Oregon Receiving",
+            "|[Jeremiah McClellan](https://www.espn.com/college-football/player/_/id/5079519/jeremiah-mcclellan) \\#3 |",
+            "|[Dakorien Moore](https://www.espn.com/college-football/player/_/id/5141586/dakorien-moore) \\#1 |",
+            "|[Jamari Johnson](https://www.espn.com/college-football/player/_/id/4922988/jamari-johnson) \\#9 |",
+            "|6 |150 |1 |51 |",
+            "|6 |93 |1 |62 |",
+            "|8 |72 |0 |39 |",
+            "|4 |57 |1 |27 |",
+            "|3 |6 |0 |12 |",
+            "|1 |0 |0 |0 |",
+            "|28 |378 |3 |62 |"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The box-score player table gives this performer\u2019s game statistics.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858433",
+          "excerpts": [
+            "# Boise State Broncos @ Oregon Ducks",
+            "* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401858433/boise-st-oregon)",
+            "* [Recap](https://www.espn.com/college-football/recap/_/gameId/401858433)",
+            "* [Box Score](https://www.espn.com/college-football/boxscore/_/gameId/401858433)",
+            "* [Play-by-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401858433)",
+            "* [Team Stats](https://www.espn.com/college-football/matchup/_/gameId/401858433)",
+            "* [Videos](https://www.espn.com/college-football/video/_/gameId/401858433)",
+            "Boise State Overview Oregon",
+            "## Boise State Passing",
+            "| |",
+            "| --- |",
+            "|[Maddux Madsen](https://www.espn.com/college-football/player/_/id/4870513/maddux-madsen) \\#4 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|15/29 |181 |3 |0 |",
+            "## Oregon Passing",
+            "|[Dante Moore](https://www.espn.com/college-football/player/_/id/4870921/dante-moore) \\#5 |",
+            "|[Evan Stewart](https://www.espn.com/college-football/player/_/id/4685565/evan-stewart) \\#7 |",
+            "|28/37 |378 |3 |0 |",
+            "|0/1 |0 |0 |0 |",
+            "|28/38 |378 |3 |0 |",
+            "## Boise State Rushing",
+            "|[Dylan Riley](https://www.espn.com/college-football/player/_/id/5146712/dylan-riley) \\#0 |",
+            "|[Sire Gaines](https://www.espn.com/college-football/player/_/id/5147379/sire-gaines) \\#26 |",
+            "|Team |",
+            "|CAR |YDS |TD |LONG |",
+            "|17 |50 |0 |7 |",
+            "|11 |39 |0 |9 |",
+            "|7 |5 |0 |6 |",
+            "|1 |-1 |0 |0 |",
+            "|36 |93 |0 |9 |",
+            "## Oregon Rushing",
+            "|[Jordon Davison](https://www.espn.com/college-football/player/_/id/5141423/jordon-davison) \\#0 |",
+            "|[Dierre Hill Jr.](https://www.espn.com/college-football/player/_/id/5141499/dierre-hill-jr) \\#6 |",
+            "|12 |90 |1 |40 |",
+            "|10 |36 |0 |10 |",
+            "|1 |-2 |0 |0 |",
+            "|2 |-5 |0 |2 |",
+            "|25 |119 |1 |40 |",
+            "## Boise State Receiving",
+            "|[Rasean Jones](https://www.espn.com/college-football/player/_/id/5290573/rasean-jones) \\#19 |",
+            "|[Matt Wagner](https://www.espn.com/college-football/player/_/id/5080888/matt-wagner) \\#88 |",
+            "|[Cam Bates](https://www.espn.com/college-football/player/_/id/5157187/cam-bates) \\#3 |",
+            "|[Ben Ford](https://www.espn.com/college-football/player/_/id/4714341/ben-ford) \\#82 |",
+            "|REC |YDS |TD |LONG |",
+            "|4 |76 |0 |23 |",
+            "|2 |44 |1 |38 |",
+            "|4 |27 |1 |8 |",
+            "|2 |15 |1 |13 |",
+            "|1 |8 |0 |8 |",
+            "|1 |6 |0 |6 |",
+            "|1 |5 |0 |5 |",
+            "|15 |181 |3 |38 |",
+            "## Oregon Receiving",
+            "|[Jeremiah McClellan](https://www.espn.com/college-football/player/_/id/5079519/jeremiah-mcclellan) \\#3 |",
+            "|[Dakorien Moore](https://www.espn.com/college-football/player/_/id/5141586/dakorien-moore) \\#1 |",
+            "|[Jamari Johnson](https://www.espn.com/college-football/player/_/id/4922988/jamari-johnson) \\#9 |",
+            "|6 |150 |1 |51 |",
+            "|6 |93 |1 |62 |",
+            "|8 |72 |0 |39 |",
+            "|4 |57 |1 |27 |",
+            "|3 |6 |0 |12 |",
+            "|1 |0 |0 |0 |",
+            "|28 |378 |3 |62 |"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The box-score player table gives this performer\u2019s game statistics.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858433",
+          "excerpts": [
+            "# Boise State Broncos @ Oregon Ducks",
+            "* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401858433/boise-st-oregon)",
+            "* [Recap](https://www.espn.com/college-football/recap/_/gameId/401858433)",
+            "* [Box Score](https://www.espn.com/college-football/boxscore/_/gameId/401858433)",
+            "* [Play-by-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401858433)",
+            "* [Team Stats](https://www.espn.com/college-football/matchup/_/gameId/401858433)",
+            "* [Videos](https://www.espn.com/college-football/video/_/gameId/401858433)",
+            "Boise State Overview Oregon",
+            "## Boise State Passing",
+            "| |",
+            "| --- |",
+            "|[Maddux Madsen](https://www.espn.com/college-football/player/_/id/4870513/maddux-madsen) \\#4 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|15/29 |181 |3 |0 |",
+            "## Oregon Passing",
+            "|[Dante Moore](https://www.espn.com/college-football/player/_/id/4870921/dante-moore) \\#5 |",
+            "|[Evan Stewart](https://www.espn.com/college-football/player/_/id/4685565/evan-stewart) \\#7 |",
+            "|28/37 |378 |3 |0 |",
+            "|0/1 |0 |0 |0 |",
+            "|28/38 |378 |3 |0 |",
+            "## Boise State Rushing",
+            "|[Dylan Riley](https://www.espn.com/college-football/player/_/id/5146712/dylan-riley) \\#0 |",
+            "|[Sire Gaines](https://www.espn.com/college-football/player/_/id/5147379/sire-gaines) \\#26 |",
+            "|Team |",
+            "|CAR |YDS |TD |LONG |",
+            "|17 |50 |0 |7 |",
+            "|11 |39 |0 |9 |",
+            "|7 |5 |0 |6 |",
+            "|1 |-1 |0 |0 |",
+            "|36 |93 |0 |9 |",
+            "## Oregon Rushing",
+            "|[Jordon Davison](https://www.espn.com/college-football/player/_/id/5141423/jordon-davison) \\#0 |",
+            "|[Dierre Hill Jr.](https://www.espn.com/college-football/player/_/id/5141499/dierre-hill-jr) \\#6 |",
+            "|12 |90 |1 |40 |",
+            "|10 |36 |0 |10 |",
+            "|1 |-2 |0 |0 |",
+            "|2 |-5 |0 |2 |",
+            "|25 |119 |1 |40 |",
+            "## Boise State Receiving",
+            "|[Rasean Jones](https://www.espn.com/college-football/player/_/id/5290573/rasean-jones) \\#19 |",
+            "|[Matt Wagner](https://www.espn.com/college-football/player/_/id/5080888/matt-wagner) \\#88 |",
+            "|[Cam Bates](https://www.espn.com/college-football/player/_/id/5157187/cam-bates) \\#3 |",
+            "|[Ben Ford](https://www.espn.com/college-football/player/_/id/4714341/ben-ford) \\#82 |",
+            "|REC |YDS |TD |LONG |",
+            "|4 |76 |0 |23 |",
+            "|2 |44 |1 |38 |",
+            "|4 |27 |1 |8 |",
+            "|2 |15 |1 |13 |",
+            "|1 |8 |0 |8 |",
+            "|1 |6 |0 |6 |",
+            "|1 |5 |0 |5 |",
+            "|15 |181 |3 |38 |",
+            "## Oregon Receiving",
+            "|[Jeremiah McClellan](https://www.espn.com/college-football/player/_/id/5079519/jeremiah-mcclellan) \\#3 |",
+            "|[Dakorien Moore](https://www.espn.com/college-football/player/_/id/5141586/dakorien-moore) \\#1 |",
+            "|[Jamari Johnson](https://www.espn.com/college-football/player/_/id/4922988/jamari-johnson) \\#9 |",
+            "|6 |150 |1 |51 |",
+            "|6 |93 |1 |62 |",
+            "|8 |72 |0 |39 |",
+            "|4 |57 |1 |27 |",
+            "|3 |6 |0 |12 |",
+            "|1 |0 |0 |0 |",
+            "|28 |378 |3 |62 |"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The box-score player table gives this performer\u2019s game statistics.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858433",
+          "excerpts": [
+            "# Boise State Broncos @ Oregon Ducks",
+            "* [Gamecast](https://www.espn.com/college-football/game/_/gameId/401858433/boise-st-oregon)",
+            "* [Recap](https://www.espn.com/college-football/recap/_/gameId/401858433)",
+            "* [Box Score](https://www.espn.com/college-football/boxscore/_/gameId/401858433)",
+            "* [Play-by-Play](https://www.espn.com/college-football/playbyplay/_/gameId/401858433)",
+            "* [Team Stats](https://www.espn.com/college-football/matchup/_/gameId/401858433)",
+            "* [Videos](https://www.espn.com/college-football/video/_/gameId/401858433)",
+            "Boise State Overview Oregon",
+            "## Boise State Passing",
+            "| |",
+            "| --- |",
+            "|[Maddux Madsen](https://www.espn.com/college-football/player/_/id/4870513/maddux-madsen) \\#4 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|15/29 |181 |3 |0 |",
+            "## Oregon Passing",
+            "|[Dante Moore](https://www.espn.com/college-football/player/_/id/4870921/dante-moore) \\#5 |",
+            "|[Evan Stewart](https://www.espn.com/college-football/player/_/id/4685565/evan-stewart) \\#7 |",
+            "|28/37 |378 |3 |0 |",
+            "|0/1 |0 |0 |0 |",
+            "|28/38 |378 |3 |0 |",
+            "## Boise State Rushing",
+            "|[Dylan Riley](https://www.espn.com/college-football/player/_/id/5146712/dylan-riley) \\#0 |",
+            "|[Sire Gaines](https://www.espn.com/college-football/player/_/id/5147379/sire-gaines) \\#26 |",
+            "|Team |",
+            "|CAR |YDS |TD |LONG |",
+            "|17 |50 |0 |7 |",
+            "|11 |39 |0 |9 |",
+            "|7 |5 |0 |6 |",
+            "|1 |-1 |0 |0 |",
+            "|36 |93 |0 |9 |",
+            "## Oregon Rushing",
+            "|[Jordon Davison](https://www.espn.com/college-football/player/_/id/5141423/jordon-davison) \\#0 |",
+            "|[Dierre Hill Jr.](https://www.espn.com/college-football/player/_/id/5141499/dierre-hill-jr) \\#6 |",
+            "|12 |90 |1 |40 |",
+            "|10 |36 |0 |10 |",
+            "|1 |-2 |0 |0 |",
+            "|2 |-5 |0 |2 |",
+            "|25 |119 |1 |40 |",
+            "## Boise State Receiving",
+            "|[Rasean Jones](https://www.espn.com/college-football/player/_/id/5290573/rasean-jones) \\#19 |",
+            "|[Matt Wagner](https://www.espn.com/college-football/player/_/id/5080888/matt-wagner) \\#88 |",
+            "|[Cam Bates](https://www.espn.com/college-football/player/_/id/5157187/cam-bates) \\#3 |",
+            "|[Ben Ford](https://www.espn.com/college-football/player/_/id/4714341/ben-ford) \\#82 |",
+            "|REC |YDS |TD |LONG |",
+            "|4 |76 |0 |23 |",
+            "|2 |44 |1 |38 |",
+            "|4 |27 |1 |8 |",
+            "|2 |15 |1 |13 |",
+            "|1 |8 |0 |8 |",
+            "|1 |6 |0 |6 |",
+            "|1 |5 |0 |5 |",
+            "|15 |181 |3 |38 |",
+            "## Oregon Receiving",
+            "|[Jeremiah McClellan](https://www.espn.com/college-football/player/_/id/5079519/jeremiah-mcclellan) \\#3 |",
+            "|[Dakorien Moore](https://www.espn.com/college-football/player/_/id/5141586/dakorien-moore) \\#1 |",
+            "|[Jamari Johnson](https://www.espn.com/college-football/player/_/id/4922988/jamari-johnson) \\#9 |",
+            "|6 |150 |1 |51 |",
+            "|6 |93 |1 |62 |",
+            "|8 |72 |0 |39 |",
+            "|4 |57 |1 |27 |",
+            "|3 |6 |0 |12 |",
+            "|1 |0 |0 |0 |",
+            "|28 |378 |3 |62 |"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The play-by-play identifies the opening-quarter touchdown time, while the recap names Cam Bates and the 13-yard pass from Maddux Madsen.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858433",
+          "excerpts": [
+            "1st & 10 at ORE 16",
+            "13-yd Touchdown Pass",
+            "8:37 - 1st"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858433",
+          "excerpts": [
+            "## No. 2 Oregon survives scare vs. Boise State, pulls out win",
+            "* * *",
+            "By AP",
+            "Sep 6, 2026, 03:11 pm",
+            "Facebook Facebook Messenger Twitter Email",
+            "EUGENE, Ore. -- \u2014 [Dante Moore](http://www.espn.com/college-football/player/_/id/4870921/dante-moore) threw for 378 yards and three touchdowns, and [No. 2 Oregon](https://apnews.com/hub/oregon-ducks-football) overcame a slow start to down resilient Boise State 34-27 in the season opener for both teams on Saturday.",
+            "After trading field goals to tie the game at 27 in the fourth quarter, [Dakorien Moore](http://www.espn.com/college-football/player/_/id/5141586/dakorien-moore) scored on a 62-yard reception to give the Ducks the lead for good with 7:51 left to play.",
+            "Oregon has won 16 straight season openers at Autzen Stadium. The Ducks have 39 straight wins at home against nonconference opponents, the longest streak in the nation.",
+            "\u201cI think, you know, we\u2019ve learned a lot this offseason. There\u2019s been times our practice where the offense has started super slow, and coach (Dan) Lanning said, 'Hey, it\u2019s adversity. What you gonna do?' So it all just comes back to how we respond,\u201d Dante Moore said.",
+            "He opted to stay at Oregon after throwing for 3,565 yards and 30 touchdowns last season when the Ducks went 13-2.",
+            "Oregon was hurt by 10 penalties for 90 yards, but had 497 total yards on offense comparted to Boise State's 274.",
+            "\u201cWe won the game with total yards and some situations, but we didn\u2019t really win the critical situations,\u201d Lanning said. \u201cThey won some of those critical situations. They played better in special teams than us today. They did better on fourth down. We kind of gave them an opportunity, a chance to hang around.\u201d",
+            "Boise State returned quarterback in [Maddux Madsen](http://www.espn.com/college-football/player/_/id/4870513/maddux-madsen) , who threw for 181 yards and three scores in the opener after finishing last season with 2,334 yards passing and 18 touchdowns.",
+            "The Broncos, who join the rebuilt Pac-12 this year, went 9-5 last season in the Mountain West and fell to Washington 38-10 in the LA Bowl.",
+            "Boise State, which went into the game as 24 1/2 point underdogs, scored on the first series of the game, with Madsen hitting [Cam Bates](http://www.espn.com/college-football/player/_/id/5157187/cam-bates) with a 13-yard scoring pass to cap an 11-play, 75-yard drive. The Ducks tied it on [Jordon Davison](http://www.espn.com/college-football/player/_/id/5141423/jordon-davison) 's 1-yard dive early in the second quarter.",
+            "After [Evan Stewart](http://www.espn.com/college-football/player/_/id/4685565/evan-stewart) muffed a punt and the Broncos recovered, [Sire Gaines](http://www.espn.com/college-football/player/_/id/5147379/sire-gaines) scored on a 37-yard reception to give Boise State the lead again. [Canaan Moore](http://www.espn.com/college-football/player/_/id/5305874/canaan-moore) added a 29-yard field goal to extend it with 2:48 left before halftime.",
+            "With 19 seconds left, Dante Moore found [Jamari Johnson](http://www.espn.com/college-football/player/_/id/4922988/jamari-johnson) with a 27-yard pass to close the game to 17-14 at the break."
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The play-by-play records the second-quarter 10:14 38-yard touchdown pass to Sire Gaines, and the recap describes the punt recovery that set it up.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858433",
+          "excerpts": [
+            "38-yd Touchdown Pass",
+            "10:14 - 2nd",
+            "Shotgun #4 M.Madsen pass complete short left to #26 S.Gaines caught at ORE33, for 38 yards to the ORE00 TOUCHDOWN, clock 10:14, 1ST DOWN #48 C.Moore kick attempt good (H: #15 Z.Martinez, LS: #61 C.Kellow)",
+            "1st & 10 at ORE 38"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858433",
+          "excerpts": [
+            "Boise State, which went into the game as 24 1/2 point underdogs, scored on the first series of the game, with Madsen hitting [Cam Bates](http://www.espn.com/college-football/player/_/id/5157187/cam-bates) with a 13-yard scoring pass to cap an 11-play, 75-yard drive. The Ducks tied it on [Jordon Davison](http://www.espn.com/college-football/player/_/id/5141423/jordon-davison) 's 1-yard dive early in the second quarter.",
+            "After [Evan Stewart](http://www.espn.com/college-football/player/_/id/4685565/evan-stewart) muffed a punt and the Broncos recovered, [Sire Gaines](http://www.espn.com/college-football/player/_/id/5147379/sire-gaines) scored on a 37-yard reception to give Boise State the lead again. [Canaan Moore](http://www.espn.com/college-football/player/_/id/5305874/canaan-moore) added a 29-yard field goal to extend it with 2:48 left before halftime.",
+            "With 19 seconds left, Dante Moore found [Jamari Johnson](http://www.espn.com/college-football/player/_/id/4922988/jamari-johnson) with a 27-yard pass to close the game to 17-14 at the break.",
+            "The half was reminiscent of the last meeting between the teams in 2024. The Ducks fell behind 20-14 at halftime but pulled out a 37-34 win with a field goal as time expired.",
+            "After [Gage Hurych](http://www.espn.com/college-football/player/_/id/5192414/gage-hurych) 's 26-yard field goal, Oregon went ahead on [Jeremiah McClellan](http://www.espn.com/college-football/player/_/id/5079519/jeremiah-mcclellan) 's 8-yard TD catch. But the Broncos tied it up again before the end of the third quarter on Madsen's 7-yard scoring pass to [Matt Wagner](http://www.espn.com/college-football/player/_/id/2989691/matt-wagner) .",
+            "Hurych and Canaan Moore traded field goals in the fourth quarter before Dakorien Moore's touchdown.",
+            "\u201cYou put your all into something, you put all the chips on the table, and you come up short \u2014 it hurts,\u201d said Broncos coach Spencer Danielson. \u201cYou put your toe in and you've got your eyes other places, you can walk away easier because you can make excuses. We're not going to make any excuses. We've got to find a way to be better.\"",
+            "Pac-12 Connection"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The play-by-play records Dante Moore\u2019s 27-yard touchdown pass to Jamari Johnson with 19 seconds left in the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858433",
+          "excerpts": [
+            "27-yd Touchdown Pass",
+            "0:19 - 2nd",
+            "Jamari Johnson 27 Yd pass from Dante Moore (Gage Hurych Kick)",
+            "1st & 10 at BOIS 27"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The play-by-play records Dante Moore\u2019s 8-yard touchdown pass to Jeremiah McClellan at 5:36 in the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858433",
+          "excerpts": [
+            "2nd & 8 at BOIS 25",
+            "8-yd Touchdown Pass",
+            "5:36 - 3rd",
+            "Shotgun #5 D.Moore pass complete short left to #3 J.McClellan caught at BSU06, for 8 yards to the BSU00 TOUCHDOWN, clock 05:36 #97 G.Hurych kick attempt good (H: #39 B.Ettridge, LS: #71 R.Todd)",
+            "1st & Goal at BOIS 8"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play records Dante Moore\u2019s 62-yard touchdown pass to Dakorien Moore at 7:51 in the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858433",
+          "excerpts": [
+            "34",
+            "ORE",
+            "62-yd Touchdown Pass",
+            "7:51 - 4th",
+            "Shotgun #5 D.Moore pass complete deep middle to #1 D.Moore caught at BSU42, for 62 yards to the BSU00 TOUCHDOWN, clock 07:51, 1ST DOWN #97 G.Hurych kick attempt good (H: #39 B.Ettridge, LS: #71 R.Todd)"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The box score records Evan Stewart with one lost fumble, and the recap identifies it as a muffed punt recovered by Boise State.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858433",
+          "excerpts": [
+            "## Boise State Fumbles",
+            "| |",
+            "| --- |",
+            "|[Arthur de Boachie](https://www.espn.com/college-football/player/_/id/5240766/arthur-de-boachie) \\#29 |",
+            "|team |",
+            "|FUM |LOST |REC |",
+            "| --- | --- | --- |",
+            "|0 |0 |1 |",
+            "## Oregon Fumbles",
+            "|[Evan Stewart](https://www.espn.com/college-football/player/_/id/4685565/evan-stewart) \\#7 |",
+            "|1 |1 |0 |"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858433",
+          "excerpts": [
+            "Boise State, which went into the game as 24 1/2 point underdogs, scored on the first series of the game, with Madsen hitting [Cam Bates](http://www.espn.com/college-football/player/_/id/5157187/cam-bates) with a 13-yard scoring pass to cap an 11-play, 75-yard drive. The Ducks tied it on [Jordon Davison](http://www.espn.com/college-football/player/_/id/5141423/jordon-davison) 's 1-yard dive early in the second quarter.",
+            "After [Evan Stewart](http://www.espn.com/college-football/player/_/id/4685565/evan-stewart) muffed a punt and the Broncos recovered, [Sire Gaines](http://www.espn.com/college-football/player/_/id/5147379/sire-gaines) scored on a 37-yard reception to give Boise State the lead again. [Canaan Moore](http://www.espn.com/college-football/player/_/id/5305874/canaan-moore) added a 29-yard field goal to extend it with 2:48 left before halftime.",
+            "With 19 seconds left, Dante Moore found [Jamari Johnson](http://www.espn.com/college-football/player/_/id/4922988/jamari-johnson) with a 27-yard pass to close the game to 17-14 at the break.",
+            "The half was reminiscent of the last meeting between the teams in 2024. The Ducks fell behind 20-14 at halftime but pulled out a 37-34 win with a field goal as time expired.",
+            "After [Gage Hurych](http://www.espn.com/college-football/player/_/id/5192414/gage-hurych) 's 26-yard field goal, Oregon went ahead on [Jeremiah McClellan](http://www.espn.com/college-football/player/_/id/5079519/jeremiah-mcclellan) 's 8-yard TD catch. But the Broncos tied it up again before the end of the third quarter on Madsen's 7-yard scoring pass to [Matt Wagner](http://www.espn.com/college-football/player/_/id/2989691/matt-wagner) .",
+            "Hurych and Canaan Moore traded field goals in the fourth quarter before Dakorien Moore's touchdown.",
+            "\u201cYou put your all into something, you put all the chips on the table, and you come up short \u2014 it hurts,\u201d said Broncos coach Spencer Danielson. \u201cYou put your toe in and you've got your eyes other places, you can walk away easier because you can make excuses. We're not going to make any excuses. We've got to find a way to be better.\"",
+            "Pac-12 Connection"
+          ],
+          "title": "Oregon 34-27 Boise State (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_team",
+      "home_record_after",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "In Oregon, No. 2 Oregon and Boise State kicked off a new season. Maddux Madsen tossed 3 touchdown passes for the Broncos. Dante Moore fired 3 touchdown passes for the Ducks. His 62-yard strike to Dakorien Moore came in the fourth quarter! Oregon won 34-27. The Ducks stretched their home season-opening win streak to 16 games.",
+    "big_words": [
+      {
+        "word": "streak",
+        "definition": "A number of wins or events in a row.",
+        "example": "Diego kept his streak going by hitting the party pi\u00f1ata 3 times."
+      }
+    ],
+    "opener": "Start by setting the scene with drama: where the game was and what was at stake.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1322,
+        "output": 186
+      }
+    ]
+  }
+}

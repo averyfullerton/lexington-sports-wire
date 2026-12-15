@@ -1,0 +1,335 @@
+{
+  "run_id": "trun_1714e31eeb204d328ac35825ff7ef31b",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 104.9,
+  "input": {
+    "away_team": "Detroit Lions",
+    "home_team": "Minnesota Vikings",
+    "game_date": "2026-12-20",
+    "season": 2026,
+    "week": 15
+  },
+  "content": {
+    "game_was_played": false,
+    "away_team": "Detroit Lions",
+    "home_team": "Minnesota Vikings",
+    "away_record": "10-3",
+    "home_record": "10-3",
+    "players_to_watch": [
+      {
+        "name": "Jared Goff",
+        "team": "Detroit Lions",
+        "stat_line": "3,573 passing yards, 24 TD, 5 INT"
+      },
+      {
+        "name": "Justin Jefferson",
+        "team": "Minnesota Vikings",
+        "stat_line": "929 receiving yards, 75 receptions, 5 TD"
+      }
+    ],
+    "matchup_notes": [
+      "Detroit and Minnesota enter tied at 10-3 in second place in the NFC North, behind the 11-2 Chicago Bears.",
+      "Detroit beat Tennessee 31-24 in Week 14 on Dec. 13.",
+      "Minnesota beat New England 10-9 in Week 14 on Dec. 10.",
+      "Detroit won the teams\u2019 earlier meeting this season, 19-15, in Week 8."
+    ],
+    "storyline": "The game is a direct contest between the NFC North\u2019s two 10-3 teams, both chasing the 11-2 Bears. A win would break Detroit and Minnesota\u2019s tie for second place."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official Week 15 schedule lists Lions at Vikings for Sunday, December 20. Since the requested game date is later than the current date, the game is still upcoming.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "[Lions at Vikings, Sunday, December 20th, 8:20 PM, NBC](https://www.nfl.com/games/lions-at-vikings-2026-reg-15) LOCAL Detroit Lions Team Logo LIONS Minnesota Vikings Team Logo VIKINGS"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game-center listing identifies Detroit as the visiting Lions and displays its current 10-3 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/lions-at-vikings-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "Detroit Lions",
+            "DET",
+            "LIONS",
+            "DETROIT",
+            "10-3",
+            "10 wins, 3 losses, 0 ties"
+          ],
+          "title": "Detroit Lions at Minnesota Vikings 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game-center listing identifies Minnesota as the home Vikings and displays its current 10-3 record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/lions-at-vikings-2026-reg-15",
+          "excerpts": [
+            "Minnesota Vikings",
+            "MIN",
+            "VIKINGS",
+            "MINNESOTA",
+            "10-3",
+            "10 wins, 3 losses, 0 ties"
+          ],
+          "title": "Detroit Lions at Minnesota Vikings 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record",
+      "reasoning": "The game-center record shown for Detroit before the scheduled Week 15 game is 10 wins and 3 losses.",
+      "citations": [],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The game-center record shown for Minnesota before the scheduled Week 15 game is 10 wins and 3 losses.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/lions-at-vikings-2026-reg-15",
+          "excerpts": [
+            "10-3",
+            "10 wins, 3 losses, 0 ties"
+          ],
+          "title": "Detroit Lions at Minnesota Vikings 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The game-center leaders show Goff\u2019s passing totals and Jefferson\u2019s receiving totals; their linked player records identify the full names and team affiliations.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/jared-goff/stats/logs/2026",
+          "excerpts": [
+            "Jared Goff QB \u2022 \\#16 [Detroit Lions](https://www.nfl.com/teams/detroit-lions/)"
+          ],
+          "title": "Jared Goff 2026 Logs Stats | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/justin-jefferson/stats/logs/2026/",
+          "excerpts": [
+            "Justin Jefferson 2026 Logs Stats | NFL.com Justin Jefferson WR \u2022 \\#18 [Minnesota Vikings](https://www.nfl.com/teams/minnesota-vikings/)"
+          ],
+          "title": "Justin Jefferson 2026 Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The current division table places the Lions and Vikings at 10-3 behind Chicago at 11-2. The latest score records show Detroit\u2019s 31-24 Week 14 win and Minnesota\u2019s 10-9 Week 14 win; the Week 8 player logs corroborate Detroit\u2019s 19-15 win over Minnesota.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/lions-at-vikings-2026-reg-15",
+          "excerpts": [
+            "## Standings",
+            "NFC NORTH",
+            "TEAM",
+            "W Wins L Losses T Ties",
+            "PCT Win Percentage",
+            "[BEARS CHI BEARS BEARS 11 11 wins 2 2 losses 0 0 ties 0\\.846 0\\.846 win percentage](https://www.nfl.com/teams/chicago-bears) [LIONS DET LIONS LIONS 10 10 wins 3 3 losses 0 0 ties 0\\.769 0\\.769 win percentage](https://www.nfl.com/teams/detroit-lions) [VIKINGS MIN VIKINGS VIKINGS 10 10 wins 3 3 losses 0 0 ties 0\\.769 0\\.769 win percentage](https://www.nfl.com/teams/minnesota-vikings) [PACKERS GB PACKERS PACKERS 7 7 wins 6 6 losses 0 0 ties 0\\.538 0\\.538 win percentage](https://www.nfl.com/teams/green-bay-packers)"
+          ],
+          "title": "Detroit Lions at Minnesota Vikings 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873117",
+          "excerpts": [
+            "Lions top Titans 31-24, pull into 2nd-place tie with Vikings before next week's matchup in Minnesota * * By AP Dec 13, 2026, 04:12 pm Facebook Facebook Messenger Twitter Email DETROIT -- \u2014 [Jared Goff](http://www.espn.com/nfl/player/_/id/3046779/jared-goff) threw two touchdown passes and ran for a score, receiver [Jameson Williams](http://www.espn.com/nfl/player/_/id/4426388/jameson-williams) had a touchdown catch and run, and the [](https://apnews.com/hub/detroit-lions) [Detroit Lions](http://www.espn.com/nfl/team/_/name/det/detroit-lions) beat the [Tennessee Titans](http://www.espn.com/nfl/team/_/name/ten/tennessee-titans) 31-24 on Sunday."
+          ],
+          "title": "Lions 31-24 Titans (Dec 13, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/standings",
+          "excerpts": [
+            "[Gamecast](https://www.espn.com/nfl/game/_/gameId/401873109/vikings-patriots) [Box Score](https://www.espn.com/nfl/boxscore/_/gameId/401873109) MIN 10 NE 9 Final"
+          ],
+          "title": "NFL Standings - 2026 season - ESPN"
+        },
+        {
+          "url": "https://amp.nfl.com/players/jared-goff/stats",
+          "excerpts": [
+            "Jared Goff QB \u2022 \\#16 [Detroit Lions](https://amp.nfl.com/teams/detroit-lions/)",
+            "|8 |Vikings |W 19 - 15 |18 |25 |176 |7 |1 |1 |4 |22 |88\\.1 |3 |0 |0 |0 | | |"
+          ],
+          "title": "Jared Goff Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/justin-jefferson/stats/logs/2026/",
+          "excerpts": [
+            "Justin Jefferson WR \u2022 \\#18 [Minnesota Vikings](https://www.nfl.com/teams/minnesota-vikings/)",
+            "|8 |11/01/2026 |@Lions |L 15 - 19 |5 |33 |6\\.6 |9 |1 | | | | | | | |"
+          ],
+          "title": "Justin Jefferson 2026 Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The standings show the two teams tied at 10-3 and Chicago ahead at 11-2, making this a meaningful game in the NFC North race and a chance for one team to move ahead of the other.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/lions-at-vikings-2026-reg-15",
+          "excerpts": [
+            "## Standings",
+            "NFC NORTH",
+            "TEAM",
+            "W Wins L Losses T Ties",
+            "PCT Win Percentage",
+            "[BEARS CHI BEARS BEARS 11 11 wins 2 2 losses 0 0 ties 0\\.846 0\\.846 win percentage](https://www.nfl.com/teams/chicago-bears) [LIONS DET LIONS LIONS 10 10 wins 3 3 losses 0 0 ties 0\\.769 0\\.769 win percentage](https://www.nfl.com/teams/detroit-lions) [VIKINGS MIN VIKINGS VIKINGS 10 10 wins 3 3 losses 0 0 ties 0\\.769 0\\.769 win percentage](https://www.nfl.com/teams/minnesota-vikings) [PACKERS GB PACKERS PACKERS 7 7 wins 6 6 losses 0 0 ties 0\\.538 0\\.538 win percentage](https://www.nfl.com/teams/green-bay-packers)"
+          ],
+          "title": "Detroit Lions at Minnesota Vikings 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The NFL game center lists Goff with 3,573 passing yards, 24 touchdowns and 5 interceptions; the player record identifies him as Jared Goff of Detroit.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/jared-goff/stats/logs/2026",
+          "excerpts": [
+            "Jared Goff QB \u2022 \\#16 [Detroit Lions](https://www.nfl.com/teams/detroit-lions/)"
+          ],
+          "title": "Jared Goff 2026 Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The NFL game center lists Jefferson with 929 receiving yards, 75 receptions and 5 touchdowns; the player record identifies him as Justin Jefferson of Minnesota.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/justin-jefferson/stats/logs/2026/",
+          "excerpts": [
+            "Justin Jefferson 2026 Logs Stats | NFL.com Justin Jefferson WR \u2022 \\#18 [Minnesota Vikings](https://www.nfl.com/teams/minnesota-vikings/)"
+          ],
+          "title": "Justin Jefferson 2026 Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The division standings show Chicago at 11-2 and Detroit and Minnesota each at 10-3, placing the latter teams level in second.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/lions-at-vikings-2026-reg-15",
+          "excerpts": [
+            "## Standings",
+            "NFC NORTH",
+            "TEAM",
+            "W Wins L Losses T Ties",
+            "PCT Win Percentage",
+            "[BEARS CHI BEARS BEARS 11 11 wins 2 2 losses 0 0 ties 0\\.846 0\\.846 win percentage](https://www.nfl.com/teams/chicago-bears) [LIONS DET LIONS LIONS 10 10 wins 3 3 losses 0 0 ties 0\\.769 0\\.769 win percentage](https://www.nfl.com/teams/detroit-lions) [VIKINGS MIN VIKINGS VIKINGS 10 10 wins 3 3 losses 0 0 ties 0\\.769 0\\.769 win percentage](https://www.nfl.com/teams/minnesota-vikings) [PACKERS GB PACKERS PACKERS 7 7 wins 6 6 losses 0 0 ties 0\\.538 0\\.538 win percentage](https://www.nfl.com/teams/green-bay-packers)"
+          ],
+          "title": "Detroit Lions at Minnesota Vikings 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Week 14 recap states that Detroit defeated Tennessee 31-24 on December 13.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873117",
+          "excerpts": [
+            "Lions top Titans 31-24, pull into 2nd-place tie with Vikings before next week's matchup in Minnesota * * By AP Dec 13, 2026, 04:12 pm Facebook Facebook Messenger Twitter Email DETROIT -- \u2014 [Jared Goff](http://www.espn.com/nfl/player/_/id/3046779/jared-goff) threw two touchdown passes and ran for a score, receiver [Jameson Williams](http://www.espn.com/nfl/player/_/id/4426388/jameson-williams) had a touchdown catch and run, and the [](https://apnews.com/hub/detroit-lions) [Detroit Lions](http://www.espn.com/nfl/team/_/name/det/detroit-lions) beat the [Tennessee Titans](http://www.espn.com/nfl/team/_/name/ten/tennessee-titans) 31-24 on Sunday."
+          ],
+          "title": "Lions 31-24 Titans (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The scoreboard reports Minnesota 10, New England 9, final, for the Week 14 result.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/standings",
+          "excerpts": [
+            "[Gamecast](https://www.espn.com/nfl/game/_/gameId/401873109/vikings-patriots) [Box Score](https://www.espn.com/nfl/boxscore/_/gameId/401873109) MIN 10 NE 9 Final"
+          ],
+          "title": "NFL Standings - 2026 season - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The Lions quarterback\u2019s Week 8 log records a 19-15 win over Minnesota; Jefferson\u2019s Minnesota log shows the matching 15-19 loss at Detroit.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/players/jared-goff/stats",
+          "excerpts": [
+            "Jared Goff QB \u2022 \\#16 [Detroit Lions](https://amp.nfl.com/teams/detroit-lions/)",
+            "|8 |Vikings |W 19 - 15 |18 |25 |176 |7 |1 |1 |4 |22 |88\\.1 |3 |0 |0 |0 | | |"
+          ],
+          "title": "Jared Goff Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/justin-jefferson/stats/logs/2026/",
+          "excerpts": [
+            "Justin Jefferson WR \u2022 \\#18 [Minnesota Vikings](https://www.nfl.com/teams/minnesota-vikings/)",
+            "|8 |11/01/2026 |@Lions |L 15 - 19 |5 |33 |6\\.6 |9 |1 | | | | | | | |"
+          ],
+          "title": "Justin Jefferson 2026 Logs Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "game_was_played",
+      "matchup_notes",
+      "matchup_notes.2",
+      "matchup_notes.3",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Jared Goff has 3,573 passing yards and 24 TDs this season! His Detroit Lions (10-3) face the Minnesota Vikings (10-3) in Minnesota. Justin Jefferson has 929 receiving yards and 5 TDs for the Vikings. Both teams are tied for second in the NFC North, behind the Bears. A win would break that tie! Detroit won their earlier game 19-15.",
+    "big_words": [
+      {
+        "word": "earlier",
+        "definition": "Happening before another time.",
+        "example": "Hana took her spelling test earlier in the day."
+      }
+    ],
+    "opener": "Start with the star player to watch and his numbers this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1064,
+        "output": 131
+      }
+    ]
+  }
+}

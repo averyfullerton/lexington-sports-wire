@@ -1,0 +1,60 @@
+{
+  "name": "Jaylen Wright",
+  "espn_id": "4682745",
+  "team": "Miami Dolphins",
+  "team_abbr": "MIA",
+  "number": "5",
+  "position": "Running Back",
+  "position_abbr": "RB",
+  "college": "Tennessee",
+  "experience": 3,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "Jaylen rushed for 901 yards and five touchdowns as a high school junior.",
+    "Jaylen rushed for 1,013 yards in college at Tennessee in 2023.",
+    "Jaylen ran the 40-yard dash in 4.38 seconds at the NFL Scouting Combine."
+  ],
+  "stats": {
+    "kind": "rushing",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Carries",
+      "Yards",
+      "Avg",
+      "TDs"
+    ],
+    "rows": [
+      [
+        "2024",
+        "MIA",
+        "15",
+        "68",
+        "249",
+        "3.7",
+        "0"
+      ],
+      [
+        "2025",
+        "MIA",
+        "10",
+        "70",
+        "288",
+        "4.1",
+        "2"
+      ],
+      [
+        "2026",
+        "MIA",
+        "11",
+        "45",
+        "71",
+        "1.6",
+        "1"
+      ]
+    ]
+  }
+}

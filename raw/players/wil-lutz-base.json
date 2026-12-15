@@ -1,0 +1,178 @@
+{
+  "run_id": "trun_415f3f698c1f435ba9c843097bb3c0e1",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 48.0,
+  "input": {
+    "player": "Wil Lutz",
+    "team": "Denver Broncos",
+    "position": "Place Kicker",
+    "season": 2026
+  },
+  "content": {
+    "college": "Georgia State",
+    "draft": "Undrafted",
+    "fun_facts": [
+      "Wil Lutz was born in Newnan, Georgia.",
+      "At Georgia State, Wil Lutz handled both kicking and punting, and finished as the school\u2019s all-time leader in field goals, extra points, points, and games played.",
+      "Wil Lutz once won a game for New Orleans with a 58-yard field goal as time expired; it was the longest kick in the final 10 seconds of a season-opening game since the 1970 NFL-AFL merger.",
+      "Wil Lutz enjoys golf and has talked about going out for rounds on a regular basis.",
+      "In 2024, Wil Lutz tied Broncos Ring of Fame kicker Jason Elam for the most field goals made in one season in Broncos history, with 31."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The NFL player profile identifies Wil Lutz and lists Georgia State as his college.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/wil-lutz/",
+          "excerpts": [
+            "College Georgia State"
+          ],
+          "title": "Wil Lutz Stats, News and Video - K | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The report says the Saints signed undrafted rookie Wil Lutz, establishing that he was not selected in the NFL draft.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/17480946/saints-change-kickers-week-1-sign-lutz",
+          "excerpts": [
+            "METAIRIE, La. -- The [New Orleans Saints](https://www.espn.com/nfl/team/_/name/no/new-orleans-saints) ' kicker carousel is still going strong. The Saints have moved on to their 11th kicker in 11 years under coach Sean Payton after signing undrafted rookie Wil Lutz on Tuesday -- as announced on social media by both Lutz and his agent, John Perla."
+          ],
+          "title": "Saints sign Wil Lutz to replace Kai Forbath as kicker - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages support the five listed facts respectively: birthplace; Georgia State roles and records; a 58-yard walk-off kick and its season-opening-game distinction; golf as a regular pastime; and the Broncos single-season field-goal mark he shared with Jason Elam.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/2985659/wil-lutz",
+          "excerpts": [
+            "Birthplace Newnan, GA"
+          ],
+          "title": "Wil Lutz Biography - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/17480946/saints-change-kickers-week-1-sign-lutz",
+          "excerpts": [
+            "Lutz made 2 of 3 field goal attempts during the preseason with the Ravens (the miss coming from 53 yards). He made just 31 of 46 field goal attempts in college, though eight of those misses came from beyond 48 yards. He was 23-of-27 from inside the 40-yard line and finished as Georgia State's all-time leader in field goals, PATs (120), points (213) and games played (47)."
+          ],
+          "title": "Saints sign Wil Lutz to replace Kai Forbath as kicker - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/27583176/all-knew-lutz-nail-58-yard-fg",
+          "excerpts": [
+            "Lutz](https://www.espn.com/nfl/player/_/id/2985659/wil-lutz) during Week 1 of the 2016 season. He made history for them Monday with a game-winning 58-yard field goal as time expired in the Saints' [30-28 victory](https://www.espn.com/nfl/game?gameId=401128021) over the [Houston Texans](https://www.espn.com/nfl/team/_/name/hou/houston-texans) . Not only was it a career long for Lutz, but it was also the longest field goal in the final 10 seconds of a season-opening game since the 1970 NFL-AFL merger, according to ESPN Stats & Information research."
+          ],
+          "title": "Saints: 'We all knew' Lutz would nail 58-yard FG - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/blog/new-orleans-saints/post/_/id/34335/saints-wil-lutz-talks-golf-kicking-and-the-quest-for-that-perfect-swing",
+          "excerpts": [
+            "Saints' Wil Lutz talks golf, kicking and the quest for that perfect swing ... Lutz](https://www.espn.com/nfl/player/_/id/2985659/wil-lutz) by tagging along during one of his daily rounds of golf. ... So even with the double, I was still good,\u201d Lutz said. \u201cThen I just started birdieing.\u201d OK, so Lutz\u2019s approach to golf and football aren\u2019t exactly the same."
+          ],
+          "title": "Saints' Wil Lutz talks golf, kicking and the quest for that perfect swing - ESPN - New Orleans Saints Blog- ESPN"
+        },
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/broncos/wwsezievqgdu2vw6jrhj",
+          "excerpts": [
+            "**LUTZ IN THE HISTORY BOOKS** After making one field goal at the end of the first half in Week 18 of 2024 against Kansas City, kicker Wil Lutz tied Broncos Ring of Fame kicker Jason Elam for the most field goals made in a season in team history with 31."
+          ],
+          "title": ") 2 - 2 ( s o c n o r B r e v n e D ) 4"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "ESPN\u2019s biography gives Wil Lutz\u2019s birthplace as Newnan, Georgia.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/2985659/wil-lutz",
+          "excerpts": [
+            "Birthplace Newnan, GA"
+          ],
+          "title": "Wil Lutz Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The report says Lutz served as both a kicker and punter at Georgia State and lists his school records in field goals, extra points, points, and games played.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/17480946/saints-change-kickers-week-1-sign-lutz",
+          "excerpts": [
+            "Lutz made 2 of 3 field goal attempts during the preseason with the Ravens (the miss coming from 53 yards). He made just 31 of 46 field goal attempts in college, though eight of those misses came from beyond 48 yards. He was 23-of-27 from inside the 40-yard line and finished as Georgia State's all-time leader in field goals, PATs (120), points (213) and games played (47)."
+          ],
+          "title": "Saints sign Wil Lutz to replace Kai Forbath as kicker - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The account describes Lutz\u2019s game-winning 58-yard field goal as time expired and identifies it as the longest kick in the final 10 seconds of a season opener since the 1970 merger.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/27583176/all-knew-lutz-nail-58-yard-fg",
+          "excerpts": [
+            "Lutz](https://www.espn.com/nfl/player/_/id/2985659/wil-lutz) during Week 1 of the 2016 season. He made history for them Monday with a game-winning 58-yard field goal as time expired in the Saints' [30-28 victory](https://www.espn.com/nfl/game?gameId=401128021) over the [Houston Texans](https://www.espn.com/nfl/team/_/name/hou/houston-texans) . Not only was it a career long for Lutz, but it was also the longest field goal in the final 10 seconds of a season-opening game since the 1970 NFL-AFL merger, according to ESPN Stats & Information research."
+          ],
+          "title": "Saints: 'We all knew' Lutz would nail 58-yard FG - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The ESPN feature centers on Lutz\u2019s golf and describes joining him during a regular round, supporting golf as a pastime.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/blog/new-orleans-saints/post/_/id/34335/saints-wil-lutz-talks-golf-kicking-and-the-quest-for-that-perfect-swing",
+          "excerpts": [
+            "Saints' Wil Lutz talks golf, kicking and the quest for that perfect swing ... Lutz](https://www.espn.com/nfl/player/_/id/2985659/wil-lutz) by tagging along during one of his daily rounds of golf. ... So even with the double, I was still good,\u201d Lutz said. \u201cThen I just started birdieing.\u201d OK, so Lutz\u2019s approach to golf and football aren\u2019t exactly the same."
+          ],
+          "title": "Saints' Wil Lutz talks golf, kicking and the quest for that perfect swing - ESPN - New Orleans Saints Blog- ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The Broncos material states that Wil Lutz tied Jason Elam\u2019s team single-season field-goal record in 2024 with 31 made kicks.",
+      "citations": [
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/broncos/wwsezievqgdu2vw6jrhj",
+          "excerpts": [
+            "**LUTZ IN THE HISTORY BOOKS** After making one field goal at the end of the first half in Week 18 of 2024 against Kansas City, kicker Wil Lutz tied Broncos Ring of Fame kicker Jason Elam for the most field goals made in a season in team history with 31."
+          ],
+          "title": ") 2 - 2 ( s o c n o r B r e v n e D ) 4"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "draft",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

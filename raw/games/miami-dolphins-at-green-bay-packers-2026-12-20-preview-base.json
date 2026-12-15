@@ -1,0 +1,439 @@
+{
+  "run_id": "trun_1714e31eeb204d32bb256cf68b1aac71",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 103.8,
+  "input": {
+    "away_team": "Miami Dolphins",
+    "home_team": "Green Bay Packers",
+    "game_date": "2026-12-20",
+    "season": 2026,
+    "week": 15
+  },
+  "content": {
+    "game_was_played": false,
+    "away_team": "Miami Dolphins",
+    "home_team": "Green Bay Packers",
+    "away_record": "1-12",
+    "home_record": "7-6",
+    "players_to_watch": [
+      {
+        "name": "Caleb Douglas",
+        "team": "Miami Dolphins",
+        "stat_line": "550 receiving yards, 34 receptions, 3 TD"
+      },
+      {
+        "name": "Jordan Love",
+        "team": "Green Bay Packers",
+        "stat_line": "3,662 passing yards, 27 TD, 10 INT"
+      },
+      {
+        "name": "Christian Watson",
+        "team": "Green Bay Packers",
+        "stat_line": "1,132 receiving yards, 66 receptions, 10 TD"
+      }
+    ],
+    "matchup_notes": [
+      "The Week 15 game is scheduled for Dec. 20 at Lambeau Field.",
+      "Miami lost 29-23 to Chicago in Week 14.",
+      "Green Bay lost 40-37 to Buffalo in Week 14 after leading by 17 points.",
+      "Miami had already been eliminated from playoff contention before Week 15.",
+      "Green Bay\u2019s Week 14 loss dropped it to ninth in the NFC playoff race and eliminated it from contention for the NFC North title."
+    ],
+    "storyline": "Miami has already been eliminated from playoff contention, while Green Bay entered at 7-6 and one game behind Seattle for the NFC\u2019s final playoff spot after its Week 14 loss."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The recap says Miami will visit Green Bay on Dec. 20, identifying the matchup as a scheduled future game; the requested game date is Dec. 20 and today is Dec. 15, 2026.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "Bears: Visit Buffalo on Saturday, the first of two straight six-day game weeks for Chicago. It hosts Green Bay on Christmas.",
+            "Dolphins: Visit Green Bay on Dec. 20, Miami's first December visit to Lambeau Field since 1985."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official NFL game center identifies Miami Dolphins as the visiting team and displays its team identity.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-packers-2026-reg-15",
+          "excerpts": [
+            "Miami Dolphins",
+            "MIA",
+            "DOLPHINS",
+            "MIAMI",
+            "1-12"
+          ],
+          "title": "Miami Dolphins at Green Bay Packers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official NFL game center identifies Green Bay Packers as the home team and displays its team identity.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-packers-2026-reg-15",
+          "excerpts": [
+            "Green Bay Packers",
+            "GB",
+            "PACKERS",
+            "GREEN BAY",
+            "7-6"
+          ],
+          "title": "Miami Dolphins at Green Bay Packers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record",
+      "reasoning": "The NFL game center lists Miami at 1-12, including one win and 12 losses, for the upcoming matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-packers-2026-reg-15",
+          "excerpts": [
+            "Miami Dolphins",
+            "MIA",
+            "DOLPHINS",
+            "MIAMI",
+            "1-12",
+            "1 win, 12 losses, 0 ties"
+          ],
+          "title": "Miami Dolphins at Green Bay Packers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The NFL game center lists Green Bay at 7-6, including seven wins and six losses, for the upcoming matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-packers-2026-reg-15",
+          "excerpts": [
+            "Green Bay Packers",
+            "GB",
+            "PACKERS",
+            "GREEN BAY",
+            "7-6",
+            "7 wins, 6 losses, 0 ties"
+          ],
+          "title": "Miami Dolphins at Green Bay Packers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NFL game center lists current season passing and receiving leaders with their yardage, touchdowns and other totals; the linked player names identify the full names used here.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-packers-2026-reg-15",
+          "excerpts": [
+            "## TEAM LEADERS",
+            "PASSING",
+            "[M. Willis 1396 YDS 58.2%CMP 6TD 6INT](https://www.nfl.com/players/malik-willis/stats)",
+            "[J. Love 3662 YDS 63.3%CMP 27TD 10INT](https://www.nfl.com/players/jordan-love/stats)",
+            "RUSHING",
+            "[O. Gordon 705 YDS 161ATT 4TD 4.4AVG](https://www.nfl.com/players/ollie-gordon-ii/stats)",
+            "[K. Johnson 239 YDS 65ATT 1TD 3.7AVG](https://www.nfl.com/players/kaleb-johnson/stats)",
+            "RECEIVING",
+            "[C. Douglas 550 YDS 34REC 3TD 16.2AVG](https://www.nfl.com/players/caleb-douglas/stats)",
+            "[C. Watson 1132 YDS 66REC 10TD 17.2AVG](https://www.nfl.com/players/christian-watson/stats)"
+          ],
+          "title": "Miami Dolphins at Green Bay Packers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The schedule places Miami at Green Bay in Week 15 on Dec. 20, with Lambeau Field identified as the venue. Week 14 sources document Miami\u2019s 29-23 loss to Chicago and Green Bay\u2019s 40-37 loss to Buffalo after a 17-point lead; playoff reporting states Miami was eliminated and Green Bay fell to ninth in the NFC race and out of the NFC North title race.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "[Dolphins at Packers, Sunday, December 20th, 1:00 PM, FOX](https://www.nfl.com/games/dolphins-at-packers-2026-reg-15) LOCAL Miami Dolphins Team Logo DOLPHINS Green Bay Packers Team Logo PACKERS"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        },
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-packers-2026-reg-15",
+          "excerpts": [
+            "LOCATION",
+            "    GREEN BAY, WI",
+            "STADIUM",
+            "    LAMBEAU FIELD",
+            "[Week 14 Wk 14 vs versus Chicago Bears Logo BEARS L Loss 29-23 29 to 23 points Watch Replay Replay Button](https://www.nfl.com/games/bears-at-dolphins-2026-reg-14?active-tab=watch) [Week 13 Wk 13 @ at Denver Broncos Logo BRONCOS L Loss 10-41 10 to 41 points Watch Replay Replay Button](https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?active-tab=watch) [Week 12 Wk 12 vs versus New York Jets Logo JETS L Loss 23-12 23 to 12 points Watch Replay Replay Button](https://www.nfl.com/games/jets-at-dolphins-2026-reg-12?active-tab=watch) [Week 11 Wk 11 @ at Buffalo Bills Logo BILLS L Loss 9-26 9 to 26 points Watch Replay Replay Button](https://www.nfl.com/games/dolphins-at-bills-2026-reg-11?active-tab=watch) [Week 10 Wk 10 @ at Indianapolis Colts Logo COLTS L Loss 22-24 22 to 24 points Watch Replay Replay Button](https://www.nfl.com/games/dolphins-at-colts-2026-reg-10?active-tab=watch)"
+          ],
+          "title": "Miami Dolphins at Green Bay Packers 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "# Josh Allen rallies Bills from 17-point deficit for 40-37 win over Packers",
+            "* * *",
+            "By AP",
+            "Updated: Dec 14, 2026, 12:00 am",
+            "Facebook Facebook Messenger Twitter Email",
+            "GREEN BAY, Wis. -- \u2014 [Josh Allen](http://www.espn.com/nfl/player/_/id/17102/josh-allen) scored on [a 1-yard sneak](https://x.com/NFL/status/2132334319691841947) with 21 seconds left to cap a record-setting evening as the [Buffalo Bills](http://www.espn.com/nfl/team/_/name/buf/buffalo-bills) rallied from a 17-point, second-half deficit to beat the [Green Bay Packers](http://www.espn.com/nfl/team/_/name/gb/green-bay-packers) 40-37 on Sunday night."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
+          "excerpts": [
+            "The [playoff picture](https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl) is becoming clearer with five weeks left in the [2026 NFL regular season](https://www.espn.com/nfl/schedule) . Three teams have already been eliminated from the playoffs (Chargers, Dolphins and Titans), but no teams have clinched a postseason berth. That could change this weekend."
+          ],
+          "title": "NFL Week 14 playoff picture: Clinching scenarios, standings - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "2. **Green Bay's season in jeopardy after prime-time stumble.** It honestly appeared as though Green Bay would cruise to victory after going up by 17 points early in the third quarter. That's how well things were going for Green Bay and how poorly they were for Buffalo. However, the Packers' offense scored once on their final three drives, including a 59-yard missed field-goal attempt by [Trey Smack](https://www.nfl.com/players/trey-smack) (a questionable decision after he missed a PAT earlier in the game) and the defense rolled over. It all added up to the Packers' latest collapse, one that eliminated them from contention to win the NFC North and dropped them to ninth in the NFC playoff race behind the Seahawks and Rams. They entered the week as the seventh seed. This season is suddenly on life support with two of four remaining games against Chicago (Christmas Day) and Detroit."
+          ],
+          "title": "2026 NFL season, Week 14: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The playoff report states Miami had been eliminated, while the Week 14 recap says Green Bay fell one game behind Seattle for the NFC\u2019s final playoff spot, making the game consequential for the Packers\u2019 playoff position.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
+          "excerpts": [
+            "The [playoff picture](https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl) is becoming clearer with five weeks left in the [2026 NFL regular season](https://www.espn.com/nfl/schedule) . Three teams have already been eliminated from the playoffs (Chargers, Dolphins and Titans), but no teams have clinched a postseason berth. That could change this weekend."
+          ],
+          "title": "NFL Week 14 playoff picture: Clinching scenarios, standings - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "Green Bay fell one game behind Seattle for the NFC's seventh and final playoff spot after losing a game it controlled most of the way."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The official NFL matchup page identifies this team leader and reports the season stat totals shown.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-packers-2026-reg-15",
+          "excerpts": [
+            "PASSING",
+            "[M. Willis 1396 YDS 58.2%CMP 6TD 6INT](https://www.nfl.com/players/malik-willis/stats)"
+          ],
+          "title": "Miami Dolphins at Green Bay Packers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The official NFL matchup page identifies this team leader and reports the season stat totals shown.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-packers-2026-reg-15",
+          "excerpts": [
+            "RECEIVING",
+            "[C. Douglas 550 YDS 34REC 3TD 16.2AVG](https://www.nfl.com/players/caleb-douglas/stats)"
+          ],
+          "title": "Miami Dolphins at Green Bay Packers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "The official NFL matchup page identifies this team leader and reports the season stat totals shown.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-packers-2026-reg-15",
+          "excerpts": [
+            "PASSING",
+            "[J. Love 3662 YDS 63.3%CMP 27TD 10INT](https://www.nfl.com/players/jordan-love/stats)"
+          ],
+          "title": "Miami Dolphins at Green Bay Packers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.3",
+      "reasoning": "The official NFL matchup page identifies this team leader and reports the season stat totals shown.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-packers-2026-reg-15",
+          "excerpts": [
+            "RECEIVING",
+            "[C. Watson 1132 YDS 66REC 10TD 17.2AVG](https://www.nfl.com/players/christian-watson/stats)"
+          ],
+          "title": "Miami Dolphins at Green Bay Packers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Week 15 schedule gives the Dec. 20 date and matchup, and the NFL game center lists Lambeau Field in Green Bay.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "[Dolphins at Packers, Sunday, December 20th, 1:00 PM, FOX](https://www.nfl.com/games/dolphins-at-packers-2026-reg-15) LOCAL Miami Dolphins Team Logo DOLPHINS Green Bay Packers Team Logo PACKERS"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        },
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-packers-2026-reg-15",
+          "excerpts": [
+            "LOCATION",
+            "    GREEN BAY, WI",
+            "STADIUM",
+            "    LAMBEAU FIELD"
+          ],
+          "title": "Miami Dolphins at Green Bay Packers 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The NFL game center\u2019s recent-games section and the ESPN recap establish Miami\u2019s Week 14 29-23 loss to Chicago.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/dolphins-at-packers-2026-reg-15",
+          "excerpts": [
+            "[Week 14 Wk 14 vs versus Chicago Bears Logo BEARS L Loss 29-23 29 to 23 points Watch Replay Replay Button](https://www.nfl.com/games/bears-at-dolphins-2026-reg-14?active-tab=watch) [Week 13 Wk 13 @ at Denver Broncos Logo BRONCOS L Loss 10-41 10 to 41 points Watch Replay Replay Button](https://www.nfl.com/games/dolphins-at-broncos-2026-reg-13?active-tab=watch) [Week 12 Wk 12 vs versus New York Jets Logo JETS L Loss 23-12 23 to 12 points Watch Replay Replay Button](https://www.nfl.com/games/jets-at-dolphins-2026-reg-12?active-tab=watch) [Week 11 Wk 11 @ at Buffalo Bills Logo BILLS L Loss 9-26 9 to 26 points Watch Replay Replay Button](https://www.nfl.com/games/dolphins-at-bills-2026-reg-11?active-tab=watch) [Week 10 Wk 10 @ at Indianapolis Colts Logo COLTS L Loss 22-24 22 to 24 points Watch Replay Replay Button](https://www.nfl.com/games/dolphins-at-colts-2026-reg-10?active-tab=watch)"
+          ],
+          "title": "Miami Dolphins at Green Bay Packers 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "# Williams' highlight-reel TD pass helps Bears hold off Dolphins, 29-23 and extend win streak to 8",
+            "0:17",
+            "## Kyle Monangai pads Bears' lead with a TD run",
+            "* * *",
+            "By AP",
+            "Dec 13, 2026, 09:18 pm",
+            "Facebook Facebook Messenger Twitter Email",
+            "MIAMI GARDENS, Fla. -- \u2014 [Caleb Williams](http://www.espn.com/nfl/player/_/id/4431611/caleb-williams) threw two touchdown passes, including [what became a deflected 58-yard heave](https://x.com/NFLPlus/status/2132205357179273278?a=oJNHfOPi7iv1HU6xZEE&s=20) to [Luther Burden III](http://www.espn.com/nfl/player/_/id/4685278/luther-burden) while evading what looked like a certain sack, and the [Chicago Bears](http://www.espn.com/nfl/team/_/name/chi/chicago-bears) downed the [Miami Dolphins](http://www.espn.com/nfl/team/_/name/mia/miami-dolphins) 29-23 on Sunday to extend their winning streak to eight games.",
+            "[Kalif Raymond](http://www.espn.com/nfl/player/_/id/2973405/kalif-raymond) had a scoring catch and [Kyle Monangai](http://www.espn.com/nfl/player/_/id/4608686/kyle-monangai) ran for a touchdown for Chicago (11-2), which [lost linebacker](https://apnews.com/article/devin-bush-bears-injury-f64fafc14b319bd41444e87c644c025b) [Devin Bush](http://www.espn.com/nfl/player/_/id/4036261/devin-bush) to a knee injury in the third quarter.",
+            "Williams finished 13 of 25 for 222 yards.",
+            "[Kyle McCord](http://www.espn.com/nfl/player/_/id/4433971/kyle-mccord) completed 24 of 44 passes for 315 yards and a touchdown, a 17-yarder to [Caleb Douglas](http://www.espn.com/nfl/player/_/id/4869645/caleb-douglas) for the Dolphins (1-12). Miami came into the game as 16.5-point underdogs \u2014 even a bit bigger at some sportsbooks \u2014 but had the ball with a chance to take the lead in the fourth quarter."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The ESPN recap reports Buffalo beat Green Bay 40-37 and describes Buffalo rallying from a 17-point deficit.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "# Josh Allen rallies Bills from 17-point deficit for 40-37 win over Packers",
+            "* * *",
+            "By AP",
+            "Updated: Dec 14, 2026, 12:00 am",
+            "Facebook Facebook Messenger Twitter Email",
+            "GREEN BAY, Wis. -- \u2014 [Josh Allen](http://www.espn.com/nfl/player/_/id/17102/josh-allen) scored on [a 1-yard sneak](https://x.com/NFL/status/2132334319691841947) with 21 seconds left to cap a record-setting evening as the [Buffalo Bills](http://www.espn.com/nfl/team/_/name/buf/buffalo-bills) rallied from a 17-point, second-half deficit to beat the [Green Bay Packers](http://www.espn.com/nfl/team/_/name/gb/green-bay-packers) 40-37 on Sunday night."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The playoff coverage states that Miami was among the teams already eliminated from the playoffs.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
+          "excerpts": [
+            "The [playoff picture](https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl) is becoming clearer with five weeks left in the [2026 NFL regular season](https://www.espn.com/nfl/schedule) . Three teams have already been eliminated from the playoffs (Chargers, Dolphins and Titans), but no teams have clinched a postseason berth. That could change this weekend."
+          ],
+          "title": "NFL Week 14 playoff picture: Clinching scenarios, standings - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.4",
+      "reasoning": "The NFL Week 14 report says the Packers fell to ninth in the NFC playoff race and were eliminated from contention to win the NFC North.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "2. **Green Bay's season in jeopardy after prime-time stumble.** It honestly appeared as though Green Bay would cruise to victory after going up by 17 points early in the third quarter. That's how well things were going for Green Bay and how poorly they were for Buffalo. However, the Packers' offense scored once on their final three drives, including a 59-yard missed field-goal attempt by [Trey Smack](https://www.nfl.com/players/trey-smack) (a questionable decision after he missed a PAT earlier in the game) and the defense rolled over. It all added up to the Packers' latest collapse, one that eliminated them from contention to win the NFC North and dropped them to ninth in the NFC playoff race behind the Seahawks and Rams. They entered the week as the seventh seed. This season is suddenly on life support with two of four remaining games against Chicago (Christmas Day) and Detroit."
+          ],
+          "title": "2026 NFL season, Week 14: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "game_was_played",
+      "matchup_notes",
+      "matchup_notes.0",
+      "matchup_notes.1",
+      "matchup_notes.2",
+      "matchup_notes.3",
+      "matchup_notes.4",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "players_to_watch.2",
+      "players_to_watch.3",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "auto_corrections": [
+    {
+      "names": [],
+      "dropped_unavailable": [
+        "Malik Willis"
+      ]
+    }
+  ],
+  "recap": {
+    "paragraph": "3,662 passing yards belong to Packers QB Jordan Love this season! His 7-6 Green Bay Packers host the 1-12 Miami Dolphins in Green Bay. Miami\u2019s Caleb Douglas has 550 receiving yards and 3 TDs. The determined Packers need this game: they are 1 game behind Seattle for the NFC\u2019s final playoff spot!",
+    "big_words": [
+      {
+        "word": "determined",
+        "definition": "Ready to keep trying hard.",
+        "example": "Mateo was determined to grow the tallest sunflower in his garden."
+      }
+    ],
+    "opener": "Start with a striking number from this season.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1083,
+        "output": 257
+      }
+    ]
+  }
+}

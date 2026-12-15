@@ -1,0 +1,567 @@
+{
+  "run_id": "trun_bd5aff7f279040ea9424decf3d5ca707",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 203.5,
+  "input": {
+    "away_team": "Youngstown State Penguins",
+    "home_team": "Kentucky Wildcats",
+    "game_date": "2026-09-05",
+    "season": 2026,
+    "week": 1
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Youngstown State Penguins",
+    "home_team": "Kentucky Wildcats",
+    "away_score": 13,
+    "home_score": 45,
+    "away_record_after": "1-1",
+    "home_record_after": "1-0",
+    "top_performers": [
+      {
+        "name": "Kenny Minchey",
+        "team": "Kentucky Wildcats",
+        "stat_line": "18 of 27, 301 passing yards, 4 TD"
+      },
+      {
+        "name": "CJ Baxter",
+        "team": "Kentucky Wildcats",
+        "stat_line": "9 carries, 48 rushing yards, 2 TD"
+      },
+      {
+        "name": "Kenny Darby",
+        "team": "Kentucky Wildcats",
+        "stat_line": "3 receptions, 74 receiving yards, 1 TD"
+      },
+      {
+        "name": "Lynn Wyche-El",
+        "team": "Youngstown State Penguins",
+        "stat_line": "7 receptions, 111 receiving yards, 1 TD"
+      },
+      {
+        "name": "Beau Brungard",
+        "team": "Youngstown State Penguins",
+        "stat_line": "23 of 35, 243 passing yards, 1 TD"
+      }
+    ],
+    "key_plays": [
+      "Q1 11:29: CJ Baxter 15-yard touchdown run",
+      "Q2 1:51: Kenny Minchey 2-yard touchdown pass to Willie Rodriguez",
+      "Q2 0:20: Beau Brungard 6-yard touchdown pass to Lynn Wyche-El",
+      "Q3 8:19: Kenny Minchey 26-yard touchdown pass to Prince Jean",
+      "Q4 12:48: Kenny Minchey 37-yard touchdown pass to Kenny Darby"
+    ],
+    "tough_day": [
+      {
+        "name": "Youngstown State defense",
+        "team": "Youngstown State Penguins",
+        "stat_line": "Allowed 45 points and 506 total yards"
+      }
+    ],
+    "storyline": "The victory was the first as Kentucky head coach for Will Stein. Kentucky extended its streak to six straight home openers and improved to 23-0 against FCS opponents since 1998."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "Kentucky's official recap reports a 45-13 win, and the NCAA game listing marks the matchup FINAL with the 13-45 score.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/09/05/kentucky-tops-youngstown-state-for-steins-first-win",
+          "excerpts": [
+            "Quarterback Kenny Minchey connected on 18 of 27 through the air for 301 yards and four touchdowns as Kentucky opened its season with a 45-13 win over Youngstown State at Kroger Field.",
+            "The win was the first as a head coach for new UK mentor Will Stein."
+          ],
+          "title": "Kentucky Tops Youngstown State for Stein\u2019s First Win \u2013 UK Athletics"
+        },
+        {
+          "url": "https://www.ncaa.com/game/6603655",
+          "excerpts": [
+            "Youngstown St. Kentucky 13 FINAL 45 September 5th 2026 \\- Kroger Field, Lexington, KY Youngstown St. vs Kentucky Football Game Summary - September 5, 2026 | NCAA.com"
+          ],
+          "title": "Youngstown St. vs Kentucky Football Game Summary - September 5, 2026 | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The ESPN box-score header identifies Youngstown State Penguins as the team listed before the at-sign, establishing the away team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856659",
+          "excerpts": [
+            "# Youngstown State Penguins @ Kentucky Wildcats"
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The same matchup header places Kentucky Wildcats after the at-sign, establishing the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856659",
+          "excerpts": [
+            "# Youngstown State Penguins @ Kentucky Wildcats"
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The NCAA game listing shows Youngstown State with 13 points and the final score of 45 for Kentucky.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6603655",
+          "excerpts": [
+            "Youngstown St. Kentucky 13 FINAL 45 September 5th 2026 \\- Kroger Field, Lexington, KY Youngstown St. vs Kentucky Football Game Summary - September 5, 2026 | NCAA.com"
+          ],
+          "title": "Youngstown St. vs Kentucky Football Game Summary - September 5, 2026 | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The NCAA game listing shows Kentucky with 45 points and marks the game final.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/game/6603655",
+          "excerpts": [
+            "Youngstown St. Kentucky 13 FINAL 45 September 5th 2026 \\- Kroger Field, Lexington, KY Youngstown St. vs Kentucky Football Game Summary - September 5, 2026 | NCAA.com"
+          ],
+          "title": "Youngstown St. vs Kentucky Football Game Summary - September 5, 2026 | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "Youngstown State's schedule row records a loss to Kentucky and lists its overall record as 1-1 after that result.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/2754/youngstown-state-penguins",
+          "excerpts": [
+            "|DATE |OPPONENT |RESULT |W-L (CONF) |HI PASS |HI RUSH |HI REC |",
+            "|Thu, Aug 27 |vs [Mercyhurst](https://www.espn.com/college-football/team/_/id/2385/mercyhurst-lakers) [Mercyhurst](https://www.espn.com/college-football/team/_/id/2385/mercyhurst-lakers) |W [43-10](https://www.espn.com/college-football/game/_/gameId/401867894/mercyhurst-youngstown-st) |1-0 (0-0) |[Brungard](https://www.espn.com/college-football/player/_/id/5109518/beau-brungard) 232 |[Brungard](https://www.espn.com/college-football/player/_/id/5109518/beau-brungard) 119 |[Gardner](https://www.espn.com/college-football/player/_/id/5227371/antuan-gardner) 52 |",
+            "|Sat, Sep 5 |@ [Kentucky](https://www.espn.com/college-football/team/_/id/96/kentucky-wildcats) [Kentucky](https://www.espn.com/college-football/team/_/id/96/kentucky-wildcats) |L [45-13](https://www.espn.com/college-football/game/_/gameId/401856659/youngstown-st-kentucky) |1-1 (0-0) |[Brungard](https://www.espn.com/college-football/player/_/id/5109518/beau-brungard) 243 |[Brungard](https://www.espn.com/college-football/player/_/id/5109518/beau-brungard) 29 |[Wyche-El](https://www.espn.com/college-football/player/_/id/5406177/lynn-wyche-el) 111 |"
+          ],
+          "title": "Youngstown State Penguins 2026 Regular Season NCAAF Schedule - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "Kentucky's schedule row lists the 45-13 win and a 1-0 record after the game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/team/schedule/_/id/96/kentucky-wildcats",
+          "excerpts": [
+            "|DATE |OPPONENT |RESULT |W-L (CONF) |HI PASS |HI RUSH |HI REC |",
+            "|Sat, Sep 5 |vs [](https://www.espn.com/college-football/team/_/id/2754/youngstown-state-penguins) [Youngstown State](https://www.espn.com/college-football/team/_/id/2754/youngstown-state-penguins) |W [45-13](https://www.espn.com/college-football/game/_/gameId/401856659/youngstown-st-kentucky) |1-0 (0-0) |[Minchey](https://www.espn.com/college-football/player/_/id/4918099/kenny-minchey) 301 |[Patterson](https://www.espn.com/college-football/player/_/id/5123048/jason-patterson) 78 |[Darby](https://www.espn.com/college-football/player/_/id/5215172/kenny-darby) 74 |"
+          ],
+          "title": "Kentucky Wildcats 2026 Regular Season NCAAF Schedule - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box score lists each player's passing, rushing, or receiving totals and touchdowns; these are the strongest individual lines selected from both teams.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856659",
+          "excerpts": [
+            "|[Kenny Minchey](https://www.espn.com/college-football/player/_/id/4918099/kenny-minchey) \\#3 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT | |",
+            "| --- | --- | --- | --- | --- |",
+            "|18/27 |301 |4 |0 | |",
+            "|[Jason Patterson](https://www.espn.com/college-football/player/_/id/5123048/jason-patterson) \\#26 |",
+            "|[CJ Baxter](https://www.espn.com/college-football/player/_/id/4870609/cj-baxter) \\#1 |",
+            "|[Martels Carter Jr.](https://www.espn.com/college-football/player/_/id/5141388/martels-carter-jr) \\#0 |",
+            "|[Ahmir Smith](https://www.espn.com/college-football/player/_/id/5194702/ahmir-smith) \\#28 |",
+            "|[Kenny Darby](https://www.espn.com/college-football/player/_/id/5215172/kenny-darby) \\#19 |",
+            "|[Callum Wither](https://www.espn.com/college-football/player/_/id/4879824/callum-wither) \\#10 |",
+            "|[Mikkel Skinner](https://www.espn.com/college-football/player/_/id/5212635/mikkel-skinner) \\#8 |",
+            "|Team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|11 |78 |0 |22 |",
+            "|9 |48 |2 |15 |",
+            "|[Willie Rodriguez](https://www.espn.com/college-football/player/_/id/5136838/willie-rodriguez) \\#81 |",
+            "|[Brock Coffman](https://www.espn.com/college-football/player/_/id/5243671/brock-coffman) \\#12 |",
+            "|[Henry Boyer](https://www.espn.com/college-football/player/_/id/4826637/henry-boyer) \\#87 |",
+            "|[Prince Jean](https://www.espn.com/college-football/player/_/id/5290572/prince-jean) \\#83 |",
+            "|[Nic Anderson](https://www.espn.com/college-football/player/_/id/4699866/nic-anderson) \\#4 |",
+            "|[Ja'Kayden Ferguson](https://www.espn.com/college-football/player/_/id/5141449/jakayden-ferguson) \\#5 |",
+            "|REC |YDS |TD |LONG | |",
+            "|3 |74 |1 |37 | |",
+            "|4 |61 |1 |28 | |",
+            "|[Lynn Wyche-El](https://www.espn.com/college-football/player/_/id/5406177/lynn-wyche-el) \\#1 |",
+            "|[Lorenzo Jenkins](https://www.espn.com/college-football/player/_/id/5122403/lorenzo-jenkins) \\#11 |",
+            "|[Jaden Gilbert](https://www.espn.com/college-football/player/_/id/5182253/jaden-gilbert) \\#7 |",
+            "|[Jeremiah Sanders](https://www.espn.com/college-football/player/_/id/5300752/jeremiah-sanders) \\#6 |",
+            "|[Alex McDonald](https://www.espn.com/college-football/player/_/id/5102806/alex-mcdonald) \\#17 |",
+            "|[Dorian Williams](https://www.espn.com/college-football/player/_/id/5144409/dorian-williams) \\#2 |",
+            "|[Bryan Hunt](https://www.espn.com/college-football/player/_/id/5406179/bryan-hunt) \\#8 |",
+            "|[Tahir Mills](https://www.espn.com/college-football/player/_/id/5300739/tahir-mills) \\#0 |",
+            "|[Fresh Walters](https://www.espn.com/college-football/player/_/id/4869735/fresh-walters) \\#5 |",
+            "|[Antuan Gardner](https://www.espn.com/college-football/player/_/id/5227371/antuan-gardner) \\#4 |",
+            "|7 |111 |1 |28 | |",
+            "|[Beau Brungard](https://www.espn.com/college-football/player/_/id/5109518/beau-brungard) \\#12 |",
+            "|[Malachi Lewis](https://www.espn.com/college-football/player/_/id/5300743/malachi-lewis) \\#10 |",
+            "|23/35 |243 |1 |0 | |"
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The play-by-play records the selected touchdown plays with their quarter, game clock, players, and yardage, in chronological order.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856659",
+          "excerpts": [
+            "15-yd Touchdown Run",
+            "11:29 - 1st",
+            "Shotgun #1 C.Baxter rush middle for 15 yards gain to the YSU00 TOUCHDOWN, clock 11:29, 1ST DOWN #88 A.Zouagui kick attempt good (H: #93 W.Berry, LS: #97 S.Radnoti)",
+            "2-yd Touchdown Pass",
+            "1:51 - 2nd",
+            "Willie Rodriguez 2 Yd pass from Kenny Minchey (Adam Zouagui Kick)",
+            "6-yd Touchdown Pass",
+            "0:20 - 2nd",
+            "No Huddle-Shotgun #12 B.Brungard pass complete short middle to #1 L.Wyche-El caught at UK00, for 6 yards to the UK00 TOUCHDOWN, clock 00:20, 1ST DOWN #24 A.Lastovka kick attempt good (H: #37 E.Anderson, LS: #44 N.Boozer)",
+            "26-yd Touchdown Pass",
+            "8:19 - 3rd",
+            "Shotgun #3 K.Minchey pass complete short left to #83 P.Jean caught at YSU29, for 26 yards to the YSU00 TOUCHDOWN, clock 08:19, 1ST DOWN #88 A.Zouagui kick attempt good (H: #93 W.Berry, LS: #47 S.Radnoti)",
+            "37-yd Touchdown Pass",
+            "12:48 - 4th",
+            "Shotgun #3 K.Minchey pass complete deep middle to #19 K.Darby caught at YSU13, for 37 yards to the YSU00 TOUCHDOWN, clock 12:48, 1ST DOWN #88 A.Zouagui kick attempt good (H: #93 W.Berry, LS: #47 S.Radnoti)"
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The final score shows Kentucky scored 45, and the recap says Kentucky produced 506 yards of offense, indicating the Youngstown State defense allowed those totals.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/09/05/kentucky-tops-youngstown-state-for-steins-first-win",
+          "excerpts": [
+            "Quarterback Kenny Minchey connected on 18 of 27 through the air for 301 yards and four touchdowns as Kentucky opened its season with a 45-13 win over Youngstown State at Kroger Field.",
+            "The win was the first as a head coach for new UK mentor Will Stein."
+          ],
+          "title": "Kentucky Tops Youngstown State for Stein\u2019s First Win \u2013 UK Athletics"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856659",
+          "excerpts": [
+            "Behind Minchey, the Wildcats finished with 506 yards offense and limited Youngstown State to 305, including 43 in the opening quarter.",
+            "Youngstown State (1-1) scored its first touchdown with 20 seconds left in the first half. [Beau Brungard](http://www.espn.com/college-football/player/_/id/5109522/ray'shawn-manning-jr) connected on 23 of 35 passes for 243 yards. The Penguins were held to 59 yards rushing."
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "Kentucky's official recap calls this Will Stein's first win as head coach; the game recap notes the Wildcats' six consecutive home openers and 23-0 record against FCS opponents since 1998.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/09/05/kentucky-tops-youngstown-state-for-steins-first-win",
+          "excerpts": [
+            "Quarterback Kenny Minchey connected on 18 of 27 through the air for 301 yards and four touchdowns as Kentucky opened its season with a 45-13 win over Youngstown State at Kroger Field.",
+            "The win was the first as a head coach for new UK mentor Will Stein."
+          ],
+          "title": "Kentucky Tops Youngstown State for Stein\u2019s First Win \u2013 UK Athletics"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856659",
+          "excerpts": [
+            "Youngstown State: The Penguins, the ninth-ranked team in FCS Stats Perform poll, fell to 0-2 against the Wildcats and have been outscored 86-13 in the two contests. The Penguins were successful on third down against the Wildcats, converting 8-of-15 chances.",
+            "Kentucky: The Wildcats have won six straight home openers and improved to 23-0 against teams in the FCS since 1998. Kentucky defeated Youngstown 31-0 in the first meeting between the two teams in 2022. The 45 points were most scored by a first-year coach."
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The passing table gives Minchey's completions, attempts, yards, and four touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856659",
+          "excerpts": [
+            "|[Kenny Minchey](https://www.espn.com/college-football/player/_/id/4918099/kenny-minchey) \\#3 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT | |",
+            "| --- | --- | --- | --- | --- |",
+            "|18/27 |301 |4 |0 | |"
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The rushing table lists Baxter with nine carries, 48 yards, and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856659",
+          "excerpts": [
+            "|[Jason Patterson](https://www.espn.com/college-football/player/_/id/5123048/jason-patterson) \\#26 |",
+            "|[CJ Baxter](https://www.espn.com/college-football/player/_/id/4870609/cj-baxter) \\#1 |",
+            "|[Martels Carter Jr.](https://www.espn.com/college-football/player/_/id/5141388/martels-carter-jr) \\#0 |",
+            "|[Kenny Minchey](https://www.espn.com/college-football/player/_/id/4918099/kenny-minchey) \\#3 |",
+            "|[Ahmir Smith](https://www.espn.com/college-football/player/_/id/5194702/ahmir-smith) \\#28 |",
+            "|[Kenny Darby](https://www.espn.com/college-football/player/_/id/5215172/kenny-darby) \\#19 |",
+            "|[Callum Wither](https://www.espn.com/college-football/player/_/id/4879824/callum-wither) \\#10 |",
+            "|[Mikkel Skinner](https://www.espn.com/college-football/player/_/id/5212635/mikkel-skinner) \\#8 |",
+            "|Team |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|11 |78 |0 |22 |",
+            "|9 |48 |2 |15 |"
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The receiving table lists Darby with three catches, 74 yards, and a touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856659",
+          "excerpts": [
+            "|[Kenny Darby](https://www.espn.com/college-football/player/_/id/5215172/kenny-darby) \\#19 |",
+            "|[Mikkel Skinner](https://www.espn.com/college-football/player/_/id/5212635/mikkel-skinner) \\#8 |",
+            "|[Willie Rodriguez](https://www.espn.com/college-football/player/_/id/5136838/willie-rodriguez) \\#81 |",
+            "|[Brock Coffman](https://www.espn.com/college-football/player/_/id/5243671/brock-coffman) \\#12 |",
+            "|[Henry Boyer](https://www.espn.com/college-football/player/_/id/4826637/henry-boyer) \\#87 |",
+            "|[Prince Jean](https://www.espn.com/college-football/player/_/id/5290572/prince-jean) \\#83 |",
+            "|[Jason Patterson](https://www.espn.com/college-football/player/_/id/5123048/jason-patterson) \\#26 |",
+            "|[Nic Anderson](https://www.espn.com/college-football/player/_/id/4699866/nic-anderson) \\#4 |",
+            "|[Ja'Kayden Ferguson](https://www.espn.com/college-football/player/_/id/5141449/jakayden-ferguson) \\#5 |",
+            "|team |",
+            "|REC |YDS |TD |LONG | |",
+            "| --- | --- | --- | --- | --- |",
+            "|3 |74 |1 |37 | |",
+            "|4 |61 |1 |28 | |"
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The receiving table lists Wyche-El with seven catches, 111 yards, and a touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856659",
+          "excerpts": [
+            "|[Lynn Wyche-El](https://www.espn.com/college-football/player/_/id/5406177/lynn-wyche-el) \\#1 |",
+            "|[Lorenzo Jenkins](https://www.espn.com/college-football/player/_/id/5122403/lorenzo-jenkins) \\#11 |",
+            "|[Jaden Gilbert](https://www.espn.com/college-football/player/_/id/5182253/jaden-gilbert) \\#7 |",
+            "|[Jeremiah Sanders](https://www.espn.com/college-football/player/_/id/5300752/jeremiah-sanders) \\#6 |",
+            "|[Alex McDonald](https://www.espn.com/college-football/player/_/id/5102806/alex-mcdonald) \\#17 |",
+            "|[Dorian Williams](https://www.espn.com/college-football/player/_/id/5144409/dorian-williams) \\#2 |",
+            "|[Bryan Hunt](https://www.espn.com/college-football/player/_/id/5406179/bryan-hunt) \\#8 |",
+            "|[Tahir Mills](https://www.espn.com/college-football/player/_/id/5300739/tahir-mills) \\#0 |",
+            "|[Fresh Walters](https://www.espn.com/college-football/player/_/id/4869735/fresh-walters) \\#5 |",
+            "|[Antuan Gardner](https://www.espn.com/college-football/player/_/id/5227371/antuan-gardner) \\#4 |",
+            "|team |",
+            "|REC |YDS |TD |LONG | |",
+            "| --- | --- | --- | --- | --- |",
+            "|7 |111 |1 |28 | |"
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The passing table lists Brungard with 23 completions on 35 attempts, 243 yards, and a touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401856659",
+          "excerpts": [
+            "|[Beau Brungard](https://www.espn.com/college-football/player/_/id/5109518/beau-brungard) \\#12 |",
+            "|[Malachi Lewis](https://www.espn.com/college-football/player/_/id/5300743/malachi-lewis) \\#10 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT | |",
+            "| --- | --- | --- | --- | --- |",
+            "|23/35 |243 |1 |0 | |"
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The play-by-play gives the first-quarter time, Baxter's 15-yard touchdown run, and the conversion.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856659",
+          "excerpts": [
+            "15-yd Touchdown Run",
+            "11:29 - 1st",
+            "Shotgun #1 C.Baxter rush middle for 15 yards gain to the YSU00 TOUCHDOWN, clock 11:29, 1ST DOWN #88 A.Zouagui kick attempt good (H: #93 W.Berry, LS: #97 S.Radnoti)"
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The play-by-play records Minchey's two-yard touchdown pass to Rodriguez in the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856659",
+          "excerpts": [
+            "2-yd Touchdown Pass",
+            "1:51 - 2nd",
+            "Willie Rodriguez 2 Yd pass from Kenny Minchey (Adam Zouagui Kick)"
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The play-by-play records Brungard's six-yard touchdown pass to Wyche-El with 20 seconds left in the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856659",
+          "excerpts": [
+            "6-yd Touchdown Pass",
+            "0:20 - 2nd",
+            "No Huddle-Shotgun #12 B.Brungard pass complete short middle to #1 L.Wyche-El caught at UK00, for 6 yards to the UK00 TOUCHDOWN, clock 00:20, 1ST DOWN #24 A.Lastovka kick attempt good (H: #37 E.Anderson, LS: #44 N.Boozer)"
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The play-by-play records Minchey's 26-yard touchdown pass to Jean in the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856659",
+          "excerpts": [
+            "26-yd Touchdown Pass",
+            "8:19 - 3rd",
+            "Shotgun #3 K.Minchey pass complete short left to #83 P.Jean caught at YSU29, for 26 yards to the YSU00 TOUCHDOWN, clock 08:19, 1ST DOWN #88 A.Zouagui kick attempt good (H: #93 W.Berry, LS: #47 S.Radnoti)"
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play records Minchey's 37-yard touchdown pass to Darby in the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401856659",
+          "excerpts": [
+            "37-yd Touchdown Pass",
+            "12:48 - 4th",
+            "Shotgun #3 K.Minchey pass complete deep middle to #19 K.Darby caught at YSU13, for 37 yards to the YSU00 TOUCHDOWN, clock 12:48, 1ST DOWN #88 A.Zouagui kick attempt good (H: #93 W.Berry, LS: #47 S.Radnoti)"
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The score and total-offense summary show that Youngstown State's defense gave up 45 points and 506 yards.",
+      "citations": [
+        {
+          "url": "https://ukathletics.com/news/2026/09/05/kentucky-tops-youngstown-state-for-steins-first-win",
+          "excerpts": [
+            "Quarterback Kenny Minchey connected on 18 of 27 through the air for 301 yards and four touchdowns as Kentucky opened its season with a 45-13 win over Youngstown State at Kroger Field.",
+            "The win was the first as a head coach for new UK mentor Will Stein."
+          ],
+          "title": "Kentucky Tops Youngstown State for Stein\u2019s First Win \u2013 UK Athletics"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401856659",
+          "excerpts": [
+            "Behind Minchey, the Wildcats finished with 506 yards offense and limited Youngstown State to 305, including 43 in the opening quarter.",
+            "Youngstown State (1-1) scored its first touchdown with 20 seconds left in the first half. [Beau Brungard](http://www.espn.com/college-football/player/_/id/5109522/ray'shawn-manning-jr) connected on 23 of 35 passes for 243 yards. The Penguins were held to 59 yards rushing."
+          ],
+          "title": "Kentucky 45-13 Youngstown State (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_team",
+      "home_record_after",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Kenny Minchey zips a 37-yard touchdown pass to Kenny Darby! Kentucky beat Youngstown State 45-13 in Kentucky. CJ Baxter ran for 2 touchdowns, including a 15-yard dash. Minchey tossed 4 touchdown passes in all. Beau Brungard found Lynn Wyche-El for a Youngstown State touchdown. The victory was Will Stein's first as Kentucky's head coach! Kentucky also won its 6th straight home opener.",
+    "big_words": [
+      {
+        "word": "victory",
+        "definition": "A win.",
+        "example": "Zoe cheered for her victory when her garden's first tomato turned red."
+      }
+    ],
+    "opener": "Start with the single biggest play, told as action, as if it is happening now.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1315,
+        "output": 141
+      }
+    ]
+  }
+}

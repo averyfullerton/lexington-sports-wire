@@ -1,0 +1,51 @@
+{
+  "name": "Kyle Monangai",
+  "espn_id": "4608686",
+  "team": "Chicago Bears",
+  "team_abbr": "CHI",
+  "number": "25",
+  "position": "Running Back",
+  "position_abbr": "RB",
+  "college": "Rutgers",
+  "experience": 2,
+  "class_year": null,
+  "hometown": null,
+  "league": "nfl",
+  "fun_facts": [
+    "Kyle had 16 touchdowns as a high school senior.",
+    "Kyle led the Big Ten in rushing with 1,099 yards in college in 2023.",
+    "Kyle had 669 carries at Rutgers without a fumble."
+  ],
+  "stats": {
+    "kind": "rushing",
+    "columns": [
+      "Season",
+      "Team",
+      "Games",
+      "Carries",
+      "Yards",
+      "Avg",
+      "TDs"
+    ],
+    "rows": [
+      [
+        "2025",
+        "CHI",
+        "17",
+        "169",
+        "783",
+        "4.6",
+        "5"
+      ],
+      [
+        "2026",
+        "CHI",
+        "8",
+        "109",
+        "494",
+        "4.5",
+        "6"
+      ]
+    ]
+  }
+}

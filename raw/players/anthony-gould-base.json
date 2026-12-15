@@ -1,0 +1,175 @@
+{
+  "run_id": "trun_415f3f698c1f435b847f2274ac43f20c",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 51.2,
+  "input": {
+    "player": "Anthony Gould",
+    "team": "Indianapolis Colts",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "college": "Oregon State",
+    "draft": "2024, round 5, pick 142",
+    "fun_facts": [
+      "Anthony Gould is from Leavenworth, Kansas.",
+      "At the 2024 NFL Scouting Combine, Anthony Gould ran the 40-yard dash in 4.39 seconds.",
+      "In one 2022 game, Anthony Gould caught two touchdown passes and returned a punt 80 yards for another touchdown.",
+      "In 2022, Anthony Gould averaged 18.3 yards per punt return, the third-best mark in the FBS, and scored twice on punt returns.",
+      "Against California in 2022, Anthony Gould returned a punt 55 yards for a touchdown\u2014his second special-teams score of that season."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The NFL player profile lists Oregon State as Anthony Gould\u2019s college, directly supporting the answer.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/anthony-gould",
+          "excerpts": [
+            "College Oregon State"
+          ],
+          "title": "Anthony Gould Stats, News and Video - WR | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL draft video states that the Colts selected Anthony Gould in Round 5 of the 2024 draft with the No. 142 overall pick.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/videos/colts-select-anthony-gould-with-no-142-pick-in-2024-draft",
+          "excerpts": [
+            "Colts select Anthony Gould with No. 142 pick in 2024 draft The Indianapolis Colts select Oregon State Beavers wide receiver Anthony Gould in Round 5 of the 2024 NFL Draft with the No. 142 overall pick (via a trade with the Carolina Panthers)."
+          ],
+          "title": "Indianapolis Colts select wide receiver Anthony Gould with No. 142 pick in 2024 draft"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited profile gives Anthony Gould\u2019s hometown; the NFL combine clip records his 4.39-second 40-yard dash; the game recap reports two receiving touchdowns and an 80-yard punt-return touchdown in one game; the draft analysis gives his 2022 punt-return average, FBS ranking and two return touchdowns; and the California recap describes his 55-yard punt-return score as his second special-teams touchdown of the season.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/anthony-gould",
+          "excerpts": [
+            "Hometown Leavenworth, KS"
+          ],
+          "title": "Anthony Gould Stats, News and Video - WR | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/videos/anthony-gould-runs-40-yard-dash-at-2024-combine",
+          "excerpts": [
+            "Anthony Gould runs official 4.39-second 40-yard dash at 2024 combine Oregon State Beavers wide receiver Anthony Gould runs the 40-yard dash at the 2024 NFL Scouting Combine."
+          ],
+          "title": "Wide receiver Anthony Gould runs official 4.39-second 40-yard dash at 2024 combine"
+        },
+        {
+          "url": "http://www.espn.com/espn/print?id=34613829",
+          "excerpts": [
+            "PORTLAND, Ore. -- \u0014 [Chance Nolan](http://www.espn.com/college-football/player/_/id/4360824/chance-nolan) threw for 276 yards and four touchdowns and Oregon State remained undefeated with a 68-28 victory over Montana State at Portland's Providence Park on Saturday night. [Anthony Gould](http://www.espn.com/college-football/player/_/id/4429684/anthony-gould) caught a pair of touchdown passes and returned a punt for another score for the Beavers, who are 3-0 to open the season for the first time since 2014. It was fun, Gould said. But it's even better when you get to enjoy it with your team. ... Nolan added a 9-yard scoring pass to Gould to make it 34-14 going into halftime. Gould returned a punt 80 yards for a touchdown early in the second half."
+          ],
+          "title": "ESPN.com\n\t- Oregon State downs Montana State 68-28; Nolan throws 4 TDs.\n\t"
+        },
+        {
+          "url": "http://insider.espn.com/nfl/draft2024/story/_/id/39956296/indianapolis-colts-nfl-draft-picks-2024-selection-analysis-depth-chart",
+          "excerpts": [
+            "Round 5, No. 142: [Anthony Gould](https://www.espn.com/nfl/player/_/id/4429684/anthony-gould) , WR, Oregon State **My take:** The Colts have now taken a couple swings at adding some juice at wide receiver with this pick and the selection of [Adonai Mitchell](https://www.espn.com/nfl/player/_/id/4597500/adonai-mitchell) in the second round. Gould projects as a return man for the Colts, especially given the coming shift with the changes on kickoffs planned for this fall. Gould averaged 18.3 yards per punt return in 2022, third best in the FBS subdivision. Gould had two punt-return touchdowns that season."
+          ],
+          "title": "Indianapolis Colts 2024 NFL draft picks: Selection analysis - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401404036",
+          "excerpts": [
+            "CORVALLIS, Ore. -- \u2014 Oregon State\u2019s [Ben Gulbranson](http://www.espn.com/college-football/player/_/id/4431114/ben-gulbranson) threw for two touchdowns and ran for a score, and the Beavers\u2019 defense turned in another strong performance in a 38-10 victory Saturday night over California. Oregon State (7-3, 4-3 Pac-12) got a 55-yard punt return for a touchdown from [Anthony Gould](http://www.espn.com/college-football/player/_/id/4429684/anthony-gould) , and did enough offensively to control the game with 362 total yards. ... Gould\u2019s punt return for a touchdown early in the second quarter \u2013 his second special teams score this season -- gave the Beavers a 21-0 advantage."
+          ],
+          "title": "Oregon State 38-10 California (Nov 12, 2022) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The NFL profile identifies Leavenworth, Kansas, as Anthony Gould\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/anthony-gould",
+          "excerpts": [
+            "Hometown Leavenworth, KS"
+          ],
+          "title": "Anthony Gould Stats, News and Video - WR | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The NFL combine clip identifies Anthony Gould and states that his official 40-yard dash time was 4.39 seconds.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/videos/anthony-gould-runs-40-yard-dash-at-2024-combine",
+          "excerpts": [
+            "Anthony Gould runs official 4.39-second 40-yard dash at 2024 combine Oregon State Beavers wide receiver Anthony Gould runs the 40-yard dash at the 2024 NFL Scouting Combine."
+          ],
+          "title": "Wide receiver Anthony Gould runs official 4.39-second 40-yard dash at 2024 combine"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The game recap reports that Anthony Gould caught two touchdown passes and returned a punt 80 yards for a score in the same game.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/espn/print?id=34613829",
+          "excerpts": [
+            "PORTLAND, Ore. -- \u0014 [Chance Nolan](http://www.espn.com/college-football/player/_/id/4360824/chance-nolan) threw for 276 yards and four touchdowns and Oregon State remained undefeated with a 68-28 victory over Montana State at Portland's Providence Park on Saturday night. [Anthony Gould](http://www.espn.com/college-football/player/_/id/4429684/anthony-gould) caught a pair of touchdown passes and returned a punt for another score for the Beavers, who are 3-0 to open the season for the first time since 2014. It was fun, Gould said. But it's even better when you get to enjoy it with your team. ... Nolan added a 9-yard scoring pass to Gould to make it 34-14 going into halftime. Gould returned a punt 80 yards for a touchdown early in the second half."
+          ],
+          "title": "ESPN.com\n\t- Oregon State downs Montana State 68-28; Nolan throws 4 TDs.\n\t"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The draft analysis reports an 18.3-yard punt-return average, ranking third in the FBS, and two punt-return touchdowns for Anthony Gould in 2022.",
+      "citations": [
+        {
+          "url": "http://insider.espn.com/nfl/draft2024/story/_/id/39956296/indianapolis-colts-nfl-draft-picks-2024-selection-analysis-depth-chart",
+          "excerpts": [
+            "Round 5, No. 142: [Anthony Gould](https://www.espn.com/nfl/player/_/id/4429684/anthony-gould) , WR, Oregon State **My take:** The Colts have now taken a couple swings at adding some juice at wide receiver with this pick and the selection of [Adonai Mitchell](https://www.espn.com/nfl/player/_/id/4597500/adonai-mitchell) in the second round. Gould projects as a return man for the Colts, especially given the coming shift with the changes on kickoffs planned for this fall. Gould averaged 18.3 yards per punt return in 2022, third best in the FBS subdivision. Gould had two punt-return touchdowns that season."
+          ],
+          "title": "Indianapolis Colts 2024 NFL draft picks: Selection analysis - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The recap says Anthony Gould returned a punt 55 yards for a touchdown against California and that it was his second special-teams score of that season.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401404036",
+          "excerpts": [
+            "CORVALLIS, Ore. -- \u2014 Oregon State\u2019s [Ben Gulbranson](http://www.espn.com/college-football/player/_/id/4431114/ben-gulbranson) threw for two touchdowns and ran for a score, and the Beavers\u2019 defense turned in another strong performance in a 38-10 victory Saturday night over California. Oregon State (7-3, 4-3 Pac-12) got a 55-yard punt return for a touchdown from [Anthony Gould](http://www.espn.com/college-football/player/_/id/4429684/anthony-gould) , and did enough offensively to control the game with 362 total yards. ... Gould\u2019s punt return for a touchdown early in the second quarter \u2013 his second special teams score this season -- gave the Beavers a 21-0 advantage."
+          ],
+          "title": "Oregon State 38-10 California (Nov 12, 2022) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

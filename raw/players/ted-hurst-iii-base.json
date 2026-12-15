@@ -1,0 +1,187 @@
+{
+  "run_id": "trun_415f3f698c1f435bbb12b96d10b9ce07",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 48.6,
+  "input": {
+    "player": "Ted Hurst III",
+    "team": "Tampa Bay Buccaneers",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "college": "Georgia State",
+    "draft": "2026, round 3, pick 84",
+    "fun_facts": [
+      "Ted Hurst III is from Savannah, Georgia.",
+      "Before Georgia State, Ted Hurst III spent two seasons playing for Valdosta State.",
+      "In 2025, Ted Hurst III caught 71 passes for 1,004 yards and six touchdowns.",
+      "Across two seasons at Georgia State, Ted Hurst III made 127 catches for 1,965 yards and 15 touchdowns.",
+      "At the 2026 NFL Scouting Combine, Ted Hurst III ran the 40-yard dash in 4.42 seconds and had an 11-foot-3 broad jump, the best among wide receivers.",
+      "Ted Hurst III made a one-handed catch during Senior Bowl practice that caught scouts\u2019 attention."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The player profile lists Valdosta State followed by Georgia State as Ted Hurst III\u2019s colleges, so Georgia State is the last college listed.",
+      "citations": [
+        {
+          "url": "https://www.pro-football-reference.com/players/H/HursTe00.htm",
+          "excerpts": [
+            "**College** : [Valdosta St.](https://www.pro-football-reference.com/schools/valdostast/) , [Georgia St.]"
+          ],
+          "title": "Ted Hurst Stats, Height, Weight, Position, Draft, College | Pro-Football-Reference.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL draft tracker identifies Ted Hurst III as Tampa Bay\u2019s third-round selection at overall pick 84 in the 2026 draft.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/draft/tracker/2026/teams/tampa-bay-buccaneers",
+          "excerpts": [
+            "RND 3 PICK 20 (84) PLAYER TED HURST III"
+          ],
+          "title": "Tampa Bay Buccaneers 2026 Draft Picks | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "NFL.com identifies his hometown. ESPN reports that he spent his first two seasons at Valdosta State, gives his 2025 receiving line and Georgia State career totals, and describes his combine performance and one-handed Senior Bowl catch.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/ted-hurst",
+          "excerpts": [
+            "College Georgia State Age 22 Hometown Savannah, GA"
+          ],
+          "title": "Ted Hurst III Stats, News and Video - WR | NFL.com"
+        },
+        {
+          "url": "https://africa.espn.com/nfl/story/_/id/48494500/pittsburgh-steelers-add-wr-depth-2026-nfl-draft",
+          "excerpts": [
+            "Hurst spent his first two seasons at Valdosta State before transferring to Georgia State in 2024. As a senior playing in OC Hue Jackson's system, Hurst had 1,004 receiving yards on 71 catches and six touchdown receptions."
+          ],
+          "title": "Steelers looking to add depth at WR in draft - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/stats/_/id/5220680/ted-hurst",
+          "excerpts": [
+            "|REC |YDS |AVG |TD |LNG | |56 |961 |17\\.2 |9 |76 | |71 |1,004 |14\\.1 |6 |70 | |127 |1,965 |15\\.5 |15 |76 |"
+          ],
+          "title": "Ted Hurst Career Stats - NCAAF - ESPN"
+        },
+        {
+          "url": "http://www.espn.com/espn/print?id=48806839",
+          "excerpts": [
+            "At 6-4 and 206 pounds, Hurst ran a 4.42-second 40-yard dash at the combine in February, along with posting an 11-3 broad jump -- tops among wide receivers -- and a 36.5-inch vertical.",
+            "In two seasons at Georgia State (he spent two years prior at Valdosta State), Hurst caught 127 passes for 1,965 receiving yards and 15 touchdowns, averaging 15.5 yards per catch. Then during the first Senior Bowl practice, he caught scouts' attention with a one-handed grab against Arkansas cornerback [Julian Neal](https://www.espn.com/nfl/player/_/id/4684543/julian-neal) , which went viral."
+          ],
+          "title": "ESPN.com\n\t- Will the Bucs replace Mike Evans with versatility or a rookie?\n\t"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The NFL player profile names Savannah, Georgia as Ted Hurst III\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/ted-hurst",
+          "excerpts": [
+            "College Georgia State Age 22 Hometown Savannah, GA"
+          ],
+          "title": "Ted Hurst III Stats, News and Video - WR | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The ESPN report states that Hurst spent his first two seasons at Valdosta State before transferring to Georgia State.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/story/_/id/48494500/pittsburgh-steelers-add-wr-depth-2026-nfl-draft",
+          "excerpts": [
+            "Hurst spent his first two seasons at Valdosta State before transferring to Georgia State in 2024. As a senior playing in OC Hue Jackson's system, Hurst had 1,004 receiving yards on 71 catches and six touchdown receptions."
+          ],
+          "title": "Steelers looking to add depth at WR in draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The college receiving table gives his 2025 line as 71 receptions, 1,004 yards, and six touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/stats/_/id/5220680/ted-hurst",
+          "excerpts": [
+            "|REC |YDS |AVG |TD |LNG | |56 |961 |17\\.2 |9 |76 | |71 |1,004 |14\\.1 |6 |70 |"
+          ],
+          "title": "Ted Hurst Career Stats - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The college stats show Georgia State seasons in 2024 and 2025 and a career total of 127 receptions, 1,965 yards, and 15 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/stats/_/id/5220680/ted-hurst",
+          "excerpts": [
+            "Receiving |season |Team | |2024 |GAST [GAST](https://www.espn.com/college-football/team/_/id/2247/georgia-state-panthers) | |2025 |GAST [GAST](https://www.espn.com/college-football/team/_/id/2247/georgia-state-panthers) | |Career | | |REC |YDS |AVG |TD |LNG | |56 |961 |17\\.2 |9 |76 | |71 |1,004 |14\\.1 |6 |70 | |127 |1,965 |15\\.5 |15 |76 |"
+          ],
+          "title": "Ted Hurst Career Stats - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The ESPN report lists his combine 40-yard time and broad jump, and says the jump was the best among wide receivers.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/espn/print?id=48806839",
+          "excerpts": [
+            "At 6-4 and 206 pounds, Hurst ran a 4.42-second 40-yard dash at the combine in February, along with posting an 11-3 broad jump -- tops among wide receivers -- and a 36.5-inch vertical."
+          ],
+          "title": "ESPN.com\n\t- Will the Bucs replace Mike Evans with versatility or a rookie?\n\t"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.5",
+      "reasoning": "The report says his one-handed catch at the first Senior Bowl practice drew scouts\u2019 attention.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/espn/print?id=48806839",
+          "excerpts": [
+            "In two seasons at Georgia State (he spent two years prior at Valdosta State), Hurst caught 127 passes for 1,965 receiving yards and 15 touchdowns, averaging 15.5 yards per catch. Then during the first Senior Bowl practice, he caught scouts' attention with a one-handed grab against Arkansas cornerback [Julian Neal](https://www.espn.com/nfl/player/_/id/4684543/julian-neal) , which went viral."
+          ],
+          "title": "ESPN.com\n\t- Will the Bucs replace Mike Evans with versatility or a rookie?\n\t"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "fun_facts",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "fun_facts.5"
+    ],
+    "off_allowlist_citations": []
+  }
+}

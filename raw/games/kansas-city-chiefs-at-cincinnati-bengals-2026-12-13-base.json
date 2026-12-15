@@ -1,0 +1,611 @@
+{
+  "run_id": "trun_64eebd575c4945058468a75a33551b26",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 165.3,
+  "input": {
+    "away_team": "Kansas City Chiefs",
+    "home_team": "Cincinnati Bengals",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Kansas City Chiefs",
+    "home_team": "Cincinnati Bengals",
+    "away_score": 20,
+    "home_score": 30,
+    "away_record_after": "9-4",
+    "home_record_after": "9-4",
+    "top_performers": [
+      {
+        "name": "Joe Burrow",
+        "team": "Cincinnati Bengals",
+        "stat_line": "20/31, 217 YDS, 0 TD, 0 INT; 6 CAR, 20 YDS, 1 TD"
+      },
+      {
+        "name": "Chase Brown",
+        "team": "Cincinnati Bengals",
+        "stat_line": "17 CAR, 80 YDS, 1 TD; 4 REC, 30 YDS"
+      },
+      {
+        "name": "Travis Kelce",
+        "team": "Kansas City Chiefs",
+        "stat_line": "7 REC, 100 YDS, 1 TD"
+      },
+      {
+        "name": "Bryan Cook",
+        "team": "Cincinnati Bengals",
+        "stat_line": "1 INT"
+      }
+    ],
+    "key_plays": [
+      "Q2 10:06: Joe Burrow 1-yard rushing touchdown.",
+      "Q3 10:33: Patrick Mahomes 21-yard touchdown pass to Travis Kelce.",
+      "Q3 2:22: Chase Brown 1-yard rushing touchdown.",
+      "Q4 3:59: Bryan Cook intercepts Patrick Mahomes in the end zone.",
+      "Q4 0:02: Dexter Lawrence II strip-sacks Patrick Mahomes and recovers the fumble for a touchdown."
+    ],
+    "tough_day": [
+      {
+        "name": "Patrick Mahomes",
+        "team": "Kansas City Chiefs",
+        "stat_line": "19/34, 243 YDS, 2 TD, 2 INT"
+      }
+    ],
+    "storyline": "Cincinnati\u2019s win was its first over Kansas City since 2022 and gave the Bengals a half-game lead in the AFC North; with Denver winning too, the Chiefs fell one game behind in the AFC West."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule marks the exact Chiefs-at-Bengals Week 14 matchup as final on December 13, establishing that it was played to completion.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules",
+          "excerpts": [
+            "[Chiefs 20, Bengals 30, FINAL, Sunday, December 13th](https://www.nfl.com/games/chiefs-at-bengals-2026-reg-14) Final Kansas City Chiefs Team Logo CHIEFS 9-4 Hidden Score Cincinnati Bengals Team Logo BENGALS 9-4 Hidden Score * * Final"
+          ],
+          "title": "NFL Schedules: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The NFL schedule names Kansas City as the visiting team in this matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules",
+          "excerpts": [
+            "[Chiefs 20, Bengals 30, FINAL, Sunday, December 13th](https://www.nfl.com/games/chiefs-at-bengals-2026-reg-14) Final Kansas City Chiefs Team Logo CHIEFS 9-4 Hidden Score Cincinnati Bengals Team Logo BENGALS 9-4"
+          ],
+          "title": "NFL Schedules: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The NFL schedule identifies Cincinnati as the home team in the Chiefs-at-Bengals game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules",
+          "excerpts": [
+            "[Chiefs 20, Bengals 30, FINAL, Sunday, December 13th](https://www.nfl.com/games/chiefs-at-bengals-2026-reg-14) Final Kansas City Chiefs Team Logo CHIEFS 9-4 Hidden Score Cincinnati Bengals Team Logo BENGALS 9-4 Hidden Score"
+          ],
+          "title": "NFL Schedules: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final scoring table lists Kansas City with 20 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873119",
+          "excerpts": [
+            "| |1 |2 |3 |4 |T | |[Chiefs](https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs) KC |3 |3 |14 |0 |20 | ... [](https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals) [Cincinnati Bengals Bengals CIN](https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals) 9-4 , 5-1 Home 30 ..."
+          ],
+          "title": "Bengals 30-20 Chiefs (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final scoring table lists Cincinnati with 30 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873119",
+          "excerpts": [
+            "| |1 |2 |3 |4 |T | |[Chiefs](https://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs) KC |3 |3 |14 |0 |20 | ... [](https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals) [Cincinnati Bengals Bengals CIN](https://www.espn.com/nfl/team/_/name/cin/cincinnati-bengals) 9-4 , 5-1 Home 30 ..."
+          ],
+          "title": "Bengals 30-20 Chiefs (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The NFL schedule gives Kansas City\u2019s record after the final result as 9-4.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules",
+          "excerpts": [
+            "[Chiefs 20, Bengals 30, FINAL, Sunday, December 13th](https://www.nfl.com/games/chiefs-at-bengals-2026-reg-14) Final Kansas City Chiefs Team Logo CHIEFS 9-4 Hidden Score"
+          ],
+          "title": "NFL Schedules: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The NFL schedule gives Cincinnati\u2019s record after the final result as 9-4.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules",
+          "excerpts": [
+            "[Chiefs 20, Bengals 30, FINAL, Sunday, December 13th](https://www.nfl.com/games/chiefs-at-bengals-2026-reg-14) Final Kansas City Chiefs Team Logo CHIEFS 9-4 Hidden Score Cincinnati Bengals Team Logo BENGALS 9-4 Hidden Score"
+          ],
+          "title": "NFL Schedules: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box score provides Burrow\u2019s passing and rushing line, Brown\u2019s rushing and receiving production, Kelce\u2019s receiving totals, and Cook\u2019s interception.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/boxscore/_/gameId/401873119",
+          "excerpts": [
+            "## Cincinnati Passing",
+            "| |",
+            "| --- |",
+            "|[Joe Burrow](https://africa.espn.com/nfl/player/_/id/3915511/joe-burrow) \\#9 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|20/31 |217 |0 |0 |2-17 |",
+            "## Cincinnati Rushing",
+            "|[Chase Brown](https://africa.espn.com/nfl/player/_/id/4362238/chase-brown) \\#30 |",
+            "|[Dohnte Meyers](https://africa.espn.com/nfl/player/_/id/4384852/dohnte-meyers) \\#81 |",
+            "|[Samaje Perine](https://africa.espn.com/nfl/player/_/id/3116389/samaje-perine) \\#34 |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|17 |80 |1 |19 |",
+            "|6 |20 |1 |9 |",
+            "|2 |16 |0 |11 |",
+            "|6 |14 |0 |3 |",
+            "|31 |130 |2 |19 |",
+            "## Cincinnati Receiving",
+            "|[Ja'Marr Chase](https://africa.espn.com/nfl/player/_/id/4362628/jamarr-chase) \\#1 |",
+            "|[Tee Higgins](https://africa.espn.com/nfl/player/_/id/4239993/tee-higgins) \\#5 |",
+            "|[Mike Gesicki](https://africa.espn.com/nfl/player/_/id/3116164/mike-gesicki) \\#88 |",
+            "|[Jack Endries](https://africa.espn.com/nfl/player/_/id/5085189/jack-endries) \\#84 |",
+            "|[Colbie Young](https://africa.espn.com/nfl/player/_/id/5092508/colbie-young) \\#86 |",
+            "|REC |YDS |TD |LONG |TGTS |",
+            "|7 |80 |0 |21 |8 |",
+            "|3 |46 |0 |20 |6 |",
+            "|2 |39 |0 |22 |4 |",
+            "|4 |30 |0 |10 |5 |",
+            "|2 |14 |0 |9 |2 |",
+            "|1 |7 |0 |7 |1 |",
+            "|1 |1 |0 |1 |1 |",
+            "## Kansas City Receiving",
+            "|[Travis Kelce](https://africa.espn.com/nfl/player/_/id/15847/travis-kelce) \\#87 |",
+            "|[Cyrus Allen](https://africa.espn.com/nfl/player/_/id/4912218/cyrus-allen) \\#13 |",
+            "|[Noah Gray](https://africa.espn.com/nfl/player/_/id/4240472/noah-gray) \\#83 |",
+            "|[Rashee Rice](https://africa.espn.com/nfl/player/_/id/4428331/rashee-rice) \\#4 |",
+            "|[Josh Downs](https://africa.espn.com/nfl/player/_/id/4688813/josh-downs) \\#12 |",
+            "|[Kenneth Walker III](https://africa.espn.com/nfl/player/_/id/4567048/kenneth-walker-iii) \\#9 |",
+            "|[Andrew Armstrong](https://africa.espn.com/nfl/player/_/id/5093923/andrew-armstrong) \\#85 |",
+            "|[Xavier Worthy](https://africa.espn.com/nfl/player/_/id/4683062/xavier-worthy) \\#1 |",
+            "|7 |100 |1 |22 |10 |",
+            "|1 |38 |1 |38 |3 |",
+            "|2 |34 |0 |25 |2 |",
+            "|3 |25 |0 |15 |4 |",
+            "|2 |17 |0 |9 |5 |",
+            "|3 |16 |0 |19 |4 |",
+            "|1 |13 |0 |13 |1 |",
+            "|0 |0 |0 |0 |2 |",
+            "|19 |243 |2 |38 |31 |",
+            "## Cincinnati Interceptions",
+            "|[Bryan Cook](https://africa.espn.com/nfl/player/_/id/4247726/bryan-cook) \\#6 |",
+            "|[Jordan Battle](https://africa.espn.com/nfl/player/_/id/4567098/jordan-battle) \\#27 |",
+            "|INT |YDS |TD |",
+            "| --- | --- | --- |",
+            "|1 |0 |0 |",
+            "|1 |-3 |0 |",
+            "|2 |-3 |0 |"
+          ],
+          "title": "Bengals 30-20 Chiefs (13 Dec, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The play-by-play records the listed touchdowns and the end-zone interception in chronological order.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/playbyplay/_/gameId/401873119",
+          "excerpts": [
+            "1-yd Touchdown Run",
+            "10:06 - 2nd",
+            "J.Burrow up the middle for 1 yard, TOUCHDOWN. E.McPherson extra point is GOOD, Center-W.Wagner, Holder-R.Rehkow.",
+            "2nd & Goal at KC 1",
+            "21-yd Touchdown Pass",
+            "10:33 - 3rd",
+            "(Shotgun) P.Mahomes pass short right to T.Kelce for 21 yards, TOUCHDOWN. J.Tucker extra point is GOOD, Center-J.Winchester, Holder-M.Araiza.",
+            "2nd & 6 at CIN 21",
+            "2:22 - 3rd",
+            "C.Brown up the middle for 1 yard, TOUCHDOWN. E.McPherson extra point is GOOD, Center-W.Wagner, Holder-R.Rehkow.",
+            "Interception",
+            "3:59 - 4th",
+            "(Shotgun) P.Mahomes pass short middle intended for T.Kelce INTERCEPTED by B.Cook at CIN -9. Touchback.",
+            "3rd & Goal at CIN 4",
+            "Sack Opp Fumble Recovery",
+            "0:02 - 4th",
+            "(Shotgun) P.Mahomes sacked at KC -2 for -7 yards (D.Lawrence). FUMBLES (D.Lawrence) [D.Lawrence], RECOVERED by CIN-D.Lawrence at KC -5. TOUCHDOWN. E.McPherson extra point is GOOD, Center-W.Wagner, Holder-R.Rehkow.",
+            "1st & 10 at KC 5"
+          ],
+          "title": "Bengals 30-20 Chiefs (13 Dec, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The box score records Mahomes\u2019 two interceptions alongside his passing totals and touchdowns.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/boxscore/_/gameId/401873119",
+          "excerpts": [
+            "## Kansas City Passing",
+            "| |",
+            "| --- |",
+            "|[Patrick Mahomes](https://africa.espn.com/nfl/player/_/id/3139477/patrick-mahomes) \\#15 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|19/34 |243 |2 |2 |2-9 |",
+            "|19/34 |234 |2 |2 |2-9 |"
+          ],
+          "title": "Bengals 30-20 Chiefs (13 Dec, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap says Cincinnati took a half-game AFC North lead, Kansas City fell one game behind Denver in the AFC West, and the Bengals\u2019 win was their first over the Chiefs since 2022.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873119",
+          "excerpts": [
+            "CINCINNATI -- \u2014 In a matchup where most of the spotlight was on Cincinnati quarterback [Joe Burrow](http://www.espn.com/nfl/player/_/id/3915511/joe-burrow) and his Kansas City counterpart [Patrick Mahomes](http://www.espn.com/nfl/player/_/id/3139477/patrick-mahomes) , it was the Bengals defense who came up with the defining plays when it mattered the most.",
+            "[Bryan Cook](http://www.espn.com/nfl/player/_/id/4247726/bryan-cook) had a [game-saving interception](https://x.com/NFL/status/2132216734157541617?a=GuY8TPMAGQiJi0phqRY&s=20) in the end zone during the fourth quarter and Dexter Lawrence scored his first touchdown in the final seconds of the game as the Bengals defeated the Chiefs 30-20 Sunday in a pivotal AFC matchup.",
+            "\u201cWe made some big moves in the offseason and those guys just keep making plays for us. That\u2019s what you expect from guys like that,\u201d said Burrow, who passed for 217 yards and had a rushing score. \u201cDex stepped up big and Bryan Cook obviously made the big play at the end to really seal it. I know guys are still striving to be better.\u201d",
+            "Cincinnati's defense and sputtering run game took the brunt of criticism after last week's 27-10 loss at Cleveland, but both came up big as the Bengals (9-4) bounced back and took a half-game lead in the AFC North.",
+            "The Bengals \u2014 who came into the game with the league's lowest run rate at 33.8% \u2014 had 31 rushing attempts, tied for their second most this season, and averaged 4.2 yards per carry. [Chase Brown](http://www.espn.com/nfl/player/_/id/4362238/chase-brown) tied a season-high with 80 yards and had his second rushing TD of the season on a 1-yard carry up the middle with 2:22 remaining in the third quarter to put Cincinnati up 20-13.",
+            "\u201cI thought everybody did a great job executing the plan we had in place in the run game and in the protections. There were a lot of protections and our guys stepped up. I thought Joe made some great reads. He took good care of the ball and our receivers did an amazing job,\u201d Bengals coach Zac Taylor said.",
+            "It is only the third time in Burrow's seven-year career the Bengals have won when he didn't have a passing touchdown. He did reach the end zone with a 1-yard sneak in the second quarter to put the Bengals up 10-3.",
+            "\u201cWe certainly have a lot of confidence in ourselves and feel like we can be contenders. And if you want to do that, you have to win games like this where the division is on the line and playing a really good team, a team that has been there and done that. So yes, it was a big win,\u201d said Burrow, who completed 20 of 31 passes and joined Buffalo\u2019s [Josh Allen](http://www.espn.com/nfl/player/_/id/17102/josh-allen) as the only quarterbacks to defeat Mahomes at least four times.",
+            "Kansas City's loss and Denver's comeback victory against the [New York Jets](http://www.espn.com/nfl/team/_/name/nyj/new-york-jets) , puts the Chiefs (9-4) one game back in the AFC West.",
+            "Mahomes was 19 of 34 passing for 243 yards with two touchdowns and two interceptions, marking the first time since 2021 he has thrown multiple interceptions in consecutive games.",
+            "Cook gets pivotal pick against former team",
+            "[Evan McPherson](http://www.espn.com/nfl/player/_/id/4360234/evan-mcpherson) 's third field goal of the game \u2014 a 48-yarder with 10:43 remaining in the fourth quarter \u2014 put the Bengals up 23-20.",
+            "The Chiefs drove to the Bengals 2 on their ensuing possession. Kenneth Walker II was stopped for a 2-yard loss on first down before Cook nearly picked off a pass intended for [Josh Downs](http://www.espn.com/nfl/player/_/id/4688813/josh-downs) on second down, that could have been a 98-yard pick-6.",
+            "On third-and-goal at the 4, Mahomes lobbed a pass toward [Travis Kelce](http://www.espn.com/nfl/player/_/id/15847/travis-kelce) deep in the end zone that was picked off by Cook, who was with the Chiefs for four years before signing with his hometown team during the offseason.",
+            "\u201cIn a situation like that, you could get down on yourself because you missed a play. I tried to just hold it in and understand the situation,\u201d Cook said. \u201cPat tried to make a throw and put them in a different position. At the end of the day, we got the ball.\u201d",
+            "The interception was the first of Mahomes\u2019 10-year career in the red zone with under five minutes remaining in the fourth quarter.",
+            "\u201cI\u2019m happy for him and that he made that play. But obviously, I\u2019m going to learn from it and respond from it. I\u2019m sure we\u2019ll see each other again at some point,\u201d Mahomes said.",
+            "More late errors doom Chiefs",
+            "Kansas City appeared as if it would get the ball back with 1:55 remaining after [George Karlaftis](http://www.espn.com/nfl/player/_/id/4426659/george-karlaftis) sacked Burrow on third-and-11, but defensive back [Jadon Canady](http://www.espn.com/nfl/player/_/id/4710706/jadon-canady) was called for defensive holding while trying to cover Bengals tight end [Mike Gesicki](http://www.espn.com/nfl/player/_/id/3116164/mike-gesicki) , giving Cincinnati a fresh set of downs.",
+            "The Chiefs \u2014 who were penalized 14 times for 129 yards \u2014 got the ball back with 11 seconds remaining, but at their own 2 after an offensive holding call on a punt return.",
+            "It looked as if this matchup \u2014 like the previous five between Burrow and Mahomes \u2014 would be decided by three points or fewer again until Lawrence had a strip-sack of Mahomes in the end zone and recovered the loose ball for his first touchdown.",
+            "Higgins makes big catch",
+            "[Tee Higgins](http://www.espn.com/nfl/player/_/id/4239993/tee-higgins) \u2014 who missed the past two games because of a hamstring injury \u2014 had three receptions for 46 yards, including a one-handed grab for 14 yards to the Chiefs 1 on a third-down play to set up Brown's TD.",
+            "Big game by Kelce goes for naught",
+            "Kelce had seven catches for 100 yards, including a 21-yard score in the third quarter to tie it at 13-13.",
+            "It was Kelce\u2019s 107th career touchdown and tied Rob Gronkowski for third-most receiving scores by a tight end.",
+            "The Chiefs tied it at 20-20 with 14 seconds left in the third quarter when Mahomes connected with [Cyrus Allen](http://www.espn.com/nfl/player/_/id/4912218/cyrus-allen) for a 38-yard score."
+          ],
+          "title": "Bengals 30-20 Chiefs (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "Burrow completed 20 of 31 passes for 217 yards and ran for a touchdown.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/boxscore/_/gameId/401873119",
+          "excerpts": [
+            "## Cincinnati Passing",
+            "| |",
+            "| --- |",
+            "|[Joe Burrow](https://africa.espn.com/nfl/player/_/id/3915511/joe-burrow) \\#9 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|20/31 |217 |0 |0 |2-17 |",
+            "## Cincinnati Rushing",
+            "|[Chase Brown](https://africa.espn.com/nfl/player/_/id/4362238/chase-brown) \\#30 |",
+            "|[Dohnte Meyers](https://africa.espn.com/nfl/player/_/id/4384852/dohnte-meyers) \\#81 |",
+            "|[Samaje Perine](https://africa.espn.com/nfl/player/_/id/3116389/samaje-perine) \\#34 |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|17 |80 |1 |19 |",
+            "|6 |20 |1 |9 |",
+            "|2 |16 |0 |11 |",
+            "|6 |14 |0 |3 |",
+            "|31 |130 |2 |19 |"
+          ],
+          "title": "Bengals 30-20 Chiefs (13 Dec, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "Brown had 80 rushing yards and a rushing touchdown, plus 30 receiving yards.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/boxscore/_/gameId/401873119",
+          "excerpts": [
+            "## Cincinnati Rushing",
+            "| |",
+            "| --- |",
+            "|[Chase Brown](https://africa.espn.com/nfl/player/_/id/4362238/chase-brown) \\#30 |",
+            "|[Joe Burrow](https://africa.espn.com/nfl/player/_/id/3915511/joe-burrow) \\#9 |",
+            "|[Dohnte Meyers](https://africa.espn.com/nfl/player/_/id/4384852/dohnte-meyers) \\#81 |",
+            "|[Samaje Perine](https://africa.espn.com/nfl/player/_/id/3116389/samaje-perine) \\#34 |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|17 |80 |1 |19 |",
+            "|6 |20 |1 |9 |",
+            "|2 |16 |0 |11 |",
+            "|6 |14 |0 |3 |",
+            "|31 |130 |2 |19 |",
+            "## Cincinnati Receiving",
+            "|[Ja'Marr Chase](https://africa.espn.com/nfl/player/_/id/4362628/jamarr-chase) \\#1 |",
+            "|[Tee Higgins](https://africa.espn.com/nfl/player/_/id/4239993/tee-higgins) \\#5 |",
+            "|[Mike Gesicki](https://africa.espn.com/nfl/player/_/id/3116164/mike-gesicki) \\#88 |",
+            "|[Jack Endries](https://africa.espn.com/nfl/player/_/id/5085189/jack-endries) \\#84 |",
+            "|[Colbie Young](https://africa.espn.com/nfl/player/_/id/5092508/colbie-young) \\#86 |",
+            "|REC |YDS |TD |LONG |TGTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|7 |80 |0 |21 |8 |",
+            "|3 |46 |0 |20 |6 |",
+            "|2 |39 |0 |22 |4 |",
+            "|4 |30 |0 |10 |5 |",
+            "|2 |14 |0 |9 |2 |",
+            "|1 |7 |0 |7 |1 |",
+            "|1 |1 |0 |1 |1 |"
+          ],
+          "title": "Bengals 30-20 Chiefs (13 Dec, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "Kelce caught seven passes for 100 yards and a touchdown.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/boxscore/_/gameId/401873119",
+          "excerpts": [
+            "## Kansas City Receiving",
+            "| |",
+            "| --- |",
+            "|[Travis Kelce](https://africa.espn.com/nfl/player/_/id/15847/travis-kelce) \\#87 |",
+            "|[Cyrus Allen](https://africa.espn.com/nfl/player/_/id/4912218/cyrus-allen) \\#13 |",
+            "|[Noah Gray](https://africa.espn.com/nfl/player/_/id/4240472/noah-gray) \\#83 |",
+            "|[Rashee Rice](https://africa.espn.com/nfl/player/_/id/4428331/rashee-rice) \\#4 |",
+            "|[Josh Downs](https://africa.espn.com/nfl/player/_/id/4688813/josh-downs) \\#12 |",
+            "|[Kenneth Walker III](https://africa.espn.com/nfl/player/_/id/4567048/kenneth-walker-iii) \\#9 |",
+            "|[Andrew Armstrong](https://africa.espn.com/nfl/player/_/id/5093923/andrew-armstrong) \\#85 |",
+            "|[Xavier Worthy](https://africa.espn.com/nfl/player/_/id/4683062/xavier-worthy) \\#1 |",
+            "|team |",
+            "|REC |YDS |TD |LONG |TGTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|7 |100 |1 |22 |10 |",
+            "|1 |38 |1 |38 |3 |",
+            "|2 |34 |0 |25 |2 |",
+            "|3 |25 |0 |15 |4 |",
+            "|2 |17 |0 |9 |5 |",
+            "|3 |16 |0 |19 |4 |",
+            "|1 |13 |0 |13 |1 |",
+            "|0 |0 |0 |0 |2 |",
+            "|19 |243 |2 |38 |31 |"
+          ],
+          "title": "Bengals 30-20 Chiefs (13 Dec, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "Cook recorded an interception.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/boxscore/_/gameId/401873119",
+          "excerpts": [
+            "## Cincinnati Interceptions",
+            "| |",
+            "| --- |",
+            "|[Bryan Cook](https://africa.espn.com/nfl/player/_/id/4247726/bryan-cook) \\#6 |",
+            "|[Jordan Battle](https://africa.espn.com/nfl/player/_/id/4567098/jordan-battle) \\#27 |",
+            "|team |",
+            "|INT |YDS |TD |",
+            "| --- | --- | --- |",
+            "|1 |0 |0 |",
+            "|1 |-3 |0 |",
+            "|2 |-3 |0 |"
+          ],
+          "title": "Bengals 30-20 Chiefs (13 Dec, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The second-quarter play-by-play records Burrow\u2019s one-yard rushing touchdown.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/playbyplay/_/gameId/401873119",
+          "excerpts": [
+            "1-yd Touchdown Run",
+            "10:06 - 2nd",
+            "J.Burrow up the middle for 1 yard, TOUCHDOWN. E.McPherson extra point is GOOD, Center-W.Wagner, Holder-R.Rehkow.",
+            "2nd & Goal at KC 1"
+          ],
+          "title": "Bengals 30-20 Chiefs (13 Dec, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The third-quarter play-by-play records Mahomes\u2019 21-yard touchdown pass to Kelce.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/playbyplay/_/gameId/401873119",
+          "excerpts": [
+            "21-yd Touchdown Pass",
+            "10:33 - 3rd",
+            "(Shotgun) P.Mahomes pass short right to T.Kelce for 21 yards, TOUCHDOWN. J.Tucker extra point is GOOD, Center-J.Winchester, Holder-M.Araiza.",
+            "2nd & 6 at CIN 21"
+          ],
+          "title": "Bengals 30-20 Chiefs (13 Dec, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The third-quarter play-by-play records Brown\u2019s one-yard touchdown run.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/playbyplay/_/gameId/401873119",
+          "excerpts": [
+            "1-yd Touchdown Run",
+            "2:22 - 3rd",
+            "C.Brown up the middle for 1 yard, TOUCHDOWN. E.McPherson extra point is GOOD, Center-W.Wagner, Holder-R.Rehkow.",
+            "2nd & Goal at KC 1"
+          ],
+          "title": "Bengals 30-20 Chiefs (13 Dec, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The fourth-quarter play-by-play records Cook\u2019s interception at the end zone.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/playbyplay/_/gameId/401873119",
+          "excerpts": [
+            "Interception",
+            "3:59 - 4th",
+            "(Shotgun) P.Mahomes pass short middle intended for T.Kelce INTERCEPTED by B.Cook at CIN -9. Touchback.",
+            "3rd & Goal at CIN 4"
+          ],
+          "title": "Bengals 30-20 Chiefs (13 Dec, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The final play records Lawrence\u2019s sack, fumble recovery, and touchdown.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/playbyplay/_/gameId/401873119",
+          "excerpts": [
+            "Sack Opp Fumble Recovery",
+            "0:02 - 4th",
+            "(Shotgun) P.Mahomes sacked at KC -2 for -7 yards (D.Lawrence). FUMBLES (D.Lawrence) [D.Lawrence], RECOVERED by CIN-D.Lawrence at KC -5. TOUCHDOWN. E.McPherson extra point is GOOD, Center-W.Wagner, Holder-R.Rehkow.",
+            "1st & 10 at KC 5"
+          ],
+          "title": "Bengals 30-20 Chiefs (13 Dec, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "Mahomes threw two interceptions despite passing for 243 yards and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/boxscore/_/gameId/401873119",
+          "excerpts": [
+            "## Kansas City Passing",
+            "| |",
+            "| --- |",
+            "|[Patrick Mahomes](https://africa.espn.com/nfl/player/_/id/3139477/patrick-mahomes) \\#15 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|19/34 |243 |2 |2 |2-9 |",
+            "|19/34 |234 |2 |2 |2-9 |"
+          ],
+          "title": "Bengals 30-20 Chiefs (13 Dec, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_score",
+      "home_score",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Joe Burrow ran 1 yard for a Bengals touchdown in Cincinnati. Travis Kelce caught a 21-yard touchdown pass for the Chiefs. Chase Brown rumbled 1 yard for another Bengals score. Bryan Cook snagged a pass in the end zone! Dexter Lawrence II made a spectacular fumble recovery for a touchdown. The Bengals won 30-20, their first win over the Chiefs since 2022. Cincinnati took a half-game lead in the AFC North.",
+    "big_words": [
+      {
+        "word": "spectacular",
+        "definition": "Very exciting or amazing to see.",
+        "example": "Priya made a spectacular kick during soccer at recess."
+      }
+    ],
+    "opener": "Start with the star player's name and what he did.",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1168,
+        "output": 148
+      },
+      {
+        "input": 1337,
+        "output": 138
+      }
+    ]
+  }
+}

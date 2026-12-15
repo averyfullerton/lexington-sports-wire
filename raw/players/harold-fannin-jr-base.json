@@ -1,0 +1,185 @@
+{
+  "run_id": "trun_415f3f698c1f435b8d65509e2201d9c9",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 52.3,
+  "input": {
+    "player": "Harold Fannin Jr.",
+    "team": "Cleveland Browns",
+    "position": "Tight End",
+    "season": 2026
+  },
+  "content": {
+    "college": "Bowling Green",
+    "draft": "2025, round 3, pick 67",
+    "fun_facts": [
+      "Harold Fannin Jr. was born in Canton, Ohio, and attended McKinley High School in Canton.",
+      "Harold Fannin Jr. went from being a zero-star recruit to an NFL draft pick.",
+      "In 2024, Harold Fannin Jr. set FBS and Bowling Green tight-end single-season records with 1,555 receiving yards, 117 catches and 119.6 receiving yards per game; those totals led all players nationally.",
+      "In one college game, Harold Fannin Jr. caught 17 passes for a career-high 213 yards and a touchdown.",
+      "As a rookie, Harold Fannin Jr. lined up at tight end, in the slot, out wide and in the backfield\u2014and even took a direct snap in a Wildcat formation."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The NFL draft tracker identifies Harold Fannin Jr. as a Bowling Green tight end, directly supporting Bowling Green as his college.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/draft/tracker/2025/rounds/3",
+          "excerpts": [
+            "PICK 3 (67) TEAMBrowns PLAYER HAROLD FANNIN JR. TE BOWLING GREEN JR Junior"
+          ],
+          "title": "2025 NFL Draft Picks - Round 3 | NFL.com "
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The official tracker places Harold Fannin Jr. at pick 67 in the 2025 third round, establishing the requested year, round and overall pick.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/draft/tracker/2025/rounds/3",
+          "excerpts": [
+            "PICK 3 (67) TEAMBrowns PLAYER HAROLD FANNIN JR. TE BOWLING GREEN JR Junior"
+          ],
+          "title": "2025 NFL Draft Picks - Round 3 | NFL.com "
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The biographical material gives Canton as his birthplace, while the Browns game notes place McKinley High School in Canton. ESPN describes his rise from a zero-star recruit, his record-setting 2024 tight-end season, a 17-catch, 213-yard game, and his varied rookie alignments including a Wildcat snap.",
+      "citations": [
+        {
+          "url": "http://insider.espn.com/nfl/player/bio/_/id/5083076/harold-fannin-jr",
+          "excerpts": [
+            "Team [Cleveland Browns](https://www.espn.com/nfl/team/_/name/cle/cleveland-browns) Position Tight End HT/WT 6' 4\", 241 lbs Birthdate 7/20/2004 (22) College [Bowling Green](https://www.espn.com/college-football/team/_/id/189/bowling-green-falcons) Draft Info 2025: Rd 3, Pk 67 (CLE) Status Active Experience 2nd Season Birthplace Canton, OH"
+          ],
+          "title": "Harold Fannin Jr. Biography - ESPN"
+        },
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/saints/bdtm2ghalqyzmg78nbex.pdf",
+          "excerpts": [
+            "\u2022 The Browns have four players who played high school, college and professional football in the state of Ohio. **Player High School (City) College** TE Harold Fannin Jr. McKinley (Canton) Bowling Green"
+          ],
+          "title": "SAINTS BROWNS"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/43225947/bowling-green-star-harold-fannin-jr-declares-nfl-draft",
+          "excerpts": [
+            "Fannin Jr](http://www.espn.com/college-football/player/_/id/5083076/harold-fannin-jr) . declared for the NFL draft on Monday. In a [statement posted on Instagram](https://www.instagram.com/p/DENo2LySsSd/?igsh=dG90NjlqNDRqZTlr) , Fannin thanked the Bowling Green staff, university and community -- in addition to his high school coaches -- for helping him go from zero-star recruit to future NFL draft pick. ESPN's Mel Kiper Jr. has Fannin ranked No.",
+            "dG90NjlqNDRqZTlr) , Fannin thanked the Bowling Green staff, university and community -- in addition to his high school coaches -- for helping him go from zero-star recruit to future NFL draft pick. ... Fannin shattered FBS and single-season school records this year for receiving yards by a tight end (1,555), receiving yards per game by a tight end (119.6) and receptions by a tight end (117). Those numbers were also good enough to lead the nation by any player at any position. He was also named MAC Offensive Player of the Year and a finalist for the Mackey Award, given to the best tight end in the nation."
+          ],
+          "title": "Bowling Green star Harold Fannin Jr. declares for NFL draft - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401677089",
+          "excerpts": [
+            "[Harold Fannin Jr](http://www.espn.com/college-football/player/_/id/5083076/harold-fannin-jr) . had 17 catches for a career-high 213 yards and a touchdown. Fannin reached 125-plus yards with a touchdown for the sixth time this season, which leads the FBS."
+          ],
+          "title": "Arkansas State 38-31 Bowling Green (Dec 26, 2024) Game Recap - ESPN"
+        },
+        {
+          "url": "http://insider.espn.com/nfl/story/_/id/46930847/cleveland-browns-rookies-2025-midseason-mason-graham-shedeur-sanders-quinshon-judkins-dillon-gabriel",
+          "excerpts": [
+            "**How his rookie season is going:** Berry called Fannin the \"queen on the chessboard\" when the Browns selected him in the third round, and Cleveland has leaned into the Bowling Green standout's versatility. Fannin has logged snaps out wide, at tight end, in the slot and in the backfield, and he has even taken a direct snap in a Wildcat formation. He leads the Browns in catches and receiving yards and has the most receptions by a Cleveland rookie through 10 games."
+          ],
+          "title": "Browns rookies at midseason: Mason Graham to Shedeur Sanders - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The biography lists Canton, Ohio, as Harold Fannin Jr.\u2019s birthplace, and Browns notes identify McKinley High School as being in Canton.",
+      "citations": [
+        {
+          "url": "http://insider.espn.com/nfl/player/bio/_/id/5083076/harold-fannin-jr",
+          "excerpts": [
+            "Team [Cleveland Browns](https://www.espn.com/nfl/team/_/name/cle/cleveland-browns) Position Tight End HT/WT 6' 4\", 241 lbs Birthdate 7/20/2004 (22) College [Bowling Green](https://www.espn.com/college-football/team/_/id/189/bowling-green-falcons) Draft Info 2025: Rd 3, Pk 67 (CLE) Status Active Experience 2nd Season Birthplace Canton, OH"
+          ],
+          "title": "Harold Fannin Jr. Biography - ESPN"
+        },
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/saints/bdtm2ghalqyzmg78nbex.pdf",
+          "excerpts": [
+            "\u2022 The Browns have four players who played high school, college and professional football in the state of Ohio. **Player High School (City) College** TE Harold Fannin Jr. McKinley (Canton) Bowling Green"
+          ],
+          "title": "SAINTS BROWNS"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The article says his progression was from a zero-star recruit to a future NFL draft pick.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/43225947/bowling-green-star-harold-fannin-jr-declares-nfl-draft",
+          "excerpts": [
+            "Fannin Jr](http://www.espn.com/college-football/player/_/id/5083076/harold-fannin-jr) . declared for the NFL draft on Monday. In a [statement posted on Instagram](https://www.instagram.com/p/DENo2LySsSd/?igsh=dG90NjlqNDRqZTlr) , Fannin thanked the Bowling Green staff, university and community -- in addition to his high school coaches -- for helping him go from zero-star recruit to future NFL draft pick. ESPN's Mel Kiper Jr. has Fannin ranked No."
+          ],
+          "title": "Bowling Green star Harold Fannin Jr. declares for NFL draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The article reports the 1,555 receiving yards, 119.6 yards per game and 117 receptions as FBS and single-season school records for a tight end, and says they led the nation across all positions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/43225947/bowling-green-star-harold-fannin-jr-declares-nfl-draft",
+          "excerpts": [
+            "dG90NjlqNDRqZTlr) , Fannin thanked the Bowling Green staff, university and community -- in addition to his high school coaches -- for helping him go from zero-star recruit to future NFL draft pick. ... Fannin shattered FBS and single-season school records this year for receiving yards by a tight end (1,555), receiving yards per game by a tight end (119.6) and receptions by a tight end (117). Those numbers were also good enough to lead the nation by any player at any position. He was also named MAC Offensive Player of the Year and a finalist for the Mackey Award, given to the best tight end in the nation."
+          ],
+          "title": "Bowling Green star Harold Fannin Jr. declares for NFL draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The game recap reports 17 catches, 213 yards and a touchdown, identifying the yardage as a career high.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401677089",
+          "excerpts": [
+            "[Harold Fannin Jr](http://www.espn.com/college-football/player/_/id/5083076/harold-fannin-jr) . had 17 catches for a career-high 213 yards and a touchdown. Fannin reached 125-plus yards with a touchdown for the sixth time this season, which leads the FBS."
+          ],
+          "title": "Arkansas State 38-31 Bowling Green (Dec 26, 2024) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The account of his rookie season lists his tight-end, slot, wide-receiver and backfield alignments, along with a direct snap in a Wildcat formation.",
+      "citations": [
+        {
+          "url": "http://insider.espn.com/nfl/story/_/id/46930847/cleveland-browns-rookies-2025-midseason-mason-graham-shedeur-sanders-quinshon-judkins-dillon-gabriel",
+          "excerpts": [
+            "**How his rookie season is going:** Berry called Fannin the \"queen on the chessboard\" when the Browns selected him in the third round, and Cleveland has leaned into the Bowling Green standout's versatility. Fannin has logged snaps out wide, at tight end, in the slot and in the backfield, and he has even taken a direct snap in a Wildcat formation. He leads the Browns in catches and receiving yards and has the most receptions by a Cleveland rookie through 10 games."
+          ],
+          "title": "Browns rookies at midseason: Mason Graham to Shedeur Sanders - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "run_id": "trun_1d63cf7e4268416e93c19fc8a4de7ace",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 98.2,
+  "input": {
+    "player": "Julian Sayin",
+    "team": "Ohio State Buckeyes",
+    "position": "Quarterback",
+    "season": 2026
+  },
+  "content": {
+    "hometown": "Carlsbad, California",
+    "high_school": "Carlsbad High School",
+    "fun_facts": [
+      "Before sunrise during the pandemic, Julian Sayin and his older brother Aidan practiced throwing at a park in Carlsbad, then played their own version of quarterback HORSE\u2014with an acai bowl on the line.",
+      "As a high school sophomore, Julian Sayin took over as Carlsbad High\u2019s starting quarterback from his older brother, Aidan.",
+      "In his senior season at Carlsbad High, Julian Sayin threw for 2,369 yards and 24 touchdowns, with just one interception.",
+      "In a 2026 game against Ball State, Julian Sayin passed for 320 yards and three touchdowns, completing 21 of 25 passes."
+    ]
+  },
+  "basis": [
+    {
+      "field": "hometown",
+      "reasoning": "ESPN\u2019s recruiting profile lists Carlsbad, California as Julian Sayin\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/250290/julian-sayin",
+          "excerpts": [
+            "Hometown [Carlsbad, Calif.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/6/hometown/1421/class/2024)"
+          ],
+          "title": "Julian Sayin Quarterback: Dual Threat Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The recruiting profile identifies Carlsbad High School as the school he attended.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/250290/julian-sayin",
+          "excerpts": [
+            "School [Carlsbad High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2024/highschool/1980)"
+          ],
+          "title": "Julian Sayin Quarterback: Dual Threat Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages describe Sayin\u2019s childhood throwing practice and quarterback HORSE game with his brother, his rise to the starting role at Carlsbad, his senior-season high-school passing totals, and a three-touchdown game in 2026.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/47191843/how-ohio-state-college-football-quarterback-julian-sayin-got-so-accurate",
+          "excerpts": [
+            "COLUMBUS, Ohio -- Before the California sunrise during the pandemic, [Julian Sayin](https://www.espn.com/college-football/player/_/id/5079712/julian-sayin) and older brother Aidan were already at Pine Park in downtown Carlsbad, chasing the perfect throw with an acai bowl on the line. After drilling mechanics, dropbacks and movement throws with passing coach Jose Mohler at the park about 35 miles north of San Diego, the real competition began -- a homegrown version of quarterback HORSE. Their buddies, twins Jayven and Kiran Sandhu, ran routes while the Sayin brothers called their shots, grading each other's 10 throws."
+          ],
+          "title": "How did Ohio State's Julian Sayin get so accurate? QB H-O-R-S-E - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/47191843/how-ohio-state-college-football-quarterback-julian-sayin-got-accurate",
+          "excerpts": [
+            "As a high school sophomore, Julian took over for Aidan as the starter at Carlsbad -- and became the No."
+          ],
+          "title": "How did Ohio State's Julian Sayin get so accurate? QB H-O-R-S-E - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/39342600/sources-alabama-touted-qb-recruit-julian-sayin-enter-portal",
+          "excerpts": [
+            "Sayin threw for 2,369 yards, 24 touchdowns and one interception as a high school senior in Carlsbad, California."
+          ],
+          "title": "Sources: Alabama's touted QB recruit Julian Sayin to enter portal - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858432",
+          "excerpts": [
+            "http://www.espn.com/college-football/player/_/id/5079712/julian-sayin) passed for 320 yards and three touchdowns, and top-ranked Ohio State tuned up for next week's matchup against No. 5 Texas with a 56-3 rout of Ball State on Saturday. The Buckeyes (1-0) went three-and-out on their opening drive before finding the end zone on seven of their next nine possessions. Smith had eight receptions for 151 yards, all in the first half. He started Ohio State's scoring with a 48-yard, one-handed, over-the-shoulder grab in the end zone off a play-action pass by Sayin. He extended the Buckeyes' advantage to 28-3 with 10 seconds left in the first half with a 3-yard catch in the back of the end zone. Sayin completed 21 of 25 passes before coming out midway through the third quarter."
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The passage says Julian and his older brother practiced at a Carlsbad park and played quarterback HORSE, with an acai bowl as the prize.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/47191843/how-ohio-state-college-football-quarterback-julian-sayin-got-so-accurate",
+          "excerpts": [
+            "COLUMBUS, Ohio -- Before the California sunrise during the pandemic, [Julian Sayin](https://www.espn.com/college-football/player/_/id/5079712/julian-sayin) and older brother Aidan were already at Pine Park in downtown Carlsbad, chasing the perfect throw with an acai bowl on the line. After drilling mechanics, dropbacks and movement throws with passing coach Jose Mohler at the park about 35 miles north of San Diego, the real competition began -- a homegrown version of quarterback HORSE. Their buddies, twins Jayven and Kiran Sandhu, ran routes while the Sayin brothers called their shots, grading each other's 10 throws."
+          ],
+          "title": "How did Ohio State's Julian Sayin get so accurate? QB H-O-R-S-E - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The passage states that as a sophomore Julian took over the Carlsbad starting job from Aidan.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/47191843/how-ohio-state-college-football-quarterback-julian-sayin-got-accurate",
+          "excerpts": [
+            "As a high school sophomore, Julian took over for Aidan as the starter at Carlsbad -- and became the No."
+          ],
+          "title": "How did Ohio State's Julian Sayin get so accurate? QB H-O-R-S-E - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The passage gives his senior-season Carlsbad totals as 2,369 passing yards, 24 touchdowns, and one interception.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/39342600/sources-alabama-touted-qb-recruit-julian-sayin-enter-portal",
+          "excerpts": [
+            "Sayin threw for 2,369 yards, 24 touchdowns and one interception as a high school senior in Carlsbad, California."
+          ],
+          "title": "Sources: Alabama's touted QB recruit Julian Sayin to enter portal - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The game recap reports that he threw for 320 yards and three touchdowns against Ball State, completing 21 of 25 passes.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858432",
+          "excerpts": [
+            "http://www.espn.com/college-football/player/_/id/5079712/julian-sayin) passed for 320 yards and three touchdowns, and top-ranked Ohio State tuned up for next week's matchup against No. 5 Texas with a 56-3 rout of Ball State on Saturday. The Buckeyes (1-0) went three-and-out on their opening drive before finding the end zone on seven of their next nine possessions. Smith had eight receptions for 151 yards, all in the first half. He started Ohio State's scoring with a 48-yard, one-handed, over-the-shoulder grab in the end zone off a play-action pass by Sayin. He extended the Buckeyes' advantage to 28-3 with 10 seconds left in the first half with a 3-yard catch in the back of the end zone. Sayin completed 21 of 25 passes before coming out midway through the third quarter."
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "run_id": "trun_1d63cf7e4268416ea17f3fb9ec7fbaaf",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 94.9,
+  "input": {
+    "player": "Trinidad Chambliss",
+    "team": "Ole Miss Rebels",
+    "position": "Quarterback",
+    "season": 2026
+  },
+  "content": {
+    "hometown": "Grand Rapids, Michigan",
+    "high_school": "Forest Hills Northern High",
+    "fun_facts": [
+      "Trinidad Chambliss grew up playing baseball, basketball and football; in high school he focused on basketball and football.",
+      "As a senior at Forest Hills Northern, Trinidad Chambliss passed for 1,610 yards and 17 touchdowns in just seven games.",
+      "Trinidad Chambliss was an all-state basketball player, averaging 14.5 points and 4.5 assists per game.",
+      "In 2024 at Ferris State, Trinidad Chambliss recorded 2,925 passing yards, 1,019 rushing yards and 51 total touchdowns; he was an All-American and a finalist for Division II's Harlon Hill Trophy.",
+      "During Ferris State's 2024 Division II championship run, Trinidad Chambliss had 18 touchdowns: seven passing and 11 rushing.",
+      "At Ole Miss, Trinidad Chambliss became the first SEC player in 30 years to have at least 300 passing yards and 50 rushing yards in three consecutive games."
+    ]
+  },
+  "basis": [
+    {
+      "field": "hometown",
+      "reasoning": "The ESPN recruiting profile identifies Grand Rapids, Michigan, as Trinidad Chambliss's hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/265540",
+          "excerpts": [
+            "Hometown [Grand Rapids, Mich."
+          ],
+          "title": "Trinidad Chambliss Quarterback: Dual Threat Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The ESPN profile article names Forest Hills Northern High in Grand Rapids as the high school where Trinidad Chambliss played as a senior.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/46583636/trinidad-chambliss-division-ii-ferris-state-breakout-star-quarterback-ole-miss",
+          "excerpts": [
+            "Trinidad Chambliss grew up playing baseball, basketball and football. In high school, he concentrated on the latter two sports, and believed he'd most likely play basketball in college. As a senior at Forest Hills Northern High in Grand Rapids, Michigan, he threw for 1,610 yards and 17 touchdowns in seven games at quarterback. He was named all-state in basketball after averaging 14.5 points and 4.5 assists."
+          ],
+          "title": "Trinidad Chambliss: Division II Ferris State to breakout star at Ole Miss - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages describe Trinidad Chambliss's childhood sports, high-school football and basketball achievements, Ferris State statistics and championship touchdowns, and a notable Ole Miss/SEC milestone.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/46583636/trinidad-chambliss-division-ii-ferris-state-breakout-star-quarterback-ole-miss",
+          "excerpts": [
+            "Trinidad Chambliss grew up playing baseball, basketball and football. In high school, he concentrated on the latter two sports, and believed he'd most likely play basketball in college. As a senior at Forest Hills Northern High in Grand Rapids, Michigan, he threw for 1,610 yards and 17 touchdowns in seven games at quarterback. He was named all-state in basketball after averaging 14.5 points and 4.5 assists.",
+            "Chambliss passed for 2,925 yards and ran for 1,019 more with 51 total touchdowns in 2024. He was named an All-American and was a finalist for the Harlon Hill Trophy, the Division II Heisman Trophy.",
+            "Chambliss became the first SEC player with at least 300 passing yards and 50 rushing yards in three consecutive games over the past 30 years. AP Photo/Rogelio V. Solis"
+          ],
+          "title": "Trinidad Chambliss: Division II Ferris State to breakout star at Ole Miss - ESPN"
+        },
+        {
+          "url": "https://www.ncaa.com/video/football/2025-09-25/trinidad-chambliss-highlights-all-18-tds-ferris-states-dii-football-title-run",
+          "excerpts": [
+            "Former Ferris State standout \u2014 and current Ole Miss starting quarterback via transfer \u2014 Trinidad Chambliss had seven passing touchdowns and 11 rushing scores during FSU's 2024 NCAA DII football championship run. Watch every touchdown here from the 2024 tournament."
+          ],
+          "title": "Trinidad Chambliss highlights: All 18 TDs in Ferris State's DII football title run | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The profile says Trinidad Chambliss grew up playing baseball, basketball and football, and concentrated on basketball and football in high school.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/46583636/trinidad-chambliss-division-ii-ferris-state-breakout-star-quarterback-ole-miss",
+          "excerpts": [
+            "Trinidad Chambliss grew up playing baseball, basketball and football. In high school, he concentrated on the latter two sports, and believed he'd most likely play basketball in college. As a senior at Forest Hills Northern High in Grand Rapids, Michigan, he threw for 1,610 yards and 17 touchdowns in seven games at quarterback. He was named all-state in basketball after averaging 14.5 points and 4.5 assists."
+          ],
+          "title": "Trinidad Chambliss: Division II Ferris State to breakout star at Ole Miss - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The profile reports 1,610 passing yards and 17 touchdowns in seven senior-season games at Forest Hills Northern.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/46583636/trinidad-chambliss-division-ii-ferris-state-breakout-star-quarterback-ole-miss",
+          "excerpts": [
+            "Trinidad Chambliss grew up playing baseball, basketball and football. In high school, he concentrated on the latter two sports, and believed he'd most likely play basketball in college. As a senior at Forest Hills Northern High in Grand Rapids, Michigan, he threw for 1,610 yards and 17 touchdowns in seven games at quarterback. He was named all-state in basketball after averaging 14.5 points and 4.5 assists."
+          ],
+          "title": "Trinidad Chambliss: Division II Ferris State to breakout star at Ole Miss - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The profile says Trinidad Chambliss was named all-state in basketball after averaging 14.5 points and 4.5 assists.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/46583636/trinidad-chambliss-division-ii-ferris-state-breakout-star-quarterback-ole-miss",
+          "excerpts": [
+            "Trinidad Chambliss grew up playing baseball, basketball and football. In high school, he concentrated on the latter two sports, and believed he'd most likely play basketball in college. As a senior at Forest Hills Northern High in Grand Rapids, Michigan, he threw for 1,610 yards and 17 touchdowns in seven games at quarterback. He was named all-state in basketball after averaging 14.5 points and 4.5 assists."
+          ],
+          "title": "Trinidad Chambliss: Division II Ferris State to breakout star at Ole Miss - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The profile gives his 2024 passing and rushing yards and total touchdowns, then identifies him as an All-American and Harlon Hill Trophy finalist.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/46583636/trinidad-chambliss-division-ii-ferris-state-breakout-star-quarterback-ole-miss",
+          "excerpts": [
+            "Chambliss passed for 2,925 yards and ran for 1,019 more with 51 total touchdowns in 2024. He was named an All-American and was a finalist for the Harlon Hill Trophy, the Division II Heisman Trophy."
+          ],
+          "title": "Trinidad Chambliss: Division II Ferris State to breakout star at Ole Miss - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The NCAA says Trinidad Chambliss had seven passing touchdowns and 11 rushing scores during Ferris State's 2024 Division II championship run.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/video/football/2025-09-25/trinidad-chambliss-highlights-all-18-tds-ferris-states-dii-football-title-run",
+          "excerpts": [
+            "Former Ferris State standout \u2014 and current Ole Miss starting quarterback via transfer \u2014 Trinidad Chambliss had seven passing touchdowns and 11 rushing scores during FSU's 2024 NCAA DII football championship run. Watch every touchdown here from the 2024 tournament."
+          ],
+          "title": "Trinidad Chambliss highlights: All 18 TDs in Ferris State's DII football title run | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.5",
+      "reasoning": "The ESPN account says he was the first SEC player in 30 years to combine at least 300 passing yards and 50 rushing yards in three consecutive games.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/46583636/trinidad-chambliss-division-ii-ferris-state-breakout-star-quarterback-ole-miss",
+          "excerpts": [
+            "Chambliss became the first SEC player with at least 300 passing yards and 50 rushing yards in three consecutive games over the past 30 years. AP Photo/Rogelio V. Solis"
+          ],
+          "title": "Trinidad Chambliss: Division II Ferris State to breakout star at Ole Miss - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.5",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

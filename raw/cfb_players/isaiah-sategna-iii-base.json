@@ -1,0 +1,191 @@
+{
+  "run_id": "trun_1d63cf7e4268416e8a50c15f8090ae91",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 99.7,
+  "input": {
+    "player": "Isaiah Sategna III",
+    "team": "Oklahoma Sooners",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "hometown": "Fayetteville, Arkansas",
+    "high_school": "Fayetteville High School",
+    "fun_facts": [
+      "Isaiah Sategna III is from Fayetteville, Arkansas, and played for Fayetteville High School.",
+      "In 2026, Isaiah Sategna III caught 62 passes for 770 yards and five touchdowns.",
+      "His 88-yard punt-return touchdown against UTEP in 2026 was Oklahoma\u2019s first punt-return score since 2023.",
+      "In 2025, Isaiah Sategna III caught an 87-yard touchdown pass against Missouri.",
+      "While playing for Arkansas in 2024, Isaiah Sategna III caught a 58-yard touchdown pass against Auburn."
+    ]
+  },
+  "basis": [
+    {
+      "field": "hometown",
+      "reasoning": "The recruiting profile identifies Fayetteville, Arkansas, as his hometown, and his player profile likewise places him in Fayetteville, Arkansas.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/243580/isaiah-sategna",
+          "excerpts": [
+            "Hometown [Fayetteville, Ark."
+          ],
+          "title": "Isaiah Sategna Wide Receiver Recruiting Profile - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/news/_/id/5080703/isaiah-sategna",
+          "excerpts": [
+            "Sophomore HT/WT 5' 11\", 185 lbs Birthplace Fayetteville, AR Status Active"
+          ],
+          "title": "Isaiah Sategna News - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The recruiting profile names Fayetteville High School as the school associated with Isaiah Sategna.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/243580/isaiah-sategna",
+          "excerpts": [
+            "Hometown [Fayetteville, Ark.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/3/hometown/6463/class/2022) School [Fayetteville High School]"
+          ],
+          "title": "Isaiah Sategna Wide Receiver Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages support each item: hometown and school; the listed 2026 receiving totals; an 88-yard punt-return touchdown and its place in Oklahoma\u2019s recent scoring history; an 87-yard touchdown reception against Missouri; and a 58-yard touchdown reception against Auburn.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/243580/isaiah-sategna",
+          "excerpts": [
+            "Hometown [Fayetteville, Ark.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/3/hometown/6463/class/2022) School [Fayetteville High School]"
+          ],
+          "title": "Isaiah Sategna Wide Receiver Recruiting Profile - ESPN"
+        },
+        {
+          "url": "https://www.ncaa.com/stats/football/fbs/current/individual/455/p2",
+          "excerpts": [
+            "|63 |Cooper Barkate |[Miami (FL)](https://www.ncaa.com/schools/miami-fl) |Sr. |WR |13 |63 |782 |8 | |64 |KJ Duff |[Rutgers](https://www.ncaa.com/schools/rutgers) |Jr. |WR |8 |45 |774 |9 | |65 |Isaiah Sategna III |[Oklahoma](https://www.ncaa.com/schools/oklahoma) |Sr. |WR |12 |62 |770 |5 | |66 |Cataurus Hicks"
+          ],
+          "title": "NCAA College Football FBS current individual Stats | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856664",
+          "excerpts": [
+            "Isaiah Sategna returned a punt 88 yards for a score and No. 10 Oklahoma overpowered UTEP 51-0 on Friday night in the season opener for both teams. The Sooners scored on their first eight possessions and limited UTEP to 198 yards. ... Oklahoma drove 76 yards for a score on its first possession then forced a punt that was returned for a touchdown by Sategna to make it 14-0 midway through the first quarter. It was the first punt return for a score by OU since the 2023 season opener."
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401752778",
+          "excerpts": [
+            "Oklahoma Sooners Touchdown 6:45 - 2nd 3 MIZ 7 OU Isaiah Sategna III 87 Yd pass from John Mateer (Tate Sandell Kick) 3 plays, 90 yards, 0:52"
+          ],
+          "title": "Oklahoma 17-6 Missouri (Nov 22, 2025) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401628363/arkansas-auburn",
+          "excerpts": [
+            "Arkansas' Isaiah Sategna makes an incredible grab for a 58-yard TD 0:26 ... KeAndre Lambert-Smith 10 Yd pass from Payton Thorne (Towns McGough Kick) 6 plays, 77 yards, 2:48 Arkansas Razorbacks Touchdown 2:03 - 3rd 14 ARK 7 AUB Isaiah Sategna 58 Yd pass from Taylen Green (Kyle Ramsey Kick)"
+          ],
+          "title": "Arkansas 24-14 Auburn (Sep 21, 2024) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "His recruiting profile lists Fayetteville as his hometown and Fayetteville High School; a player profile also gives Fayetteville, Arkansas, as his birthplace.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/243580/isaiah-sategna",
+          "excerpts": [
+            "Hometown [Fayetteville, Ark.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/3/hometown/6463/class/2022) School [Fayetteville High School]"
+          ],
+          "title": "Isaiah Sategna Wide Receiver Recruiting Profile - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/news/_/id/5080703/isaiah-sategna",
+          "excerpts": [
+            "Sophomore HT/WT 5' 11\", 185 lbs Birthplace Fayetteville, AR Status Active"
+          ],
+          "title": "Isaiah Sategna News - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The 2026 NCAA receiving table lists Isaiah Sategna III with 62 receptions, 770 yards, and five touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/stats/football/fbs/current/individual/455/p2",
+          "excerpts": [
+            "|63 |Cooper Barkate |[Miami (FL)](https://www.ncaa.com/schools/miami-fl) |Sr. |WR |13 |63 |782 |8 | |64 |KJ Duff |[Rutgers](https://www.ncaa.com/schools/rutgers) |Jr. |WR |8 |45 |774 |9 | |65 |Isaiah Sategna III |[Oklahoma](https://www.ncaa.com/schools/oklahoma) |Sr. |WR |12 |62 |770 |5 | |66 |Cataurus Hicks"
+          ],
+          "title": "NCAA College Football FBS current individual Stats | NCAA.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The game recap says Sategna returned a punt 88 yards for a touchdown against UTEP and that it was Oklahoma\u2019s first punt-return score since the 2023 season opener.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401856664",
+          "excerpts": [
+            "Isaiah Sategna returned a punt 88 yards for a score and No. 10 Oklahoma overpowered UTEP 51-0 on Friday night in the season opener for both teams. The Sooners scored on their first eight possessions and limited UTEP to 198 yards. ... Oklahoma drove 76 yards for a score on its first possession then forced a punt that was returned for a touchdown by Sategna to make it 14-0 midway through the first quarter. It was the first punt return for a score by OU since the 2023 season opener."
+          ],
+          "title": "Oklahoma 51-0 UTEP (Sep 4, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The scoring play listing records an 87-yard touchdown pass to Isaiah Sategna III against Missouri in 2025.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401752778",
+          "excerpts": [
+            "Oklahoma Sooners Touchdown 6:45 - 2nd 3 MIZ 7 OU Isaiah Sategna III 87 Yd pass from John Mateer (Tate Sandell Kick) 3 plays, 90 yards, 0:52"
+          ],
+          "title": "Oklahoma 17-6 Missouri (Nov 22, 2025) Final Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The game account identifies Sategna\u2019s 58-yard touchdown reception against Auburn while he was an Arkansas Razorback.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401628363/arkansas-auburn",
+          "excerpts": [
+            "Arkansas' Isaiah Sategna makes an incredible grab for a 58-yard TD 0:26 ... KeAndre Lambert-Smith 10 Yd pass from Payton Thorne (Towns McGough Kick) 6 plays, 77 yards, 2:48 Arkansas Razorbacks Touchdown 2:03 - 3rd 14 ARK 7 AUB Isaiah Sategna 58 Yd pass from Taylen Green (Kyle Ramsey Kick)"
+          ],
+          "title": "Arkansas 24-14 Auburn (Sep 21, 2024) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.2",
+      "fun_facts.4",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

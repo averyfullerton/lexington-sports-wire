@@ -1,0 +1,209 @@
+{
+  "run_id": "trun_1d63cf7e4268416ea105cdf1e748c053",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 149.1,
+  "input": {
+    "player": "Jeremiah Smith",
+    "team": "Ohio State Buckeyes",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "hometown": "Miami Gardens, FL",
+    "high_school": "Chaminade-Madonna College Preparatory School",
+    "fun_facts": [
+      "Jeremiah Smith was 7 when his family took him to see his cousin Geno Smith play in the 2012 Orange Bowl; Geno threw six touchdowns, and Jeremiah later said the visit inspired him to do something special in football.",
+      "In 2023, Jeremiah Smith helped lead Chaminade-Madonna to a 14-0 record and a Florida state title, catching 90 passes for 1,389 yards and 19 touchdowns.",
+      "As a freshman, Jeremiah Smith helped Ohio State win the 2024 national championship; his 56-yard catch late in the title game set up a field goal that sealed the victory.",
+      "In 2026, Jeremiah Smith was named the Associated Press college football player of the year after leading the nation with 1,572 receiving yards and setting a Big Ten record with 20 touchdown catches.",
+      "Jeremiah Smith won the Heisman Trophy and became the fifth true wide receiver to earn it; he also finished his Ohio State career as the school's leader in receptions, receiving yards and touchdown catches."
+    ]
+  },
+  "basis": [
+    {
+      "field": "hometown",
+      "reasoning": "ESPN reports that Jeremiah Smith grew up in Miami Gardens, and its player biography also lists Miami Gardens as his birthplace. An ESPN recruiting profile labels his hometown as Hollywood, which creates a minor discrepancy; the answer uses the city identified in reporting about where he grew up.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50734282/geno-smith-cousin-jeremiah-smith-heisman",
+          "excerpts": [
+            "\"[I'm] extremely excited for him, for our family,\" Geno Smith said Tuesday at the Jets' facility. \"Extremely talented young man, but just a hard worker. He deserves everything that he's about to get. Really excited for him and looking forward to seeing him there and seeing that smile, man.\"",
+            "Geno and Jeremiah, born 15 years apart, are first cousins. Their fathers, Eugene Smith Jr. and Chris Smith, are brothers. They grew up near each other in South Florida, Geno in Miramar, Jeremiah in Miami Gardens. Geno was close with his uncle, so he was involved in Jeremiah's upbringing."
+          ],
+          "title": "Geno Smith talks relationship with cousin Jeremiah Smith - ESPN"
+        },
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/250312/jeremiah-smith",
+          "excerpts": [
+            "* Hometown [Hollywood, Fla.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/13/hometown/4668/class/2024)",
+            "* School [Chaminade-Madonna College Preparatory School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2024/highschool/18739)"
+          ],
+          "title": "Jeremiah Smith Wide Receiver Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The player profile identifies Chaminade-Madonna College Preparatory School as Jeremiah Smith's school, directly supporting the school name.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/250312/jeremiah-smith",
+          "excerpts": [
+            "* Hometown [Hollywood, Fla.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/13/hometown/4668/class/2024)",
+            "* School [Chaminade-Madonna College Preparatory School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2024/highschool/18739)"
+          ],
+          "title": "Jeremiah Smith Wide Receiver Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited reporting describes Smith's childhood football inspiration, high-school championship season and statistics, a key catch in Ohio State's 2024 title game, his record-setting 2026 season, and his Heisman win and career receiving records.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50734282/geno-smith-cousin-jeremiah-smith-heisman",
+          "excerpts": [
+            "FLORHAM PARK, N.J. -- [Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes) star [Jeremiah Smith](https://www.espn.com/college-football/player/_/id/5079720/jeremiah-smith) was 7 years old when his family took him on a short trip to Hard Rock Stadium in Miami Gardens, Florida, where he watched his big cousin dominate the Orange Bowl. [Geno Smith](https://www.espn.com/nfl/player/_/id/15864/geno-smith) threw six touchdowns that day, leading [West Virginia](https://www.espn.com/college-football/team/_/id/277/west-virginia-mountaineers) to a [70-33](https://www.espn.com/college-football/game/_/gameId/320040228/west-virginia-clemson) victory over [Clemson](https://www.espn.com/college-football/team/_/id/228/clemson-tigers) in 2012.",
+            "Big cousin made a big impression on the youngster.",
+            "\"I knew at that moment that I wanted to do something special with this football stuff,\" Jeremiah Smith said Wednesday at an Ohio State news conference."
+          ],
+          "title": "Geno Smith talks relationship with cousin Jeremiah Smith - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50761420/heisman-finalists-high-school-accomplishments",
+          "excerpts": [
+            "**Smith's case:** In 2023, the 6-foot-3 star led Chaminade-Madonna Prep (Florida) to a 14-0 record and a state title, racking up 90 receptions for 1,389 yards and 19 touchdowns. Smith, who was ranked No. 4 overall in the SCNext 300 for 2024, also added a rushing touchdown for the Lions. Smith is the only 2026 Heisman finalist to win a state title, let alone three in a row."
+          ],
+          "title": "Finalists' road to the Heisman award began in high school - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50742789/ohio-state-star-wr-jeremiah-smith-named-ap-player-year",
+          "excerpts": [
+            "Smith was part of Ohio State's CFP championship team as a freshman in 2024. The 6-foot-4, 220-pound South Florida native averaged 20.1 yards per catch and scored five touchdowns during the Buckeyes' four-game title run.",
+            "Smith's 56-yard reception in the fourth quarter during the championship game against Notre Dame set up a late field goal that ensured the Buckeyes would win their first national championship since 2014.",
+            "COLUMBUS, Ohio -- [Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes) 's [Jeremiah Smith](https://www.espn.com/college-football/player/_/id/5079720/jeremiah-smith) is The Associated Press player of the year after having one of the greatest seasons ever by a college football wide receiver.",
+            "The junior and [Heisman Trophy favorite](https://www.espn.com/college-football/story?_slug_=ohio-state-jeremiah-smith-favorite-win-heisman-trophy&id=50721968) set the Big Ten record with 20 touchdown catches and led the nation with 1,572 receiving yards while his 94 receptions were second.",
+            "Smith received 38 of 42 first-place votes Thursday from a nationwide panel of media members who cover college football. Fellow Heisman finalist [Devon Dampier](https://www.espn.com/college-football/player/_/id/5105849/devon-dampier) of [Utah](https://www.espn.com/college-football/team/_/id/254/utah-utes) received the other four votes. Quarterbacks [Darian Mensah](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah) of [Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) and [Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) 's [Gio Lopez](https://www.espn.com/college-football/player/_/id/4920227/gio-lopez) also finished in the top four."
+          ],
+          "title": "Ohio State star WR Jeremiah Smith named AP player of the year - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/ohio-state-s-jeremiah-smith-becomes-fifth-true-wide-receiver-to-win-heisman-trophy",
+          "excerpts": [
+            "NEW YORK -- Jeremiah Smith won the Heisman Trophy as college football\u2019s top player on Saturday night, a coronation of the Ohio State wide receiver\u2019s season.",
+            "Smith had been the favorite for much of the season and finished ahead of Utah\u2019s Devon Dampier, Wake Forest\u2019s Gio Lopez and Miami\u2019s Darian Mensah, all quarterbacks, in the voting announced Saturday night. Receiving 618 first-place votes, he is the first player from a team with four or more losses before a bowl game since Oklahoma\u2019s Steve Owen in 1969.",
+            "Smith said he was motivated by his mother going through cancer treatments over the past two years.",
+            "\u201cThat made me strong, and I just know I had to put it all on the line for you,\u201d Smith said in his acceptance speech. \u201cAnd that\u2019s what I did each and every day.\u201d",
+            "Smith is the third player with receiver responsibilities in the past seven years to win the Heisman, joining Alabama\u2019s [DeVonta Smith](https://www.nfl.com/players/devonta-smith) in 2020 and two-way standout [Travis Hunter](https://www.nfl.com/players/travis-hunter) of Colorado in 2024. He\u2019s the fifth true receiver to get it after DeVonta Smith, Desmond Howard, Tim Brown and Johnny Rodgers.",
+            "While all of them -- plus Hunter and Charles Woodson -- also contributed on defense, special teams or running the ball, Smith had just two carries for 7 yards and did not return a kick or punt.",
+            "Smith was a difference maker in the role he had.",
+            "In his third college season, he rewrote the record books at Ohio State and in the Big Ten, leading the Football Bowl Subdivision with 1,572 receiving yards and 20 touchdown catches. Even without starting quarterback Julian Sayin for several games, Smith continued to produce and became Ohio State\u2019s career leader in receptions, receiving yards and touchdown catches while putting together the best statistical season of his career."
+          ],
+          "title": "Ohio State's Jeremiah Smith becomes fifth true wide receiver to win Heisman Trophy | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The account says Smith was seven when he watched cousin Geno play in the 2012 Orange Bowl, notes Geno's six touchdown passes, and quotes Jeremiah saying the experience inspired him to pursue something special in football. It also identifies Miami Gardens as where Jeremiah grew up.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50734282/geno-smith-cousin-jeremiah-smith-heisman",
+          "excerpts": [
+            "FLORHAM PARK, N.J. -- [Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes) star [Jeremiah Smith](https://www.espn.com/college-football/player/_/id/5079720/jeremiah-smith) was 7 years old when his family took him on a short trip to Hard Rock Stadium in Miami Gardens, Florida, where he watched his big cousin dominate the Orange Bowl. [Geno Smith](https://www.espn.com/nfl/player/_/id/15864/geno-smith) threw six touchdowns that day, leading [West Virginia](https://www.espn.com/college-football/team/_/id/277/west-virginia-mountaineers) to a [70-33](https://www.espn.com/college-football/game/_/gameId/320040228/west-virginia-clemson) victory over [Clemson](https://www.espn.com/college-football/team/_/id/228/clemson-tigers) in 2012.",
+            "Big cousin made a big impression on the youngster.",
+            "\"I knew at that moment that I wanted to do something special with this football stuff,\" Jeremiah Smith said Wednesday at an Ohio State news conference.",
+            "\"[I'm] extremely excited for him, for our family,\" Geno Smith said Tuesday at the Jets' facility. \"Extremely talented young man, but just a hard worker. He deserves everything that he's about to get. Really excited for him and looking forward to seeing him there and seeing that smile, man.\"",
+            "Geno and Jeremiah, born 15 years apart, are first cousins. Their fathers, Eugene Smith Jr. and Chris Smith, are brothers. They grew up near each other in South Florida, Geno in Miramar, Jeremiah in Miami Gardens. Geno was close with his uncle, so he was involved in Jeremiah's upbringing."
+          ],
+          "title": "Geno Smith talks relationship with cousin Jeremiah Smith - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The article states that Smith led Chaminade-Madonna to a 14-0 record and a state title in 2023 and records his 90 receptions, 1,389 receiving yards and 19 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50761420/heisman-finalists-high-school-accomplishments",
+          "excerpts": [
+            "**Smith's case:** In 2023, the 6-foot-3 star led Chaminade-Madonna Prep (Florida) to a 14-0 record and a state title, racking up 90 receptions for 1,389 yards and 19 touchdowns. Smith, who was ranked No. 4 overall in the SCNext 300 for 2024, also added a rushing touchdown for the Lions. Smith is the only 2026 Heisman finalist to win a state title, let alone three in a row."
+          ],
+          "title": "Finalists' road to the Heisman award began in high school - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The report says Smith was part of Ohio State's 2024 championship team as a freshman and that his 56-yard reception set up a late field goal in the championship game against Notre Dame.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50742789/ohio-state-star-wr-jeremiah-smith-named-ap-player-year",
+          "excerpts": [
+            "Smith was part of Ohio State's CFP championship team as a freshman in 2024. The 6-foot-4, 220-pound South Florida native averaged 20.1 yards per catch and scored five touchdowns during the Buckeyes' four-game title run.",
+            "Smith's 56-yard reception in the fourth quarter during the championship game against Notre Dame set up a late field goal that ensured the Buckeyes would win their first national championship since 2014."
+          ],
+          "title": "Ohio State star WR Jeremiah Smith named AP player of the year - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The Associated Press report identifies Smith as its player of the year and states that he set the Big Ten record with 20 touchdown catches while leading the nation with 1,572 receiving yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50742789/ohio-state-star-wr-jeremiah-smith-named-ap-player-year",
+          "excerpts": [
+            "COLUMBUS, Ohio -- [Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes) 's [Jeremiah Smith](https://www.espn.com/college-football/player/_/id/5079720/jeremiah-smith) is The Associated Press player of the year after having one of the greatest seasons ever by a college football wide receiver.",
+            "The junior and [Heisman Trophy favorite](https://www.espn.com/college-football/story?_slug_=ohio-state-jeremiah-smith-favorite-win-heisman-trophy&id=50721968) set the Big Ten record with 20 touchdown catches and led the nation with 1,572 receiving yards while his 94 receptions were second.",
+            "Smith received 38 of 42 first-place votes Thursday from a nationwide panel of media members who cover college football. Fellow Heisman finalist [Devon Dampier](https://www.espn.com/college-football/player/_/id/5105849/devon-dampier) of [Utah](https://www.espn.com/college-football/team/_/id/254/utah-utes) received the other four votes. Quarterbacks [Darian Mensah](https://www.espn.com/college-football/player/_/id/5121169/darian-mensah) of [Miami](https://www.espn.com/college-football/team/_/id/2390/miami-hurricanes) and [Wake Forest](https://www.espn.com/college-football/team/_/id/154/wake-forest-demon-deacons) 's [Gio Lopez](https://www.espn.com/college-football/player/_/id/4920227/gio-lopez) also finished in the top four."
+          ],
+          "title": "Ohio State star WR Jeremiah Smith named AP player of the year - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The NFL report says Smith won the Heisman, was the fifth true wide receiver to do so, and became Ohio State's career leader in receptions, receiving yards and touchdown catches.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/ohio-state-s-jeremiah-smith-becomes-fifth-true-wide-receiver-to-win-heisman-trophy",
+          "excerpts": [
+            "NEW YORK -- Jeremiah Smith won the Heisman Trophy as college football\u2019s top player on Saturday night, a coronation of the Ohio State wide receiver\u2019s season.",
+            "Smith had been the favorite for much of the season and finished ahead of Utah\u2019s Devon Dampier, Wake Forest\u2019s Gio Lopez and Miami\u2019s Darian Mensah, all quarterbacks, in the voting announced Saturday night. Receiving 618 first-place votes, he is the first player from a team with four or more losses before a bowl game since Oklahoma\u2019s Steve Owen in 1969.",
+            "Smith said he was motivated by his mother going through cancer treatments over the past two years.",
+            "\u201cThat made me strong, and I just know I had to put it all on the line for you,\u201d Smith said in his acceptance speech. \u201cAnd that\u2019s what I did each and every day.\u201d",
+            "Smith is the third player with receiver responsibilities in the past seven years to win the Heisman, joining Alabama\u2019s [DeVonta Smith](https://www.nfl.com/players/devonta-smith) in 2020 and two-way standout [Travis Hunter](https://www.nfl.com/players/travis-hunter) of Colorado in 2024. He\u2019s the fifth true receiver to get it after DeVonta Smith, Desmond Howard, Tim Brown and Johnny Rodgers.",
+            "While all of them -- plus Hunter and Charles Woodson -- also contributed on defense, special teams or running the ball, Smith had just two carries for 7 yards and did not return a kick or punt.",
+            "Smith was a difference maker in the role he had.",
+            "In his third college season, he rewrote the record books at Ohio State and in the Big Ten, leading the Football Bowl Subdivision with 1,572 receiving yards and 20 touchdown catches. Even without starting quarterback Julian Sayin for several games, Smith continued to produce and became Ohio State\u2019s career leader in receptions, receiving yards and touchdown catches while putting together the best statistical season of his career."
+          ],
+          "title": "Ohio State's Jeremiah Smith becomes fifth true wide receiver to win Heisman Trophy | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

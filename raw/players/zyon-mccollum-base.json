@@ -1,0 +1,171 @@
+{
+  "run_id": "trun_415f3f698c1f435ba2e6d82572273153",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 63.0,
+  "input": {
+    "player": "Zyon McCollum",
+    "team": "Tampa Bay Buccaneers",
+    "position": "Cornerback",
+    "season": 2026
+  },
+  "content": {
+    "college": "Sam Houston State",
+    "draft": "2022, round 5, pick 157",
+    "fun_facts": [
+      "Zyon McCollum is from Galveston, Texas.",
+      "Zyon McCollum started 10 games as a true freshman at Sam Houston in 2017.",
+      "By the end of his college career, Zyon McCollum had made 13 interceptions and broken up 54 passes.",
+      "At the 2022 NFL Scouting Combine, Zyon McCollum ran the 40-yard dash in 4.33 seconds and jumped 39.5 inches vertically.",
+      "Zyon McCollum was the only player in his combine group to run both the short shuttle and three-cone drill; his times were 3.94 and 6.48 seconds."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The NFL player profile identifies Sam Houston State as Zyon McCollum\u2019s college.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/zyon-mccollum",
+          "excerpts": [
+            "College Sam Houston State"
+          ],
+          "title": "Zyon McCollum Stats, News and Video - CB | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL draft tracker lists Zyon McCollum as Tampa Bay\u2019s fifth-round selection at overall pick 157 in the 2022 draft.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/draft/tracker/2022/rounds/5",
+          "excerpts": [
+            "PICK 14 (157) TEAMBuccaneers PLAYER ZYON MCCOLLUM CB SAM HOUSTON STATE SR Senior"
+          ],
+          "title": "2022 NFL Draft Picks - Round 5 | NFL.com "
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited sources identify McCollum\u2019s hometown, his early college starting role and college defensive totals, and his measured results and drill participation at the NFL Scouting Combine.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/zyon-mccollum",
+          "excerpts": [
+            "Hometown Galveston, TX"
+          ],
+          "title": "Zyon McCollum Stats, News and Video - CB | NFL.com"
+        },
+        {
+          "url": "https://www.ncaa.com/news/football/article/2021-12-02/fcs-draft-prospects-9-players-fcs-playoffs-well-see-sundays",
+          "excerpts": [
+            "Zyon McCollum | Sam Houston Zyon McCollum has a huge frame at cornerback at 6'4'' 200 pounds and he has the big plays to go with it. McCollum has been one of the most consistent cornerbacks in the FCS since starting 10 games as a true freshman in 2017."
+          ],
+          "title": "9 players in the FCS playoffs we\u2019ll see on Sundays | NCAA.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/40106294/tampa-bay-buccaneers-2024-roster-holes-answers",
+          "excerpts": [
+            "13 interceptions in 56 games, with 54 pass breakups, six forced fumbles"
+          ],
+          "title": "Why the Bucs didn't address certain holes on their roster - ESPN"
+        },
+        {
+          "url": "https://amp.nfl.com/news/2022-nfl-scouting-combine-winners-and-losers-day-4-sauce-gardner-zyon-mccollum-s",
+          "excerpts": [
+            "He ran an outstanding 4.33 40 at 6-foot-2, 199 pounds and jumped 39.5 inches vertically.",
+            "McCollum was the only player from his combine group to run the short shuttle (3.94 seconds) and three-cone drill (6.48), and he excelled at both."
+          ],
+          "title": "2022 NFL Scouting Combine winners and losers, Day 4: Sauce Gardner, Zyon McCollum show out"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The NFL player profile lists Galveston, Texas, as McCollum\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/zyon-mccollum",
+          "excerpts": [
+            "Hometown Galveston, TX"
+          ],
+          "title": "Zyon McCollum Stats, News and Video - CB | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The NCAA article states that McCollum started 10 games as a true freshman in 2017.",
+      "citations": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2021-12-02/fcs-draft-prospects-9-players-fcs-playoffs-well-see-sundays",
+          "excerpts": [
+            "Zyon McCollum | Sam Houston Zyon McCollum has a huge frame at cornerback at 6'4'' 200 pounds and he has the big plays to go with it. McCollum has been one of the most consistent cornerbacks in the FCS since starting 10 games as a true freshman in 2017."
+          ],
+          "title": "9 players in the FCS playoffs we\u2019ll see on Sundays | NCAA.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The ESPN account gives McCollum\u2019s Sam Houston career totals as 13 interceptions and 54 pass breakups.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/40106294/tampa-bay-buccaneers-2024-roster-holes-answers",
+          "excerpts": [
+            "13 interceptions in 56 games, with 54 pass breakups, six forced fumbles"
+          ],
+          "title": "Why the Bucs didn't address certain holes on their roster - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The NFL combine coverage reports his 4.33-second 40-yard dash and 39.5-inch vertical jump.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/news/2022-nfl-scouting-combine-winners-and-losers-day-4-sauce-gardner-zyon-mccollum-s",
+          "excerpts": [
+            "He ran an outstanding 4.33 40 at 6-foot-2, 199 pounds and jumped 39.5 inches vertically."
+          ],
+          "title": "2022 NFL Scouting Combine winners and losers, Day 4: Sauce Gardner, Zyon McCollum show out"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The NFL combine coverage says he was the only player in his group to run both drills and gives the two times.",
+      "citations": [
+        {
+          "url": "https://amp.nfl.com/news/2022-nfl-scouting-combine-winners-and-losers-day-4-sauce-gardner-zyon-mccollum-s",
+          "excerpts": [
+            "McCollum was the only player from his combine group to run the short shuttle (3.94 seconds) and three-cone drill (6.48), and he excelled at both."
+          ],
+          "title": "2022 NFL Scouting Combine winners and losers, Day 4: Sauce Gardner, Zyon McCollum show out"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

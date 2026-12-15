@@ -1,0 +1,179 @@
+{
+  "run_id": "trun_1d63cf7e4268416e864105ae31347fa4",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 69.4,
+  "input": {
+    "player": "Turbo Richard",
+    "team": "Indiana Hoosiers",
+    "position": "Running Back",
+    "season": 2026
+  },
+  "content": {
+    "hometown": "Rock Hill, South Carolina",
+    "high_school": "Northwestern High School",
+    "fun_facts": [
+      "Turbo Richard is from Rock Hill, South Carolina, and attended Northwestern High School.",
+      "In 2025 at Boston College, Turbo Richard rushed for 749 yards and nine touchdowns, averaging 5.2 yards per carry.",
+      "Turbo Richard opened the 2026 season with 315 rushing yards and four touchdowns over Indiana\u2019s first three games.",
+      "Against Rutgers in 2026, Turbo Richard rushed for 204 yards and a touchdown on 13 carries.",
+      "As a Boston College freshman, Turbo Richard ran for 74 yards in the second half against Duquesne."
+    ]
+  },
+  "basis": [
+    {
+      "field": "hometown",
+      "reasoning": "The recruiting profile explicitly identifies Rock Hill, South Carolina, as Turbo Richard\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/255421/turbo-richard",
+          "excerpts": [
+            "Hometown [Rock Hill, S.C.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/46/hometown/8519/class/2024) School"
+          ],
+          "title": "Turbo Richard Running Back Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The same player profile names Northwestern High School as his school.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/255421/turbo-richard",
+          "excerpts": [
+            "School [Northwestern High School"
+          ],
+          "title": "Turbo Richard Running Back Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The passages give his hometown and high school, his 2025 Boston College rushing production, his first-three-games production in 2026, his 204-yard game against Rutgers, and a 74-yard second half as a Boston College freshman.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/255421/turbo-richard",
+          "excerpts": [
+            "Hometown [Rock Hill, S.C.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/46/hometown/8519/class/2024) School"
+          ],
+          "title": "Turbo Richard Running Back Recruiting Profile - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/player/stats/_/id/5146724/turbo-richard",
+          "excerpts": [
+            "2025 |[BC](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles) | |2026 |[IU](https://www.espn.com/college-football/team/_/id/84/indiana-hoosiers) | |Career | | ... |55 |278 |5\\.1 |2 |30 | |145 |749 |5\\.2 |9 |71 | |121 |783 |6\\.5 |7 |57 | |321 |1,810"
+          ],
+          "title": "Turbo Richard Career Stats - NCAAF - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50031067/no-5-indiana-loses-rb-turbo-richard-right-leg-injury",
+          "excerpts": [
+            "Richard had 68 rushing yards on nine carries before his injury after running for 315 yards and four touchdowns in Indiana's first three games. [Lee Beebe Jr](https://www.espn.com/college-football/player/_/id/5091725/lee-beebe-jr) . stepped in as Indiana's primary back and finished with 203 rushing yards and a touchdown in the win."
+          ],
+          "title": "No. 5 Indiana loses RB Turbo Richard to right leg injury - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401858477",
+          "excerpts": [
+            "204 T. Richard RB 13 CAR, 1 TD 204"
+          ],
+          "title": "Indiana 47-15 Rutgers (Oct 3, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "http://insider.espn.com/college-football/recap/_/gameId/401635531",
+          "excerpts": [
+            "Freshman [Turbo Richard](http://www.espn.com/college-football/player/_/id/5146724/turbo-richard) ran for 74 yards in the second for the Eagles, who opened O\u2019Brien\u2019s tenure with his hometown school by beating the Seminoles 28-13 in Tallahassee last week."
+          ],
+          "title": "Boston College 56-0 Duquesne (Sep 7, 2024) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The profile states Rock Hill as his hometown and names Northwestern High School.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/255421/turbo-richard",
+          "excerpts": [
+            "Hometown [Rock Hill, S.C.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/46/hometown/8519/class/2024) School"
+          ],
+          "title": "Turbo Richard Running Back Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The Boston College season statistics associate the 749-yard, nine-touchdown rushing line with 2025; the per-carry average is shown with that season\u2019s statistics.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/stats/_/id/5146724/turbo-richard",
+          "excerpts": [
+            "2025 |[BC](https://www.espn.com/college-football/team/_/id/103/boston-college-eagles) | |2026 |[IU](https://www.espn.com/college-football/team/_/id/84/indiana-hoosiers) | |Career | | ... |55 |278 |5\\.1 |2 |30 | |145 |749"
+          ],
+          "title": "Turbo Richard Career Stats - NCAAF - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The passage reports 315 rushing yards and four touchdowns across Indiana\u2019s first three games of the 2026 season.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50031067/no-5-indiana-loses-rb-turbo-richard-right-leg-injury",
+          "excerpts": [
+            "Richard had 68 rushing yards on nine carries before his injury after running for 315 yards and four touchdowns in Indiana's first three games. [Lee Beebe Jr](https://www.espn.com/college-football/player/_/id/5091725/lee-beebe-jr) . stepped in as Indiana's primary back and finished with 203 rushing yards and a touchdown in the win."
+          ],
+          "title": "No. 5 Indiana loses RB Turbo Richard to right leg injury - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The game summary identifies Turbo Richard with 204 rushing yards, one touchdown, and 13 carries against Rutgers.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game?gameId=401858477",
+          "excerpts": [
+            "204 T. Richard RB 13 CAR, 1 TD 204"
+          ],
+          "title": "Indiana 47-15 Rutgers (Oct 3, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The recap describes him as a Boston College freshman and says he ran for 74 yards in the second half against Duquesne.",
+      "citations": [
+        {
+          "url": "http://insider.espn.com/college-football/recap/_/gameId/401635531",
+          "excerpts": [
+            "Freshman [Turbo Richard](http://www.espn.com/college-football/player/_/id/5146724/turbo-richard) ran for 74 yards in the second for the Eagles, who opened O\u2019Brien\u2019s tenure with his hometown school by beating the Seminoles 28-13 in Tallahassee last week."
+          ],
+          "title": "Boston College 56-0 Duquesne (Sep 7, 2024) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

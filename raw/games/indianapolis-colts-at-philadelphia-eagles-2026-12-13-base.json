@@ -1,0 +1,575 @@
+{
+  "run_id": "trun_64eebd575c494505afda4180f048c233",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 247.1,
+  "input": {
+    "away_team": "Indianapolis Colts",
+    "home_team": "Philadelphia Eagles",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Indianapolis Colts",
+    "home_team": "Philadelphia Eagles",
+    "away_score": 27,
+    "home_score": 0,
+    "away_record_after": "4-9",
+    "home_record_after": "4-9",
+    "top_performers": [
+      {
+        "name": "Anthony Richardson",
+        "team": "Indianapolis Colts",
+        "stat_line": "210 passing yards, 3 TD"
+      },
+      {
+        "name": "Jonathan Taylor",
+        "team": "Indianapolis Colts",
+        "stat_line": "31 carries, 107 rushing yards; 4 catches, 28 receiving yards, 1 TD"
+      },
+      {
+        "name": "Quez Watkins",
+        "team": "Indianapolis Colts",
+        "stat_line": "1 catch, 41 yards, 1 TD"
+      },
+      {
+        "name": "Anthony Gould",
+        "team": "Indianapolis Colts",
+        "stat_line": "3 catches, 24 yards, 1 TD"
+      }
+    ],
+    "key_plays": [
+      "Q1 2:04: Spencer Shrader makes a 36-yard field goal.",
+      "Q2 5:27: Anthony Richardson throws a 41-yard touchdown pass to Quez Watkins.",
+      "Q2 0:47: Anthony Richardson throws a 5-yard touchdown pass to Anthony Gould.",
+      "Q3 9:13: Anthony Richardson throws a 2-yard touchdown pass to Jonathan Taylor.",
+      "Q4 9:17: Spencer Shrader makes a 23-yard field goal."
+    ],
+    "tough_day": [
+      {
+        "name": "Joe Milton III",
+        "team": "Philadelphia Eagles",
+        "stat_line": "69 passing yards, 1 INT"
+      }
+    ],
+    "storyline": "Anthony Richardson threw a career-high three touchdown passes, and the Colts snapped a two-game skid. The shutout was Philadelphia\u2019s first since Dec. 31, 2017; both teams finished 4-9."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official game summary lists both sides and gives the final score, establishing that this specific matchup reached a final result.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: Indianapolis Colts 3 14 7 3 0 27",
+            "HOME: Philadelphia Eagles 0 0 0 0 0 0"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The official game summary identifies Indianapolis Colts as the visitor.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: Indianapolis Colts 3 14 7 3 0 27",
+            "HOME: Philadelphia Eagles 0 0 0 0 0 0"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The official game summary identifies Philadelphia Eagles as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: Indianapolis Colts 3 14 7 3 0 27",
+            "HOME: Philadelphia Eagles 0 0 0 0 0 0"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official game summary records the Colts' final score as 27.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: Indianapolis Colts 3 14 7 3 0 27",
+            "HOME: Philadelphia Eagles 0 0 0 0 0 0"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official game summary records the Eagles' final score as zero.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Lineups**",
+            "VISITOR: Indianapolis Colts 3 14 7 3 0 27",
+            "HOME: Philadelphia Eagles 0 0 0 0 0 0"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The game recap gives Indianapolis's postgame record as 4-9 after describing the win and its end to a two-game skid.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "This was close to the offense Steichen envisioned when the Colts (4-9) drafted Richardson with the No. 4 overall pick in 2023. Richardson got a second chance this season to prove himself after requesting a trade twice following [Daniel Jones](http://www.espn.com/nfl/player/_/id/3917792/daniel-jones) winning the starting job in 2025.",
+            "Jones was waived and is now with Atlanta. Richardson made enough big plays for the Colts in his second consecutive start as Indy ended a two-game skid.",
+            "\u201cI never really gave up,\u201d Richardson said. \u201cThe team never really gave up on me. My teammates always supported me with everything.\u201d"
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The recap identifies Philadelphia's record as 4-9 and states the team had secured its first losing season under the current coach.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "\u201cI never really gave up,\u201d Richardson said. \u201cThe team never really gave up on me. My teammates always supported me with everything.\u201d",
+            "The Eagles (4-9) are assured of their first losing record in Sirianni\u2019s six seasons and could be eliminated from the playoffs by the end of Sunday\u2019s games.",
+            "Philadelphia had two turnovers and two first downs in the first half. Joe Milton, who seemed to shock the Eagles into believing they could salvage their season after throwing three touchdown passes in their Thanksgiving Day win at Dallas, instead turned in a woeful performance. He threw for only 69 yards and was intercepted."
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official individual-stat table reports the Colts' passing, rushing, and receiving production, while the recap supplies the full names and highlights Richardson, Taylor, Watkins, and Gould in the decisive scoring sequence.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "J.Taylor 107 3.5 0 31 12 S.Barkley 43 4.3 0 10 21",
+            "A.Richardson 61 6.8 0 9 14 E.Moore 16 16.0 0 1 16",
+            "A.Dulin 19 19.0 0 1 19 J.Milton 12 6.0 0 2 9",
+            "D.Giddens 3 1.0 0 3 2 T.Bigsby 5 2.5 0 2 5",
+            "44 190 4.3 19 0 Total 15 76 5.1 21 0 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "A.Richardson 210 3 31 19 2/13 0 113.6 J.Milton 69 0 18 10 3/19 1 41.2 23 **41**",
+            "T.McKee 47 0 8 7 1/5 0 91.1 11",
+            "26 116 0 17 4/24 1 59.1 19 210 3 31 2/13 0 113.6 Total Total 23 41",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "L.Treadwell 56 11.2 0 5 7 Z.Ertz 30 6.0 0 5 6 11 16",
+            "J.Taylor 28 7.0 1 4 4 M.Lemon 47 11.8 0 4 5 23 16",
+            "T.Warren 34 11.3 0 3 6 B.Covey 12 6.0 0 2 2 7 12",
+            "A.Gould 24 8.0 1 3 5 J.Mundt 11 5.5 0 2 2 8 12",
+            "Q.Watkins 41 41.0 1 1 2 D.Cooper 2 1.0 0 2 3 7 **41**",
+            "D.Burks 13 13.0 0 1 1 S.Barkley 8 8.0 0 1 1 8 13",
+            "A.Dulin 9 9.0 0 1 2 G.Calcaterra 6 6.0 0 1 1 6 9",
+            "D.Giddens 5 5.0 0 1 1 D.Smith 0 0.0 0 0 4 0 5",
+            "A.Ogletree 0 0.0 0 0 1 E.Stowers 0 0.0 0 0 2 0 0",
+            "19 210 11.1 41 3 Total 29 17 116 6.8 23 0 Total 26"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "Richardson threw for 210 yards and a career-high three touchdowns and [Jonathan Taylor](http://www.espn.com/nfl/player/_/id/4242335/jonathan-taylor) rushed for 107 yards to lead the [Colts](https://apnews.com/hub/indianapolis-colts) to a 27-0 win over the [Eagles](https://apnews.com/hub/philadelphia-eagles) on Sunday.",
+            "\u201cHonestly, I just think it\u2019s the journey,\u201d Richardson said. \u201cI didn\u2019t think it was going to hit me like that. Looking at the clock and seeing it run down and just seeing us up and everybody excited on the sideline, it just hit me the guys brought me this far, to this point.\u201d",
+            "The Eagles lost a fumble in the second quarter that led to Richardson [connecting with](https://x.com/NFL/status/2132189179110887635) [Quez Watkins](http://www.espn.com/nfl/player/_/id/4050373/quez-watkins) for a 41-yard touchdown. Richardson threw a 5-yard TD pass to [Anthony Gould](http://www.espn.com/nfl/player/_/id/4429684/anthony-gould) with 47 seconds left to send the Colts into halftime with a 17-0 lead.",
+            "\u201cI think it\u2019s awesome,\u201d Steichen said. \u201cWhat he\u2019s been through, his journey to get to where he\u2019s at now and to have this opportunity again, taking advantage of it has been awesome to see.\u201d",
+            "[Spencer Shrader](http://www.espn.com/nfl/player/_/id/4571557/spencer-shrader) kicked field goals of 36 and 23 yards.",
+            "Richardson\u2019s third TD pass was a 2-yarder to Taylor in the third quarter for a 24-0 lead. Taylor shadowboxed and raised his arms in triumph like Rocky Balboa."
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring summary lists the five scoring plays with quarter and game-clock times; the recap provides the players' full names and identifies the touchdowns.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Colts S.Shrader 36 yd. Field Goal (12-40, 7:09) 3 0 1 2:04",
+            "Colts Q.Watkins 41 yd. pass from A.Richardson (S.Shrader kick) (3-50, 1:31) 10 0 2 5:27",
+            "Colts A.Gould 5 yd. pass from A.Richardson (S.Shrader kick) (8-40, 3:01) 17 0 2 0:47",
+            "Colts J.Taylor 2 yd. pass from A.Richardson (S.Shrader kick) (11-68, 5:47) 24 0 3 9:13",
+            "Colts S.Shrader 23 yd. Field Goal (18-68, 9:37) 27 0 4 9:17"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "The Eagles lost a fumble in the second quarter that led to Richardson [connecting with](https://x.com/NFL/status/2132189179110887635) [Quez Watkins](http://www.espn.com/nfl/player/_/id/4050373/quez-watkins) for a 41-yard touchdown. Richardson threw a 5-yard TD pass to [Anthony Gould](http://www.espn.com/nfl/player/_/id/4429684/anthony-gould) with 47 seconds left to send the Colts into halftime with a 17-0 lead.",
+            "\u201cI think it\u2019s awesome,\u201d Steichen said. \u201cWhat he\u2019s been through, his journey to get to where he\u2019s at now and to have this opportunity again, taking advantage of it has been awesome to see.\u201d",
+            "[Spencer Shrader](http://www.espn.com/nfl/player/_/id/4571557/spencer-shrader) kicked field goals of 36 and 23 yards.",
+            "Richardson\u2019s third TD pass was a 2-yarder to Taylor in the third quarter for a 24-0 lead. Taylor shadowboxed and raised his arms in triumph like Rocky Balboa."
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The recap identifies Joe Milton III and reports that he threw for 69 yards and was intercepted.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "## Joe Milton III is picked off by the Colts",
+            "* * *",
+            "The Eagles (4-9) are assured of their first losing record in Sirianni\u2019s six seasons and could be eliminated from the playoffs by the end of Sunday\u2019s games.",
+            "Philadelphia had two turnovers and two first downs in the first half. Joe Milton, who seemed to shock the Eagles into believing they could salvage their season after throwing three touchdown passes in their Thanksgiving Day win at Dallas, instead turned in a woeful performance. He threw for only 69 yards and was intercepted.",
+            "The Eagles lost a fumble in the second quarter that led to Richardson [connecting with](https://x.com/NFL/status/2132189179110887635) [Quez Watkins](http://www.espn.com/nfl/player/_/id/4050373/quez-watkins) for a 41-yard touchdown. Richardson threw a 5-yard TD pass to [Anthony Gould](http://www.espn.com/nfl/player/_/id/4429684/anthony-gould) with 47 seconds left to send the Colts into halftime with a 17-0 lead."
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states Richardson threw a career-high three touchdowns, Indianapolis ended a two-game skid, the Eagles were shut out for the first time since December 2017, and both teams stood at 4-9.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "Richardson threw for 210 yards and a career-high three touchdowns and [Jonathan Taylor](http://www.espn.com/nfl/player/_/id/4242335/jonathan-taylor) rushed for 107 yards to lead the [Colts](https://apnews.com/hub/indianapolis-colts) to a 27-0 win over the [Eagles](https://apnews.com/hub/philadelphia-eagles) on Sunday.",
+            "\u201cHonestly, I just think it\u2019s the journey,\u201d Richardson said. \u201cI didn\u2019t think it was going to hit me like that. Looking at the clock and seeing it run down and just seeing us up and everybody excited on the sideline, it just hit me the guys brought me this far, to this point.\u201d",
+            "The Eagles were shut out for the first time Dec. 31, 2017 against Dallas, when they had already clinched home field throughout the playoffs.",
+            "\u201cWe never want to put that product on the field,\u201d Eagles coach Nick Sirianni said.",
+            "Richardson put the exclamation point on his redemption arc. At one point, he wanted out of Indy, but now, he may again become a big part of the Colts' future.",
+            "Richardson threw two touchdown passes in the first half to help Colts coach Shane Steichen, a former Eagles offensive coordinator, win his first game back in Philadelphia.",
+            "\u201cI think you see the growth. I think everyone\u2019s development process is different, and obviously he\u2019s getting his opportunity now and he\u2019s making the most of it,\u201d Steichen said.",
+            "Steichen led the Eagles' offense when they went to the Super Bowl after the 2022 season. He showed he still knows how to dial up successful plays in Philadelphia.",
+            "This was close to the offense Steichen envisioned when the Colts (4-9) drafted Richardson with the No. 4 overall pick in 2023. Richardson got a second chance this season to prove himself after requesting a trade twice following [Daniel Jones](http://www.espn.com/nfl/player/_/id/3917792/daniel-jones) winning the starting job in 2025.",
+            "Jones was waived and is now with Atlanta. Richardson made enough big plays for the Colts in his second consecutive start as Indy ended a two-game skid.",
+            "\u201cI never really gave up,\u201d Richardson said. \u201cThe team never really gave up on me. My teammates always supported me with everything.\u201d",
+            "The Eagles (4-9) are assured of their first losing record in Sirianni\u2019s six seasons and could be eliminated from the playoffs by the end of Sunday\u2019s games."
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The game statistics give Richardson 210 passing yards and three touchdowns; the recap spells out his full name and describes the three-score performance.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "A.Richardson 210 3 31 19 2/13 0 113.6 J.Milton 69 0 18 10 3/19 1 41.2 23 **41**",
+            "T.McKee 47 0 8 7 1/5 0 91.1 11",
+            "26 116 0 17 4/24 1 59.1 19 210 3 31 2/13 0 113.6 Total Total 23 41"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "Richardson threw for 210 yards and a career-high three touchdowns and [Jonathan Taylor](http://www.espn.com/nfl/player/_/id/4242335/jonathan-taylor) rushed for 107 yards to lead the [Colts](https://apnews.com/hub/indianapolis-colts) to a 27-0 win over the [Eagles](https://apnews.com/hub/philadelphia-eagles) on Sunday.",
+            "\u201cHonestly, I just think it\u2019s the journey,\u201d Richardson said. \u201cI didn\u2019t think it was going to hit me like that. Looking at the clock and seeing it run down and just seeing us up and everybody excited on the sideline, it just hit me the guys brought me this far, to this point.\u201d",
+            "The Eagles were shut out for the first time Dec. 31, 2017 against Dallas, when they had already clinched home field throughout the playoffs.",
+            "\u201cWe never want to put that product on the field,\u201d Eagles coach Nick Sirianni said.",
+            "Richardson put the exclamation point on his redemption arc. At one point, he wanted out of Indy, but now, he may again become a big part of the Colts' future.",
+            "Richardson threw two touchdown passes in the first half to help Colts coach Shane Steichen, a former Eagles offensive coordinator, win his first game back in Philadelphia."
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The game statistics report Taylor's 107 rushing yards and his receiving yardage and touchdown; the recap gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "J.Taylor 107 3.5 0 31 12 S.Barkley 43 4.3 0 10 21",
+            "A.Richardson 61 6.8 0 9 14 E.Moore 16 16.0 0 1 16",
+            "A.Dulin 19 19.0 0 1 19 J.Milton 12 6.0 0 2 9",
+            "D.Giddens 3 1.0 0 3 2 T.Bigsby 5 2.5 0 2 5",
+            "44 190 4.3 19 0 Total 15 76 5.1 21 0 Total",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "L.Treadwell 56 11.2 0 5 7 Z.Ertz 30 6.0 0 5 6 11 16",
+            "J.Taylor 28 7.0 1 4 4 M.Lemon 47 11.8 0 4 5 23 16",
+            "T.Warren 34 11.3 0 3 6 B.Covey 12 6.0 0 2 2 7 12"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "Richardson threw for 210 yards and a career-high three touchdowns and [Jonathan Taylor](http://www.espn.com/nfl/player/_/id/4242335/jonathan-taylor) rushed for 107 yards to lead the [Colts](https://apnews.com/hub/indianapolis-colts) to a 27-0 win over the [Eagles](https://apnews.com/hub/philadelphia-eagles) on Sunday.",
+            "\u201cHonestly, I just think it\u2019s the journey,\u201d Richardson said. \u201cI didn\u2019t think it was going to hit me like that. Looking at the clock and seeing it run down and just seeing us up and everybody excited on the sideline, it just hit me the guys brought me this far, to this point.\u201d"
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The official statistics show Watkins' 41-yard touchdown reception, and the recap identifies him by his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "A.Gould 24 8.0 1 3 5 J.Mundt 11 5.5 0 2 2 8 12",
+            "Q.Watkins 41 41.0 1 1 2 D.Cooper 2 1.0 0 2 3 7 **41**",
+            "D.Burks 13 13.0 0 1 1 S.Barkley 8 8.0 0 1 1 8 13"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "The Eagles lost a fumble in the second quarter that led to Richardson [connecting with](https://x.com/NFL/status/2132189179110887635) [Quez Watkins](http://www.espn.com/nfl/player/_/id/4050373/quez-watkins) for a 41-yard touchdown. Richardson threw a 5-yard TD pass to [Anthony Gould](http://www.espn.com/nfl/player/_/id/4429684/anthony-gould) with 47 seconds left to send the Colts into halftime with a 17-0 lead.",
+            "\u201cI think it\u2019s awesome,\u201d Steichen said. \u201cWhat he\u2019s been through, his journey to get to where he\u2019s at now and to have this opportunity again, taking advantage of it has been awesome to see.\u201d"
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The official statistics show Gould's three receptions, 24 yards, and touchdown, and the recap spells out his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "T.Warren 34 11.3 0 3 6 B.Covey 12 6.0 0 2 2 7 12",
+            "A.Gould 24 8.0 1 3 5 J.Mundt 11 5.5 0 2 2 8 12",
+            "Q.Watkins 41 41.0 1 1 2 D.Cooper 2 1.0 0 2 3 7 **41**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "The Eagles lost a fumble in the second quarter that led to Richardson [connecting with](https://x.com/NFL/status/2132189179110887635) [Quez Watkins](http://www.espn.com/nfl/player/_/id/4050373/quez-watkins) for a 41-yard touchdown. Richardson threw a 5-yard TD pass to [Anthony Gould](http://www.espn.com/nfl/player/_/id/4429684/anthony-gould) with 47 seconds left to send the Colts into halftime with a 17-0 lead.",
+            "\u201cI think it\u2019s awesome,\u201d Steichen said. \u201cWhat he\u2019s been through, his journey to get to where he\u2019s at now and to have this opportunity again, taking advantage of it has been awesome to see.\u201d"
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The official scoring list records Shrader's 36-yard field goal in the first quarter; the recap spells out the kicker's name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Colts S.Shrader 36 yd. Field Goal (12-40, 7:09) 3 0 1 2:04"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "[Spencer Shrader](http://www.espn.com/nfl/player/_/id/4571557/spencer-shrader) kicked field goals of 36 and 23 yards.",
+            "Richardson\u2019s third TD pass was a 2-yarder to Taylor in the third quarter for a 24-0 lead. Taylor shadowboxed and raised his arms in triumph like Rocky Balboa."
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The official scoring list records the 41-yard touchdown pass in the second quarter; the recap identifies Richardson and Watkins by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Colts Q.Watkins 41 yd. pass from A.Richardson (S.Shrader kick) (3-50, 1:31) 10 0 2 5:27"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "Richardson threw for 210 yards and a career-high three touchdowns and [Jonathan Taylor](http://www.espn.com/nfl/player/_/id/4242335/jonathan-taylor) rushed for 107 yards to lead the [Colts](https://apnews.com/hub/indianapolis-colts) to a 27-0 win over the [Eagles](https://apnews.com/hub/philadelphia-eagles) on Sunday.",
+            "\u201cHonestly, I just think it\u2019s the journey,\u201d Richardson said. \u201cI didn\u2019t think it was going to hit me like that. Looking at the clock and seeing it run down and just seeing us up and everybody excited on the sideline, it just hit me the guys brought me this far, to this point.\u201d",
+            "The Eagles lost a fumble in the second quarter that led to Richardson [connecting with](https://x.com/NFL/status/2132189179110887635) [Quez Watkins](http://www.espn.com/nfl/player/_/id/4050373/quez-watkins) for a 41-yard touchdown. Richardson threw a 5-yard TD pass to [Anthony Gould](http://www.espn.com/nfl/player/_/id/4429684/anthony-gould) with 47 seconds left to send the Colts into halftime with a 17-0 lead.",
+            "\u201cI think it\u2019s awesome,\u201d Steichen said. \u201cWhat he\u2019s been through, his journey to get to where he\u2019s at now and to have this opportunity again, taking advantage of it has been awesome to see.\u201d"
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The official scoring list records Richardson's five-yard touchdown pass to Gould late in the second quarter; the recap provides both full names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Colts A.Gould 5 yd. pass from A.Richardson (S.Shrader kick) (8-40, 3:01) 17 0 2 0:47"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "Richardson threw for 210 yards and a career-high three touchdowns and [Jonathan Taylor](http://www.espn.com/nfl/player/_/id/4242335/jonathan-taylor) rushed for 107 yards to lead the [Colts](https://apnews.com/hub/indianapolis-colts) to a 27-0 win over the [Eagles](https://apnews.com/hub/philadelphia-eagles) on Sunday.",
+            "\u201cHonestly, I just think it\u2019s the journey,\u201d Richardson said. \u201cI didn\u2019t think it was going to hit me like that. Looking at the clock and seeing it run down and just seeing us up and everybody excited on the sideline, it just hit me the guys brought me this far, to this point.\u201d",
+            "The Eagles lost a fumble in the second quarter that led to Richardson [connecting with](https://x.com/NFL/status/2132189179110887635) [Quez Watkins](http://www.espn.com/nfl/player/_/id/4050373/quez-watkins) for a 41-yard touchdown. Richardson threw a 5-yard TD pass to [Anthony Gould](http://www.espn.com/nfl/player/_/id/4429684/anthony-gould) with 47 seconds left to send the Colts into halftime with a 17-0 lead.",
+            "\u201cI think it\u2019s awesome,\u201d Steichen said. \u201cWhat he\u2019s been through, his journey to get to where he\u2019s at now and to have this opportunity again, taking advantage of it has been awesome to see.\u201d"
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The official scoring list records Richardson's two-yard touchdown pass to Taylor in the third quarter; the recap spells out their names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Colts J.Taylor 2 yd. pass from A.Richardson (S.Shrader kick) (11-68, 5:47) 24 0 3 9:13"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "Richardson threw for 210 yards and a career-high three touchdowns and [Jonathan Taylor](http://www.espn.com/nfl/player/_/id/4242335/jonathan-taylor) rushed for 107 yards to lead the [Colts](https://apnews.com/hub/indianapolis-colts) to a 27-0 win over the [Eagles](https://apnews.com/hub/philadelphia-eagles) on Sunday.",
+            "\u201cHonestly, I just think it\u2019s the journey,\u201d Richardson said. \u201cI didn\u2019t think it was going to hit me like that. Looking at the clock and seeing it run down and just seeing us up and everybody excited on the sideline, it just hit me the guys brought me this far, to this point.\u201d",
+            "[Spencer Shrader](http://www.espn.com/nfl/player/_/id/4571557/spencer-shrader) kicked field goals of 36 and 23 yards.",
+            "Richardson\u2019s third TD pass was a 2-yarder to Taylor in the third quarter for a 24-0 lead. Taylor shadowboxed and raised his arms in triumph like Rocky Balboa."
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The official scoring list records Shrader's 23-yard field goal in the fourth quarter, and the recap spells out the kicker's name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247464/gamecenter/ac411814-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Colts S.Shrader 23 yd. Field Goal (18-68, 9:37) 27 0 4 9:17"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "[Spencer Shrader](http://www.espn.com/nfl/player/_/id/4571557/spencer-shrader) kicked field goals of 36 and 23 yards.",
+            "Richardson\u2019s third TD pass was a 2-yarder to Taylor in the third quarter for a 24-0 lead. Taylor shadowboxed and raised his arms in triumph like Rocky Balboa."
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The recap's heading names Joe Milton III; the game account reports 69 passing yards and an interception.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873114",
+          "excerpts": [
+            "## Joe Milton III is picked off by the Colts",
+            "* * *",
+            "The Eagles (4-9) are assured of their first losing record in Sirianni\u2019s six seasons and could be eliminated from the playoffs by the end of Sunday\u2019s games.",
+            "Philadelphia had two turnovers and two first downs in the first half. Joe Milton, who seemed to shock the Eagles into believing they could salvage their season after throwing three touchdown passes in their Thanksgiving Day win at Dallas, instead turned in a woeful performance. He threw for only 69 yards and was intercepted.",
+            "The Eagles lost a fumble in the second quarter that led to Richardson [connecting with](https://x.com/NFL/status/2132189179110887635) [Quez Watkins](http://www.espn.com/nfl/player/_/id/4050373/quez-watkins) for a 41-yard touchdown. Richardson threw a 5-yard TD pass to [Anthony Gould](http://www.espn.com/nfl/player/_/id/4429684/anthony-gould) with 47 seconds left to send the Colts into halftime with a 17-0 lead."
+          ],
+          "title": "Colts 27-0 Eagles (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "home_record_after",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The Eagles could not score at home in Philadelphia. The Colts shut them out 27-0! Anthony Richardson tossed a career-high 3 touchdown passes. Quez Watkins snagged one from 41 yards out! Anthony Gould and Jonathan Taylor caught the other scores. The Colts ended a 2-game skid, and both teams stood at 4-9.",
+    "big_words": [
+      {
+        "word": "career-high",
+        "definition": "The most someone has done in their career.",
+        "example": "Diego read a career-high 5 pages of his library book in one day."
+      }
+    ],
+    "opener": "Start with the losing team's side of the story, then turn to the winners.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1152,
+        "output": 124
+      }
+    ]
+  }
+}

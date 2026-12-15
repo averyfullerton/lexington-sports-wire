@@ -1,0 +1,599 @@
+{
+  "run_id": "trun_64eebd575c49450597244b2b9863bf5c",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 201.5,
+  "input": {
+    "away_team": "Chicago Bears",
+    "home_team": "Miami Dolphins",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Chicago Bears",
+    "home_team": "Miami Dolphins",
+    "away_score": 29,
+    "home_score": 23,
+    "away_record_after": "11-2",
+    "home_record_after": "1-12",
+    "top_performers": [
+      {
+        "name": "Caleb Williams",
+        "team": "Chicago Bears",
+        "stat_line": "13 of 25, 222 yards, 2 TD, 1 INT"
+      },
+      {
+        "name": "Kyle McCord",
+        "team": "Miami Dolphins",
+        "stat_line": "24 of 44, 315 yards, 1 TD, 0 INT"
+      },
+      {
+        "name": "Kyle Monangai",
+        "team": "Chicago Bears",
+        "stat_line": "21 carries, 82 yards, 1 TD"
+      },
+      {
+        "name": "Luther Burden III",
+        "team": "Chicago Bears",
+        "stat_line": "2 receptions, 61 yards, 1 TD"
+      },
+      {
+        "name": "Kalif Raymond",
+        "team": "Chicago Bears",
+        "stat_line": "4 receptions, 55 yards, 1 TD"
+      }
+    ],
+    "key_plays": [
+      "Q2 12:30: Kyle Monangai 1-yard touchdown run (extra point failed)",
+      "Q2 3:43: Jaylen Wright 6-yard touchdown run",
+      "Q3 12:37: Caleb Williams 58-yard touchdown pass to Luther Burden III",
+      "Q3 8:46: Kyle McCord 17-yard touchdown pass to Caleb Douglas",
+      "Q4 1:13: D.Carlson 26-yard field goal"
+    ],
+    "tough_day": [
+      {
+        "name": "Chicago Bears kicking unit",
+        "team": "Chicago Bears",
+        "stat_line": "2 of 3 extra points"
+      }
+    ],
+    "storyline": "Chicago won 29-23 to improve to 11-2 and extend its winning streak to eight games; Miami fell to 1-12. Caleb Williams\u2019s deflected 58-yard touchdown pass to Luther Burden III was the game\u2019s defining highlight."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official gamebook identifies the dated Bears-at-Dolphins game and records both teams\u2019 completed scoring totals. The recap states that Chicago defeated Miami 29-23, confirming the game was played to a result.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Chicago Bears 10 9 7 3 0 29",
+            "HOME: Miami Dolphins 3 10 7 3 0 23",
+            "**1 2 3 4 OT Total**",
+            "Replay Official: Adams, Chad (0)",
+            "**Game Day Weather**",
+            "**Field Goals (made ( ) & missed)**",
+            "**Scoring Plays**",
+            "Date: Sunday, 12/13/2026"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Caleb Williams](http://www.espn.com/nfl/player/_/id/4431611/caleb-williams) threw two touchdown passes, including [what became a deflected \u2014 and evidently unintentional \u2014 58-yard heave](https://x.com/NFLPlus/status/2132205357179273278?a=oJNHfOPi7iv1HU6xZEE&s=20) to [Luther Burden III](http://www.espn.com/nfl/player/_/id/4685278/luther-burden) while evading what looked like a certain sack, and the Bears downed the [Miami Dolphins](http://www.espn.com/nfl/team/_/name/mia/miami-dolphins) 29-23 on Sunday to extend their winning streak to eight games.",
+            "\u201cGuys did a great job out there fighting for the ball in the air, made a great play for the team. That's what we talk about; when the ball's in the air, it's yours,\" Williams said. \u201cI was happy and proud of the guys for that \u2014 but other than that, I was trying to get the ball out of bounds.\u201d",
+            "[Kalif Raymond](http://www.espn.com/nfl/player/_/id/2973405/kalif-raymond) had a scoring catch and [Kyle Monangai](http://www.espn.com/nfl/player/_/id/4608686/kyle-monangai) ran for a touchdown for Chicago (11-2), which [lost linebacker](https://apnews.com/article/devin-bush-bears-injury-f64fafc14b319bd41444e87c644c025b) [Devin Bush](http://www.espn.com/nfl/player/_/id/4036261/devin-bush) to a knee injury in the third quarter.",
+            "Williams finished 13 of 25 for 222 yards, but the Bears had to sweat out the ending against a Dolphins team that has the worst record in the NFL."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The gamebook names Chicago Bears as the visitor in the matchup, identifying the away team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Chicago Bears at Miami Dolphins** Start Time: 1:02 PM EST",
+            "VISITOR: Chicago Bears 10 9 7 3 0 29"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The gamebook names Miami Dolphins as the home team in the matchup.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Chicago Bears at Miami Dolphins** Start Time: 1:02 PM EST",
+            "at Hard Rock Stadium, Miami Gardens, FL",
+            "HOME: Miami Dolphins 3 10 7 3 0 23"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The official gamebook lists the visitor, Chicago, with 29 points and identifies 29-23 as the final score.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Chicago Bears 10 9 7 3 0 29",
+            "0 0 **SAFETIES**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The official gamebook lists Miami, the home team, with 23 points and identifies 29-23 as the final score.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "HOME: Miami Dolphins 3 10 7 3 0 23",
+            "0 0 **SAFETIES**"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame scoreboard gives Chicago an 11-2 record, and the recap identifies Chicago as the winner of this game, so that is its record after the result.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Chicago Bears Bears CHI](https://www.espn.com/nfl/team/_/name/chi/chicago-bears) 11-2 , 5-1 Away 29 11-2 , 5-1 Away",
+            "[Kalif Raymond](http://www.espn.com/nfl/player/_/id/2973405/kalif-raymond) had a scoring catch and [Kyle Monangai](http://www.espn.com/nfl/player/_/id/4608686/kyle-monangai) ran for a touchdown for Chicago (11-2), which [lost linebacker](https://apnews.com/article/devin-bush-bears-injury-f64fafc14b319bd41444e87c644c025b) [Devin Bush](http://www.espn.com/nfl/player/_/id/4036261/devin-bush) to a knee injury in the third quarter.",
+            "Williams finished 13 of 25 for 222 yards, but the Bears had to sweat out the ending against a Dolphins team that has the worst record in the NFL."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame scoreboard lists Miami at 1-12, and the recap identifies Miami as the team defeated in this game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873111/bears-dolphins",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/mia/miami-dolphins) [Miami Dolphins Dolphins MIA](https://www.espn.com/nfl/team/_/name/mia/miami-dolphins) 1-12 , 0-6 Home 23 1-12 , 0-6 Home Chicago Bears @ Miami Dolphins"
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Kyle McCord](http://www.espn.com/nfl/player/_/id/4433971/kyle-mccord) completed 24 of 44 passes for 315 yards and a touchdown, a 17-yarder to [Caleb Douglas](http://www.espn.com/nfl/player/_/id/4869645/caleb-douglas) for the Dolphins (1-12). Miami came into the game as a 16.5-point underdog \u2014 even a bit bigger at some sportsbooks \u2014 but had the ball with a chance to take the lead in the fourth quarter."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The official individual-statistics table provides passing, rushing, and receiving totals for these players. The recap supplies full names and confirms the principal scoring contributions; the five entries are selected for their production in the game.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "K.Monangai 82 3.9 1 21 13 K.Allen 55 3.7 0 15 12",
+            "C.Williams 20 4.0 0 5 12 J.Wright 21 2.3 1 9 **6**",
+            "S.Ahmed 15 3.8 0 4 4 K.McCord 15 3.8 0 4 10",
+            "K.Raymond 0 0.0 0 1 0 K.Coleman 11 11.0 0 1 11",
+            "C.Bell -5 -5.0 0 1 -5",
+            "31 117 3.8 13 1 Total 30 97 3.2 12 1 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "C.Williams 222 2 25 13 1/12 1 92.4 K.McCord 315 1 44 24 2/7 0 84.9 43 **58**",
+            "44 315 1 24 2/7 0 84.9 13 222 2 25 1/12 1 92.4 Total Total 43 58",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "R.Odunze 63 15.8 0 4 6 G.Dulcich 34 8.5 0 4 5 11 30",
+            "K.Raymond 55 13.8 1 4 7 K.Coleman 70 23.3 0 3 4 43 **30**",
+            "L.Burden 61 30.5 1 2 5 J.Tolbert 66 22.0 0 3 6 38 **58**",
+            "S.Roush 28 28.0 0 1 1 C.Bell 36 12.0 0 3 8 16 28"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Caleb Williams](http://www.espn.com/nfl/player/_/id/4431611/caleb-williams) threw two touchdown passes, including [what became a deflected \u2014 and evidently unintentional \u2014 58-yard heave](https://x.com/NFLPlus/status/2132205357179273278?a=oJNHfOPi7iv1HU6xZEE&s=20) to [Luther Burden III](http://www.espn.com/nfl/player/_/id/4685278/luther-burden) while evading what looked like a certain sack, and the Bears downed the [Miami Dolphins](http://www.espn.com/nfl/team/_/name/mia/miami-dolphins) 29-23 on Sunday to extend their winning streak to eight games.",
+            "\u201cGuys did a great job out there fighting for the ball in the air, made a great play for the team. That's what we talk about; when the ball's in the air, it's yours,\" Williams said. \u201cI was happy and proud of the guys for that \u2014 but other than that, I was trying to get the ball out of bounds.\u201d",
+            "[Kalif Raymond](http://www.espn.com/nfl/player/_/id/2973405/kalif-raymond) had a scoring catch and [Kyle Monangai](http://www.espn.com/nfl/player/_/id/4608686/kyle-monangai) ran for a touchdown for Chicago (11-2), which [lost linebacker](https://apnews.com/article/devin-bush-bears-injury-f64fafc14b319bd41444e87c644c025b) [Devin Bush](http://www.espn.com/nfl/player/_/id/4036261/devin-bush) to a knee injury in the third quarter.",
+            "Williams finished 13 of 25 for 222 yards, but the Bears had to sweat out the ending against a Dolphins team that has the worst record in the NFL.",
+            "\"That was our message going into the game, just give them nothing,\" Bears coach Ben Johnson said. \u201cWe didn't quite get that done today.\u201d",
+            "[Kyle McCord](http://www.espn.com/nfl/player/_/id/4433971/kyle-mccord) completed 24 of 44 passes for 315 yards and a touchdown, a 17-yarder to [Caleb Douglas](http://www.espn.com/nfl/player/_/id/4869645/caleb-douglas) for the Dolphins (1-12). Miami came into the game as a 16.5-point underdog \u2014 even a bit bigger at some sportsbooks \u2014 but had the ball with a chance to take the lead in the fourth quarter."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official gamebook lists the scoring plays with quarter and game clock, yards, and scoring method. The recap identifies the full names for the notable touchdowns and describes the decisive long touchdown and late Miami score.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bears K.Monangai 1 yd. run (kick failed, wr) (10-54, 5:21) 16 3 2 12:30",
+            "Dolphins J.Wright 6 yd. run (D.Carlson kick) (16-68, 8:47) 16 10 2 3:43",
+            "Bears C.Santos 43 yd. Field Goal (7-41, 2:29) 19 10 2 1:14",
+            "Dolphins D.Carlson 52 yd. Field Goal (6-39, 1:14) 19 13 2 0:00",
+            "Bears L.Burden 58 yd. pass from C.Williams (C.Santos kick) (3-57, 1:05) 26 13 3 12:37",
+            "Dolphins C.Douglas 17 yd. pass from K.McCord (D.Carlson kick) (7-51, 3:51) 26 20 3 8:46",
+            "### **National Football League Game Summary**",
+            "Paid Attendance: 65,999 Time: 3:11",
+            "Bears C.Santos 40 yd. Field Goal (7-29, 4:13) 29 20 4 3:20",
+            "Dolphins D.Carlson 26 yd. Field Goal (7-65, 0:53) 29 23 4 1:13"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Caleb Williams](http://www.espn.com/nfl/player/_/id/4431611/caleb-williams) threw two touchdown passes, including [what became a deflected \u2014 and evidently unintentional \u2014 58-yard heave](https://x.com/NFLPlus/status/2132205357179273278?a=oJNHfOPi7iv1HU6xZEE&s=20) to [Luther Burden III](http://www.espn.com/nfl/player/_/id/4685278/luther-burden) while evading what looked like a certain sack, and the Bears downed the [Miami Dolphins](http://www.espn.com/nfl/team/_/name/mia/miami-dolphins) 29-23 on Sunday to extend their winning streak to eight games.",
+            "\u201cGuys did a great job out there fighting for the ball in the air, made a great play for the team. That's what we talk about; when the ball's in the air, it's yours,\" Williams said. \u201cI was happy and proud of the guys for that \u2014 but other than that, I was trying to get the ball out of bounds.\u201d",
+            "[Kalif Raymond](http://www.espn.com/nfl/player/_/id/2973405/kalif-raymond) had a scoring catch and [Kyle Monangai](http://www.espn.com/nfl/player/_/id/4608686/kyle-monangai) ran for a touchdown for Chicago (11-2), which [lost linebacker](https://apnews.com/article/devin-bush-bears-injury-f64fafc14b319bd41444e87c644c025b) [Devin Bush](http://www.espn.com/nfl/player/_/id/4036261/devin-bush) to a knee injury in the third quarter.",
+            "Williams finished 13 of 25 for 222 yards, but the Bears had to sweat out the ending against a Dolphins team that has the worst record in the NFL.",
+            "\"That was our message going into the game, just give them nothing,\" Bears coach Ben Johnson said. \u201cWe didn't quite get that done today.\u201d",
+            "[Kyle McCord](http://www.espn.com/nfl/player/_/id/4433971/kyle-mccord) completed 24 of 44 passes for 315 yards and a touchdown, a 17-yarder to [Caleb Douglas](http://www.espn.com/nfl/player/_/id/4869645/caleb-douglas) for the Dolphins (1-12). Miami came into the game as a 16.5-point underdog \u2014 even a bit bigger at some sportsbooks \u2014 but had the ball with a chance to take the lead in the fourth quarter.",
+            "The 315 yards matched the most by a Dolphins quarterback since [Tua Tagovailoa](http://www.espn.com/nfl/player/_/id/4241479/tua-tagovailoa) had that many in Week 2 of the 2025 season.",
+            "\u201cIt was a game the entire time,\" McCord said. \u201cThere was no doubt we could hang with them.\u201d",
+            "[Jaylen Wright](http://www.espn.com/nfl/player/_/id/4682745/jaylen-wright) had a TD run for the Dolphins, who played without their leading quarterback ( [Malik Willis](http://www.espn.com/nfl/player/_/id/4242512/malik-willis) , out for a fifth straight game), their three leading rushers (no one on the roster had run for more than 50 yards this season entering Sunday) and receptions leader ( [Malik Washington](http://www.espn.com/nfl/player/_/id/4569603/malik-washington) 's 41 remains a Dolphins-best this season).",
+            "And it was closer than probably most fans at the game anticipated \u2014 even with the game in Miami Gardens.",
+            "Chicago fans showed up in droves. The first big cheer of the day was when the Bears \u2014 yes, the visitors \u2014 took the field just before kickoff. The first big boos of the day were when Chicago had a third-down try go awry on the first series and had to settle for a field goal. Fans cheered penalties for illegal contact and intentional grounding, even though both went against Miami.",
+            "\u201cWe just kept fighting and all of a sudden it's a six-point game in the fourth quarter, with a team that potentially could win the Super Bowl, in a home game where our guys could be pouting because it's all Bears fans,\" Dolphins coach Jeff Hafley said. \u201cThink about what that says for this team, how close they are, what they're building, how they love each other, the connection, the toughness.\u201d",
+            "But those Bears fans who made the trip south got a highlight that won't soon be forgotten.",
+            "Williams was about to take a third-down sack for a huge loss in the third quarter, then heaved the ball toward three possible Chicago receivers.",
+            "None of them made the catch. And it became a Bears touchdown anyway.",
+            "Williams \u2014 while Miami safety [Michael Taaffe](http://www.espn.com/nfl/player/_/id/4880346/michael-taaffe) had hands on both of his hips, pulling him down from behind \u2014 threw what turned into the 58-yard TD after Burden appeared to grab a deflected ball out of the hands of Dolphins defensive back [Jaylin Simpson](http://www.espn.com/nfl/player/_/id/4567225/jaylin-simpson) , turned in the opposite direction and ran down the left sideline into the end zone.",
+            "\u201cThat\u2019s the season in a nutshell,\" Dolphins linebacker [Jordyn Brooks](http://www.espn.com/nfl/player/_/id/4043130/jordyn-brooks) said. \"The ball not bouncing our way.\u201d",
+            "That made it 26-13, and a pair of turnovers on downs by Miami in the final minutes helped keep Chicago's winning streak alive. The Dolphins got a field goal late to get within six, then Burden covered up an onside kick to seal the win."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The gamebook reports Chicago\u2019s extra-point conversion total as two made in three attempts, and the scoring entry for the Monangai touchdown notes that the try failed. This supports identifying the Bears kicking unit for the missed extra point.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "2-3 2-2 **EXTRA POINTS Made-Attempts**",
+            "2-3 2-2 Kicking Made-Attempts",
+            "3-3 3-3 **FIELD GOALS Made-Attempts**",
+            "Bears K.Monangai 1 yd. run (kick failed, wr) (10-54, 5:21) 16 3 2 12:30"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap says the Bears\u2019 win extended their streak to eight, gives the 11-2 and 1-12 team records, and describes the deflected 58-yard Williams-to-Burden touchdown and Miami\u2019s late effort to close the gap.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Caleb Williams](http://www.espn.com/nfl/player/_/id/4431611/caleb-williams) threw two touchdown passes, including [what became a deflected \u2014 and evidently unintentional \u2014 58-yard heave](https://x.com/NFLPlus/status/2132205357179273278?a=oJNHfOPi7iv1HU6xZEE&s=20) to [Luther Burden III](http://www.espn.com/nfl/player/_/id/4685278/luther-burden) while evading what looked like a certain sack, and the Bears downed the [Miami Dolphins](http://www.espn.com/nfl/team/_/name/mia/miami-dolphins) 29-23 on Sunday to extend their winning streak to eight games.",
+            "\u201cGuys did a great job out there fighting for the ball in the air, made a great play for the team. That's what we talk about; when the ball's in the air, it's yours,\" Williams said. \u201cI was happy and proud of the guys for that \u2014 but other than that, I was trying to get the ball out of bounds.\u201d",
+            "[Kalif Raymond](http://www.espn.com/nfl/player/_/id/2973405/kalif-raymond) had a scoring catch and [Kyle Monangai](http://www.espn.com/nfl/player/_/id/4608686/kyle-monangai) ran for a touchdown for Chicago (11-2), which [lost linebacker](https://apnews.com/article/devin-bush-bears-injury-f64fafc14b319bd41444e87c644c025b) [Devin Bush](http://www.espn.com/nfl/player/_/id/4036261/devin-bush) to a knee injury in the third quarter.",
+            "Williams finished 13 of 25 for 222 yards, but the Bears had to sweat out the ending against a Dolphins team that has the worst record in the NFL.",
+            "\"That was our message going into the game, just give them nothing,\" Bears coach Ben Johnson said. \u201cWe didn't quite get that done today.\u201d",
+            "[Kyle McCord](http://www.espn.com/nfl/player/_/id/4433971/kyle-mccord) completed 24 of 44 passes for 315 yards and a touchdown, a 17-yarder to [Caleb Douglas](http://www.espn.com/nfl/player/_/id/4869645/caleb-douglas) for the Dolphins (1-12). Miami came into the game as a 16.5-point underdog \u2014 even a bit bigger at some sportsbooks \u2014 but had the ball with a chance to take the lead in the fourth quarter.",
+            "Williams \u2014 while Miami safety [Michael Taaffe](http://www.espn.com/nfl/player/_/id/4880346/michael-taaffe) had hands on both of his hips, pulling him down from behind \u2014 threw what turned into the 58-yard TD after Burden appeared to grab a deflected ball out of the hands of Dolphins defensive back [Jaylin Simpson](http://www.espn.com/nfl/player/_/id/4567225/jaylin-simpson) , turned in the opposite direction and ran down the left sideline into the end zone.",
+            "\u201cThat\u2019s the season in a nutshell,\" Dolphins linebacker [Jordyn Brooks](http://www.espn.com/nfl/player/_/id/4043130/jordyn-brooks) said. \"The ball not bouncing our way.\u201d",
+            "That made it 26-13, and a pair of turnovers on downs by Miami in the final minutes helped keep Chicago's winning streak alive. The Dolphins got a field goal late to get within six, then Burden covered up an onside kick to seal the win."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The official statistics list Williams with 13 completions on 25 attempts, 222 yards, two touchdowns, and one interception; the recap identifies him by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "C.Williams 222 2 25 13 1/12 1 92.4 K.McCord 315 1 44 24 2/7 0 84.9 43 **58**",
+            "44 315 1 24 2/7 0 84.9 13 222 2 25 1/12 1 92.4 Total Total 43 58"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Caleb Williams](http://www.espn.com/nfl/player/_/id/4431611/caleb-williams) threw two touchdown passes, including [what became a deflected \u2014 and evidently unintentional \u2014 58-yard heave](https://x.com/NFLPlus/status/2132205357179273278?a=oJNHfOPi7iv1HU6xZEE&s=20) to [Luther Burden III](http://www.espn.com/nfl/player/_/id/4685278/luther-burden) while evading what looked like a certain sack, and the Bears downed the [Miami Dolphins](http://www.espn.com/nfl/team/_/name/mia/miami-dolphins) 29-23 on Sunday to extend their winning streak to eight games.",
+            "\u201cGuys did a great job out there fighting for the ball in the air, made a great play for the team. That's what we talk about; when the ball's in the air, it's yours,\" Williams said. \u201cI was happy and proud of the guys for that \u2014 but other than that, I was trying to get the ball out of bounds.\u201d",
+            "[Kalif Raymond](http://www.espn.com/nfl/player/_/id/2973405/kalif-raymond) had a scoring catch and [Kyle Monangai](http://www.espn.com/nfl/player/_/id/4608686/kyle-monangai) ran for a touchdown for Chicago (11-2), which [lost linebacker](https://apnews.com/article/devin-bush-bears-injury-f64fafc14b319bd41444e87c644c025b) [Devin Bush](http://www.espn.com/nfl/player/_/id/4036261/devin-bush) to a knee injury in the third quarter.",
+            "Williams finished 13 of 25 for 222 yards, but the Bears had to sweat out the ending against a Dolphins team that has the worst record in the NFL."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The official statistics list McCord with 24 completions on 44 attempts, 315 yards, one touchdown, and no interceptions; the recap confirms his full name and passing output.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "C.Williams 222 2 25 13 1/12 1 92.4 K.McCord 315 1 44 24 2/7 0 84.9 43 **58**",
+            "44 315 1 24 2/7 0 84.9 13 222 2 25 1/12 1 92.4 Total Total 43 58"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Kyle McCord](http://www.espn.com/nfl/player/_/id/4433971/kyle-mccord) completed 24 of 44 passes for 315 yards and a touchdown, a 17-yarder to [Caleb Douglas](http://www.espn.com/nfl/player/_/id/4869645/caleb-douglas) for the Dolphins (1-12). Miami came into the game as a 16.5-point underdog \u2014 even a bit bigger at some sportsbooks \u2014 but had the ball with a chance to take the lead in the fourth quarter."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The official statistics show Monangai with 21 carries for 82 yards and a rushing touchdown; the recap gives his full name and confirms the scoring run.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "K.Monangai 82 3.9 1 21 13 K.Allen 55 3.7 0 15 12",
+            "C.Williams 20 4.0 0 5 12 J.Wright 21 2.3 1 9 **6**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Kalif Raymond](http://www.espn.com/nfl/player/_/id/2973405/kalif-raymond) had a scoring catch and [Kyle Monangai](http://www.espn.com/nfl/player/_/id/4608686/kyle-monangai) ran for a touchdown for Chicago (11-2), which [lost linebacker](https://apnews.com/article/devin-bush-bears-injury-f64fafc14b319bd41444e87c644c025b) [Devin Bush](http://www.espn.com/nfl/player/_/id/4036261/devin-bush) to a knee injury in the third quarter."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The official receiving table lists Burden with two catches for 61 yards and one touchdown, and the recap identifies him as Luther Burden III.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "R.Odunze 63 15.8 0 4 6 G.Dulcich 34 8.5 0 4 5 11 30",
+            "K.Raymond 55 13.8 1 4 7 K.Coleman 70 23.3 0 3 4 43 **30**",
+            "L.Burden 61 30.5 1 2 5 J.Tolbert 66 22.0 0 3 6 38 **58**",
+            "S.Roush 28 28.0 0 1 1 C.Bell 36 12.0 0 3 8 16 28"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Caleb Williams](http://www.espn.com/nfl/player/_/id/4431611/caleb-williams) threw two touchdown passes, including [what became a deflected \u2014 and evidently unintentional \u2014 58-yard heave](https://x.com/NFLPlus/status/2132205357179273278?a=oJNHfOPi7iv1HU6xZEE&s=20) to [Luther Burden III](http://www.espn.com/nfl/player/_/id/4685278/luther-burden) while evading what looked like a certain sack, and the Bears downed the [Miami Dolphins](http://www.espn.com/nfl/team/_/name/mia/miami-dolphins) 29-23 on Sunday to extend their winning streak to eight games."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The official receiving table lists Raymond with four receptions for 55 yards and one touchdown; the recap gives his full name and confirms his scoring catch.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "R.Odunze 63 15.8 0 4 6 G.Dulcich 34 8.5 0 4 5 11 30",
+            "K.Raymond 55 13.8 1 4 7 K.Coleman 70 23.3 0 3 4 43 **30**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Kalif Raymond](http://www.espn.com/nfl/player/_/id/2973405/kalif-raymond) had a scoring catch and [Kyle Monangai](http://www.espn.com/nfl/player/_/id/4608686/kyle-monangai) ran for a touchdown for Chicago (11-2), which [lost linebacker](https://apnews.com/article/devin-bush-bears-injury-f64fafc14b319bd41444e87c644c025b) [Devin Bush](http://www.espn.com/nfl/player/_/id/4036261/devin-bush) to a knee injury in the third quarter."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The official scoring summary records the first-quarter clock and Monangai\u2019s one-yard touchdown run, including the failed extra point; the recap confirms his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bears K.Monangai 1 yd. run (kick failed, wr) (10-54, 5:21) 16 3 2 12:30"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Kalif Raymond](http://www.espn.com/nfl/player/_/id/2973405/kalif-raymond) had a scoring catch and [Kyle Monangai](http://www.espn.com/nfl/player/_/id/4608686/kyle-monangai) ran for a touchdown for Chicago (11-2), which [lost linebacker](https://apnews.com/article/devin-bush-bears-injury-f64fafc14b319bd41444e87c644c025b) [Devin Bush](http://www.espn.com/nfl/player/_/id/4036261/devin-bush) to a knee injury in the third quarter."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records Wright\u2019s six-yard touchdown run in the second quarter at 3:43, and the recap names Jaylen Wright.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Dolphins J.Wright 6 yd. run (D.Carlson kick) (16-68, 8:47) 16 10 2 3:43"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Jaylen Wright](http://www.espn.com/nfl/player/_/id/4682745/jaylen-wright) had a TD run for the Dolphins, who played without their leading quarterback ( [Malik Willis](http://www.espn.com/nfl/player/_/id/4242512/malik-willis) , out for a fifth straight game), their three leading rushers (no one on the roster had run for more than 50 yards this season entering Sunday) and receptions leader ( [Malik Washington](http://www.espn.com/nfl/player/_/id/4569603/malik-washington) 's 41 remains a Dolphins-best this season)."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The official scoring entry records the third-quarter 58-yard touchdown pass, and the recap identifies Williams and Luther Burden III and describes the deflected play.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Bears L.Burden 58 yd. pass from C.Williams (C.Santos kick) (3-57, 1:05) 26 13 3 12:37"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Caleb Williams](http://www.espn.com/nfl/player/_/id/4431611/caleb-williams) threw two touchdown passes, including [what became a deflected \u2014 and evidently unintentional \u2014 58-yard heave](https://x.com/NFLPlus/status/2132205357179273278?a=oJNHfOPi7iv1HU6xZEE&s=20) to [Luther Burden III](http://www.espn.com/nfl/player/_/id/4685278/luther-burden) while evading what looked like a certain sack, and the Bears downed the [Miami Dolphins](http://www.espn.com/nfl/team/_/name/mia/miami-dolphins) 29-23 on Sunday to extend their winning streak to eight games.",
+            "Williams \u2014 while Miami safety [Michael Taaffe](http://www.espn.com/nfl/player/_/id/4880346/michael-taaffe) had hands on both of his hips, pulling him down from behind \u2014 threw what turned into the 58-yard TD after Burden appeared to grab a deflected ball out of the hands of Dolphins defensive back [Jaylin Simpson](http://www.espn.com/nfl/player/_/id/4567225/jaylin-simpson) , turned in the opposite direction and ran down the left sideline into the end zone."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records Miami\u2019s 17-yard touchdown pass in the third quarter at 8:46; the recap identifies the full names Kyle McCord and Caleb Douglas.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Dolphins C.Douglas 17 yd. pass from K.McCord (D.Carlson kick) (7-51, 3:51) 26 20 3 8:46"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873111",
+          "excerpts": [
+            "[Kyle McCord](http://www.espn.com/nfl/player/_/id/4433971/kyle-mccord) completed 24 of 44 passes for 315 yards and a touchdown, a 17-yarder to [Caleb Douglas](http://www.espn.com/nfl/player/_/id/4869645/caleb-douglas) for the Dolphins (1-12). Miami came into the game as a 16.5-point underdog \u2014 even a bit bigger at some sportsbooks \u2014 but had the ball with a chance to take the lead in the fourth quarter."
+          ],
+          "title": "Bears 29-23 Dolphins (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The official scoring summary records D.Carlson\u2019s 26-yard field goal in the fourth quarter at 1:13, cutting the score to 29-23.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "Dolphins D.Carlson 26 yd. Field Goal (7-65, 0:53) 29 23 4 1:13"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The team statistics show Chicago made two of three extra points, while the Monangai scoring entry specifically notes the failed try, supporting the kicking-unit line.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247467/gamecenter/ac2091af-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "2-3 2-2 **EXTRA POINTS Made-Attempts**",
+            "2-3 2-2 Kicking Made-Attempts",
+            "3-3 3-3 **FIELD GOALS Made-Attempts**",
+            "Bears K.Monangai 1 yd. run (kick failed, wr) (10-54, 5:21) 16 3 2 12:30"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "home_record_after",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Who won in Miami? The Bears beat the Dolphins 29-23. Kyle Monangai ran 1 yard for a Bears touchdown. Then Jaylen Wright ran 6 yards for a Miami score. Caleb Williams threw a 58-yard pass that bounced to Luther Burden III for a touchdown! Kyle McCord threw a touchdown to Caleb Douglas, too. Chicago kept its momentum with 8 wins in a row and an 11-2 record.",
+    "big_words": [
+      {
+        "word": "momentum",
+        "definition": "A strong push that helps you keep going.",
+        "example": "Jamal kept his momentum as he baked a second tray of cookies."
+      }
+    ],
+    "opener": "Start with a short question a fan might ask, then answer it.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1197,
+        "output": 206
+      }
+    ]
+  }
+}

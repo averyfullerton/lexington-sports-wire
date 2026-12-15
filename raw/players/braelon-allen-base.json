@@ -1,0 +1,174 @@
+{
+  "run_id": "trun_415f3f698c1f435bba973d8010e275f2",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 56.7,
+  "input": {
+    "player": "Braelon Allen",
+    "team": "New York Jets",
+    "position": "Running Back",
+    "season": 2026
+  },
+  "content": {
+    "college": "Wisconsin",
+    "draft": "2024, round 4, pick 134",
+    "fun_facts": [
+      "Braelon Allen is from Fond du Lac, Wisconsin.",
+      "Braelon Allen graduated from high school early, which helped him get an early start at Wisconsin.",
+      "Braelon Allen was starting for Wisconsin at 17 and became the NFL\u2019s youngest player at age 20.",
+      "Braelon Allen finished his three-year Wisconsin career with 3,494 rushing yards and 35 touchdowns.",
+      "Braelon Allen rushed for more than 1,200 yards in each of his first two college seasons and earned second-team All-Big Ten honors.",
+      "Braelon Allen and Jets teammate Breece Hall were nicknamed the \u201cKiller Bs.\u201d"
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "ESPN identifies Wisconsin as Braelon Allen\u2019s college.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4685247/braelon-allen",
+          "excerpts": [
+            "College [Wisconsin"
+          ],
+          "title": "Braelon Allen Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL\u2019s 2024 Jets draft tracker lists Braelon Allen at pick 134 in round four.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/draft/tracker/2024/teams/new-york-jets",
+          "excerpts": [
+            "RND 4 PICK 34 (134) PLAYER BRAELON ALLEN RB WISCONSIN JR Junior COMP BAL NYJ"
+          ],
+          "title": "New York Jets 2024 Draft Picks | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited ESPN reporting identifies Allen\u2019s Wisconsin hometown, early high-school graduation, early college starting age and youngest-player status, college career production and honors, and the \u201cKiller Bs\u201d nickname shared with Breece Hall.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/39000560/all-big-ten-wisconsin-rb-braelon-allen-declares-nfl-draft",
+          "excerpts": [
+            "The Fond du Lac, Wisconsin, native finishes his Wisconsin career with 3,494 rushing yards and 35 touchdowns",
+            "Allen](https://www.espn.com/college-football/player/_/id/4685247/braelon-allen) , a three-year starter and All-Big Ten performer, is declaring for the 2024 NFL draft. Allen, who made his announcement Tuesday on social media, will not suit up for the Badgers in their upcoming bowl game, a team spokesman confirmed to ESPN. The Fond du Lac, Wisconsin, native finishes his Wisconsin career with 3,494 rushing yards and 35 touchdowns on 597 attempts. ..."
+          ],
+          "title": "All-Big Ten Wisconsin RB Braelon Allen declares for NFL draft - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/41418840/new-york-jets-killer-bs-breece-hall-braelon-allen",
+          "excerpts": [
+            "Because he was able to graduate high school early, he got an early start at Wisconsin."
+          ],
+          "title": "The Killer B's: How the Jets' RB duo is balancing offense - ESPN"
+        },
+        {
+          "url": "http://insider.espn.com/nfl/story/_/id/40860472/new-york-jets-young-running-backs-braelon-allen-breece-hall-isaiah-davis",
+          "excerpts": [
+            "started for Wisconsin at the age of 17 and now was the youngest player in the NFL.",
+            "Hall joked that they're calling themselves the \"Killer Bs.\""
+          ],
+          "title": "Jets confident about youngest running back room in the NFL - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "ESPN describes Braelon Allen as a Fond du Lac, Wisconsin, native.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/39000560/all-big-ten-wisconsin-rb-braelon-allen-declares-nfl-draft",
+          "excerpts": [
+            "The Fond du Lac, Wisconsin, native finishes his Wisconsin career with 3,494 rushing yards and 35 touchdowns"
+          ],
+          "title": "All-Big Ten Wisconsin RB Braelon Allen declares for NFL draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "ESPN says that graduating high school early gave Braelon Allen an early start at Wisconsin.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/41418840/new-york-jets-killer-bs-breece-hall-braelon-allen",
+          "excerpts": [
+            "Because he was able to graduate high school early, he got an early start at Wisconsin."
+          ],
+          "title": "The Killer B's: How the Jets' RB duo is balancing offense - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "ESPN reports that Braelon Allen started for Wisconsin at 17 and, at 20, was the NFL\u2019s youngest player.",
+      "citations": [
+        {
+          "url": "http://insider.espn.com/nfl/story/_/id/40860472/new-york-jets-young-running-backs-braelon-allen-breece-hall-isaiah-davis",
+          "excerpts": [
+            "started for Wisconsin at the age of 17 and now was the youngest player in the NFL."
+          ],
+          "title": "Jets confident about youngest running back room in the NFL - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "ESPN states that Braelon Allen was a three-year starter and completed his Wisconsin career with 3,494 rushing yards and 35 touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/39000560/all-big-ten-wisconsin-rb-braelon-allen-declares-nfl-draft",
+          "excerpts": [
+            "a three-year starter and All-Big Ten performer, is declaring for the 2024 NFL draft. Allen, who made his announcement Tuesday on social media, will not suit up for the Badgers in their upcoming bowl game, a team spokesman confirmed to ESPN. The Fond du Lac, Wisconsin, native finishes his Wisconsin career with 3,494 rushing yards and 35 touchdowns on 597 attempts."
+          ],
+          "title": "All-Big Ten Wisconsin RB Braelon Allen declares for NFL draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "ESPN reports that Braelon Allen exceeded 1,200 rushing yards in each of his first two seasons and earned second-team All-Big Ten honors.",
+      "citations": [],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.5",
+      "reasoning": "ESPN reports that Breece Hall and Braelon Allen jokingly called themselves the \u201cKiller Bs.\u201d",
+      "citations": [
+        {
+          "url": "http://insider.espn.com/nfl/story/_/id/40860472/new-york-jets-young-running-backs-braelon-allen-breece-hall-isaiah-davis",
+          "excerpts": [
+            "Hall joked that they're calling themselves the \"Killer Bs.\""
+          ],
+          "title": "Jets confident about youngest running back room in the NFL - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "fun_facts.5"
+    ],
+    "off_allowlist_citations": []
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "run_id": "trun_1d63cf7e4268416e9b732c43f43d411d",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 97.2,
+  "input": {
+    "player": "Malachi Toney",
+    "team": "Miami Hurricanes",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "hometown": "Plantation, Florida",
+    "high_school": "American Heritage High School",
+    "fun_facts": [
+      "At age 7, Malachi Toney began playing quarterback because his team needed one; as an 8U player, he scored a 40-yard game-winning quarterback-sweep touchdown that sent his team to the playoffs.",
+      "When Malachi Toney arrived at American Heritage in 2022 to play receiver, he had 100 yards in his very first game.",
+      "Malachi Toney practiced catching 200 balls on a Jugs machine every day during lunch.",
+      "Malachi Toney reclassified and left high school one year early to play college football at Miami.",
+      "In the 2026 season opener against Stanford, Malachi Toney caught 12 passes for a school-record 234 yards and tied Miami\u2019s single-game record with three touchdown catches.",
+      "Malachi Toney set Miami\u2019s single-game record with 16 catches against Pitt."
+    ]
+  },
+  "basis": [
+    {
+      "field": "hometown",
+      "reasoning": "ESPN\u2019s recruiting profile explicitly lists Plantation, Florida as Malachi Toney\u2019s hometown. His player biography lists Liberty City as his birthplace, which is a different field; the hometown answer follows the profile\u2019s explicit hometown label.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/256609/malachi-toney",
+          "excerpts": [
+            "# Malachi Toney",
+            "* ",
+            "5-10, 160 | Class of 2025",
+            "* Hometown [Plantation, Fla.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/13/hometown/10806/class/2025)",
+            "* School [American Heritage High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2025/highschool/267)"
+          ],
+          "title": "Malachi Toney Wide Receiver Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The profile for Malachi Toney names American Heritage High School as his school.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/256609/malachi-toney",
+          "excerpts": [
+            "# Malachi Toney",
+            "* ",
+            "5-10, 160 | Class of 2025",
+            "* Hometown [Plantation, Fla.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/13/hometown/10806/class/2025)",
+            "* School [American Heritage High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2025/highschool/267)"
+          ],
+          "title": "Malachi Toney Wide Receiver Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited ESPN reporting describes Malachi Toney\u2019s youth quarterback play, his first receiving game at American Heritage, his lunchtime catching practice, his early departure from high school for Miami, and two Miami receiving records from the 2026 season.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/47336091/malachi-toney-miami-hurricanes-college-football-playoff",
+          "excerpts": [
+            "The Toney legend grew early on, when he started playing quarterback at age 7 because his team needed one. On his 8U team, he scored a game-winning touchdown on a quarterback sweep that went 40 yards to get his team into the playoffs. One of his youth coaches dubbed him \"Baby Jesus,\" and the nickname took off from there -- though the devout Toneys avoid using it themselves.",
+            "Once Toney arrived at American Heritage High in 2022, the plan was for him to play receiver. In his very first game, he had 100 yards.",
+            "Malachi Toney doubled down on the work. Every day during lunch, he would go on the Jugs machine and catch 200 balls. He watched game tape religiously, competing against Smith for most hours watched in a week. Once, he got up to 14 hours and told Smith, \"I'm going to catch you.\" Toney would often call Smith in the middle of the night with questions about coverages, and plays they should run.",
+            "By the time his junior year rolled around, Toney decided to reclassify and leave high school one year early to play in college."
+          ],
+          "title": "Miami's Malachi Toney is ready for prime time - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/49832250/toney-mensah-shatter-miami-records-blowout-stanford",
+          "excerpts": [
+            "Toney, who finished with 12 receptions, broke a school record with 234 receiving yards, surpassing Eddie Brown's mark (220) that was set in 1984, and tied the single-game mark for touchdown catches (3). Only two of his catches, including a 47-yard touchdown, came in the second half."
+          ],
+          "title": "Toney, Mensah shatter Miami records in blowout of Stanford - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50269204/malachi-toney-darian-mensah-star-no-1-miami-routs-pitt",
+          "excerpts": [
+            "Miami quarterback Darian Mensah (right) found receiver Malachi Toney for a school-record 16 receptions in the Hurricanes' 52-23 rout of Pitt on Saturday. Carmen Mandato/Getty Images"
+          ],
+          "title": "Malachi Toney, Darian Mensah star as No. 1 Miami routs Pitt - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The report says Malachi Toney started playing quarterback at age 7 because his team needed one and scored a 40-yard game-winning sweep as an 8U player.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/47336091/malachi-toney-miami-hurricanes-college-football-playoff",
+          "excerpts": [
+            "The Toney legend grew early on, when he started playing quarterback at age 7 because his team needed one. On his 8U team, he scored a game-winning touchdown on a quarterback sweep that went 40 yards to get his team into the playoffs. One of his youth coaches dubbed him \"Baby Jesus,\" and the nickname took off from there -- though the devout Toneys avoid using it themselves."
+          ],
+          "title": "Miami's Malachi Toney is ready for prime time - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The report says Malachi Toney arrived at American Heritage High in 2022 to play receiver and had 100 yards in his first game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/47336091/malachi-toney-miami-hurricanes-college-football-playoff",
+          "excerpts": [
+            "Once Toney arrived at American Heritage High in 2022, the plan was for him to play receiver. In his very first game, he had 100 yards."
+          ],
+          "title": "Miami's Malachi Toney is ready for prime time - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The report says Malachi Toney caught 200 balls on a Jugs machine every day during lunch.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/47336091/malachi-toney-miami-hurricanes-college-football-playoff",
+          "excerpts": [
+            "Malachi Toney doubled down on the work. Every day during lunch, he would go on the Jugs machine and catch 200 balls. He watched game tape religiously, competing against Smith for most hours watched in a week. Once, he got up to 14 hours and told Smith, \"I'm going to catch you.\" Toney would often call Smith in the middle of the night with questions about coverages, and plays they should run."
+          ],
+          "title": "Miami's Malachi Toney is ready for prime time - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The report says Malachi Toney reclassified and left high school a year early to play college football.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/47336091/malachi-toney-miami-hurricanes-college-football-playoff",
+          "excerpts": [
+            "By the time his junior year rolled around, Toney decided to reclassify and leave high school one year early to play in college."
+          ],
+          "title": "Miami's Malachi Toney is ready for prime time - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The report says Malachi Toney made 12 catches for a Miami-record 234 yards against Stanford and tied the single-game touchdown-catch mark with three.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/49832250/toney-mensah-shatter-miami-records-blowout-stanford",
+          "excerpts": [
+            "Toney, who finished with 12 receptions, broke a school record with 234 receiving yards, surpassing Eddie Brown's mark (220) that was set in 1984, and tied the single-game mark for touchdown catches (3). Only two of his catches, including a 47-yard touchdown, came in the second half."
+          ],
+          "title": "Toney, Mensah shatter Miami records in blowout of Stanford - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.5",
+      "reasoning": "The report identifies Malachi Toney\u2019s 16 catches against Pitt as a Miami single-game record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50269204/malachi-toney-darian-mensah-star-no-1-miami-routs-pitt",
+          "excerpts": [
+            "Miami quarterback Darian Mensah (right) found receiver Malachi Toney for a school-record 16 receptions in the Hurricanes' 52-23 rout of Pitt on Saturday. Carmen Mandato/Getty Images"
+          ],
+          "title": "Malachi Toney, Darian Mensah star as No. 1 Miami routs Pitt - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "fun_facts.5",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

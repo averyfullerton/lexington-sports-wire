@@ -1,0 +1,520 @@
+{
+  "run_id": "trun_1714e31eeb204d3283541553317d6b91",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 160.5,
+  "input": {
+    "away_team": "New York Jets",
+    "home_team": "Arizona Cardinals",
+    "game_date": "2026-12-20",
+    "season": 2026,
+    "week": 15
+  },
+  "content": {
+    "game_was_played": false,
+    "away_team": "New York Jets",
+    "home_team": "Arizona Cardinals",
+    "away_record": "4-9",
+    "home_record": "4-9",
+    "players_to_watch": [
+      {
+        "name": "Braelon Allen",
+        "team": "New York Jets",
+        "stat_line": "829 rushing yards on 173 carries, 3 TD"
+      },
+      {
+        "name": "Garrett Wilson",
+        "team": "New York Jets",
+        "stat_line": "812 receiving yards, 62 receptions, 3 TD"
+      },
+      {
+        "name": "Tyler Allgeier",
+        "team": "Arizona Cardinals",
+        "stat_line": "630 rushing yards on 151 carries, 3 TD"
+      },
+      {
+        "name": "Trey McBride",
+        "team": "Arizona Cardinals",
+        "stat_line": "820 receiving yards, 96 receptions, 7 TD"
+      }
+    ],
+    "matchup_notes": [
+      "The Jets lost 24-22 to Denver in Week 14.",
+      "Arizona had a bye in Week 14.",
+      "In Week 13, the Cardinals beat Philadelphia 39-38 after overcoming a 15-point second-half deficit; Kedon Slovis threw for 309 yards and three touchdowns in his first career start."
+    ],
+    "storyline": "This is a meeting of two 4-9 teams. Arizona comes off its Week 14 bye after a dramatic Week 13 comeback win, while the Jets arrive after a 24-22 Week 14 loss."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official Week 15 schedule lists New York at Arizona on December 20, 2026. With the requested local game date still ahead of the stated current date, this is a preview rather than a completed game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+          "excerpts": [
+            "[Jets at Cardinals, Sunday, December 20th, 4:05 PM, FOX](https://www.nfl.com/games/jets-at-cardinals-2026-reg-15)"
+          ],
+          "title": "NFL Week 15 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The matchup center identifies the away side as the New York Jets.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "New York Jets",
+            "NYJ",
+            "JETS",
+            "NEW YORK",
+            "4-9",
+            "4 wins, 9 losses, 0 ties",
+            "Arizona Cardinals",
+            "AZ",
+            "CARDINALS",
+            "ARIZONA"
+          ],
+          "title": "New York Jets at Arizona Cardinals 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The same matchup display identifies the home side as the Arizona Cardinals.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "New York Jets",
+            "NYJ",
+            "JETS",
+            "NEW YORK",
+            "4-9",
+            "4 wins, 9 losses, 0 ties",
+            "Arizona Cardinals",
+            "AZ",
+            "CARDINALS",
+            "ARIZONA"
+          ],
+          "title": "New York Jets at Arizona Cardinals 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record",
+      "reasoning": "The matchup-specific display gives the Jets a 4-9 record before the scheduled game. Older team-page snapshots showed a stale 4-8 figure, so the matchup page\u2019s later record is used alongside its Week 14 result.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "New York Jets",
+            "NYJ",
+            "JETS",
+            "NEW YORK",
+            "4-9",
+            "4 wins, 9 losses, 0 ties",
+            "Arizona Cardinals",
+            "AZ",
+            "CARDINALS",
+            "ARIZONA"
+          ],
+          "title": "New York Jets at Arizona Cardinals 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The matchup-specific display gives the Cardinals a 4-9 record before the scheduled game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "New York Jets",
+            "NYJ",
+            "JETS",
+            "NEW YORK",
+            "4-9",
+            "4 wins, 9 losses, 0 ties",
+            "Arizona Cardinals",
+            "AZ",
+            "CARDINALS",
+            "ARIZONA"
+          ],
+          "title": "New York Jets at Arizona Cardinals 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The NFL matchup center lists current season leader stats for the selected Jets and Cardinals players. Their player profiles establish full names and team affiliations; current NFL player-stat listings corroborate the updated Jets rushing and receiving totals.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15",
+          "excerpts": [
+            "## TEAM LEADERS",
+            "PASSING",
+            "[E. Smith 2816 YDS 66%CMP 17TD 3INT](https://www.nfl.com/players/geno-smith/stats)",
+            "[K. Slovis 407 YDS 73.5%CMP 4TD 2INT](https://www.nfl.com/players/kedon-slovis/stats)",
+            "RUSHING",
+            "[B. Allen 829 YDS 173ATT 3TD 4.8AVG](https://www.nfl.com/players/braelon-allen/stats)",
+            "[T. Allgeier 630 YDS 151ATT 3TD 4.2AVG](https://www.nfl.com/players/tyler-allgeier/stats)",
+            "RECEIVING",
+            "[G. Wilson 812 YDS 62REC 3TD 13.1AVG](https://www.nfl.com/players/garrett-wilson/stats)",
+            "[T. McBride 820 YDS 96REC 7TD 8.5AVG](https://www.nfl.com/players/trey-mcbride/stats)"
+          ],
+          "title": "New York Jets at Arizona Cardinals 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/braelon-allen/stats",
+          "excerpts": [
+            "# Braelon Allen Stats Summary | NFL.com",
+            "# Braelon Allen",
+            "RB",
+            "[New York Jets](https://www.nfl.com/teams/new-york-jets/)"
+          ],
+          "title": "Braelon Allen Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/garrett-wilson/stats",
+          "excerpts": [
+            "# Garrett Wilson Stats Summary | NFL.com",
+            "# Garrett Wilson",
+            "WR \u2022 \\#5",
+            "[New York Jets](https://www.nfl.com/teams/new-york-jets/)"
+          ],
+          "title": "Garrett Wilson Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/tyler-allgeier/stats",
+          "excerpts": [
+            "# Tyler Allgeier Stats Summary | NFL.com",
+            "# Tyler Allgeier",
+            "RB \u2022 \\#22",
+            "[Arizona Cardinals](https://www.nfl.com/teams/arizona-cardinals/)"
+          ],
+          "title": "Tyler Allgeier Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/trey-mcbride/stats",
+          "excerpts": [
+            "# Trey McBride Stats Summary | NFL.com",
+            "# Trey McBride",
+            "TE \u2022 \\#85",
+            "[Arizona Cardinals](https://www.nfl.com/teams/arizona-cardinals/)"
+          ],
+          "title": "Trey McBride Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/stats/player-stats/category/rushing/2026/REG/all/rushingattempts/desc",
+          "excerpts": [
+            "|[Braelon Allen](https://www.nfl.com/players/braelon-allen/) |829 |173 |3 |4 |0 |27 |48 |27\\.8 |2 |"
+          ],
+          "title": "2026 NFL rushing stats - Players | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/garrett-wilson/stats/splits",
+          "excerpts": [
+            "|Sundays |12 |62 |812 |13\\.1 |38 |3 |40 |64\\.5 |12 |0 |"
+          ],
+          "title": "Garrett Wilson Splits Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The NFL matchup center records New York\u2019s Week 14 loss to Denver; the Cardinals schedule marks Week 14 as a bye; and NFL coverage of Week 13 reports Arizona\u2019s 39-38 comeback win and Slovis\u2019s first-start passing line.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15",
+          "excerpts": [
+            "## Standings",
+            "AFC EAST NFC WEST",
+            "TEAM",
+            "W Wins L Losses T Ties",
+            "PCT Win Percentage",
+            "[BILLS BUF BILLS BILLS 11 11 wins 2 2 losses 0 0 ties 0.846 0.846 win percentage](https://www.nfl.com/teams/buffalo-bills) [PATRIOTS NE PATRIOTS PATRIOTS 7 7 wins 6 6 losses 0 0 ties 0.538 0.538 win percentage](https://www.nfl.com/teams/new-england-patriots) [JETS NYJ JETS JETS 4 4 wins 9 9 losses 0 0 ties 0.308 0.308 win percentage](https://www.nfl.com/teams/new-york-jets) [DOLPHINS MIA DOLPHINS DOLPHINS 1 1 wins 12 12 losses 0 0 ties 0.077 0.077 win percentage](https://www.nfl.com/teams/miami-dolphins)",
+            "[See All](https://www.nfl.com/standings)",
+            "## Recent Games",
+            "JETS CARDINALS",
+            "[Week 14 Wk 14 vs versus Denver Broncos Logo BRONCOS L Loss 24-22 24 to 22 points Watch Replay Replay Button](https://www.nfl.com/games/broncos-at-jets-2026-reg-14?active-tab=watch)",
+            "Week 13",
+            "Wk 13",
+            "BYE",
+            "Bye Week",
+            "[Week 12 Wk 12 @ at Miami Dolphins Logo DOLPHINS W Win 23-12 23 to 12 points Watch Replay Replay Button](https://www.nfl.com/games/jets-at-dolphins-2026-reg-12?active-tab=watch) [Week 11 Wk 11 @ at Los Angeles Chargers Logo CHARGERS W Win 27-24 27 to 24 points Watch Replay Replay Button](https://www.nfl.com/games/jets-at-chargers-2026-reg-11?active-tab=watch) [Week 10 Wk 10 vs versus Buffalo Bills Logo BILLS L Loss 31-12 31 to 12 points Watch Replay Replay Button](https://www.nfl.com/games/bills-at-jets-2026-reg-10?active-tab=watch)",
+            "[See full schedule](https://www.nfl.com/schedules/2026/by-team/new-york-jets)",
+            "## Previous Matchup"
+          ],
+          "title": "New York Jets at Arizona Cardinals 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/arizona-cardinals",
+          "excerpts": [
+            "Week 14 CURRENT WEEK CARDINALS' BYE WEEK Week 15 [Jets at Cardinals, Sunday, December 20th, 4:05 PM, FOX](https://www.nfl.com/games/jets-at-cardinals-2026-reg-15)"
+          ],
+          "title": "NFL 2026 Arizona Cardinals Schedule | NFL.com"
+        },
+        {
+          "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/seven-from-sunday/Week%2013%20-%20Seven%20From%20Sunday.pdf",
+          "excerpts": [
+            "Arizona overcame a 15-point second-half deficit to defeat Philadelphia, 39-38, as quarterback **Kedon Slovis** passed for 309 yards and three touchdowns with a 137.2 rating in his first career start. The Cardinals are the first team to overcome a deficit of 15-or-more points in the second half to win in a quarterback\u2019s first career since the New York Giants on Sept. 22, 2019 ( **Daniel Jones** ). **Slovis** connected with rookie wide receiver **Reggie Virgil** for a 91-yard touchdown pass in the fourth"
+          ],
+          "title": "Seven From Sunday \u2013 Week 13"
+        },
+        {
+          "url": "http://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+          "excerpts": [
+            "Arizona Cardinals 39, Philadelphia Eagles 38 Denver Broncos 41, Miami Dolphins 10 Minnesota Vikings 30, Carolina Panthers 17 New England Patriots 26, Buffalo Bills 24 **Sunday Night** ... [Philadelphia Eagles 4-8](http://www.nfl.com/teams/philadelphia-eagles) SCORE 39 [Arizona Cardinals 4-9](http://www.nfl.com/teams/arizona-cardinals) ... **Cardinals storm back to down Eagles.** The Cardinals needed everything to go their way in the fourth quarter to pull off a come-from-behind victory Sunday. That's exactly what happened. Trailing by 11 points with 11 minutes remaining in regulation, Arizona started to chip away at an Eagles team that suddenly ran out of gas. [Kedon Slovis](http://www.nfl.com/players/kedon-slovis) \\-- making his first NFL start and first start in a game since Oct. ... He completed 17 of 23 pass attempts for 309 yards, three touchdowns, one INT and a 137.2 passer rating."
+          ],
+          "title": "2026 NFL season, Week 13: What We Learned from Sunday's games | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The matchup center shows both teams at 4-9. The cited schedule and recent-result evidence establishes Arizona\u2019s bye and prior comeback win, as well as New York\u2019s 24-22 Week 14 loss, which explains the immediate season context without making a prediction.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15",
+          "excerpts": [
+            "Skip to main content",
+            "New York Jets",
+            "NYJ",
+            "JETS",
+            "NEW YORK",
+            "4-9",
+            "4 wins, 9 losses, 0 ties",
+            "Arizona Cardinals",
+            "AZ",
+            "CARDINALS",
+            "ARIZONA",
+            "## Standings",
+            "AFC EAST NFC WEST",
+            "TEAM",
+            "W Wins L Losses T Ties",
+            "PCT Win Percentage",
+            "[BILLS BUF BILLS BILLS 11 11 wins 2 2 losses 0 0 ties 0.846 0.846 win percentage](https://www.nfl.com/teams/buffalo-bills) [PATRIOTS NE PATRIOTS PATRIOTS 7 7 wins 6 6 losses 0 0 ties 0.538 0.538 win percentage](https://www.nfl.com/teams/new-england-patriots) [JETS NYJ JETS JETS 4 4 wins 9 9 losses 0 0 ties 0.308 0.308 win percentage](https://www.nfl.com/teams/new-york-jets) [DOLPHINS MIA DOLPHINS DOLPHINS 1 1 wins 12 12 losses 0 0 ties 0.077 0.077 win percentage](https://www.nfl.com/teams/miami-dolphins)",
+            "[See All](https://www.nfl.com/standings)",
+            "## Recent Games",
+            "JETS CARDINALS",
+            "[Week 14 Wk 14 vs versus Denver Broncos Logo BRONCOS L Loss 24-22 24 to 22 points Watch Replay Replay Button](https://www.nfl.com/games/broncos-at-jets-2026-reg-14?active-tab=watch)",
+            "Week 13",
+            "Wk 13",
+            "BYE",
+            "Bye Week",
+            "[Week 12 Wk 12 @ at Miami Dolphins Logo DOLPHINS W Win 23-12 23 to 12 points Watch Replay Replay Button](https://www.nfl.com/games/jets-at-dolphins-2026-reg-12?active-tab=watch) [Week 11 Wk 11 @ at Los Angeles Chargers Logo CHARGERS W Win 27-24 27 to 24 points Watch Replay Replay Button](https://www.nfl.com/games/jets-at-chargers-2026-reg-11?active-tab=watch) [Week 10 Wk 10 vs versus Buffalo Bills Logo BILLS L Loss 31-12 31 to 12 points Watch Replay Replay Button](https://www.nfl.com/games/bills-at-jets-2026-reg-10?active-tab=watch)",
+            "[See full schedule](https://www.nfl.com/schedules/2026/by-team/new-york-jets)",
+            "## Previous Matchup"
+          ],
+          "title": "New York Jets at Arizona Cardinals 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/arizona-cardinals",
+          "excerpts": [
+            "Week 14 CURRENT WEEK CARDINALS' BYE WEEK Week 15 [Jets at Cardinals, Sunday, December 20th, 4:05 PM, FOX](https://www.nfl.com/games/jets-at-cardinals-2026-reg-15)"
+          ],
+          "title": "NFL 2026 Arizona Cardinals Schedule | NFL.com"
+        },
+        {
+          "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/seven-from-sunday/Week%2013%20-%20Seven%20From%20Sunday.pdf",
+          "excerpts": [
+            "Arizona overcame a 15-point second-half deficit to defeat Philadelphia, 39-38, as quarterback **Kedon Slovis** passed for 309 yards and three touchdowns with a 137.2 rating in his first career start. The Cardinals are the first team to overcome a deficit of 15-or-more points in the second half to win in a quarterback\u2019s first career since the New York Giants on Sept. 22, 2019 ( **Daniel Jones** ). **Slovis** connected with rookie wide receiver **Reggie Virgil** for a 91-yard touchdown pass in the fourth"
+          ],
+          "title": "Seven From Sunday \u2013 Week 13"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The NFL matchup center lists the Jets rushing leader at 829 yards on 173 carries with three touchdowns; the NFL rushing table independently shows the same current total, and the player profile supplies his full name and team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15",
+          "excerpts": [
+            "## TEAM LEADERS",
+            "PASSING",
+            "[E. Smith 2816 YDS 66%CMP 17TD 3INT](https://www.nfl.com/players/geno-smith/stats)",
+            "[K. Slovis 407 YDS 73.5%CMP 4TD 2INT](https://www.nfl.com/players/kedon-slovis/stats)",
+            "RUSHING",
+            "[B. Allen 829 YDS 173ATT 3TD 4.8AVG](https://www.nfl.com/players/braelon-allen/stats)",
+            "[T. Allgeier 630 YDS 151ATT 3TD 4.2AVG](https://www.nfl.com/players/tyler-allgeier/stats)",
+            "RECEIVING",
+            "[G. Wilson 812 YDS 62REC 3TD 13.1AVG](https://www.nfl.com/players/garrett-wilson/stats)",
+            "[T. McBride 820 YDS 96REC 7TD 8.5AVG](https://www.nfl.com/players/trey-mcbride/stats)"
+          ],
+          "title": "New York Jets at Arizona Cardinals 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/braelon-allen/stats",
+          "excerpts": [
+            "# Braelon Allen Stats Summary | NFL.com",
+            "# Braelon Allen",
+            "RB",
+            "[New York Jets](https://www.nfl.com/teams/new-york-jets/)"
+          ],
+          "title": "Braelon Allen Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/stats/player-stats/category/rushing/2026/REG/all/rushingattempts/desc",
+          "excerpts": [
+            "|[Braelon Allen](https://www.nfl.com/players/braelon-allen/) |829 |173 |3 |4 |0 |27 |48 |27\\.8 |2 |"
+          ],
+          "title": "2026 NFL rushing stats - Players | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The NFL matchup center lists 812 receiving yards, 62 receptions, and three touchdowns; Garrett Wilson\u2019s current NFL season split shows the same totals and identifies the Jets receiver by full name.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15",
+          "excerpts": [
+            "## TEAM LEADERS",
+            "PASSING",
+            "[E. Smith 2816 YDS 66%CMP 17TD 3INT](https://www.nfl.com/players/geno-smith/stats)",
+            "[K. Slovis 407 YDS 73.5%CMP 4TD 2INT](https://www.nfl.com/players/kedon-slovis/stats)",
+            "RUSHING",
+            "[B. Allen 829 YDS 173ATT 3TD 4.8AVG](https://www.nfl.com/players/braelon-allen/stats)",
+            "[T. Allgeier 630 YDS 151ATT 3TD 4.2AVG](https://www.nfl.com/players/tyler-allgeier/stats)",
+            "RECEIVING",
+            "[G. Wilson 812 YDS 62REC 3TD 13.1AVG](https://www.nfl.com/players/garrett-wilson/stats)",
+            "[T. McBride 820 YDS 96REC 7TD 8.5AVG](https://www.nfl.com/players/trey-mcbride/stats)"
+          ],
+          "title": "New York Jets at Arizona Cardinals 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/garrett-wilson/stats",
+          "excerpts": [
+            "# Garrett Wilson Stats Summary | NFL.com",
+            "# Garrett Wilson",
+            "WR \u2022 \\#5",
+            "[New York Jets](https://www.nfl.com/teams/new-york-jets/)"
+          ],
+          "title": "Garrett Wilson Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/garrett-wilson/stats/splits",
+          "excerpts": [
+            "|Sundays |12 |62 |812 |13\\.1 |38 |3 |40 |64\\.5 |12 |0 |"
+          ],
+          "title": "Garrett Wilson Splits Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "The NFL matchup center lists Tyler Allgeier as Arizona\u2019s rushing leader with 630 yards on 151 carries and three touchdowns, while his NFL player profile confirms his full name and Cardinals affiliation.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15",
+          "excerpts": [
+            "## TEAM LEADERS",
+            "PASSING",
+            "[E. Smith 2816 YDS 66%CMP 17TD 3INT](https://www.nfl.com/players/geno-smith/stats)",
+            "[K. Slovis 407 YDS 73.5%CMP 4TD 2INT](https://www.nfl.com/players/kedon-slovis/stats)",
+            "RUSHING",
+            "[B. Allen 829 YDS 173ATT 3TD 4.8AVG](https://www.nfl.com/players/braelon-allen/stats)",
+            "[T. Allgeier 630 YDS 151ATT 3TD 4.2AVG](https://www.nfl.com/players/tyler-allgeier/stats)",
+            "RECEIVING",
+            "[G. Wilson 812 YDS 62REC 3TD 13.1AVG](https://www.nfl.com/players/garrett-wilson/stats)",
+            "[T. McBride 820 YDS 96REC 7TD 8.5AVG](https://www.nfl.com/players/trey-mcbride/stats)"
+          ],
+          "title": "New York Jets at Arizona Cardinals 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/tyler-allgeier/stats",
+          "excerpts": [
+            "# Tyler Allgeier Stats Summary | NFL.com",
+            "# Tyler Allgeier",
+            "RB \u2022 \\#22",
+            "[Arizona Cardinals](https://www.nfl.com/teams/arizona-cardinals/)"
+          ],
+          "title": "Tyler Allgeier Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.3",
+      "reasoning": "The NFL matchup center lists Trey McBride as Arizona\u2019s receiving leader with 820 yards, 96 receptions, and seven touchdowns; his NFL profile confirms his full name and Cardinals affiliation.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/jets-at-cardinals-2026-reg-15",
+          "excerpts": [
+            "## TEAM LEADERS",
+            "PASSING",
+            "[E. Smith 2816 YDS 66%CMP 17TD 3INT](https://www.nfl.com/players/geno-smith/stats)",
+            "[K. Slovis 407 YDS 73.5%CMP 4TD 2INT](https://www.nfl.com/players/kedon-slovis/stats)",
+            "RUSHING",
+            "[B. Allen 829 YDS 173ATT 3TD 4.8AVG](https://www.nfl.com/players/braelon-allen/stats)",
+            "[T. Allgeier 630 YDS 151ATT 3TD 4.2AVG](https://www.nfl.com/players/tyler-allgeier/stats)",
+            "RECEIVING",
+            "[G. Wilson 812 YDS 62REC 3TD 13.1AVG](https://www.nfl.com/players/garrett-wilson/stats)",
+            "[T. McBride 820 YDS 96REC 7TD 8.5AVG](https://www.nfl.com/players/trey-mcbride/stats)"
+          ],
+          "title": "New York Jets at Arizona Cardinals 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/trey-mcbride/stats",
+          "excerpts": [
+            "# Trey McBride Stats Summary | NFL.com",
+            "# Trey McBride",
+            "TE \u2022 \\#85",
+            "[Arizona Cardinals](https://www.nfl.com/teams/arizona-cardinals/)"
+          ],
+          "title": "Trey McBride Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record",
+      "home_record",
+      "players_to_watch",
+      "players_to_watch.0",
+      "players_to_watch.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "In Arizona on Sunday, Dec 20, the Cardinals host the New York Jets. Both teams are 4-9. Arizona is back after a week off and a close win! Jets back Braelon Allen has 829 rushing yards and 3 TDs this season. Cardinals tight end Trey McBride has 820 receiving yards and 7 TDs. Can the Jets slow down this dynamic pass catcher?",
+    "big_words": [
+      {
+        "word": "dynamic",
+        "definition": "Full of energy and action.",
+        "example": "Marcus made a dynamic volcano for his science project, with red foam bubbling out."
+      }
+    ],
+    "opener": "Start by setting the scene: where the game is and when.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1111,
+        "output": 130
+      }
+    ]
+  }
+}

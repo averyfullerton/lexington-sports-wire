@@ -1,0 +1,777 @@
+{
+  "run_id": "trun_1714e31eeb204d32a6940040fab17f6a",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 104.9,
+  "input": {
+    "away_team": "Dallas Cowboys",
+    "home_team": "Los Angeles Rams",
+    "game_date": "2026-12-20",
+    "season": 2026,
+    "week": 15
+  },
+  "content": {
+    "game_was_played": false,
+    "away_team": "Dallas Cowboys",
+    "home_team": "Los Angeles Rams",
+    "away_record": "5-8",
+    "home_record": "7-6",
+    "players_to_watch": [
+      {
+        "name": "Dak Prescott",
+        "team": "Dallas Cowboys",
+        "stat_line": "3,533 passing yards, 28 TD, 9 INT"
+      },
+      {
+        "name": "CeeDee Lamb",
+        "team": "Dallas Cowboys",
+        "stat_line": "1,341 receiving yards, 100 receptions, 10 TD"
+      }
+    ],
+    "matchup_notes": [
+      "Dallas lost 36-10 at Seattle on Dec. 7, then had a Week 14 bye.",
+      "The Rams lost 27-12 at San Francisco on Dec. 13; the 49ers clinched the NFC West with that win.",
+      "At 7-6, the Rams trail the 8-5 Seahawks by one game in the NFC West.",
+      "Dallas entered at 5-8 and was third in the NFC East."
+    ],
+    "storyline": "The 7-6 Rams are one game behind Seattle in the NFC West, while the 5-8 Cowboys are third in the NFC East, giving the Week 15 meeting late-season standings significance."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The NFL schedule lists this Week 15 game for December 20, 2026. Since the current date is December 15, the scheduled game has not yet been played.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/los-angeles-rams",
+          "excerpts": [
+            "### Week 13",
+            "* [Chiefs 17, Rams 10, FINAL, Thursday, December 3rd](https://www.nfl.com/games/chiefs-at-rams-2026-reg-13)",
+            "  Final",
+            "  Kansas City Chiefs Team Logo CHIEFS 9-3",
+            "  Hidden Score",
+            "  Los Angeles Rams Team Logo RAMS 7-5",
+            "* * *",
+            "  [Watch Replay](https://www.nfl.com/games/chiefs-at-rams-2026-reg-13)",
+            "### Week 14",
+            "CURRENT WEEK",
+            "* [Rams at 49ers, Sunday, December 13th, 4:25 PM, FOX](https://www.nfl.com/games/rams-at-49ers-2026-reg-14)",
+            "  LOCAL",
+            "  Los Angeles Rams Team Logo RAMS",
+            "  San Francisco 49ers Team Logo 49ERS",
+            "  [Tickets](https://www.ticketmaster.com/event/1C006463D0A04500?wt.mc_id=NFL_LEAGUE_SCHED_PG_SF_LINK4&utm_source=NFL.com&utm_medium=client&utm_campaign=NFL_LEAGUE&utm_content=SCHED_PG_SF_LINK4&campaign=sf-ti-iw-sp-2072729) [Hotel](https://www.marriott.com/search/findHotels.mi?pageType=advanced&showMore=true&destinationAddress.location=Levis+Stadium&cid=PMO_GLB0003VDI_GLE00095QU_GLF000HKFP&deviceType=desktop-web&view=list#/1/)",
+            "### Week 15",
+            "* [Cowboys at Rams, Sunday, December 20th, 4:25 PM, CBS](https://www.nfl.com/games/cowboys-at-rams-2026-reg-15)",
+            "  Dallas Cowboys Team Logo COWBOYS",
+            "  [Tickets](https://www.ticketmaster.com/event/0A006465881D450A?wt.mc_id=NFL_LEAGUE_SCHED_PG_LAR_LINK7&utm_source=NFL.com&utm_medium=client&utm_campaign=NFL_LEAGUE&utm_content=SCHED_PG_LAR_LINK7&campaign=la-ti-iw-sp-2072642) [Hotel](https://www.marriott.com/search/findHotels.mi?pageType=advanced&showMore=true&destinationAddress.location=SoFi+Stadium&cid=PMO_GLB0003VDI_GLE00095QM_GLF000HKF9&deviceType=desktop-web&view=list#/1/)",
+            "### Week 16"
+          ],
+          "title": "NFL 2026 Los Angeles Rams Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The schedule explicitly lists the matchup as Cowboys at Rams, identifying Dallas as the away team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/los-angeles-rams",
+          "excerpts": [
+            "### Week 13",
+            "* [Chiefs 17, Rams 10, FINAL, Thursday, December 3rd](https://www.nfl.com/games/chiefs-at-rams-2026-reg-13)",
+            "  Final",
+            "  Kansas City Chiefs Team Logo CHIEFS 9-3",
+            "  Hidden Score",
+            "  Los Angeles Rams Team Logo RAMS 7-5",
+            "* * *",
+            "  [Watch Replay](https://www.nfl.com/games/chiefs-at-rams-2026-reg-13)",
+            "### Week 14",
+            "CURRENT WEEK",
+            "* [Rams at 49ers, Sunday, December 13th, 4:25 PM, FOX](https://www.nfl.com/games/rams-at-49ers-2026-reg-14)",
+            "  LOCAL",
+            "  Los Angeles Rams Team Logo RAMS",
+            "  San Francisco 49ers Team Logo 49ERS",
+            "  [Tickets](https://www.ticketmaster.com/event/1C006463D0A04500?wt.mc_id=NFL_LEAGUE_SCHED_PG_SF_LINK4&utm_source=NFL.com&utm_medium=client&utm_campaign=NFL_LEAGUE&utm_content=SCHED_PG_SF_LINK4&campaign=sf-ti-iw-sp-2072729) [Hotel](https://www.marriott.com/search/findHotels.mi?pageType=advanced&showMore=true&destinationAddress.location=Levis+Stadium&cid=PMO_GLB0003VDI_GLE00095QU_GLF000HKFP&deviceType=desktop-web&view=list#/1/)",
+            "### Week 15",
+            "* [Cowboys at Rams, Sunday, December 20th, 4:25 PM, CBS](https://www.nfl.com/games/cowboys-at-rams-2026-reg-15)",
+            "  Dallas Cowboys Team Logo COWBOYS",
+            "  [Tickets](https://www.ticketmaster.com/event/0A006465881D450A?wt.mc_id=NFL_LEAGUE_SCHED_PG_LAR_LINK7&utm_source=NFL.com&utm_medium=client&utm_campaign=NFL_LEAGUE&utm_content=SCHED_PG_LAR_LINK7&campaign=la-ti-iw-sp-2072642) [Hotel](https://www.marriott.com/search/findHotels.mi?pageType=advanced&showMore=true&destinationAddress.location=SoFi+Stadium&cid=PMO_GLB0003VDI_GLE00095QM_GLF000HKF9&deviceType=desktop-web&view=list#/1/)",
+            "### Week 16"
+          ],
+          "title": "NFL 2026 Los Angeles Rams Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The schedule explicitly lists the matchup as Cowboys at Rams, identifying Los Angeles as the home team.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/los-angeles-rams",
+          "excerpts": [
+            "### Week 13",
+            "* [Chiefs 17, Rams 10, FINAL, Thursday, December 3rd](https://www.nfl.com/games/chiefs-at-rams-2026-reg-13)",
+            "  Final",
+            "  Kansas City Chiefs Team Logo CHIEFS 9-3",
+            "  Hidden Score",
+            "  Los Angeles Rams Team Logo RAMS 7-5",
+            "* * *",
+            "  [Watch Replay](https://www.nfl.com/games/chiefs-at-rams-2026-reg-13)",
+            "### Week 14",
+            "CURRENT WEEK",
+            "* [Rams at 49ers, Sunday, December 13th, 4:25 PM, FOX](https://www.nfl.com/games/rams-at-49ers-2026-reg-14)",
+            "  LOCAL",
+            "  Los Angeles Rams Team Logo RAMS",
+            "  San Francisco 49ers Team Logo 49ERS",
+            "  [Tickets](https://www.ticketmaster.com/event/1C006463D0A04500?wt.mc_id=NFL_LEAGUE_SCHED_PG_SF_LINK4&utm_source=NFL.com&utm_medium=client&utm_campaign=NFL_LEAGUE&utm_content=SCHED_PG_SF_LINK4&campaign=sf-ti-iw-sp-2072729) [Hotel](https://www.marriott.com/search/findHotels.mi?pageType=advanced&showMore=true&destinationAddress.location=Levis+Stadium&cid=PMO_GLB0003VDI_GLE00095QU_GLF000HKFP&deviceType=desktop-web&view=list#/1/)",
+            "### Week 15",
+            "* [Cowboys at Rams, Sunday, December 20th, 4:25 PM, CBS](https://www.nfl.com/games/cowboys-at-rams-2026-reg-15)",
+            "  Dallas Cowboys Team Logo COWBOYS",
+            "  [Tickets](https://www.ticketmaster.com/event/0A006465881D450A?wt.mc_id=NFL_LEAGUE_SCHED_PG_LAR_LINK7&utm_source=NFL.com&utm_medium=client&utm_campaign=NFL_LEAGUE&utm_content=SCHED_PG_LAR_LINK7&campaign=la-ti-iw-sp-2072642) [Hotel](https://www.marriott.com/search/findHotels.mi?pageType=advanced&showMore=true&destinationAddress.location=SoFi+Stadium&cid=PMO_GLB0003VDI_GLE00095QM_GLF000HKF9&deviceType=desktop-web&view=list#/1/)",
+            "### Week 16"
+          ],
+          "title": "NFL 2026 Los Angeles Rams Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record",
+      "reasoning": "The NFL game-center listing names the Dallas Cowboys and shows a 5-8 record, or five wins and eight losses, before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/cowboys-at-rams-2026-reg-15",
+          "excerpts": [
+            "Dallas Cowboys",
+            "DAL",
+            "COWBOYS",
+            "DALLAS",
+            "5-8",
+            "5 wins, 8 losses, 0 ties",
+            "Los Angeles Rams",
+            "LAR",
+            "RAMS",
+            "LOS ANGELES",
+            "7-6",
+            "7 wins, 6 losses, 0 ties"
+          ],
+          "title": "Dallas Cowboys at Los Angeles Rams 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The NFL game-center listing names the Los Angeles Rams and shows a 7-6 record, or seven wins and six losses, before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/cowboys-at-rams-2026-reg-15",
+          "excerpts": [
+            "Dallas Cowboys",
+            "DAL",
+            "COWBOYS",
+            "DALLAS",
+            "5-8",
+            "5 wins, 8 losses, 0 ties",
+            "Los Angeles Rams",
+            "LAR",
+            "RAMS",
+            "LOS ANGELES",
+            "7-6",
+            "7 wins, 6 losses, 0 ties"
+          ],
+          "title": "Dallas Cowboys at Los Angeles Rams 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "NFL player-stat pages identify the players, their teams, and their 2026 season totals: Prescott and Lamb for Dallas, and Nacua for Los Angeles.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/dak-prescott/stats",
+          "excerpts": [
+            "# Dak Prescott Stats Summary | NFL.com",
+            "# Dak Prescott",
+            "QB \u2022 \\#4",
+            "[Dallas Cowboys](https://www.nfl.com/teams/dallas-cowboys/)",
+            "### active",
+            "* [Info](https://www.nfl.com/players/dak-prescott/)",
+            "* [Stats](https://www.nfl.com/players/dak-prescott/stats)",
+            "Advertising",
+            "* [Summary](https://www.nfl.com/players/dak-prescott/stats/)",
+            "* [Career](https://www.nfl.com/players/dak-prescott/stats/career)",
+            "* [Logs](https://www.nfl.com/players/dak-prescott/stats/logs/)",
+            "* [Splits](https://www.nfl.com/players/dak-prescott/stats/splits/)",
+            "* [Situational](https://www.nfl.com/players/dak-prescott/stats/situational/)",
+            "## Recent Games",
+            "|WK |OPP |RESULT |COMP |ATT |YDS |AVG |TD |INT |SCK |SCKY |RATE |ATT |YDS |AVG |TD |FUM |LOST |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|1 |@Giants |L 20 - 28 |22 |34 |175 |5.2 |2 |1 |0 |0 |84.8 |2 |14 |7 |0 | | |",
+            "|2 |Commanders |W 37 - 20 |26 |31 |279 |9 |4 |0 |2 |13 |143.8 |4 |26 |6.5 |0 | | |",
+            "|3 |Ravens |L 31 - 34 |25 |40 |276 |6.9 |1 |0 |1 |9 |91.2 |4 |19 |4.8 |0 | | |",
+            "|4 |@Texans |W 34 - 30 |32 |45 |335 |7.4 |1 |0 |3 |11 |99.8 |2 |7 |3.5 |0 | | |",
+            "|5 |Buccaneers |L 16 - 24 |24 |42 |316 |7.5 |1 |2 |0 |0 |69.2 | | | | | | |",
+            "|6 |@Packers |L 13 - 23 |34 |54 |258 |4.8 |1 |2 |1 |3 |65.2 |2 |7 |3.5 |0 | | |",
+            "|7 |@Eagles |W 38 - 21 |15 |27 |212 |7.8 |3 |0 |0 |0 |118.1 |2 |8 |4 |0 | | |",
+            "|8 |Cardinals |L 30 - 33 |19 |29 |195 |6.7 |1 |0 |4 |27 |96.2 |7 |20 |2.9 |1 | | |",
+            "|9 |@Colts |W 27 - 23 |21 |34 |335 |9.8 |2 |0 |3 |6 |114.2 |2 |1 |0.5 |0 |1 |1 |",
+            "|10 |49ers |L 40 - 46 |30 |51 |343 |6.7 |5 |1 |1 |0 |103.6 |4 |7 |1.8 |0 |0 |0 |",
+            "|11 |Titans |W 51 - 30 |28 |33 |325 |9.8 |4 |0 |0 |0 |147.3 |4 |9 |2.2 |1 | | |",
+            "|12 |Eagles |L 38 - 39 |19 |28 |291 |10.4 |2 |1 |3 |26 |110.9 |2 |19 |9.5 |1 | | |",
+            "|13 |@Seahawks |L 10 - 36 |16 |24 |193 |8 |1 |2 |2 |13 |70.3 |4 |21 |5.2 |0 |1 |1 |",
+            "## Career Stats",
+            "### QB Career",
+            "|SEASON |TEAM |G |GS |COMP |ATT |YDS |AVG |TD |INT |SCK |SCKY |RATE |ATT |YDS |AVG |TD |FUM |LOST |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|2016 |Dallas Cowboys |16 |16 |311 |459 |3667 |8 |23 |4 |25 |143 |104.9 |57 |282 |5 |6 |9 |4 |",
+            "|2017 |Dallas Cowboys |16 |16 |308 |490 |3324 |6.8 |22 |13 |32 |185 |86.6 |57 |357 |6.3 |6 |4 |3 |",
+            "|2018 |Dallas Cowboys |16 |16 |356 |526 |3885 |7.4 |22 |8 |56 |347 |96.9 |75 |305 |4.1 |6 |12 |6 |",
+            "|2019 |Dallas Cowboys |16 |16 |388 |596 |4902 |8.2 |30 |11 |23 |151 |99.7 |52 |277 |5.3 |3 |6 |2 |",
+            "|2020 |Dallas Cowboys |5 |5 |151 |222 |1856 |8.4 |9 |4 |10 |66 |99.6 |18 |93 |5.2 |3 |3 |3 |",
+            "|2021 |Dallas Cowboys |16 |16 |410 |596 |4449 |7.5 |37 |10 |30 |144 |104.2 |48 |146 |3 |1 |14 |6 |",
+            "|2022 |Dallas Cowboys |12 |12 |261 |394 |2860 |7.3 |23 |15 |20 |126 |91.1 |45 |182 |4 |1 |4 |1 |",
+            "|2023 |Dallas Cowboys |17 |17 |410 |590 |4516 |7.6 |36 |9 |39 |255 |105.9 |55 |242 |4.4 |2 |4 |2 |",
+            "|2024 |Dallas Cowboys |8 |8 |185 |286 |1978 |6.9 |11 |8 |21 |112 |86 |13 |54 |4.2 |1 |4 |1 |",
+            "|2025 |Dallas Cowboys |17 |17 |404 |600 |4552 |7.6 |30 |10 |31 |208 |99.5 |53 |177 |3.3 |2 |6 |2 |",
+            "|2026 |Dallas Cowboys |13 |13 |311 |472 |3533 |7.5 |28 |9 |20 |108 |100 |39 |158 |4 |3 |2 |2 |"
+          ],
+          "title": "Dak Prescott Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/ceedee-lamb/stats",
+          "excerpts": [
+            "# CeeDee Lamb Stats Summary | NFL.com",
+            "# CeeDee Lamb",
+            "WR \u2022 \\#88",
+            "[Dallas Cowboys](https://www.nfl.com/teams/dallas-cowboys/)",
+            "### active",
+            "* [Info](https://www.nfl.com/players/ceedee-lamb/)",
+            "* [Stats](https://www.nfl.com/players/ceedee-lamb/stats)",
+            "Advertising",
+            "* [Summary](https://www.nfl.com/players/ceedee-lamb/stats/)",
+            "* [Career](https://www.nfl.com/players/ceedee-lamb/stats/career)",
+            "* [Logs](https://www.nfl.com/players/ceedee-lamb/stats/logs/)",
+            "* [Splits](https://www.nfl.com/players/ceedee-lamb/stats/splits/)",
+            "* [Situational](https://www.nfl.com/players/ceedee-lamb/stats/situational/)",
+            "## Recent Games",
+            "|WK |OPP |RESULT |REC |YDS |AVG |LNG |TD |ATT |YDS |AVG |LNG |TD |FUM |LOST |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|1 |@Giants |L 20 - 28 |5 |44 |8\\.8 |15 |1 |1 |0 |0 |0 |0 | | |",
+            "|2 |Commanders |W 37 - 20 |8 |153 |19\\.1 |38 |2 | | | | | | | |",
+            "|3 |Ravens |L 31 - 34 |7 |112 |16 |49 |0 | | | | | | | |",
+            "|4 |@Texans |W 34 - 30 |17 |189 |11\\.1 |30 |1 |1 |\\-6 |\\-6 |\\-6 |0 | | |",
+            "|5 |Buccaneers |L 16 - 24 |2 |9 |4\\.5 |5 |0 | | | | | | | |",
+            "|6 |@Packers |L 13 - 23 |9 |70 |7\\.8 |17 |0 | | | | | | | |",
+            "|7 |@Eagles |W 38 - 21 |5 |74 |14\\.8 |30 |2 | | | | | | | |",
+            "|8 |Cardinals |L 30 - 33 |7 |58 |8\\.3 |27 |0 | | | | | | | |",
+            "|9 |@Colts |W 27 - 23 |10 |195 |19\\.5 |48 |1 | | | | | |1 |1 |",
+            "|10 |49ers |L 40 - 46 |7 |72 |10\\.3 |27 |1 | | | | | | | |",
+            "|11 |Titans |W 51 - 30 |11 |132 |12 |29 |1 | | | | | | | |",
+            "|12 |Eagles |L 38 - 39 |7 |134 |19\\.1 |39 |0 | | | | | | | |",
+            "|13 |@Seahawks |L 10 - 36 |5 |99 |19\\.8 |67 |1 | | | | | | | |",
+            "## Career Stats",
+            "### WRTE Career",
+            "|SEASON |TEAM |G |GS |REC |YDS |AVG |LNG |TD |ATT |YDS |AVG |LNG |TD |FUM |LOST |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|2020 |Dallas Cowboys |16 |14 |74 |935 |12\\.6 |52 |5 |10 |82 |8\\.2 |19 |1 |2 |1 |",
+            "|2021 |Dallas Cowboys |16 |13 |79 |1102 |14 |49 |6 |9 |76 |8\\.4 |33 |0 | | |",
+            "|2022 |Dallas Cowboys |17 |17 |107 |1359 |12\\.7 |39 |9 |10 |47 |4\\.7 |14 |0 | | |",
+            "|2023 |Dallas Cowboys |17 |17 |135 |1749 |13 |92 |12 |14 |113 |8\\.1 |24 |2 |3 |2 |",
+            "|2024 |Dallas Cowboys |15 |15 |101 |1194 |11\\.8 |65 |6 |14 |70 |5 |18 |0 |1 |1 |",
+            "|2025 |Dallas Cowboys |14 |13 |75 |1077 |14\\.4 |74 |3 |1 |2 |2 |2 |0 | | |",
+            "|2026 |Dallas Cowboys |13 |13 |100 |1341 |13\\.4 |67 |10 |2 |\\-6 |\\-3 |0 |0 |1 |1 |"
+          ],
+          "title": "CeeDee Lamb Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/puka-nacua/stats",
+          "excerpts": [
+            "# Puka Nacua Stats Summary | NFL.com",
+            "# Puka Nacua",
+            "WR \u2022 \\#12",
+            "* [Info](https://www.nfl.com/players/puka-nacua/)",
+            "* [Stats](https://www.nfl.com/players/puka-nacua/stats)",
+            "Advertising",
+            "* [Summary](https://www.nfl.com/players/puka-nacua/stats/)",
+            "* [Career](https://www.nfl.com/players/puka-nacua/stats/career)",
+            "* [Logs](https://www.nfl.com/players/puka-nacua/stats/logs/)",
+            "* [Splits](https://www.nfl.com/players/puka-nacua/stats/splits/)",
+            "* [Situational](https://www.nfl.com/players/puka-nacua/stats/situational/)",
+            "## Recent Games",
+            "|WK |OPP |RESULT |REC |YDS |AVG |LNG |TD |ATT |YDS |AVG |LNG |TD |FUM |LOST |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|1 |49ers |L 7 - 27 |5 |74 |14\\.8 |41 |0 | | | | | | | |",
+            "|2 |Giants |W 28 - 6 | | | | | | | | | | | | |",
+            "|3 |@Broncos |L 26 - 30 | | | | | | | | | | | | |",
+            "|4 |@Eagles |W 24 - 20 |9 |125 |13\\.9 |32 |0 |1 |2 |2 |2 |1 | | |",
+            "|5 |Bills |L 34 - 37 |17 |138 |8\\.1 |21 |1 |2 |9 |4\\.5 |9 |0 | | |",
+            "|6 |Cardinals |L 16 - 18 |6 |80 |13\\.3 |43 |0 | | | | | | | |",
+            "|7 |@Raiders |W 35 - 21 |8 |68 |8\\.5 |13 |1 |2 |10 |5 |7 |0 | | |",
+            "|8 |Chargers |W 24 - 9 |11 |80 |7\\.3 |18 |1 | | | | | | | |",
+            "|9 |@Commanders |W 20 - 13 |14 |150 |10\\.7 |21 |1 |2 |20 |10 |15 |0 |1 |1 |",
+            "## Career Stats",
+            "### WRTE Career",
+            "|SEASON |TEAM |G |GS |REC |YDS |AVG |LNG |TD |ATT |YDS |AVG |LNG |TD |FUM |LOST |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|2023 |Los Angeles Rams |17 |17 |105 |1486 |14\\.2 |80 |6 |12 |89 |7\\.4 |31 |0 |1 |0 |",
+            "|2024 |Los Angeles Rams |11 |11 |79 |990 |12\\.5 |51 |3 |11 |46 |4\\.2 |9 |1 | | |",
+            "|2025 |Los Angeles Rams |16 |15 |129 |1715 |13\\.3 |58 |10 |10 |105 |10\\.5 |45 |1 |1 |1 |",
+            "|2026 |Los Angeles Rams |7 |7 |70 |715 |10\\.2 |43 |4 |7 |41 |5\\.9 |15 |1 |1 |1 |",
+            "|TOTAL | |51 |50 |383 |4906 |12\\.6 |80 |23 |40 |281 |7 |45 |3 |3 |2 |",
+            "The browser you are using is no longer supported on this site. It is highly recommended that you use the latest versions of a supported browser in order to receive an optimal viewing experience. The following browsers are supported: Chrome, Edge (v80 and later), Firefox and Safari."
+          ],
+          "title": "Puka Nacua Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The listed game results establish Dallas\u2019s loss and bye, the Rams\u2019 defeat by San Francisco, and the 49ers\u2019 division-clinching win. The NFL standings show the Rams at 7-6 behind Seattle at 8-5 and Dallas third in the NFC East at 5-8.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/dallas-cowboys",
+          "excerpts": [
+            "### Week 13",
+            "* [Cowboys 10, Seahawks 36, FINAL, Monday, December 7th](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13)",
+            "  Final",
+            "  Dallas Cowboys Team Logo COWBOYS 5-8",
+            "  Hidden Score",
+            "  Seattle Seahawks Team Logo SEAHAWKS 7-5",
+            "* * *",
+            "  [Watch Replay](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13)",
+            "### Week 14",
+            "CURRENT WEEK",
+            "* COWBOYS' BYE WEEK",
+            "### Week 15",
+            "* [Cowboys at Rams, Sunday, December 20th, 4:25 PM, CBS](https://www.nfl.com/games/cowboys-at-rams-2026-reg-15)",
+            "  LOCAL",
+            "  Dallas Cowboys Team Logo COWBOYS",
+            "  Los Angeles Rams Team Logo RAMS",
+            "  [Tickets](https://www.ticketmaster.com/event/0A006465881D450A?wt.mc_id=NFL_LEAGUE_SCHED_PG_LAR_LINK7&utm_source=NFL.com&utm_medium=client&utm_campaign=NFL_LEAGUE&utm_content=SCHED_PG_LAR_LINK7&campaign=la-ti-iw-sp-2072642) [Hotel](https://www.marriott.com/search/findHotels.mi?pageType=advanced&showMore=true&destinationAddress.location=SoFi+Stadium&cid=PMO_GLB0003VDI_GLE00095QM_GLF000HKF9&deviceType=desktop-web&view=list#/1/)",
+            "### Week 16"
+          ],
+          "title": "NFL 2026 Dallas Cowboys Schedule | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873120",
+          "excerpts": [
+            "The 49ers clinch the NFC West with a 27-12 victory over the Rams * * By AP Dec 13, 2026, 07:26 pm ... -- \u2014 [Brock Purdy](http://www.espn.com/nfl/player/_/id/4361741/brock-purdy) threw two touchdown passes and the [](https://apnews.com/hub/san-francisco-49ers) [San Francisco 49ers](http://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) became the first team to clinch a playoff berth by wrapping up the NFC West title with a 27-12 victory over the [](https://apnews.com/hub/los-angeles-rams) [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) on Sunday."
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[Tampa Bay Buccaneers Buccaneers](https://www.nfl.com/teams/tampa-bay-buccaneers/) |5 |8 |0 |0\\.385 |296 |291 |5 |2 - 5 - 0 |3 - 3 - 0 |2 - 1 - 0 |0\\.667 |3 - 5 - 0 |0\\.375 |2 - 3 - 0 |2W |2 - 3 - 0 |",
+            "|[Atlanta Falcons Falcons](https://www.nfl.com/teams/atlanta-falcons/) |3 |10 |0 |0\\.231 |240 |333 |\\-93 |1 - 6 - 0 |2 - 4 - 0 |1 - 2 - 0 |0\\.333 |3 - 5 - 0 |0\\.375 |0 - 5 - 0 |6L |0 - 5 - 0 |",
+            "|[New Orleans Saints Saints](https://www.nfl.com/teams/new-orleans-saints/) |3 |10 |0 |0\\.231 |279 |361 |\\-82 |1 - 6 - 0 |2 - 4 - 0 |0 - 3 - 0 |0\\.000 |1 - 7 - 0 |0\\.125 |2 - 3 - 0 |5L |0 - 5 - 0 |",
+            "|NFC WEST |W |L |T |PCT |PF |PA |Net Pts |Home |Road |Div |Pct |Conf |Pct |Non-Conf |Strk |Last 5 |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|[San Francisco 49ers x z 49ers x z](https://www.nfl.com/teams/san-francisco-49ers/) |12 |1 |0 |0\\.923 |396 |258 |138 |8 - 0 - 0 |4 - 1 - 0 |5 - 0 - 0 |1\\.000 |9 - 1 - 0 |0\\.900 |3 - 0 - 0 |6W |5 - 0 - 0 |",
+            "|[Seattle Seahawks Seahawks](https://www.nfl.com/teams/seattle-seahawks/) |8 |5 |0 |0\\.615 |314 |215 |99 |6 - 2 - 0 |2 - 3 - 0 |2 - 2 - 0 |0\\.500 |4 - 4 - 0 |0\\.500 |4 - 1 - 0 |2W |4 - 1 - 0 |",
+            "|[Los Angeles Rams Rams](https://www.nfl.com/teams/los-angeles-rams/) |7 |6 |0 |0\\.538 |296 |244 |52 |3 - 4 - 0 |4 - 2 - 0 |1 - 3 - 0 |0\\.250 |5 - 3 - 0 |0\\.625 |2 - 3 - 0 |2L |3 - 2 - 0 |",
+            "|[Arizona Cardinals Cardinals](https://www.nfl.com/teams/arizona-cardinals/) |4 |9 |0 |0\\.308 |247 |388 |\\-141 |1 - 5 - 0 |3 - 4 - 0 |1 - 4 - 0 |0\\.200 |3 - 7 - 0 |0\\.300 |1 - 2 - 0 |1W |1 - 4 - 0 |",
+            "### LEGEND"
+          ],
+          "title": "2026 NFL Division Standings"
+        },
+        {
+          "url": "https://www.nfl.com/games/cowboys-at-rams-2026-reg-15",
+          "excerpts": [
+            "## Game Info",
+            "LOCATION",
+            "    INGLEWOOD, CA",
+            "STADIUM",
+            "    SOFI STADIUM",
+            "## Standings",
+            "NFC EAST NFC WEST",
+            "TEAM",
+            "W Wins L Losses T Ties",
+            "PCT Win Percentage",
+            "[GIANTS NYG GIANTS GIANTS 7 7 wins 5 5 losses 1 1 ties 0.577 0.577 win percentage](https://www.nfl.com/teams/new-york-giants) [COMMANDERS WAS COMMANDERS COMMANDERS 6 6 wins 6 6 losses 1 1 ties 0.5 0.5 win percentage](https://www.nfl.com/teams/washington-commanders) [COWBOYS DAL COWBOYS COWBOYS 5 5 wins 8 8 losses 0 0 ties 0.385 0.385 win percentage](https://www.nfl.com/teams/dallas-cowboys) [EAGLES PHI EAGLES EAGLES 4 4 wins 9 9 losses 0 0 ties 0.308 0.308 win percentage](https://www.nfl.com/teams/philadelphia-eagles)",
+            "[See All](https://www.nfl.com/standings)",
+            "## Recent Games",
+            "COWBOYS RAMS",
+            "[Week 13 Wk 13 @ at Seattle Seahawks Logo SEAHAWKS L Loss 10-36 10 to 36 points Watch Replay Replay Button](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13?active-tab=watch) [Week 12 Wk 12 vs versus Philadelphia Eagles Logo EAGLES L Loss 39-38 39 to 38 points Watch Replay Replay Button](https://www.nfl.com/games/eagles-at-cowboys-2026-reg-12?active-tab=watch) [Week 11 Wk 11 vs versus Tennessee Titans Logo TITANS W Win 30-51 30 to 51 points Watch Replay Replay Button](https://www.nfl.com/games/titans-at-cowboys-2026-reg-11?active-tab=watch) [Week 10 Wk 10 vs versus San Francisco 49ers Logo 49ERS L Loss 46-40 46 to 40 points Watch Replay Replay Button](https://www.nfl.com/games/49ers-at-cowboys-2026-reg-10?active-tab=watch) [Week 9 Wk 9 @ at Indianapolis Colts Logo COLTS W Win 27-23 27 to 23 points Watch Replay Replay Button](https://www.nfl.com/games/cowboys-at-colts-2026-reg-9?active-tab=watch)",
+            "[See full schedule](https://www.nfl.com/schedules/2026/by-team/dallas-cowboys)",
+            "## Previous Matchup",
+            "[RAMS LOS ANGELES RAMS RAMS LAR Hidden Score COWBOYS DALLAS COWBOYS COWBOYS DAL Hidden Score FINAL REPLAY](https://www.nfl.com/games/rams-at-cowboys-2023-reg-8)",
+            "[Buy Tickets!](https://www.ticketmaster.com/event/0A006465881D450A?wt.mc_id=NFL_LEAGUE_SCHED_PG_LAR_LINK7&utm_source=NFL.com&utm_medium=client&utm_campaign=NFL_LEAGUE&utm_content=SCHED_PG_LAR_LINK7&campaign=la-ti-iw-sp-2072642)",
+            "* * *",
+            "[NFL Logo](https://www.nfl.com/)",
+            "* [Facebook](https://www.facebook.com/NFL/)",
+            "* [Youtube](https://www.youtube.com/user/NFL/)",
+            "* [Instagram](https://www.instagram.com/nfl/)",
+            "* [Tiktok](https://www.tiktok.com/@nfl/)",
+            "* [Snapchat](https://www.snapchat.com/add/nfl/)",
+            "* [Twitter](https://twitter.com/nfl/)",
+            "* [LinkedIn](https://www.linkedin.com/company/national-football-league/)"
+          ],
+          "title": "Dallas Cowboys at Los Angeles Rams 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The standings place Los Angeles one game behind Seattle in the NFC West and Dallas third in the NFC East, making the teams\u2019 differing division positions relevant to this late-season matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[Tampa Bay Buccaneers Buccaneers](https://www.nfl.com/teams/tampa-bay-buccaneers/) |5 |8 |0 |0\\.385 |296 |291 |5 |2 - 5 - 0 |3 - 3 - 0 |2 - 1 - 0 |0\\.667 |3 - 5 - 0 |0\\.375 |2 - 3 - 0 |2W |2 - 3 - 0 |",
+            "|[Atlanta Falcons Falcons](https://www.nfl.com/teams/atlanta-falcons/) |3 |10 |0 |0\\.231 |240 |333 |\\-93 |1 - 6 - 0 |2 - 4 - 0 |1 - 2 - 0 |0\\.333 |3 - 5 - 0 |0\\.375 |0 - 5 - 0 |6L |0 - 5 - 0 |",
+            "|[New Orleans Saints Saints](https://www.nfl.com/teams/new-orleans-saints/) |3 |10 |0 |0\\.231 |279 |361 |\\-82 |1 - 6 - 0 |2 - 4 - 0 |0 - 3 - 0 |0\\.000 |1 - 7 - 0 |0\\.125 |2 - 3 - 0 |5L |0 - 5 - 0 |",
+            "|NFC WEST |W |L |T |PCT |PF |PA |Net Pts |Home |Road |Div |Pct |Conf |Pct |Non-Conf |Strk |Last 5 |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|[San Francisco 49ers x z 49ers x z](https://www.nfl.com/teams/san-francisco-49ers/) |12 |1 |0 |0\\.923 |396 |258 |138 |8 - 0 - 0 |4 - 1 - 0 |5 - 0 - 0 |1\\.000 |9 - 1 - 0 |0\\.900 |3 - 0 - 0 |6W |5 - 0 - 0 |",
+            "|[Seattle Seahawks Seahawks](https://www.nfl.com/teams/seattle-seahawks/) |8 |5 |0 |0\\.615 |314 |215 |99 |6 - 2 - 0 |2 - 3 - 0 |2 - 2 - 0 |0\\.500 |4 - 4 - 0 |0\\.500 |4 - 1 - 0 |2W |4 - 1 - 0 |",
+            "|[Los Angeles Rams Rams](https://www.nfl.com/teams/los-angeles-rams/) |7 |6 |0 |0\\.538 |296 |244 |52 |3 - 4 - 0 |4 - 2 - 0 |1 - 3 - 0 |0\\.250 |5 - 3 - 0 |0\\.625 |2 - 3 - 0 |2L |3 - 2 - 0 |",
+            "|[Arizona Cardinals Cardinals](https://www.nfl.com/teams/arizona-cardinals/) |4 |9 |0 |0\\.308 |247 |388 |\\-141 |1 - 5 - 0 |3 - 4 - 0 |1 - 4 - 0 |0\\.200 |3 - 7 - 0 |0\\.300 |1 - 2 - 0 |1W |1 - 4 - 0 |",
+            "### LEGEND"
+          ],
+          "title": "2026 NFL Division Standings"
+        },
+        {
+          "url": "https://www.nfl.com/games/cowboys-at-rams-2026-reg-15",
+          "excerpts": [
+            "## Game Info",
+            "LOCATION",
+            "    INGLEWOOD, CA",
+            "STADIUM",
+            "    SOFI STADIUM",
+            "## Standings",
+            "NFC EAST NFC WEST",
+            "TEAM",
+            "W Wins L Losses T Ties",
+            "PCT Win Percentage",
+            "[GIANTS NYG GIANTS GIANTS 7 7 wins 5 5 losses 1 1 ties 0.577 0.577 win percentage](https://www.nfl.com/teams/new-york-giants) [COMMANDERS WAS COMMANDERS COMMANDERS 6 6 wins 6 6 losses 1 1 ties 0.5 0.5 win percentage](https://www.nfl.com/teams/washington-commanders) [COWBOYS DAL COWBOYS COWBOYS 5 5 wins 8 8 losses 0 0 ties 0.385 0.385 win percentage](https://www.nfl.com/teams/dallas-cowboys) [EAGLES PHI EAGLES EAGLES 4 4 wins 9 9 losses 0 0 ties 0.308 0.308 win percentage](https://www.nfl.com/teams/philadelphia-eagles)",
+            "[See All](https://www.nfl.com/standings)",
+            "## Recent Games",
+            "COWBOYS RAMS",
+            "[Week 13 Wk 13 @ at Seattle Seahawks Logo SEAHAWKS L Loss 10-36 10 to 36 points Watch Replay Replay Button](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13?active-tab=watch) [Week 12 Wk 12 vs versus Philadelphia Eagles Logo EAGLES L Loss 39-38 39 to 38 points Watch Replay Replay Button](https://www.nfl.com/games/eagles-at-cowboys-2026-reg-12?active-tab=watch) [Week 11 Wk 11 vs versus Tennessee Titans Logo TITANS W Win 30-51 30 to 51 points Watch Replay Replay Button](https://www.nfl.com/games/titans-at-cowboys-2026-reg-11?active-tab=watch) [Week 10 Wk 10 vs versus San Francisco 49ers Logo 49ERS L Loss 46-40 46 to 40 points Watch Replay Replay Button](https://www.nfl.com/games/49ers-at-cowboys-2026-reg-10?active-tab=watch) [Week 9 Wk 9 @ at Indianapolis Colts Logo COLTS W Win 27-23 27 to 23 points Watch Replay Replay Button](https://www.nfl.com/games/cowboys-at-colts-2026-reg-9?active-tab=watch)",
+            "[See full schedule](https://www.nfl.com/schedules/2026/by-team/dallas-cowboys)",
+            "## Previous Matchup",
+            "[RAMS LOS ANGELES RAMS RAMS LAR Hidden Score COWBOYS DALLAS COWBOYS COWBOYS DAL Hidden Score FINAL REPLAY](https://www.nfl.com/games/rams-at-cowboys-2023-reg-8)",
+            "[Buy Tickets!](https://www.ticketmaster.com/event/0A006465881D450A?wt.mc_id=NFL_LEAGUE_SCHED_PG_LAR_LINK7&utm_source=NFL.com&utm_medium=client&utm_campaign=NFL_LEAGUE&utm_content=SCHED_PG_LAR_LINK7&campaign=la-ti-iw-sp-2072642)",
+            "* * *",
+            "[NFL Logo](https://www.nfl.com/)",
+            "* [Facebook](https://www.facebook.com/NFL/)",
+            "* [Youtube](https://www.youtube.com/user/NFL/)",
+            "* [Instagram](https://www.instagram.com/nfl/)",
+            "* [Tiktok](https://www.tiktok.com/@nfl/)",
+            "* [Snapchat](https://www.snapchat.com/add/nfl/)",
+            "* [Twitter](https://twitter.com/nfl/)",
+            "* [LinkedIn](https://www.linkedin.com/company/national-football-league/)"
+          ],
+          "title": "Dallas Cowboys at Los Angeles Rams 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The 2026 season row on Prescott\u2019s NFL stats page gives 3,533 passing yards, 28 touchdowns, and 9 interceptions for Dallas.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/dak-prescott/stats",
+          "excerpts": [
+            "# Dak Prescott Stats Summary | NFL.com",
+            "# Dak Prescott",
+            "QB \u2022 \\#4",
+            "[Dallas Cowboys](https://www.nfl.com/teams/dallas-cowboys/)",
+            "### active",
+            "* [Info](https://www.nfl.com/players/dak-prescott/)",
+            "* [Stats](https://www.nfl.com/players/dak-prescott/stats)",
+            "Advertising",
+            "* [Summary](https://www.nfl.com/players/dak-prescott/stats/)",
+            "* [Career](https://www.nfl.com/players/dak-prescott/stats/career)",
+            "* [Logs](https://www.nfl.com/players/dak-prescott/stats/logs/)",
+            "* [Splits](https://www.nfl.com/players/dak-prescott/stats/splits/)",
+            "* [Situational](https://www.nfl.com/players/dak-prescott/stats/situational/)",
+            "## Recent Games",
+            "|WK |OPP |RESULT |COMP |ATT |YDS |AVG |TD |INT |SCK |SCKY |RATE |ATT |YDS |AVG |TD |FUM |LOST |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|1 |@Giants |L 20 - 28 |22 |34 |175 |5.2 |2 |1 |0 |0 |84.8 |2 |14 |7 |0 | | |",
+            "|2 |Commanders |W 37 - 20 |26 |31 |279 |9 |4 |0 |2 |13 |143.8 |4 |26 |6.5 |0 | | |",
+            "|3 |Ravens |L 31 - 34 |25 |40 |276 |6.9 |1 |0 |1 |9 |91.2 |4 |19 |4.8 |0 | | |",
+            "|4 |@Texans |W 34 - 30 |32 |45 |335 |7.4 |1 |0 |3 |11 |99.8 |2 |7 |3.5 |0 | | |",
+            "|5 |Buccaneers |L 16 - 24 |24 |42 |316 |7.5 |1 |2 |0 |0 |69.2 | | | | | | |",
+            "|6 |@Packers |L 13 - 23 |34 |54 |258 |4.8 |1 |2 |1 |3 |65.2 |2 |7 |3.5 |0 | | |",
+            "|7 |@Eagles |W 38 - 21 |15 |27 |212 |7.8 |3 |0 |0 |0 |118.1 |2 |8 |4 |0 | | |",
+            "|8 |Cardinals |L 30 - 33 |19 |29 |195 |6.7 |1 |0 |4 |27 |96.2 |7 |20 |2.9 |1 | | |",
+            "|9 |@Colts |W 27 - 23 |21 |34 |335 |9.8 |2 |0 |3 |6 |114.2 |2 |1 |0.5 |0 |1 |1 |",
+            "|10 |49ers |L 40 - 46 |30 |51 |343 |6.7 |5 |1 |1 |0 |103.6 |4 |7 |1.8 |0 |0 |0 |",
+            "|11 |Titans |W 51 - 30 |28 |33 |325 |9.8 |4 |0 |0 |0 |147.3 |4 |9 |2.2 |1 | | |",
+            "|12 |Eagles |L 38 - 39 |19 |28 |291 |10.4 |2 |1 |3 |26 |110.9 |2 |19 |9.5 |1 | | |",
+            "|13 |@Seahawks |L 10 - 36 |16 |24 |193 |8 |1 |2 |2 |13 |70.3 |4 |21 |5.2 |0 |1 |1 |",
+            "## Career Stats",
+            "### QB Career",
+            "|SEASON |TEAM |G |GS |COMP |ATT |YDS |AVG |TD |INT |SCK |SCKY |RATE |ATT |YDS |AVG |TD |FUM |LOST |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|2016 |Dallas Cowboys |16 |16 |311 |459 |3667 |8 |23 |4 |25 |143 |104.9 |57 |282 |5 |6 |9 |4 |",
+            "|2017 |Dallas Cowboys |16 |16 |308 |490 |3324 |6.8 |22 |13 |32 |185 |86.6 |57 |357 |6.3 |6 |4 |3 |",
+            "|2018 |Dallas Cowboys |16 |16 |356 |526 |3885 |7.4 |22 |8 |56 |347 |96.9 |75 |305 |4.1 |6 |12 |6 |",
+            "|2019 |Dallas Cowboys |16 |16 |388 |596 |4902 |8.2 |30 |11 |23 |151 |99.7 |52 |277 |5.3 |3 |6 |2 |",
+            "|2020 |Dallas Cowboys |5 |5 |151 |222 |1856 |8.4 |9 |4 |10 |66 |99.6 |18 |93 |5.2 |3 |3 |3 |",
+            "|2021 |Dallas Cowboys |16 |16 |410 |596 |4449 |7.5 |37 |10 |30 |144 |104.2 |48 |146 |3 |1 |14 |6 |",
+            "|2022 |Dallas Cowboys |12 |12 |261 |394 |2860 |7.3 |23 |15 |20 |126 |91.1 |45 |182 |4 |1 |4 |1 |",
+            "|2023 |Dallas Cowboys |17 |17 |410 |590 |4516 |7.6 |36 |9 |39 |255 |105.9 |55 |242 |4.4 |2 |4 |2 |",
+            "|2024 |Dallas Cowboys |8 |8 |185 |286 |1978 |6.9 |11 |8 |21 |112 |86 |13 |54 |4.2 |1 |4 |1 |",
+            "|2025 |Dallas Cowboys |17 |17 |404 |600 |4552 |7.6 |30 |10 |31 |208 |99.5 |53 |177 |3.3 |2 |6 |2 |",
+            "|2026 |Dallas Cowboys |13 |13 |311 |472 |3533 |7.5 |28 |9 |20 |108 |100 |39 |158 |4 |3 |2 |2 |"
+          ],
+          "title": "Dak Prescott Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The 2026 season row on Lamb\u2019s NFL stats page gives 1,341 receiving yards, 100 receptions, and 10 touchdowns for Dallas.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/ceedee-lamb/stats",
+          "excerpts": [
+            "# CeeDee Lamb Stats Summary | NFL.com",
+            "# CeeDee Lamb",
+            "WR \u2022 \\#88",
+            "[Dallas Cowboys](https://www.nfl.com/teams/dallas-cowboys/)",
+            "### active",
+            "* [Info](https://www.nfl.com/players/ceedee-lamb/)",
+            "* [Stats](https://www.nfl.com/players/ceedee-lamb/stats)",
+            "Advertising",
+            "* [Summary](https://www.nfl.com/players/ceedee-lamb/stats/)",
+            "* [Career](https://www.nfl.com/players/ceedee-lamb/stats/career)",
+            "* [Logs](https://www.nfl.com/players/ceedee-lamb/stats/logs/)",
+            "* [Splits](https://www.nfl.com/players/ceedee-lamb/stats/splits/)",
+            "* [Situational](https://www.nfl.com/players/ceedee-lamb/stats/situational/)",
+            "## Recent Games",
+            "|WK |OPP |RESULT |REC |YDS |AVG |LNG |TD |ATT |YDS |AVG |LNG |TD |FUM |LOST |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|1 |@Giants |L 20 - 28 |5 |44 |8\\.8 |15 |1 |1 |0 |0 |0 |0 | | |",
+            "|2 |Commanders |W 37 - 20 |8 |153 |19\\.1 |38 |2 | | | | | | | |",
+            "|3 |Ravens |L 31 - 34 |7 |112 |16 |49 |0 | | | | | | | |",
+            "|4 |@Texans |W 34 - 30 |17 |189 |11\\.1 |30 |1 |1 |\\-6 |\\-6 |\\-6 |0 | | |",
+            "|5 |Buccaneers |L 16 - 24 |2 |9 |4\\.5 |5 |0 | | | | | | | |",
+            "|6 |@Packers |L 13 - 23 |9 |70 |7\\.8 |17 |0 | | | | | | | |",
+            "|7 |@Eagles |W 38 - 21 |5 |74 |14\\.8 |30 |2 | | | | | | | |",
+            "|8 |Cardinals |L 30 - 33 |7 |58 |8\\.3 |27 |0 | | | | | | | |",
+            "|9 |@Colts |W 27 - 23 |10 |195 |19\\.5 |48 |1 | | | | | |1 |1 |",
+            "|10 |49ers |L 40 - 46 |7 |72 |10\\.3 |27 |1 | | | | | | | |",
+            "|11 |Titans |W 51 - 30 |11 |132 |12 |29 |1 | | | | | | | |",
+            "|12 |Eagles |L 38 - 39 |7 |134 |19\\.1 |39 |0 | | | | | | | |",
+            "|13 |@Seahawks |L 10 - 36 |5 |99 |19\\.8 |67 |1 | | | | | | | |",
+            "## Career Stats",
+            "### WRTE Career",
+            "|SEASON |TEAM |G |GS |REC |YDS |AVG |LNG |TD |ATT |YDS |AVG |LNG |TD |FUM |LOST |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|2020 |Dallas Cowboys |16 |14 |74 |935 |12\\.6 |52 |5 |10 |82 |8\\.2 |19 |1 |2 |1 |",
+            "|2021 |Dallas Cowboys |16 |13 |79 |1102 |14 |49 |6 |9 |76 |8\\.4 |33 |0 | | |",
+            "|2022 |Dallas Cowboys |17 |17 |107 |1359 |12\\.7 |39 |9 |10 |47 |4\\.7 |14 |0 | | |",
+            "|2023 |Dallas Cowboys |17 |17 |135 |1749 |13 |92 |12 |14 |113 |8\\.1 |24 |2 |3 |2 |",
+            "|2024 |Dallas Cowboys |15 |15 |101 |1194 |11\\.8 |65 |6 |14 |70 |5 |18 |0 |1 |1 |",
+            "|2025 |Dallas Cowboys |14 |13 |75 |1077 |14\\.4 |74 |3 |1 |2 |2 |2 |0 | | |",
+            "|2026 |Dallas Cowboys |13 |13 |100 |1341 |13\\.4 |67 |10 |2 |\\-6 |\\-3 |0 |0 |1 |1 |"
+          ],
+          "title": "CeeDee Lamb Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.2",
+      "reasoning": "The 2026 season row on Nacua\u2019s NFL stats page gives 715 receiving yards, 70 receptions, and 4 touchdowns for the Rams.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/puka-nacua/stats",
+          "excerpts": [
+            "# Puka Nacua Stats Summary | NFL.com",
+            "# Puka Nacua",
+            "WR \u2022 \\#12",
+            "* [Info](https://www.nfl.com/players/puka-nacua/)",
+            "* [Stats](https://www.nfl.com/players/puka-nacua/stats)",
+            "Advertising",
+            "* [Summary](https://www.nfl.com/players/puka-nacua/stats/)",
+            "* [Career](https://www.nfl.com/players/puka-nacua/stats/career)",
+            "* [Logs](https://www.nfl.com/players/puka-nacua/stats/logs/)",
+            "* [Splits](https://www.nfl.com/players/puka-nacua/stats/splits/)",
+            "* [Situational](https://www.nfl.com/players/puka-nacua/stats/situational/)",
+            "## Recent Games",
+            "|WK |OPP |RESULT |REC |YDS |AVG |LNG |TD |ATT |YDS |AVG |LNG |TD |FUM |LOST |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|1 |49ers |L 7 - 27 |5 |74 |14\\.8 |41 |0 | | | | | | | |",
+            "|2 |Giants |W 28 - 6 | | | | | | | | | | | | |",
+            "|3 |@Broncos |L 26 - 30 | | | | | | | | | | | | |",
+            "|4 |@Eagles |W 24 - 20 |9 |125 |13\\.9 |32 |0 |1 |2 |2 |2 |1 | | |",
+            "|5 |Bills |L 34 - 37 |17 |138 |8\\.1 |21 |1 |2 |9 |4\\.5 |9 |0 | | |",
+            "|6 |Cardinals |L 16 - 18 |6 |80 |13\\.3 |43 |0 | | | | | | | |",
+            "|7 |@Raiders |W 35 - 21 |8 |68 |8\\.5 |13 |1 |2 |10 |5 |7 |0 | | |",
+            "|8 |Chargers |W 24 - 9 |11 |80 |7\\.3 |18 |1 | | | | | | | |",
+            "|9 |@Commanders |W 20 - 13 |14 |150 |10\\.7 |21 |1 |2 |20 |10 |15 |0 |1 |1 |",
+            "## Career Stats",
+            "### WRTE Career",
+            "|SEASON |TEAM |G |GS |REC |YDS |AVG |LNG |TD |ATT |YDS |AVG |LNG |TD |FUM |LOST |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|2023 |Los Angeles Rams |17 |17 |105 |1486 |14\\.2 |80 |6 |12 |89 |7\\.4 |31 |0 |1 |0 |",
+            "|2024 |Los Angeles Rams |11 |11 |79 |990 |12\\.5 |51 |3 |11 |46 |4\\.2 |9 |1 | | |",
+            "|2025 |Los Angeles Rams |16 |15 |129 |1715 |13\\.3 |58 |10 |10 |105 |10\\.5 |45 |1 |1 |1 |",
+            "|2026 |Los Angeles Rams |7 |7 |70 |715 |10\\.2 |43 |4 |7 |41 |5\\.9 |15 |1 |1 |1 |",
+            "|TOTAL | |51 |50 |383 |4906 |12\\.6 |80 |23 |40 |281 |7 |45 |3 |3 |2 |",
+            "The browser you are using is no longer supported on this site. It is highly recommended that you use the latest versions of a supported browser in order to receive an optimal viewing experience. The following browsers are supported: Chrome, Edge (v80 and later), Firefox and Safari."
+          ],
+          "title": "Puka Nacua Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The NFL schedule lists Dallas\u2019s 10-36 loss at Seattle in Week 13 and its Week 14 bye.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-team/dallas-cowboys",
+          "excerpts": [
+            "### Week 13",
+            "* [Cowboys 10, Seahawks 36, FINAL, Monday, December 7th](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13)",
+            "  Final",
+            "  Dallas Cowboys Team Logo COWBOYS 5-8",
+            "  Hidden Score",
+            "  Seattle Seahawks Team Logo SEAHAWKS 7-5",
+            "* * *",
+            "  [Watch Replay](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13)",
+            "### Week 14",
+            "CURRENT WEEK",
+            "* COWBOYS' BYE WEEK",
+            "### Week 15",
+            "* [Cowboys at Rams, Sunday, December 20th, 4:25 PM, CBS](https://www.nfl.com/games/cowboys-at-rams-2026-reg-15)",
+            "  LOCAL",
+            "  Dallas Cowboys Team Logo COWBOYS",
+            "  Los Angeles Rams Team Logo RAMS",
+            "  [Tickets](https://www.ticketmaster.com/event/0A006465881D450A?wt.mc_id=NFL_LEAGUE_SCHED_PG_LAR_LINK7&utm_source=NFL.com&utm_medium=client&utm_campaign=NFL_LEAGUE&utm_content=SCHED_PG_LAR_LINK7&campaign=la-ti-iw-sp-2072642) [Hotel](https://www.marriott.com/search/findHotels.mi?pageType=advanced&showMore=true&destinationAddress.location=SoFi+Stadium&cid=PMO_GLB0003VDI_GLE00095QM_GLF000HKF9&deviceType=desktop-web&view=list#/1/)",
+            "### Week 16"
+          ],
+          "title": "NFL 2026 Dallas Cowboys Schedule | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The recap reports the Rams\u2019 12-27 loss to San Francisco and says the win clinched the NFC West for the 49ers.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873120",
+          "excerpts": [
+            "|[Rams](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) LAR |3 |3 |3 |3 |12 | |[49ers](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) SF |7 |10 |7 |3 |27 | ... The 49ers clinch the NFC West with a 27-12 victory over the Rams * * By AP Dec 13, 2026, 07:26 pm ... -- \u2014 [Brock Purdy](http://www.espn.com/nfl/player/_/id/4361741/brock-purdy) threw two touchdown passes and the [](https://apnews.com/hub/san-francisco-49ers) [San Francisco 49ers](http://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) became the first team to clinch a playoff berth by wrapping up the NFC West title with a 27-12 victory over the [](https://apnews.com/hub/los-angeles-rams) [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) on Sunday."
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The NFL standings show Seattle at 8-5 and Los Angeles at 7-6 in the NFC West.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[Tampa Bay Buccaneers Buccaneers](https://www.nfl.com/teams/tampa-bay-buccaneers/) |5 |8 |0 |0\\.385 |296 |291 |5 |2 - 5 - 0 |3 - 3 - 0 |2 - 1 - 0 |0\\.667 |3 - 5 - 0 |0\\.375 |2 - 3 - 0 |2W |2 - 3 - 0 |",
+            "|[Atlanta Falcons Falcons](https://www.nfl.com/teams/atlanta-falcons/) |3 |10 |0 |0\\.231 |240 |333 |\\-93 |1 - 6 - 0 |2 - 4 - 0 |1 - 2 - 0 |0\\.333 |3 - 5 - 0 |0\\.375 |0 - 5 - 0 |6L |0 - 5 - 0 |",
+            "|[New Orleans Saints Saints](https://www.nfl.com/teams/new-orleans-saints/) |3 |10 |0 |0\\.231 |279 |361 |\\-82 |1 - 6 - 0 |2 - 4 - 0 |0 - 3 - 0 |0\\.000 |1 - 7 - 0 |0\\.125 |2 - 3 - 0 |5L |0 - 5 - 0 |",
+            "|NFC WEST |W |L |T |PCT |PF |PA |Net Pts |Home |Road |Div |Pct |Conf |Pct |Non-Conf |Strk |Last 5 |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
+            "|[San Francisco 49ers x z 49ers x z](https://www.nfl.com/teams/san-francisco-49ers/) |12 |1 |0 |0\\.923 |396 |258 |138 |8 - 0 - 0 |4 - 1 - 0 |5 - 0 - 0 |1\\.000 |9 - 1 - 0 |0\\.900 |3 - 0 - 0 |6W |5 - 0 - 0 |",
+            "|[Seattle Seahawks Seahawks](https://www.nfl.com/teams/seattle-seahawks/) |8 |5 |0 |0\\.615 |314 |215 |99 |6 - 2 - 0 |2 - 3 - 0 |2 - 2 - 0 |0\\.500 |4 - 4 - 0 |0\\.500 |4 - 1 - 0 |2W |4 - 1 - 0 |",
+            "|[Los Angeles Rams Rams](https://www.nfl.com/teams/los-angeles-rams/) |7 |6 |0 |0\\.538 |296 |244 |52 |3 - 4 - 0 |4 - 2 - 0 |1 - 3 - 0 |0\\.250 |5 - 3 - 0 |0\\.625 |2 - 3 - 0 |2L |3 - 2 - 0 |",
+            "|[Arizona Cardinals Cardinals](https://www.nfl.com/teams/arizona-cardinals/) |4 |9 |0 |0\\.308 |247 |388 |\\-141 |1 - 5 - 0 |3 - 4 - 0 |1 - 4 - 0 |0\\.200 |3 - 7 - 0 |0\\.300 |1 - 2 - 0 |1W |1 - 4 - 0 |",
+            "### LEGEND"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "The NFL game-center standings list the Cowboys at 5-8 behind the Giants and Commanders in the NFC East.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/cowboys-at-rams-2026-reg-15",
+          "excerpts": [
+            "## Game Info",
+            "LOCATION",
+            "    INGLEWOOD, CA",
+            "STADIUM",
+            "    SOFI STADIUM",
+            "## Standings",
+            "NFC EAST NFC WEST",
+            "TEAM",
+            "W Wins L Losses T Ties",
+            "PCT Win Percentage",
+            "[GIANTS NYG GIANTS GIANTS 7 7 wins 5 5 losses 1 1 ties 0.577 0.577 win percentage](https://www.nfl.com/teams/new-york-giants) [COMMANDERS WAS COMMANDERS COMMANDERS 6 6 wins 6 6 losses 1 1 ties 0.5 0.5 win percentage](https://www.nfl.com/teams/washington-commanders) [COWBOYS DAL COWBOYS COWBOYS 5 5 wins 8 8 losses 0 0 ties 0.385 0.385 win percentage](https://www.nfl.com/teams/dallas-cowboys) [EAGLES PHI EAGLES EAGLES 4 4 wins 9 9 losses 0 0 ties 0.308 0.308 win percentage](https://www.nfl.com/teams/philadelphia-eagles)",
+            "[See All](https://www.nfl.com/standings)",
+            "## Recent Games",
+            "COWBOYS RAMS",
+            "[Week 13 Wk 13 @ at Seattle Seahawks Logo SEAHAWKS L Loss 10-36 10 to 36 points Watch Replay Replay Button](https://www.nfl.com/games/cowboys-at-seahawks-2026-reg-13?active-tab=watch) [Week 12 Wk 12 vs versus Philadelphia Eagles Logo EAGLES L Loss 39-38 39 to 38 points Watch Replay Replay Button](https://www.nfl.com/games/eagles-at-cowboys-2026-reg-12?active-tab=watch) [Week 11 Wk 11 vs versus Tennessee Titans Logo TITANS W Win 30-51 30 to 51 points Watch Replay Replay Button](https://www.nfl.com/games/titans-at-cowboys-2026-reg-11?active-tab=watch) [Week 10 Wk 10 vs versus San Francisco 49ers Logo 49ERS L Loss 46-40 46 to 40 points Watch Replay Replay Button](https://www.nfl.com/games/49ers-at-cowboys-2026-reg-10?active-tab=watch) [Week 9 Wk 9 @ at Indianapolis Colts Logo COLTS W Win 27-23 27 to 23 points Watch Replay Replay Button](https://www.nfl.com/games/cowboys-at-colts-2026-reg-9?active-tab=watch)",
+            "[See full schedule](https://www.nfl.com/schedules/2026/by-team/dallas-cowboys)",
+            "## Previous Matchup",
+            "[RAMS LOS ANGELES RAMS RAMS LAR Hidden Score COWBOYS DALLAS COWBOYS COWBOYS DAL Hidden Score FINAL REPLAY](https://www.nfl.com/games/rams-at-cowboys-2023-reg-8)",
+            "[Buy Tickets!](https://www.ticketmaster.com/event/0A006465881D450A?wt.mc_id=NFL_LEAGUE_SCHED_PG_LAR_LINK7&utm_source=NFL.com&utm_medium=client&utm_campaign=NFL_LEAGUE&utm_content=SCHED_PG_LAR_LINK7&campaign=la-ti-iw-sp-2072642)",
+            "* * *",
+            "[NFL Logo](https://www.nfl.com/)",
+            "* [Facebook](https://www.facebook.com/NFL/)",
+            "* [Youtube](https://www.youtube.com/user/NFL/)",
+            "* [Instagram](https://www.instagram.com/nfl/)",
+            "* [Tiktok](https://www.tiktok.com/@nfl/)",
+            "* [Snapchat](https://www.snapchat.com/add/nfl/)",
+            "* [Twitter](https://twitter.com/nfl/)",
+            "* [LinkedIn](https://www.linkedin.com/company/national-football-league/)"
+          ],
+          "title": "Dallas Cowboys at Los Angeles Rams 2026 REG 15 - Game Center"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "matchup_notes.1",
+      "storyline"
+    ],
+    "off_allowlist_citations": []
+  },
+  "auto_corrections": [
+    {
+      "names": [],
+      "dropped_unavailable": [
+        "Puka Nacua"
+      ]
+    }
+  ],
+  "recap": {
+    "paragraph": "The 5-8 Dallas Cowboys head to Los Angeles to face the 7-6 Rams. Watch Dallas QB Dak Prescott! He has 3,533 passing yards and 28 TDs this season. The Rams are 1 game behind Seattle in the NFC West. A win would boost the Rams to 8-6 in the standings!",
+    "big_words": [
+      {
+        "word": "boost",
+        "definition": "To raise or lift something up.",
+        "example": "On a rainy day, Jamal used a pillow to boost his blanket fort."
+      }
+    ],
+    "opener": "Start with the road team's side of the story.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1056,
+        "output": 301
+      }
+    ]
+  }
+}

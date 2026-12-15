@@ -1,0 +1,156 @@
+{
+  "run_id": "trun_1d63cf7e4268416ea1fbddbdd26f652c",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 76.3,
+  "input": {
+    "player": "Lincoln Kienholz",
+    "team": "Louisville Cardinals",
+    "position": "Quarterback",
+    "season": 2026
+  },
+  "content": {
+    "hometown": "Pierre, South Dakota",
+    "high_school": "Theodore F. Riggs High School",
+    "fun_facts": [
+      "Lincoln Kienholz is from Pierre, South Dakota, and attended Theodore F. Riggs High School.",
+      "In 2022, Pierre T.F. Riggs won its sixth straight South Dakota high-school football title, beating Tea Area 35\u201320.",
+      "In his Louisville debut against Ole Miss, Lincoln Kienholz passed for 307 yards, ran for 69 yards, and accounted for three touchdowns.",
+      "During the 2026 season, Lincoln Kienholz threw for 2,889 yards, rushed for 443 yards, and accounted for 33 total touchdowns."
+    ]
+  },
+  "basis": [
+    {
+      "field": "hometown",
+      "reasoning": "The profile identifies Pierre, South Dakota, as Lincoln Kienholz\u2019s hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/251504/lincoln-kienholz",
+          "excerpts": [
+            "Hometown [Pierre, S.D.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/47/hometown/5497/class/2023)"
+          ],
+          "title": "Lincoln Kienholz Quarterback: Dual Threat Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The profile names Theodore F. Riggs High School as Lincoln Kienholz\u2019s school.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/251504/lincoln-kienholz",
+          "excerpts": [
+            "School [Theodore F. Riggs High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2023/highschool/13697)"
+          ],
+          "title": "Lincoln Kienholz Quarterback: Dual Threat Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages establish Kienholz\u2019s hometown and school, report the school\u2019s 2022 championship streak and score, describe his yardage and touchdowns in his Louisville debut, and give his 2026 passing, rushing, and total-touchdown figures.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/251504/lincoln-kienholz",
+          "excerpts": [
+            "Hometown [Pierre, S.D.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/47/hometown/5497/class/2023) School [Theodore F. Riggs High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2023/highschool/13697)"
+          ],
+          "title": "Lincoln Kienholz Quarterback: Dual Threat Recruiting Profile - ESPN"
+        },
+        {
+          "url": "https://playfootball.nfl.com/news-events/news-and-features/every-high-school-football-state-champion-for-the-2022-season/",
+          "excerpts": [
+            "South Dakota\u2019s Pierre T.F. Riggs also won their sixth straight title with a 35-20 win over Tea Area."
+          ],
+          "title": "Every High School Football State Champion for the 2022 Season | NFL Play Football"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50009163/college-football-transfer-portal-september-surprises-team",
+          "excerpts": [
+            "The dual-threat playmaker lit up Ole Miss' defense in his debut with 307 passing yards, 69 rushing yards and three touchdowns while leading a fourth-quarter comeback and a game-tying drive in the final two minutes of a 41-38 defeat."
+          ],
+          "title": "September surprises -- Our unexpected all-portal team - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50659031/qb-lincoln-kienholz-re-signs-louisville-2027",
+          "excerpts": [
+            "[Louisville](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals) quarterback [Lincoln Kienholz](https://www.espn.com/college-football/player/_/id/5078278/lincoln-kienholz) has re-signed to return to the school in 2027, his agents told ESPN on Tuesday. Kienholz was one of the ACC's top quarterbacks this season, throwing for 2,889 yards and rushing for 443. The production came in his first year as a starter after transferring from [Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes) . He accounted for 33 total touchdowns in 2026, showcasing his dual-threat ability."
+          ],
+          "title": "QB Lincoln Kienholz re-signs with Louisville for 2027 - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The recruiting profile lists Pierre, South Dakota, as his hometown and Theodore F. Riggs High School as his school.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/_/id/251504/lincoln-kienholz",
+          "excerpts": [
+            "Hometown [Pierre, S.D.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/47/hometown/5497/class/2023) School [Theodore F. Riggs High School](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2023/highschool/13697)"
+          ],
+          "title": "Lincoln Kienholz Quarterback: Dual Threat Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The passage states that Pierre T.F. Riggs won its sixth consecutive title in South Dakota with a 35\u201320 victory over Tea Area in 2022.",
+      "citations": [
+        {
+          "url": "https://playfootball.nfl.com/news-events/news-and-features/every-high-school-football-state-champion-for-the-2022-season/",
+          "excerpts": [
+            "South Dakota\u2019s Pierre T.F. Riggs also won their sixth straight title with a 35-20 win over Tea Area."
+          ],
+          "title": "Every High School Football State Champion for the 2022 Season | NFL Play Football"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The account of his Louisville debut reports 307 passing yards, 69 rushing yards, and three touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50009163/college-football-transfer-portal-september-surprises-team",
+          "excerpts": [
+            "The dual-threat playmaker lit up Ole Miss' defense in his debut with 307 passing yards, 69 rushing yards and three touchdowns while leading a fourth-quarter comeback and a game-tying drive in the final two minutes of a 41-38 defeat."
+          ],
+          "title": "September surprises -- Our unexpected all-portal team - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The season report gives 2,889 passing yards, 443 rushing yards, and 33 total touchdowns for the 2026 season.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50659031/qb-lincoln-kienholz-re-signs-louisville-2027",
+          "excerpts": [
+            "[Louisville](https://www.espn.com/college-football/team/_/id/97/louisville-cardinals) quarterback [Lincoln Kienholz](https://www.espn.com/college-football/player/_/id/5078278/lincoln-kienholz) has re-signed to return to the school in 2027, his agents told ESPN on Tuesday. Kienholz was one of the ACC's top quarterbacks this season, throwing for 2,889 yards and rushing for 443. The production came in his first year as a starter after transferring from [Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes) . He accounted for 33 total touchdowns in 2026, showcasing his dual-threat ability."
+          ],
+          "title": "QB Lincoln Kienholz re-signs with Louisville for 2027 - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

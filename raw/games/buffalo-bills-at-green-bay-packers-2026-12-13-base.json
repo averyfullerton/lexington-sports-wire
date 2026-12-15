@@ -1,0 +1,752 @@
+{
+  "run_id": "trun_64eebd575c494505821d044783fc716d",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 273.7,
+  "input": {
+    "away_team": "Buffalo Bills",
+    "home_team": "Green Bay Packers",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Buffalo Bills",
+    "home_team": "Green Bay Packers",
+    "away_score": 40,
+    "home_score": 37,
+    "away_record_after": "11-2",
+    "home_record_after": "7-6",
+    "top_performers": [
+      {
+        "name": "Josh Allen",
+        "team": "Buffalo Bills",
+        "stat_line": "256 passing yards, 4 passing TD, 1 INT; 49 rushing yards, 1 rushing TD"
+      },
+      {
+        "name": "James Cook",
+        "team": "Buffalo Bills",
+        "stat_line": "96 rushing yards, 1 rushing TD; 3 receptions, 21 yards, 1 receiving TD"
+      },
+      {
+        "name": "Jordan Love",
+        "team": "Green Bay Packers",
+        "stat_line": "282 passing yards, 3 passing TD, 0 INT; 1 rushing TD"
+      },
+      {
+        "name": "Matthew Golden",
+        "team": "Green Bay Packers",
+        "stat_line": "4 receptions, 94 yards, 2 TD"
+      },
+      {
+        "name": "DJ Moore",
+        "team": "Buffalo Bills",
+        "stat_line": "7 receptions, 98 yards, 1 TD"
+      }
+    ],
+    "key_plays": [
+      "Q3 3:20: Trey Smack's 59-yard field-goal attempt falls short.",
+      "Q3 1:34: James Cook runs 34 yards for a touchdown.",
+      "Q4 10:06: Jordan Love throws a 30-yard touchdown pass to Matthew Golden.",
+      "Q4 7:00: Josh Allen throws a 10-yard touchdown pass to Tyrell Shavers.",
+      "Q4 0:24: Josh Allen runs 1 yard for the go-ahead touchdown."
+    ],
+    "tough_day": [
+      {
+        "name": "Tyler Bass",
+        "team": "Buffalo Bills",
+        "stat_line": "Missed 2 extra points"
+      },
+      {
+        "name": "Trey Smack",
+        "team": "Green Bay Packers",
+        "stat_line": "Missed a 59-yard field goal"
+      }
+    ],
+    "storyline": "Buffalo rallied from a 17-point second-half deficit, and Josh Allen\u2019s 1-yard touchdown run with 21 seconds left secured the 40\u201337 win. Allen passed Jim Kelly for the Bills\u2019 career passing-touchdown record with 240; Buffalo finished 11\u20132, while Green Bay fell to 7\u20136 and one game behind Seattle for the NFC\u2019s final playoff spot."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The official NFL schedule marks the Bills\u2013Packers Week 14 game final, and the NFL game summary lists the completed visitor and home totals for the same December 13 matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+          "excerpts": [
+            "[Bills 40, Packers 37, FINAL, Sunday, December 13th](https://www.nfl.com/games/bills-at-packers-2026-reg-14) Final"
+          ],
+          "title": "NFL Week 14 Schedule 2026: Games, Times, Matchups & Tickets"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Buffalo Bills 7 6 14 13 0 40",
+            "HOME: Green Bay Packers 3 20 7 7 0 37",
+            "**1 2 3 4 OT Total**",
+            "Replay Official: Hubbell, Bob (0)",
+            "**Game Day Weather**",
+            "**Field Goals (made ( ) & missed)**",
+            "**Scoring Plays**",
+            "Date: Sunday, 12/13/2026"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The NFL game summary explicitly identifies Buffalo as the visitor.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Buffalo Bills 7 6 14 13 0 40",
+            "HOME: Green Bay Packers 3 20 7 7 0 37"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The NFL game summary explicitly identifies Green Bay as the home team.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Buffalo Bills 7 6 14 13 0 40",
+            "HOME: Green Bay Packers 3 20 7 7 0 37"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final score row gives Buffalo 40 points.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Buffalo Bills 7 6 14 13 0 40",
+            "HOME: Green Bay Packers 3 20 7 7 0 37"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final score row gives Green Bay 37 points.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Buffalo Bills 7 6 14 13 0 40",
+            "HOME: Green Bay Packers 3 20 7 7 0 37"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The official NFL Week 14 schedule shows Buffalo at 11\u20132 after the game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+          "excerpts": [
+            "Buffalo Bills Team Logo BILLS 11-2 Hidden Score Green Bay Packers Team Logo PACKERS 7-6"
+          ],
+          "title": "NFL Week 14 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The official NFL Week 14 schedule shows Green Bay at 7\u20136 after the game.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+          "excerpts": [
+            "Buffalo Bills Team Logo BILLS 11-2 Hidden Score Green Bay Packers Team Logo PACKERS 7-6"
+          ],
+          "title": "NFL Week 14 Schedule 2026: Games, Times, Matchups & Tickets"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The NFL individual-statistics table supplies the passing, rushing, and receiving production, while the recap spells out the players\u2019 names and identifies the touchdowns described.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Buffalo Bills Green Bay Packers**",
+            "**RUSHING ATT YDS LG TD AVG RUSHING ATT YDS LG TD AVG**",
+            "J.Cook 96 6.9 1 14 **34** J.Jacobs 76 4.0 1 19 17",
+            "J.Allen 49 4.9 1 10 16 S.Williams 28 9.3 0 3 24",
+            "R.Davis 6 6.0 0 1 6 B.Melton 25 25.0 0 1 25",
+            "T.Johnson 1 1.0 0 1 1 C.Brooks 9 9.0 0 1 9",
+            "K.Shakir -5 -5.0 0 1 -5 J.Love 0 0.0 1 2 **1**",
+            "D.Moore -8 -8.0 0 1 -8",
+            "28 139 5.0 34 2 Total 26 138 5.3 25 2 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "J.Allen 256 4 34 28 0/0 1 125.0 J.Love 282 3 35 25 0/0 0 123.8 **38** 26",
+            "35 282 3 25 0/0 0 123.8 28 256 4 34 0/0 1 125.0 Total Total 38 26",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "K.Shakir 68 7.6 1 9 9 C.Watson 48 8.0 1 6 11 10 26",
+            "D.Moore 98 14.0 1 7 8 M.Golden 94 23.5 2 4 6 **38** 18",
+            "D.Kincaid 38 9.5 0 4 5 T.Kraft 47 11.8 0 4 4 18 14",
+            "J.Cook 21 7.0 1 3 3 S.Williams 34 11.3 0 3 5 19 **13**",
+            "D.Knox 6 3.0 0 2 2 J.Jacobs 15 5.0 0 3 3 12 5",
+            "K.Coleman 15 15.0 0 1 4 C.Brooks 9 3.0 0 3 3 6 15",
+            "T.Shavers 10 10.0 1 1 1 C.Owen 23 23.0 0 1 1 23 **10**",
+            "T.Johnson 0 0.0 0 1 1 M.Redman 12 12.0 0 1 1 12 0",
+            "J.Smith 0 0.0 0 0 1 0",
+            "28 256 9.1 26 4 Total 33 25 282 11.3 38 3 Total 35"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "GREEN BAY, Wis. -- \u2014 [Josh Allen](http://www.espn.com/nfl/player/_/id/17102/josh-allen) scored on [a 1-yard sneak](https://x.com/NFL/status/2132334319691841947) with 21 seconds left to cap a record-setting evening as the [Buffalo Bills](http://www.espn.com/nfl/team/_/name/buf/buffalo-bills) rallied from a 17-point, second-half deficit to beat the [Green Bay Packers](http://www.espn.com/nfl/team/_/name/gb/green-bay-packers) 40-37 on Sunday night.",
+            "Buffalo (11-2) trailed 30-13 in the third quarter but scored touchdowns on each of its last five possessions. A week earlier, Allen was stopped on fourth-and-goal from the 1 with just under two minutes left in a 26-24 loss at New England that snapped Buffalo's seven-game win streak.",
+            "Allen went 28 of 34 for 256 yards with four touchdowns and an interception.",
+            "He has 240 career TD passes, overtaking Hall of Famer Jim Kelly (237) for the Bills franchise record. Allen also holds Buffalo\u2019s career record for touchdowns scored with 93 (91 rushing, two receiving).",
+            "Allen is the only NFL player to own franchise records for both touchdown passes and TDs scored.",
+            "Buffalo needed Allen at his best to win on a night Green Bay's [Jordan Love](http://www.espn.com/nfl/player/_/id/4036378/jordan-love) threw three touchdown passes and ran for a score. [Matthew Golden](http://www.espn.com/nfl/player/_/id/4701936/matthew-golden) had two TD catches for the Packers.",
+            "Allen started Buffalo\u2019s comeback by throwing a 9-yard touchdown pass to [DJ Moore](http://www.espn.com/nfl/player/_/id/3915416/dj-moore) . Buffalo then got a huge break late in the third quarter when a decision by Packers coach Matt LaFleur backfired.",
+            "Green Bay faced fourth-and-11 from Buffalo\u2019s 41 when LaFleur brought rookie kicker [Trey Smack](http://www.espn.com/nfl/player/_/id/4869461/trey-smack) into the game rather than punting or keeping his offense on the field. Smack's 59-yard field goal attempt was well short, giving Buffalo the ball at its own 49.",
+            "Buffalo cut the deficit to 30-27 on a 34-yard run by James Cook, who started out around the right end before cutting to his left and racing into the end zone. Cook also had a touchdown catch in the first quarter."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The NFL scoring summary and play-by-play provide the order, quarter, clock, distance, and outcome of the decisive plays; the recap provides full player names and explains the missed kick\u2019s significance.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Packers T.Smack 33 yd. Field Goal (5-24, 1:58) 0 3 1 12:51",
+            "Bills J.Cook 13 yd. pass from J.Allen (T.Bass kick) (5-42, 2:34) 7 3 1 10:17",
+            "Packers J.Jacobs 3 yd. run (T.Smack kick) (7-52, 4:04) 7 10 2 14:57",
+            "Packers J.Love 1 yd. run (T.Smack kick) (11-89, 5:09) 7 17 2 7:12",
+            "Packers M.Golden 38 yd. pass from J.Love (kick failed, wr) (3-49, 1:40) 7 23 2 2:49",
+            "Bills K.Shakir 5 yd. pass from J.Allen (kick failed, wl) (11-68, 2:41) 13 23 2 0:08",
+            "Packers C.Watson 9 yd. pass from J.Love (T.Smack kick) (8-69, 4:37) 13 30 3 10:23",
+            "Bills D.Moore 9 yd. pass from J.Allen (T.Bass kick) (7-71, 4:10) 20 30 3 6:13",
+            "Bills J.Cook 34 yd. run (T.Bass kick) (4-51, 1:50) 27 30 3 1:25",
+            "### **National Football League Game Summary**",
+            "Paid Attendance: 77,957 Time: 3:19",
+            "Packers M.Golden 30 yd. pass from J.Love (T.Smack kick) (11-80, 6:26) 27 37 4 9:59",
+            "Bills T.Shavers 10 yd. pass from J.Allen (T.Bass kick) (7-60, 3:05) 34 37 4 6:54",
+            "Bills J.Allen 1 yd. run (kick failed, wl) (11-69, 5:04) 40 37 4 0:21",
+            "(3:20) T.Smack 59 yard field goal is No Good, Short, Center-M.Orzech, Holder-D.Whelan. 4-11-BUF 41",
+            "Timeout at 03:15.",
+            "**Buffalo Bills at 3:15**",
+            "(3:15) J.Cook left guard to GB 46 for 5 yards (E.Williams). 1-10-BUF 49",
+            "(2:41) J.Cook up the middle to GB 42 for 4 yards (L.Van Ness). 2-5-GB 46",
+            "(2:10) J.Cook right tackle to GB 34 for 8 yards (Z.Franklin). 3-1-GB 42 R16",
+            "**(1:34) J.Cook right end for 34 yards, TOUCHDOWN.** 1-10-GB 34 R17",
+            "**(10:06) (Shotgun) J.Love pass deep right to M.Golden for 30 yards, TOUCHDOWN [T.Parker].** 1-10-BUF 30 P25",
+            "T.Smack extra point is GOOD, Center-M.Orzech, Holder-D.Whelan.",
+            "Timeout at 09:59.",
+            "**BUF 27 GB 37, 11 plays, 80 yards, 6:26 drive, 5:01 elapsed**",
+            "T.Smack kicks 38 yards from GB 35 to BUF 27, short of landing zone.",
+            "_PENALTY on GB-T.Smack, Kickoff Short of Landing Zone, placed at BUF 40._",
+            "**Buffalo Bills at 9:59**",
+            "(9:59) (Shotgun) J.Allen pass short right to J.Cook to BUF 45 for 5 yards (J.Bullard). 1-10-BUF 40",
+            "(9:30) (No Huddle, Shotgun) J.Allen pass short middle to K.Shakir to GB 49 for 6 yards (J.Bullard). 2-5-BUF 45 P18",
+            "(9:09) (No Huddle, Shotgun) J.Allen pass short right to J.Cook pushed ob at GB 46 for 3 yards (T.Hopper). 1-10-GB 49",
+            "(8:38) (Shotgun) J.Allen pass short right to D.Kincaid to GB 32 for 14 yards (K.Nixon). 2-7-GB 46 P19",
+            "_Penalty on GB-K.Nixon, Illegal Contact, declined._",
+            "(8:07) (Shotgun) J.Allen scrambles up the middle to GB 16 for 16 yards (B.Cox). 1-10-GB 32 R20",
+            "(7:38) (No Huddle) R.Davis up the middle to GB 10 for 6 yards (Z.Franklin). 1-10-GB 16",
+            "**(7:00) (Shotgun) J.Allen pass short right to T.Shavers for 10 yards, TOUCHDOWN.** 2-4-GB 10 P21",
+            "T.Bass extra point is GOOD, Center-R.Ferguson, Holder-T.Doman.",
+            "Timeout at 06:54.",
+            "\\*\\* Injury Update: BUF-C.Benford return is Questionable.",
+            "**BUF 34 GB 37, 7 plays, 60 yards, 3:05 drive, 8:06 elapsed**",
+            "T.Doman kicks 61 yards from BUF 35 to GB 4. B.Melton pushed ob at GB 28 for 24 yards (J.Andreessen; K.Latu).",
+            "_PENALTY on GB-K.Hadden, Unnecessary Roughness, 14 yards, enforced at GB 28._",
+            "**Green Bay Packers at 6:54, (1st play from scrimmage 6:49)**",
+            "(6:49) (Shotgun) J.Jacobs up the middle to GB 15 for 1 yard (J.Hancock; D.Williams). \\*\\* Injury Update: BUF-C.Benford has returned to the game. \\*\\* Injury Update: BUF-A.Hooker has returned to the game.",
+            "1-10-GB 14",
+            "(6:10) (Shotgun) J.Love pass short right to S.Williams ran ob at GB 22 for 7 yards (T.Bernard). 2-9-GB 15",
+            "(5:39) (Shotgun) J.Love pass incomplete short right to C.Watson. 3-2-GB 22",
+            "(5:36) D.Whelan punts 47 yards to BUF 31, Center-M.Orzech, downed by GB-T.Hopper. 4-2-GB 22",
+            "Timeout at 05:25.",
+            "**Buffalo Bills at 5:25**",
+            "(5:25) (Shotgun) J.Allen pass incomplete deep left to K.Coleman. 1-10-BUF 31",
+            "(5:20) (Shotgun) J.Allen pass incomplete deep left to D.Kincaid. 2-10-BUF 31",
+            "_PENALTY on GB-E.Williams, Defensive Pass Interference, 14 yards, enforced at BUF 31 - No Play._ X22",
+            "(5:15) J.Cook right tackle to BUF 48 for 3 yards (C.McClellan). 1-10-BUF 45",
+            "(4:37) (Shotgun) J.Allen scrambles right end to GB 46 for 6 yards (I.McDuffie). 2-7-BUF 48",
+            "(4:08) (No Huddle) J.Allen left guard to GB 44 for 2 yards (J.Bullard; Z.Franklin). 3-1-GB 46",
+            "_PENALTY on GB-C.McClellan, Defensive Offside, 6 yards, enforced at GB 46 - No Play._ X23",
+            "(4:04) (Shotgun) J.Allen scrambles right guard to GB 31 for 9 yards (M.Parsons). 1-10-GB 40",
+            "(3:24) J.Cook left guard to GB 28 for 3 yards (X.McKinney). 2-1-GB 31 R24",
+            "(2:45) J.Allen pass short right to D.Moore to GB 13 for 15 yards (E.Williams). 1-10-GB 28 P25",
+            "Two-Minute Warning",
+            "(2:00) (Shotgun) J.Allen right tackle to GB 8 for 5 yards (M.Parsons). 1-10-GB 13",
+            "**Buffalo Bills vs Green Bay Packers at Lambeau Field**",
+            "Timeout #2 by GB at 01:54.",
+            "(1:54) (Shotgun) J.Allen FUMBLES (Aborted) at GB 13, and recovers at GB 14. J.Allen to GB 11 for 3 yards (M.Parsons). 2-5-GB 8",
+            "Timeout #3 by GB at 01:50.",
+            "(1:50) (Shotgun) J.Allen pass short middle to D.Moore to GB 2 for 9 yards (K.Nixon). 3-8-GB 11 P26",
+            "_(1:08) PENALTY on GB-Z.Franklin, Encroachment, 1 yard, enforced at GB 2 - No Play._ 1-2-GB 2",
+            "(1:08) J.Allen up the middle to GB 1 for no gain (L.Van Ness). 1-1-GB 1",
+            "Timeout #1 by BUF at 00:24.",
+            "**(:24) J.Allen left guard for 1 yard, TOUCHDOWN.** 2-1-GB 1 R27",
+            "_Penalty on GB-C.McClellan, Defensive Offside, declined._",
+            "T.Bass extra point is No Good, Wide Left, Center-R.Ferguson, Holder-T.Doman."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "Green Bay faced fourth-and-11 from Buffalo\u2019s 41 when LaFleur brought rookie kicker [Trey Smack](http://www.espn.com/nfl/player/_/id/4869461/trey-smack) into the game rather than punting or keeping his offense on the field. Smack's 59-yard field goal attempt was well short, giving Buffalo the ball at its own 49.",
+            "Buffalo cut the deficit to 30-27 on a 34-yard run by James Cook, who started out around the right end before cutting to his left and racing into the end zone. Cook also had a touchdown catch in the first quarter.",
+            "Green Bay made it a 10-point game again on a 30-yard touchdown pass from Love to Golden with 9:59 remaining, but Allen connected with [Tyrell Shavers](http://www.espn.com/nfl/player/_/id/4241476/tyrell-shavers) for a 10-yard score three minutes later."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The recap identifies Tyler Bass and reports his second missed extra point, while the NFL scoring and play-by-play records show both failed conversions and Trey Smack\u2019s missed 59-yard field goal.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "[Tyler Bass](http://www.espn.com/nfl/player/_/id/3917232/tyler-bass) followed Allen's go-ahead touchdown run by missing an extra point for the second time Sunday, which gave Green Bay (7-6) a chance to tie with a field goal.",
+            "But the Packers never got into scoring position, and the clock ran out after [Coleman Owen](http://www.espn.com/nfl/player/_/id/4578436/coleman-owen) stayed inbounds while catching a 23-yard pass at the Green Bay 43.",
+            "Green Bay fell one game behind Seattle for the NFC's seventh and final playoff spot after losing a game it controlled most of the way.",
+            "Excluding a kneel-down on the final play of the first half, Green Bay scored touchdowns on four straight possessions to push ahead 30-13.",
+            "Allen started Buffalo\u2019s comeback by throwing a 9-yard touchdown pass to [DJ Moore](http://www.espn.com/nfl/player/_/id/3915416/dj-moore) . Buffalo then got a huge break late in the third quarter when a decision by Packers coach Matt LaFleur backfired.",
+            "Green Bay faced fourth-and-11 from Buffalo\u2019s 41 when LaFleur brought rookie kicker [Trey Smack](http://www.espn.com/nfl/player/_/id/4869461/trey-smack) into the game rather than punting or keeping his offense on the field. Smack's 59-yard field goal attempt was well short, giving Buffalo the ball at its own 49."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Packers T.Smack 33 yd. Field Goal (5-24, 1:58) 0 3 1 12:51",
+            "Bills J.Cook 13 yd. pass from J.Allen (T.Bass kick) (5-42, 2:34) 7 3 1 10:17",
+            "Packers J.Jacobs 3 yd. run (T.Smack kick) (7-52, 4:04) 7 10 2 14:57",
+            "Packers J.Love 1 yd. run (T.Smack kick) (11-89, 5:09) 7 17 2 7:12",
+            "Packers M.Golden 38 yd. pass from J.Love (kick failed, wr) (3-49, 1:40) 7 23 2 2:49",
+            "Bills K.Shakir 5 yd. pass from J.Allen (kick failed, wl) (11-68, 2:41) 13 23 2 0:08",
+            "Packers C.Watson 9 yd. pass from J.Love (T.Smack kick) (8-69, 4:37) 13 30 3 10:23",
+            "Bills D.Moore 9 yd. pass from J.Allen (T.Bass kick) (7-71, 4:10) 20 30 3 6:13",
+            "Bills J.Cook 34 yd. run (T.Bass kick) (4-51, 1:50) 27 30 3 1:25",
+            "### **National Football League Game Summary**",
+            "Paid Attendance: 77,957 Time: 3:19",
+            "Packers M.Golden 30 yd. pass from J.Love (T.Smack kick) (11-80, 6:26) 27 37 4 9:59",
+            "Bills T.Shavers 10 yd. pass from J.Allen (T.Bass kick) (7-60, 3:05) 34 37 4 6:54",
+            "Bills J.Allen 1 yd. run (kick failed, wl) (11-69, 5:04) 40 37 4 0:21",
+            "(3:20) T.Smack 59 yard field goal is No Good, Short, Center-M.Orzech, Holder-D.Whelan. 4-11-BUF 41",
+            "T.Bass extra point is No Good, Wide Left, Center-R.Ferguson, Holder-T.Doman."
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap reports Buffalo\u2019s 17-point comeback, Allen\u2019s late touchdown and franchise passing-touchdown record, and Green Bay\u2019s playoff-position consequence; the NFL game summary corroborates the final score.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "GREEN BAY, Wis. -- \u2014 [Josh Allen](http://www.espn.com/nfl/player/_/id/17102/josh-allen) scored on [a 1-yard sneak](https://x.com/NFL/status/2132334319691841947) with 21 seconds left to cap a record-setting evening as the [Buffalo Bills](http://www.espn.com/nfl/team/_/name/buf/buffalo-bills) rallied from a 17-point, second-half deficit to beat the [Green Bay Packers](http://www.espn.com/nfl/team/_/name/gb/green-bay-packers) 40-37 on Sunday night.",
+            "Buffalo (11-2) trailed 30-13 in the third quarter but scored touchdowns on each of its last five possessions. A week earlier, Allen was stopped on fourth-and-goal from the 1 with just under two minutes left in a 26-24 loss at New England that snapped Buffalo's seven-game win streak.",
+            "Allen went 28 of 34 for 256 yards with four touchdowns and an interception.",
+            "He has 240 career TD passes, overtaking Hall of Famer Jim Kelly (237) for the Bills franchise record. Allen also holds Buffalo\u2019s career record for touchdowns scored with 93 (91 rushing, two receiving).",
+            "Allen is the only NFL player to own franchise records for both touchdown passes and TDs scored.",
+            "Buffalo needed Allen at his best to win on a night Green Bay's [Jordan Love](http://www.espn.com/nfl/player/_/id/4036378/jordan-love) threw three touchdown passes and ran for a score. [Matthew Golden](http://www.espn.com/nfl/player/_/id/4701936/matthew-golden) had two TD catches for the Packers.",
+            "Allen improved to 5-0 this season when the Bills allow 30 points or more.",
+            "[Tyler Bass](http://www.espn.com/nfl/player/_/id/3917232/tyler-bass) followed Allen's go-ahead touchdown run by missing an extra point for the second time Sunday, which gave Green Bay (7-6) a chance to tie with a field goal.",
+            "But the Packers never got into scoring position, and the clock ran out after [Coleman Owen](http://www.espn.com/nfl/player/_/id/4578436/coleman-owen) stayed inbounds while catching a 23-yard pass at the Green Bay 43.",
+            "Green Bay fell one game behind Seattle for the NFC's seventh and final playoff spot after losing a game it controlled most of the way.",
+            "Excluding a kneel-down on the final play of the first half, Green Bay scored touchdowns on four straight possessions to push ahead 30-13.",
+            "Allen started Buffalo\u2019s comeback by throwing a 9-yard touchdown pass to [DJ Moore](http://www.espn.com/nfl/player/_/id/3915416/dj-moore) . Buffalo then got a huge break late in the third quarter when a decision by Packers coach Matt LaFleur backfired.",
+            "Green Bay faced fourth-and-11 from Buffalo\u2019s 41 when LaFleur brought rookie kicker [Trey Smack](http://www.espn.com/nfl/player/_/id/4869461/trey-smack) into the game rather than punting or keeping his offense on the field. Smack's 59-yard field goal attempt was well short, giving Buffalo the ball at its own 49.",
+            "Buffalo cut the deficit to 30-27 on a 34-yard run by James Cook, who started out around the right end before cutting to his left and racing into the end zone. Cook also had a touchdown catch in the first quarter.",
+            "Green Bay made it a 10-point game again on a 30-yard touchdown pass from Love to Golden with 9:59 remaining, but Allen connected with [Tyrell Shavers](http://www.espn.com/nfl/player/_/id/4241476/tyrell-shavers) for a 10-yard score three minutes later."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "VISITOR: Buffalo Bills 7 6 14 13 0 40",
+            "HOME: Green Bay Packers 3 20 7 7 0 37"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The NFL box score reports Allen\u2019s passing and rushing production, touchdown and interception totals; the recap identifies him by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "J.Cook 96 6.9 1 14 **34** J.Jacobs 76 4.0 1 19 17",
+            "J.Allen 49 4.9 1 10 16 S.Williams 28 9.3 0 3 24",
+            "R.Davis 6 6.0 0 1 6 B.Melton 25 25.0 0 1 25",
+            "T.Johnson 1 1.0 0 1 1 C.Brooks 9 9.0 0 1 9",
+            "K.Shakir -5 -5.0 0 1 -5 J.Love 0 0.0 1 2 **1**",
+            "D.Moore -8 -8.0 0 1 -8",
+            "28 139 5.0 34 2 Total 26 138 5.3 25 2 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "J.Allen 256 4 34 28 0/0 1 125.0 J.Love 282 3 35 25 0/0 0 123.8 **38** 26",
+            "35 282 3 25 0/0 0 123.8 28 256 4 34 0/0 1 125.0 Total Total 38 26",
+            "28 256 9.1 26 4 Total 33 25 282 11.3 38 3 Total 35"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "GREEN BAY, Wis. -- \u2014 [Josh Allen](http://www.espn.com/nfl/player/_/id/17102/josh-allen) scored on [a 1-yard sneak](https://x.com/NFL/status/2132334319691841947) with 21 seconds left to cap a record-setting evening as the [Buffalo Bills](http://www.espn.com/nfl/team/_/name/buf/buffalo-bills) rallied from a 17-point, second-half deficit to beat the [Green Bay Packers](http://www.espn.com/nfl/team/_/name/gb/green-bay-packers) 40-37 on Sunday night."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The box score lists Cook\u2019s rushing and receiving totals and touchdowns, and the recap gives his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "J.Cook 96 6.9 1 14 **34** J.Jacobs 76 4.0 1 19 17",
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "K.Shakir 68 7.6 1 9 9 C.Watson 48 8.0 1 6 11 10 26",
+            "D.Moore 98 14.0 1 7 8 M.Golden 94 23.5 2 4 6 **38** 18",
+            "D.Kincaid 38 9.5 0 4 5 T.Kraft 47 11.8 0 4 4 18 14",
+            "J.Cook 21 7.0 1 3 3 S.Williams 34 11.3 0 3 5 19 **13**"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "Buffalo cut the deficit to 30-27 on a 34-yard run by James Cook, who started out around the right end before cutting to his left and racing into the end zone. Cook also had a touchdown catch in the first quarter."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The NFL statistics report Love\u2019s passing line and rushing touchdown; the recap provides his full name and confirms his touchdown scoring.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "K.Shakir -5 -5.0 0 1 -5 J.Love 0 0.0 1 2 **1**",
+            "D.Moore -8 -8.0 0 1 -8",
+            "28 139 5.0 34 2 Total 26 138 5.3 25 2 Total",
+            "**PASSING ATT YDS LG SK/YD TD CMP IN RT PASSING ATT YDS LG SK/YD TD CMP IN RT**",
+            "J.Allen 256 4 34 28 0/0 1 125.0 J.Love 282 3 35 25 0/0 0 123.8 **38** 26",
+            "35 282 3 25 0/0 0 123.8 28 256 4 34 0/0 1 125.0 Total Total 38 26",
+            "28 256 9.1 26 4 Total 33 25 282 11.3 38 3 Total 35"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "Buffalo needed Allen at his best to win on a night Green Bay's [Jordan Love](http://www.espn.com/nfl/player/_/id/4036378/jordan-love) threw three touchdown passes and ran for a score. [Matthew Golden](http://www.espn.com/nfl/player/_/id/4701936/matthew-golden) had two TD catches for the Packers."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The box score lists Golden\u2019s receptions, receiving yards, and two touchdowns, and the recap identifies him by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "K.Shakir 68 7.6 1 9 9 C.Watson 48 8.0 1 6 11 10 26",
+            "D.Moore 98 14.0 1 7 8 M.Golden 94 23.5 2 4 6 **38** 18"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "Buffalo needed Allen at his best to win on a night Green Bay's [Jordan Love](http://www.espn.com/nfl/player/_/id/4036378/jordan-love) threw three touchdown passes and ran for a score. [Matthew Golden](http://www.espn.com/nfl/player/_/id/4701936/matthew-golden) had two TD catches for the Packers."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The box score lists Moore\u2019s receiving production, and the recap gives his full name and notes his touchdown in the comeback.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**PASS RECEIVING REC YDS LG TD AVG TAR PASS RECEIVING REC YDS LG TD AVG TAR**",
+            "K.Shakir 68 7.6 1 9 9 C.Watson 48 8.0 1 6 11 10 26",
+            "D.Moore 98 14.0 1 7 8 M.Golden 94 23.5 2 4 6 **38** 18"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "Allen started Buffalo\u2019s comeback by throwing a 9-yard touchdown pass to [DJ Moore](http://www.espn.com/nfl/player/_/id/3915416/dj-moore) . Buffalo then got a huge break late in the third quarter when a decision by Packers coach Matt LaFleur backfired."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The play-by-play records Smack\u2019s short, unsuccessful 59-yard field-goal attempt in the third quarter; the recap names the kicker.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(3:20) T.Smack 59 yard field goal is No Good, Short, Center-M.Orzech, Holder-D.Whelan. 4-11-BUF 41"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "Green Bay faced fourth-and-11 from Buffalo\u2019s 41 when LaFleur brought rookie kicker [Trey Smack](http://www.espn.com/nfl/player/_/id/4869461/trey-smack) into the game rather than punting or keeping his offense on the field. Smack's 59-yard field goal attempt was well short, giving Buffalo the ball at its own 49."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The NFL play-by-play records Cook\u2019s 34-yard touchdown run at 1:34 of the third quarter, and the recap provides his full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**(1:34) J.Cook right end for 34 yards, TOUCHDOWN.** 1-10-GB 34 R17"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "Buffalo cut the deficit to 30-27 on a 34-yard run by James Cook, who started out around the right end before cutting to his left and racing into the end zone. Cook also had a touchdown catch in the first quarter."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The fourth-quarter play-by-play records Love\u2019s 30-yard touchdown pass to Golden, and the recap provides both full names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**(10:06) (Shotgun) J.Love pass deep right to M.Golden for 30 yards, TOUCHDOWN [T.Parker].** 1-10-BUF 30 P25"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "Buffalo needed Allen at his best to win on a night Green Bay's [Jordan Love](http://www.espn.com/nfl/player/_/id/4036378/jordan-love) threw three touchdown passes and ran for a score. [Matthew Golden](http://www.espn.com/nfl/player/_/id/4701936/matthew-golden) had two TD catches for the Packers."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The NFL play-by-play records Allen\u2019s 10-yard touchdown pass to Shavers at 7:00 in the fourth quarter; the recap identifies both players by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**(7:00) (Shotgun) J.Allen pass short right to T.Shavers for 10 yards, TOUCHDOWN.** 2-4-GB 10 P21",
+            "T.Bass extra point is GOOD, Center-R.Ferguson, Holder-T.Doman."
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "Green Bay made it a 10-point game again on a 30-yard touchdown pass from Love to Golden with 9:59 remaining, but Allen connected with [Tyrell Shavers](http://www.espn.com/nfl/player/_/id/4241476/tyrell-shavers) for a 10-yard score three minutes later."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play records Allen\u2019s 1-yard touchdown run late in the fourth quarter, and the recap identifies him by full name and states the game-clock context.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(1:08) J.Allen up the middle to GB 1 for no gain (L.Van Ness). 1-1-GB 1",
+            "Timeout #1 by BUF at 00:24.",
+            "**(:24) J.Allen left guard for 1 yard, TOUCHDOWN.** 2-1-GB 1 R27"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "GREEN BAY, Wis. -- \u2014 [Josh Allen](http://www.espn.com/nfl/player/_/id/17102/josh-allen) scored on [a 1-yard sneak](https://x.com/NFL/status/2132334319691841947) with 21 seconds left to cap a record-setting evening as the [Buffalo Bills](http://www.espn.com/nfl/team/_/name/buf/buffalo-bills) rallied from a 17-point, second-half deficit to beat the [Green Bay Packers](http://www.espn.com/nfl/team/_/name/gb/green-bay-packers) 40-37 on Sunday night."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The recap names Bass and says he missed an extra point for the second time; the NFL game summary records both missed extra-point attempts.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "[Tyler Bass](http://www.espn.com/nfl/player/_/id/3917232/tyler-bass) followed Allen's go-ahead touchdown run by missing an extra point for the second time Sunday, which gave Green Bay (7-6) a chance to tie with a field goal."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Packers T.Smack 33 yd. Field Goal (5-24, 1:58) 0 3 1 12:51",
+            "Bills J.Cook 13 yd. pass from J.Allen (T.Bass kick) (5-42, 2:34) 7 3 1 10:17",
+            "Packers J.Jacobs 3 yd. run (T.Smack kick) (7-52, 4:04) 7 10 2 14:57",
+            "Packers J.Love 1 yd. run (T.Smack kick) (11-89, 5:09) 7 17 2 7:12",
+            "Packers M.Golden 38 yd. pass from J.Love (kick failed, wr) (3-49, 1:40) 7 23 2 2:49",
+            "Bills K.Shakir 5 yd. pass from J.Allen (kick failed, wl) (11-68, 2:41) 13 23 2 0:08",
+            "Packers C.Watson 9 yd. pass from J.Love (T.Smack kick) (8-69, 4:37) 13 30 3 10:23",
+            "Bills D.Moore 9 yd. pass from J.Allen (T.Bass kick) (7-71, 4:10) 20 30 3 6:13",
+            "Bills J.Cook 34 yd. run (T.Bass kick) (4-51, 1:50) 27 30 3 1:25",
+            "### **National Football League Game Summary**",
+            "Paid Attendance: 77,957 Time: 3:19",
+            "Packers M.Golden 30 yd. pass from J.Love (T.Smack kick) (11-80, 6:26) 27 37 4 9:59",
+            "Bills T.Shavers 10 yd. pass from J.Allen (T.Bass kick) (7-60, 3:05) 34 37 4 6:54",
+            "Bills J.Allen 1 yd. run (kick failed, wl) (11-69, 5:04) 40 37 4 0:21",
+            "T.Bass extra point is No Good, Wide Left, Center-R.Ferguson, Holder-T.Doman."
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The NFL play-by-play records the missed 59-yard attempt and the recap identifies Smack by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247472/gamecenter/ac41381d-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "(3:20) T.Smack 59 yard field goal is No Good, Short, Center-M.Orzech, Holder-D.Whelan. 4-11-BUF 41"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873122",
+          "excerpts": [
+            "Green Bay faced fourth-and-11 from Buffalo\u2019s 41 when LaFleur brought rookie kicker [Trey Smack](http://www.espn.com/nfl/player/_/id/4869461/trey-smack) into the game rather than punting or keeping his offense on the field. Smack's 59-yard field goal attempt was well short, giving Buffalo the ball at its own 49."
+          ],
+          "title": "Bills 40-37 Packers (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0",
+      "tough_day.1"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "40-37 flashed as the final score, with Buffalo on top in Green Bay! The Bills started a rally after falling behind by 17 points. James Cook burst 34 yards for a touchdown. Jordan Love later hit Matthew Golden for a 30-yard score. Josh Allen threw 4 touchdown passes, then ran 1 yard for the winning score! Allen also passed Jim Kelly for the Bills' most passing touchdowns. Buffalo moved to 11-2, while Green Bay fell to 7-6.",
+    "big_words": [
+      {
+        "word": "rally",
+        "definition": "A push to catch up after falling behind.",
+        "example": "Nia led a rally to find the last hidden birthday treat."
+      }
+    ],
+    "opener": "Start with the final score, told in a fresh way (not 'X beat Y').",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1319,
+        "output": 227
+      },
+      {
+        "input": 1517,
+        "output": 150
+      }
+    ]
+  }
+}

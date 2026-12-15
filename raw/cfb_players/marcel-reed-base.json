@@ -1,0 +1,179 @@
+{
+  "run_id": "trun_1d63cf7e4268416ebe3ef5c5f972f0df",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 65.7,
+  "input": {
+    "player": "Marcel Reed",
+    "team": "Texas A&M Aggies",
+    "position": "Quarterback",
+    "season": 2026
+  },
+  "content": {
+    "hometown": "Nashville, TN",
+    "high_school": "Montgomery Bell Academy",
+    "fun_facts": [
+      "Marcel Reed is from Nashville, Tennessee, and played high school football at Montgomery Bell Academy.",
+      "In his first career start, against Florida in 2024, Marcel Reed accounted for 261 yards of offense and three touchdowns.",
+      "Marcel Reed threw a career-high four touchdown passes in Texas A&M's 2025 season-opening win over UTSA.",
+      "In 2025, Marcel Reed helped Texas A&M erase a 27-point halftime deficit for the biggest comeback in school history; he threw for a career-high 439 yards and three touchdowns in the win.",
+      "In the 2026 season, Marcel Reed led Texas A&M with 1,712 passing yards."
+    ]
+  },
+  "basis": [
+    {
+      "field": "hometown",
+      "reasoning": "The player biography identifies Marcel Reed with Texas A&M and gives Nashville, Tennessee, as his birthplace, supporting Nashville, TN as his hometown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/player/bio/_/id/4870971/marcel-reed",
+          "excerpts": [
+            "Birthplace Nashville, TN"
+          ],
+          "title": "Marcel Reed Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "high_school",
+      "reasoning": "The profile for Marcel Reed lists Montgomery Bell Academy as his school and Nashville, Tennessee, as his hometown.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/246787/marcel-reed",
+          "excerpts": [
+            "Hometown [Nashville, Tenn.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/49/hometown/2229/class/2023) School [Montgomery Bell Academy](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2023/highschool/8962)"
+          ],
+          "title": "Marcel Reed Quarterback: Dual Threat Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited profiles and game coverage identify Reed\u2019s hometown and school, describe his first career start and three-touchdown performance against Florida, report his four-touchdown passing game against UTSA, and document his role and statistics in Texas A&M\u2019s record 2025 comeback. The 2026 team statistics identify Reed as the passing-yards leader with 1,712 yards.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/246787/marcel-reed",
+          "excerpts": [
+            "Hometown [Nashville, Tenn.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/49/hometown/2229/class/2023) School [Montgomery Bell Academy](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2023/highschool/8962)"
+          ],
+          "title": "Marcel Reed Quarterback: Dual Threat Recruiting Profile - ESPN"
+        },
+        {
+          "url": "https://floridagators.com/news/2024/9/14/football-final-florida-vs-texas-am-quick-slant-sept-14-2024",
+          "excerpts": [
+            "**WHAT HAPPENED:** Redshirt freshman quarterback **Marcel Reed** , making the first start of his career, accounted for 261 yards of total offense and three touchdowns in engineering a Texas A&M offense that met little resistance on the way to handing Florida a 33-20 defeat in the Southeastern Conference opener for both teams Saturday at Spurrier/Florida Field. Reed, who replaced injured sophomore starter **Connor Weigman** , completed 11 of 17 passes for 178 yards and a pair of touchdowns, while also rushing 13"
+          ],
+          "title": "FINAL: Texas A&M 33, Florida 20 - Florida Gators"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401752678",
+          "excerpts": [
+            "COLLEGE STATION, Texas -- \u2014 [Marcel Reed](http://www.espn.com/college-football/player/_/id/4870971/marcel-reed) threw for a career-high four touchdowns and [KC Concepcion](http://www.espn.com/college-football/player/_/id/4870653/kc-concepcion) had a TD reception and returned a punt for another score in his Texas A&M debut as the 19th-ranked Aggies rolled to a season-opening 42-24 win over UTSA on Saturday night. [Robert Henry Jr](http://www.espn.com/college-football/player/_/id/5151317/robert-henry-jr) .\u2019s 75-yard touchdown run on the first play of the second half cut Texas A&M's lead to 21-17. But Reed threw a 1-yard touchdown pass on fourth down on the next drive before adding a 22-yard scoring throw on the following possession to extend the lead to 35-17 late in the third quarter."
+          ],
+          "title": "Texas A&M 42-24 UTSA (Aug 30, 2025) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401752772",
+          "excerpts": [
+            "COLLEGE STATION, Texas -- \u2014 [Marcel Reed](http://www.espn.com/college-football/player/_/id/4870971/marcel-reed) threw for a career-high 439 yards and three touchdowns and [No. 3](https://apnews.com/hub/ap-top-25-college-football-poll) Texas A&M rallied from a 27-point halftime deficit to remain undefeated with a 31-30 victory over South Carolina on Saturday. ... The comeback was the biggest in school history, eclipsing a 21-point rally by a Johnny Manziel-led team in a 52-48 win in the 2013 Chick-Fil-A Bowl over Duke."
+          ],
+          "title": "Texas A&M 31-30 South Carolina (Nov 15, 2025) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/team/stats/_/id/245/season/2026",
+          "excerpts": [
+            "Team leaders [## Passing Yards ### Marcel Reed QB 1,712](https://www.espn.com/college-football/player/_/id/4870971/marcel-reed) [## Rushing Yards ### Rueben Owens II RB ... Passing |Name | |[Marcel Reed](https://www.espn.com/college-football/player/_/id/4870971/marcel-reed) QB | ... |160 |287 |1,712 |55\\.7 |6\\.0 |54 |8 |9 |17 |134 |109\\.1 |"
+          ],
+          "title": "Texas A&M Aggies 2026 College Football Players Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The profile lists Nashville, Tennessee, as Reed\u2019s hometown and Montgomery Bell Academy as his school.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-sports/football/recruiting/player/_/id/246787/marcel-reed",
+          "excerpts": [
+            "Hometown [Nashville, Tenn.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/49/hometown/2229/class/2023) School [Montgomery Bell Academy](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/class/2023/highschool/8962)"
+          ],
+          "title": "Marcel Reed Quarterback: Dual Threat Recruiting Profile - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The game report says Reed was making the first start of his career and accounted for 261 total yards and three touchdowns against Florida.",
+      "citations": [
+        {
+          "url": "https://floridagators.com/news/2024/9/14/football-final-florida-vs-texas-am-quick-slant-sept-14-2024",
+          "excerpts": [
+            "**WHAT HAPPENED:** Redshirt freshman quarterback **Marcel Reed** , making the first start of his career, accounted for 261 yards of total offense and three touchdowns in engineering a Texas A&M offense that met little resistance on the way to handing Florida a 33-20 defeat in the Southeastern Conference opener for both teams Saturday at Spurrier/Florida Field. Reed, who replaced injured sophomore starter **Connor Weigman** , completed 11 of 17 passes for 178 yards and a pair of touchdowns, while also rushing 13"
+          ],
+          "title": "FINAL: Texas A&M 33, Florida 20 - Florida Gators"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The recap identifies four touchdown passes as Reed\u2019s career high in Texas A&M\u2019s 2025 season opener against UTSA.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401752678",
+          "excerpts": [
+            "COLLEGE STATION, Texas -- \u2014 [Marcel Reed](http://www.espn.com/college-football/player/_/id/4870971/marcel-reed) threw for a career-high four touchdowns and [KC Concepcion](http://www.espn.com/college-football/player/_/id/4870653/kc-concepcion) had a TD reception and returned a punt for another score in his Texas A&M debut as the 19th-ranked Aggies rolled to a season-opening 42-24 win over UTSA on Saturday night. [Robert Henry Jr](http://www.espn.com/college-football/player/_/id/5151317/robert-henry-jr) .\u2019s 75-yard touchdown run on the first play of the second half cut Texas A&M's lead to 21-17. But Reed threw a 1-yard touchdown pass on fourth down on the next drive before adding a 22-yard scoring throw on the following possession to extend the lead to 35-17 late in the third quarter."
+          ],
+          "title": "Texas A&M 42-24 UTSA (Aug 30, 2025) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The report states that Texas A&M rallied from a 27-point halftime deficit in its biggest-ever comeback and that Reed threw for a career-high 439 yards and three touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap?gameId=401752772",
+          "excerpts": [
+            "COLLEGE STATION, Texas -- \u2014 [Marcel Reed](http://www.espn.com/college-football/player/_/id/4870971/marcel-reed) threw for a career-high 439 yards and three touchdowns and [No. 3](https://apnews.com/hub/ap-top-25-college-football-poll) Texas A&M rallied from a 27-point halftime deficit to remain undefeated with a 31-30 victory over South Carolina on Saturday. ... The comeback was the biggest in school history, eclipsing a 21-point rally by a Johnny Manziel-led team in a 52-48 win in the 2013 Chick-Fil-A Bowl over Duke."
+          ],
+          "title": "Texas A&M 31-30 South Carolina (Nov 15, 2025) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The 2026 Texas A&M team-statistics page names Reed as the passing-yards leader and shows 1,712 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/team/stats/_/id/245/season/2026",
+          "excerpts": [
+            "Team leaders [## Passing Yards ### Marcel Reed QB 1,712](https://www.espn.com/college-football/player/_/id/4870971/marcel-reed) [## Rushing Yards ### Rueben Owens II RB ... Passing |Name | |[Marcel Reed](https://www.espn.com/college-football/player/_/id/4870971/marcel-reed) QB | ... |160 |287 |1,712 |55\\.7 |6\\.0 |54 |8 |9 |17 |134 |109\\.1 |"
+          ],
+          "title": "Texas A&M Aggies 2026 College Football Players Stats - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "high_school",
+      "hometown"
+    ],
+    "off_allowlist_citations": []
+  }
+}

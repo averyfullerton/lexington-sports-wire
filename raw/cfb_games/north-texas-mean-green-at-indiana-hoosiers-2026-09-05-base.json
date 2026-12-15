@@ -1,0 +1,616 @@
+{
+  "run_id": "trun_bd5aff7f279040eabb0625afc3ad5c64",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 167.4,
+  "input": {
+    "away_team": "North Texas Mean Green",
+    "home_team": "Indiana Hoosiers",
+    "game_date": "2026-09-05",
+    "season": 2026,
+    "week": 1
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "North Texas Mean Green",
+    "home_team": "Indiana Hoosiers",
+    "away_score": 16,
+    "home_score": 52,
+    "away_record_after": "0-1",
+    "home_record_after": "1-0",
+    "top_performers": [
+      {
+        "name": "Josh Hoover",
+        "team": "Indiana Hoosiers",
+        "stat_line": "13/16, 231 yards, 4 TD, 0 INT"
+      },
+      {
+        "name": "Turbo Richard",
+        "team": "Indiana Hoosiers",
+        "stat_line": "15 carries, 58 yards, 2 TD; 1 catch, 38 yards"
+      },
+      {
+        "name": "Charlie Becker",
+        "team": "Indiana Hoosiers",
+        "stat_line": "4 catches, 64 yards, 2 TD"
+      },
+      {
+        "name": "Jahiem White",
+        "team": "North Texas Mean Green",
+        "stat_line": "14 carries, 61 yards, 1 TD; 7 catches, 36 yards"
+      },
+      {
+        "name": "Davion Chandler",
+        "team": "Indiana Hoosiers",
+        "stat_line": "1 catch, 42 yards, 1 TD"
+      }
+    ],
+    "key_plays": [
+      "Q1 13:36: Josh Hoover 15-yard TD pass to Nick Marsh",
+      "Q1 0:13: Turbo Richard 2-yard TD run",
+      "Q2 6:46: Josh Hoover 9-yard TD pass to Charlie Becker",
+      "Q3 11:40: Jahiem White 9-yard TD run",
+      "Q3 9:56: Josh Hoover 35-yard TD pass to Charlie Becker"
+    ],
+    "tough_day": [
+      {
+        "name": "North Texas defense",
+        "team": "North Texas Mean Green",
+        "stat_line": "52 points allowed, including 4 passing TDs"
+      },
+      {
+        "name": "Tayven Jackson",
+        "team": "North Texas Mean Green",
+        "stat_line": "22/28, 192 yards, 0 TD, 1 INT"
+      }
+    ],
+    "storyline": "No. 6 Indiana, the defending national champion, opened its title defense with the win, extending its FBS-best active winning streak to 17 games and its active home streak to 16."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game listing names the matchup, marks it final, and displays both teams' completed score lines.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858425",
+          "excerpts": [
+            "North Texas Mean Green @ Indiana Hoosiers North Texas Mean Green North Texas UNT 0-1 , 0-1 Away 16 0-1 , 0-1 Away Final | |1 |2 |3 |4 |T | |North Texas UNT |0 |6 |10 |0 |16 | |Indiana IU |14 |10 |7 |21 |52 |"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The matchup listing identifies North Texas Mean Green as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858425",
+          "excerpts": [
+            "North Texas Mean Green @ Indiana Hoosiers North Texas Mean Green North Texas UNT 0-1 , 0-1 Away"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The listing identifies Indiana Hoosiers as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858425",
+          "excerpts": [
+            "Indiana Hoosiers Indiana IU 1-0 , 1-0 Home"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final score table gives North Texas 16 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858425",
+          "excerpts": [
+            "|North Texas UNT |0 |6 |10 |0 |16 | |Indiana IU |14 |10 |7 |21 |52 |"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final score table gives Indiana 52 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858425",
+          "excerpts": [
+            "|North Texas UNT |0 |6 |10 |0 |16 | |Indiana IU |14 |10 |7 |21 |52 |"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The game listing shows North Texas at 0-1 after the final result.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858425",
+          "excerpts": [
+            "North Texas Mean Green North Texas UNT 0-1 , 0-1 Away"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The game listing shows Indiana at 1-0 after the final result.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858425",
+          "excerpts": [
+            "Indiana Hoosiers Indiana IU 1-0 , 1-0 Home"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box score lists the selected players' passing, rushing, and receiving totals, including touchdowns, yards, and receptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858425",
+          "excerpts": [
+            "|[Josh Hoover](https://www.espn.com/college-football/player/_/id/4685401/josh-hoover) \\#10 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|13/16 |231 |4 |0 |",
+            "|[Turbo Richard](https://www.espn.com/college-football/player/_/id/5146724/turbo-richard) \\#1 |",
+            "|[Grant Wilson](https://www.espn.com/college-football/player/_/id/4695867/grant-wilson) \\#2 |",
+            "|[Lee Beebe Jr.](https://www.espn.com/college-football/player/_/id/5091725/lee-beebe-jr) \\#29 |",
+            "|CAR |YDS |TD |LONG |",
+            "|15 |58 |2 |23 |",
+            "|1 |43 |1 |43 |",
+            "|14 |33 |0 |6 |",
+            "|[Charlie Becker](https://www.espn.com/college-football/player/_/id/5146735/charlie-becker) \\#80 |",
+            "|[Davion Chandler](https://www.espn.com/college-football/player/_/id/5205460/davion-chandler) \\#4 |",
+            "|[Tyler Morris](https://www.espn.com/college-football/player/_/id/4685464/tyler-morris) \\#8 |",
+            "|[Brock Schott](https://www.espn.com/college-football/player/_/id/5142604/brock-schott) \\#88 |",
+            "|[Nick Marsh](https://www.espn.com/college-football/player/_/id/5079600/nick-marsh) \\#11 |",
+            "|[Shazz Preston](https://www.espn.com/college-football/player/_/id/4685516/shazz-preston) \\#7 |",
+            "|REC |YDS |TD |LONG |",
+            "|4 |64 |2 |35 |",
+            "|1 |42 |1 |42 |",
+            "|1 |38 |0 |38 |",
+            "|3 |35 |0 |22 |",
+            "|1 |25 |0 |25 |",
+            "|2 |17 |1 |15 |",
+            "|1 |10 |0 |10 |",
+            "|[Jahiem White](https://www.espn.com/college-football/player/_/id/4911971/jahiem-white) \\#1 |",
+            "|[Brendon Haygood](https://www.espn.com/college-football/player/_/id/5238020/brendon-haygood) \\#29 |",
+            "|[Tayven Jackson](https://www.espn.com/college-football/player/_/id/4801307/tayven-jackson) \\#2 |",
+            "|[Josiah Martin](https://www.espn.com/college-football/player/_/id/5108225/josiah-martin) \\#6 |",
+            "|[Nick Osho](https://www.espn.com/college-football/player/_/id/5227742/nick-osho) \\#4 |",
+            "|[Chris Jimerson Jr.](https://www.espn.com/college-football/player/_/id/5175092/chris-jimerson-jr) \\#12 |",
+            "|[Chaston Ditta](https://www.espn.com/college-football/player/_/id/5215310/chaston-ditta) \\#9 |",
+            "|14 |61 |1 |19 |",
+            "|6 |28 |0 |15 |",
+            "|6 |22 |0 |17 |",
+            "|2 |15 |0 |11 |",
+            "|5 |14 |0 |9 |",
+            "|4 |11 |0 |9 |",
+            "|[TJ Chukwurah](https://www.espn.com/college-football/player/_/id/5163636/tj-chukwurah) \\#3 |",
+            "|[Brec Long](https://www.espn.com/college-football/player/_/id/5295066/brec-long) \\#17 |",
+            "|[Max Reese](https://www.espn.com/college-football/player/_/id/4827049/max-reese) \\#7 |",
+            "|4 |66 |0 |36 |",
+            "|2 |47 |0 |24 |",
+            "|7 |36 |0 |11 |"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The play-by-play identifies each scoring play with its quarter, game clock, scorer or passer, and scoring result; the box score provides the players' full names.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858425",
+          "excerpts": [
+            "2nd & 8 at UNT 18",
+            "15-yd Touchdown Pass",
+            "13:36 - 1st",
+            "Shotgun #10 J.Hoover pass complete short left to #11 N.Marsh caught at UNT00, for 15 yards to the UNT00 TOUCHDOWN, clock 13:36, 1ST DOWN. The previous play is under automatic review - \"Pass completion\". CALL OVERTURNED. (Original Play: (13:40) Shotgun #10 J.Hoover pass incomplete short left to #11 N.Marsh thrown to UNT00) #15 N.Radicic kick attempt good (H: #93 Q.Warren, LS: #55 D.Clausen)",
+            "3rd & 5 at UNT 15",
+            "(13:36 - 1st) Timeout Indiana, clock 13:36",
+            "1st & Goal at UNT 4",
+            "2-yd Touchdown Run",
+            "0:13 - 1st",
+            "No Huddle-Shotgun #1 T.Richard rush middle for 2 yards gain to the UNT00 TOUCHDOWN, clock 00:13 #15 N.Radicic kick attempt good (H: #93 Q.Warren, LS: #55 D.Clausen)",
+            "2nd & Goal at UNT 2",
+            "9-yd Touchdown Pass",
+            "6:46 - 2nd",
+            "Shotgun #10 J.Hoover pass complete short middle to #80 C.Becker caught at UNT00, for 9 yards to the UNT00 TOUCHDOWN, clock 06:46, 1ST DOWN #15 N.Radicic kick attempt good (H: #93 Q.Warren, LS: #55 D.Clausen)",
+            "3rd & 5 at UNT 9",
+            "9-yd Touchdown Run",
+            "11:40 - 3rd",
+            "No Huddle-Shotgun #1 J.White rush right for 9 yards gain to the IND00 TOUCHDOWN, clock 11:40 #90 D.De Freitas kick attempt good (H: #37 I.Ratliff, LS: #52 J.Poff)",
+            "1st & Goal at IU 9",
+            "35-yd Touchdown Pass",
+            "9:56 - 3rd",
+            "Shotgun #10 J.Hoover pass complete deep right to #80 C.Becker caught at UNT05, for 35 yards to the UNT00 TOUCHDOWN, clock 09:56, 1ST DOWN #15 N.Radicic kick attempt good (H: #93 Q.Warren, LS: #55 D.Clausen)",
+            "1st & 10 at UNT 35"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The final score supports the points-allowed figure for North Texas' defense; the passing rows show Indiana's four passing touchdowns and Tayven Jackson's interception with no passing touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858425",
+          "excerpts": [
+            "|North Texas UNT |0 |6 |10 |0 |16 | |Indiana IU |14 |10 |7 |21 |52 |"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858425",
+          "excerpts": [
+            "|[Tayven Jackson](https://www.espn.com/college-football/player/_/id/4801307/tayven-jackson) \\#2 |",
+            "|[Chaston Ditta](https://www.espn.com/college-football/player/_/id/5215310/chaston-ditta) \\#9 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|22/28 |192 |0 |1 |",
+            "|1/1 |23 |0 |0 |",
+            "|[Josh Hoover](https://www.espn.com/college-football/player/_/id/4685401/josh-hoover) \\#10 |",
+            "|13/16 |231 |4 |0 |"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap identifies Indiana as the defending national champion opening its title defense and states that the win extended its active overall and home winning streaks.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858425",
+          "excerpts": [
+            "BLOOMINGTON, Ind. -- \u2014 [Josh Hoover](http://www.espn.com/college-football/player/_/id/4685412/julio-humphrey) threw for 231 yards and four touchdowns, including a 15-yard score on his first pass with No. 6 Indiana, and [Turbo Richard](http://www.espn.com/college-football/player/_/id/5146726/kiefer-sibley) rushed for two more scores to help the defending national champs open the season with a 52-16 rout of North Texas on Saturday.",
+            "[Hoover finished 13 of 16](https://apnews.com/article/indiana-hoosiers-champions-heisman-4db5313946514fcecb063d7f5fcc9cda) with no turnovers [despite having blood covering his face mask](https://x.com/CFBONFOX/status/2096284119822921870?s=20) at one point. He's replacing Heisman Trophy winner Fernando Mendoza.",
+            "After [celebrating last year\u2019s title](https://apnews.com/article/indiana-hoosiers-champs-cignetti-b50e370a37ec986bfe78ad7b153a0d71) during a pregame ceremony, Indiana extended the Football Bowl Subdivision\u2019s longest active winning streak to 17 games and the FBS\u2019 longest active home winning streak to 16."
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The Indiana passing table lists Josh Hoover's completions, passing yards, touchdowns, and interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858425",
+          "excerpts": [
+            "|[Josh Hoover](https://www.espn.com/college-football/player/_/id/4685401/josh-hoover) \\#10 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|13/16 |231 |4 |0 |"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The box score gives Turbo Richard's rushing line and his receiving contribution.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858425",
+          "excerpts": [
+            "|[Turbo Richard](https://www.espn.com/college-football/player/_/id/5146724/turbo-richard) \\#1 |",
+            "|[Grant Wilson](https://www.espn.com/college-football/player/_/id/4695867/grant-wilson) \\#2 |",
+            "|[Lee Beebe Jr.](https://www.espn.com/college-football/player/_/id/5091725/lee-beebe-jr) \\#29 |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|15 |58 |2 |23 |",
+            "|1 |43 |1 |43 |",
+            "|14 |33 |0 |6 |",
+            "|[Tyler Morris](https://www.espn.com/college-football/player/_/id/4685464/tyler-morris) \\#8 |",
+            "|[Brock Schott](https://www.espn.com/college-football/player/_/id/5142604/brock-schott) \\#88 |",
+            "|[Nick Marsh](https://www.espn.com/college-football/player/_/id/5079600/nick-marsh) \\#11 |",
+            "|[Shazz Preston](https://www.espn.com/college-football/player/_/id/4685516/shazz-preston) \\#7 |",
+            "|REC |YDS |TD |LONG |",
+            "|4 |64 |2 |35 |",
+            "|1 |42 |1 |42 |",
+            "|1 |38 |0 |38 |"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The receiving table lists Charlie Becker with four receptions, 64 yards, and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858425",
+          "excerpts": [
+            "|[Charlie Becker](https://www.espn.com/college-football/player/_/id/5146735/charlie-becker) \\#80 |",
+            "|[Davion Chandler](https://www.espn.com/college-football/player/_/id/5205460/davion-chandler) \\#4 |",
+            "|[Turbo Richard](https://www.espn.com/college-football/player/_/id/5146724/turbo-richard) \\#1 |",
+            "|[Tyler Morris](https://www.espn.com/college-football/player/_/id/4685464/tyler-morris) \\#8 |",
+            "|[Brock Schott](https://www.espn.com/college-football/player/_/id/5142604/brock-schott) \\#88 |",
+            "|[Nick Marsh](https://www.espn.com/college-football/player/_/id/5079600/nick-marsh) \\#11 |",
+            "|[Shazz Preston](https://www.espn.com/college-football/player/_/id/4685516/shazz-preston) \\#7 |",
+            "|team |",
+            "|REC |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|4 |64 |2 |35 |"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The North Texas rushing and receiving tables give Jahiem White's one rushing touchdown and his rushing and receiving yardage.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858425",
+          "excerpts": [
+            "|[Jahiem White](https://www.espn.com/college-football/player/_/id/4911971/jahiem-white) \\#1 |",
+            "|[Brendon Haygood](https://www.espn.com/college-football/player/_/id/5238020/brendon-haygood) \\#29 |",
+            "|[Tayven Jackson](https://www.espn.com/college-football/player/_/id/4801307/tayven-jackson) \\#2 |",
+            "|[Josiah Martin](https://www.espn.com/college-football/player/_/id/5108225/josiah-martin) \\#6 |",
+            "|[Nick Osho](https://www.espn.com/college-football/player/_/id/5227742/nick-osho) \\#4 |",
+            "|[Chris Jimerson Jr.](https://www.espn.com/college-football/player/_/id/5175092/chris-jimerson-jr) \\#12 |",
+            "|[Chaston Ditta](https://www.espn.com/college-football/player/_/id/5215310/chaston-ditta) \\#9 |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|14 |61 |1 |19 |",
+            "|[TJ Chukwurah](https://www.espn.com/college-football/player/_/id/5163636/tj-chukwurah) \\#3 |",
+            "|[Brec Long](https://www.espn.com/college-football/player/_/id/5295066/brec-long) \\#17 |",
+            "|[Max Reese](https://www.espn.com/college-football/player/_/id/4827049/max-reese) \\#7 |",
+            "|REC |YDS |TD |LONG |",
+            "|4 |66 |0 |36 |",
+            "|2 |47 |0 |24 |",
+            "|7 |36 |0 |11 |"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The Indiana receiving table records Davion Chandler's 42-yard touchdown catch.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858425",
+          "excerpts": [
+            "|[Davion Chandler](https://www.espn.com/college-football/player/_/id/5205460/davion-chandler) \\#4 |",
+            "|[Turbo Richard](https://www.espn.com/college-football/player/_/id/5146724/turbo-richard) \\#1 |",
+            "|[Tyler Morris](https://www.espn.com/college-football/player/_/id/4685464/tyler-morris) \\#8 |",
+            "|[Brock Schott](https://www.espn.com/college-football/player/_/id/5142604/brock-schott) \\#88 |",
+            "|[Nick Marsh](https://www.espn.com/college-football/player/_/id/5079600/nick-marsh) \\#11 |",
+            "|[Shazz Preston](https://www.espn.com/college-football/player/_/id/4685516/shazz-preston) \\#7 |",
+            "|team |",
+            "|REC |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|4 |64 |2 |35 |",
+            "|1 |42 |1 |42 |"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The play-by-play places Hoover's touchdown pass to Marsh at 13:36 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858425",
+          "excerpts": [
+            "2nd & 8 at UNT 18",
+            "15-yd Touchdown Pass",
+            "13:36 - 1st",
+            "Shotgun #10 J.Hoover pass complete short left to #11 N.Marsh caught at UNT00, for 15 yards to the UNT00 TOUCHDOWN, clock 13:36, 1ST DOWN. The previous play is under automatic review - \"Pass completion\". CALL OVERTURNED. (Original Play: (13:40) Shotgun #10 J.Hoover pass incomplete short left to #11 N.Marsh thrown to UNT00) #15 N.Radicic kick attempt good (H: #93 Q.Warren, LS: #55 D.Clausen)",
+            "3rd & 5 at UNT 15",
+            "(13:36 - 1st) Timeout Indiana, clock 13:36"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The play-by-play records Richard's two-yard touchdown run with 13 seconds left in the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858425",
+          "excerpts": [
+            "1st & Goal at UNT 4",
+            "2-yd Touchdown Run",
+            "0:13 - 1st",
+            "No Huddle-Shotgun #1 T.Richard rush middle for 2 yards gain to the UNT00 TOUCHDOWN, clock 00:13 #15 N.Radicic kick attempt good (H: #93 Q.Warren, LS: #55 D.Clausen)",
+            "2nd & Goal at UNT 2"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The play-by-play records Hoover's nine-yard touchdown pass to Becker at 6:46 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858425",
+          "excerpts": [
+            "9-yd Touchdown Pass",
+            "6:46 - 2nd",
+            "Shotgun #10 J.Hoover pass complete short middle to #80 C.Becker caught at UNT00, for 9 yards to the UNT00 TOUCHDOWN, clock 06:46, 1ST DOWN #15 N.Radicic kick attempt good (H: #93 Q.Warren, LS: #55 D.Clausen)",
+            "3rd & 5 at UNT 9"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The play-by-play records White's nine-yard touchdown run at 11:40 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858425",
+          "excerpts": [
+            "9-yd Touchdown Run",
+            "11:40 - 3rd",
+            "No Huddle-Shotgun #1 J.White rush right for 9 yards gain to the IND00 TOUCHDOWN, clock 11:40 #90 D.De Freitas kick attempt good (H: #37 I.Ratliff, LS: #52 J.Poff)",
+            "1st & Goal at IU 9"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play records Hoover's 35-yard touchdown pass to Becker at 9:56 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858425",
+          "excerpts": [
+            "35-yd Touchdown Pass",
+            "9:56 - 3rd",
+            "Shotgun #10 J.Hoover pass complete deep right to #80 C.Becker caught at UNT05, for 35 yards to the UNT00 TOUCHDOWN, clock 09:56, 1ST DOWN #15 N.Radicic kick attempt good (H: #93 Q.Warren, LS: #55 D.Clausen)",
+            "1st & 10 at UNT 35"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The final score shows 52 points for Indiana, and the passing table shows four Indiana passing touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858425",
+          "excerpts": [
+            "|North Texas UNT |0 |6 |10 |0 |16 | |Indiana IU |14 |10 |7 |21 |52 |"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Final Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858425",
+          "excerpts": [
+            "|[Josh Hoover](https://www.espn.com/college-football/player/_/id/4685401/josh-hoover) \\#10 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|13/16 |231 |4 |0 |"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "The North Texas passing table lists Tayven Jackson's 22 completions on 28 attempts, 192 yards, no touchdowns, and one interception.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858425",
+          "excerpts": [
+            "|[Tayven Jackson](https://www.espn.com/college-football/player/_/id/4801307/tayven-jackson) \\#2 |",
+            "|[Chaston Ditta](https://www.espn.com/college-football/player/_/id/5215310/chaston-ditta) \\#9 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|22/28 |192 |0 |1 |",
+            "|1/1 |23 |0 |0 |"
+          ],
+          "title": "Indiana 52-16 North Texas (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_score",
+      "away_team",
+      "game_was_played",
+      "home_record_after",
+      "home_score",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0",
+      "tough_day.1"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "North Texas got a touchdown run from Jahiem White, but No. 6 Indiana took charge. In Indiana, the Hoosiers won 52-16! Josh Hoover threw 4 touchdown passes. Charlie Becker caught 2 of them, and Turbo Richard ran for 2 scores. The defending champion started its season 1-0. Indiana has now won 17 games in a row!",
+    "big_words": [
+      {
+        "word": "champion",
+        "definition": "A team or person that wins a big contest.",
+        "example": "Lily called her dog the champion after he caught the flying disc."
+      }
+    ],
+    "opener": "Start with the losing team's side of the story, then turn to the winners.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1359,
+        "output": 181
+      }
+    ]
+  }
+}

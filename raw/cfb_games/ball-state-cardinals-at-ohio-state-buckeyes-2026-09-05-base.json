@@ -1,0 +1,515 @@
+{
+  "run_id": "trun_bd5aff7f279040ea9d3b8eb3efb107c0",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 148.6,
+  "input": {
+    "away_team": "Ball State Cardinals",
+    "home_team": "Ohio State Buckeyes",
+    "game_date": "2026-09-05",
+    "season": 2026,
+    "week": 1
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Ball State Cardinals",
+    "home_team": "Ohio State Buckeyes",
+    "away_score": 3,
+    "home_score": 56,
+    "away_record_after": "0-1",
+    "home_record_after": "1-0",
+    "top_performers": [
+      {
+        "name": "Julian Sayin",
+        "team": "Ohio State Buckeyes",
+        "stat_line": "21 of 25, 320 yards, 3 TD, 0 INT"
+      },
+      {
+        "name": "Jeremiah Smith",
+        "team": "Ohio State Buckeyes",
+        "stat_line": "8 receptions, 151 yards, 2 TD"
+      },
+      {
+        "name": "Devin McCuin",
+        "team": "Ohio State Buckeyes",
+        "stat_line": "6 receptions, 97 yards, 1 TD"
+      },
+      {
+        "name": "Bo Jackson",
+        "team": "Ohio State Buckeyes",
+        "stat_line": "9 carries, 83 yards, 1 TD"
+      },
+      {
+        "name": "Ja'Kobi Jackson",
+        "team": "Ohio State Buckeyes",
+        "stat_line": "8 carries, 83 yards, 1 TD"
+      }
+    ],
+    "key_plays": [
+      "Q1 8:47: Julian Sayin 48-yard touchdown pass to Jeremiah Smith",
+      "Q2 12:08: Julian Sayin 3-yard touchdown run on fourth-and-goal",
+      "Q2 0:10: Julian Sayin 3-yard touchdown pass to Jeremiah Smith",
+      "Q3 11:29: Bo Jackson 65-yard touchdown run",
+      "Q3 8:20: Ja'Kobi Jackson 49-yard touchdown run"
+    ],
+    "tough_day": [
+      {
+        "name": "Keldric Luster",
+        "team": "Ball State Cardinals",
+        "stat_line": "18 of 33, 89 yards, 0 TD, 1 INT"
+      }
+    ],
+    "storyline": "No. 1 Ohio State opened its season with a 56\u20133 win as it prepared for the following week's matchup at No. 5 Texas. Julian Sayin scored the first rushing touchdown of his career."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The scoreboard marks this matchup final and lists a completed score for both teams.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858432",
+          "excerpts": [
+            "| |1 |2 |3 |4 |T | |[Ball State](https://www.espn.com/college-football/team/_/id/2050/ball-state-cardinals) BALL |0 |3 |0 |0 |3 | |[Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes) OSU |14 |14 |14 |14 |56 |"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The matchup listing names Ball State Cardinals as the visitor before the at-sign.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858432/ball-state-ohio-state",
+          "excerpts": [
+            "Ball State Cardinals @ Ohio State Buckeyes"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The matchup listing names Ohio State Buckeyes after the at-sign as the home opponent.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858432/ball-state-ohio-state",
+          "excerpts": [
+            "Ball State Cardinals @ Ohio State Buckeyes"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final scoreboard row for Ball State shows three points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858432",
+          "excerpts": [
+            "| |1 |2 |3 |4 |T | |[Ball State](https://www.espn.com/college-football/team/_/id/2050/ball-state-cardinals) BALL |0 |3 |0 |0 |3 | |[Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes) OSU |14 |14 |14 |14 |56 |"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final scoreboard row for Ohio State shows 56 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/game/_/gameId/401858432",
+          "excerpts": [
+            "| |1 |2 |3 |4 |T | |[Ball State](https://www.espn.com/college-football/team/_/id/2050/ball-state-cardinals) BALL |0 |3 |0 |0 |3 | |[Ohio State](https://www.espn.com/college-football/team/_/id/194/ohio-state-buckeyes) OSU |14 |14 |14 |14 |56 |"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Final Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The recap identifies Ball State as 0-1 after this game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858432",
+          "excerpts": [
+            "Ball State (0-1) got its only points on [Brody Boehm](http://www.espn.com/college-football/player/_/id/5218807/brody-boehm) 's 54-yard field goal with 1:17 remaining in the second quarter. [Keldric Luster](http://www.espn.com/college-football/player/_/id/5075392/keldric-luster) was 18 of 33 passing for 89 yards in his first collegiate start."
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The recap identifies the Buckeyes as 1-0 after this game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858432",
+          "excerpts": [
+            "The Buckeyes (1-0) went three-and-out on their opening drive before finding the end zone on seven of their next nine possessions."
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box score lists Sayin's passing totals, Smith's receiving totals, and the two Jacksons' rushing totals. Devin McCuin's receiving row is also included in the box-score evidence for his individual entry.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858432",
+          "excerpts": [
+            "|[Julian Sayin](https://www.espn.com/college-football/player/_/id/5079712/julian-sayin) \\#10 |",
+            "|[Luke Fahey](https://www.espn.com/college-football/player/_/id/5214646/luke-fahey) \\#13 |",
+            "|[Tavien St. Clair](https://www.espn.com/college-football/player/_/id/5146824/tavien-st-clair) \\#9 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|21/25 |320 |3 |0 |",
+            "|[Jeremiah Smith](https://www.espn.com/college-football/player/_/id/5079720/jeremiah-smith) \\#4 |",
+            "|[Devin McCuin](https://www.espn.com/college-football/player/_/id/5076952/devin-mccuin) \\#3 |",
+            "|[Legend Bey](https://www.espn.com/college-football/player/_/id/5182122/legend-bey) \\#2 |",
+            "|[Brandon Inniss](https://www.espn.com/college-football/player/_/id/4870835/brandon-inniss) \\#0 |",
+            "|[Brock Boyd](https://www.espn.com/college-football/player/_/id/5161804/brock-boyd) \\#11 |",
+            "|[Isaiah West](https://www.espn.com/college-football/player/_/id/5141701/isaiah-west) \\#32 |",
+            "|[Chris Henry Jr.](https://www.espn.com/college-football/player/_/id/5159009/chris-henry-jr) \\#15 |",
+            "|[Bo Jackson](https://www.espn.com/college-football/player/_/id/5141517/bo-jackson) \\#25 |",
+            "|[Jerquaden Guilford](https://www.espn.com/college-football/player/_/id/5209946/jerquaden-guilford) \\#6 |",
+            "|[Nate Roberts](https://www.espn.com/college-football/player/_/id/5141656/nate-roberts) \\#83 |",
+            "|[Mason Williams](https://www.espn.com/college-football/player/_/id/5081611/mason-williams) \\#86 |",
+            "|[Maxence LeBlanc](https://www.espn.com/college-football/player/_/id/5116115/maxence-leblanc) \\#88 |",
+            "|[Phillip Bell](https://www.espn.com/college-football/player/_/id/5141384/phillip-bell) \\#7 |",
+            "|[Brody Lennon](https://www.espn.com/college-football/player/_/id/5214446/brody-lennon) \\#87 |",
+            "|REC |YDS |TD |LONG |",
+            "|8 |151 |2 |48 |",
+            "|6 |97 |1 |19 |",
+            "|[Ja'Kobi Jackson](https://www.espn.com/college-football/player/_/id/5151892/jakobi-jackson) \\#24 |",
+            "|CAR |YDS |TD |LONG |",
+            "|8 |83 |1 |49 |",
+            "|9 |83 |1 |65 |"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The play-by-play records these touchdowns in order, with their quarter, time, scorer or passer, yardage, and result.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858432",
+          "excerpts": [
+            "48-yd Touchdown Pass",
+            "8:47 - 1st",
+            "\\#10 J.Sayin pass complete deep right to #4 J.Smith caught at BallSt00, for 48 yards to the BallSt00 TOUCHDOWN, clock 08:47, 1ST DOWN #96 C.Hawkins kick attempt good (H: #42 J.McGuire, LS: #55 D.Riggs)",
+            "2nd & 6 at BALL 48",
+            "3-yd Touchdown Run",
+            "12:08 - 2nd",
+            "Shotgun #10 J.Sayin rush middle for 3 yards gain to the BallSt00 TOUCHDOWN, clock 12:08 #96 C.Hawkins kick attempt good (H: #42 J.McGuire, LS: #55 D.Riggs)",
+            "4th & Goal at BALL 3",
+            "3-yd Touchdown Pass",
+            "0:10 - 2nd",
+            "Jeremiah Smith 3 Yd pass from Julian Sayin (Connor Hawkins Kick)",
+            "2nd & Goal at BALL 3",
+            "65-yd Touchdown Run",
+            "11:29 - 3rd",
+            "Shotgun #25 B.Jackson rush left for 65 yards gain to the BallSt00 TOUCHDOWN, clock 11:29, 1ST DOWN #96 C.Hawkins kick attempt good (H: #42 J.McGuire, LS: #55 D.Riggs)",
+            "49-yd Touchdown Run",
+            "8:20 - 3rd",
+            "Shotgun #24 J.Jackson rush right for 49 yards gain to the BallSt00 TOUCHDOWN, clock 08:20, 1ST DOWN #96 C.Hawkins kick attempt good (H: #42 J.McGuire, LS: #55 D.Riggs)"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The passing section of the box score gives Luster's completions, attempts, yards, touchdowns and interception total.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858432",
+          "excerpts": [
+            "|[Keldric Luster](https://www.espn.com/college-football/player/_/id/5075392/keldric-luster) \\#6 |",
+            "|[Tyler Mizzell](https://www.espn.com/college-football/player/_/id/5152153/tyler-mizzell) \\#9 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|18/33 |89 |0 |1 |"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap says top-ranked Ohio State used the win to prepare for No. 5 Texas and records Sayin's first career rushing touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401858432",
+          "excerpts": [
+            "COLUMBUS, Ohio -- \u2014 [Jeremiah Smith](http://www.espn.com/college-football/player/_/id/5079720/jeremiah-smith) had two highlight reel-worthy touchdown catches, [Julian Sayin](http://www.espn.com/college-football/player/_/id/5079712/julian-sayin) passed for 320 yards and three touchdowns, and top-ranked Ohio State tuned up for next week's matchup against No. 5 Texas with a 56-3 rout of Ball State on Saturday.",
+            "The Buckeyes (1-0) went three-and-out on their opening drive before finding the end zone on seven of their next nine possessions.",
+            "Smith had eight receptions for 151 yards, all in the first half. He started Ohio State's scoring with a 48-yard, one-handed, over-the-shoulder grab in the end zone off a play-action pass by Sayin. He extended the Buckeyes' advantage to 28-3 with 10 seconds left in the first half with a 3-yard catch in the back of the end zone.",
+            "Sayin completed 21 of 25 passes before coming out midway through the third quarter. He also had the first rushing score of his career on a 3-yard run up the middle on fourth-and-goal to make it 21-0 three minutes into the second quarter."
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The passing table lists Sayin at 21 of 25 for 320 yards, three touchdowns and no interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858432",
+          "excerpts": [
+            "|[Julian Sayin](https://www.espn.com/college-football/player/_/id/5079712/julian-sayin) \\#10 |",
+            "|[Luke Fahey](https://www.espn.com/college-football/player/_/id/5214646/luke-fahey) \\#13 |",
+            "|[Tavien St. Clair](https://www.espn.com/college-football/player/_/id/5146824/tavien-st-clair) \\#9 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|21/25 |320 |3 |0 |"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The receiving table pairs Smith with eight catches, 151 yards and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858432",
+          "excerpts": [
+            "|[Jeremiah Smith](https://www.espn.com/college-football/player/_/id/5079720/jeremiah-smith) \\#4 |",
+            "|REC |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|8 |151 |2 |48 |"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The receiving table pairs McCuin with six catches, 97 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858432",
+          "excerpts": [
+            "|[Devin McCuin](https://www.espn.com/college-football/player/_/id/5076952/devin-mccuin) \\#3 |",
+            "|REC |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|8 |151 |2 |48 |",
+            "|6 |97 |1 |19 |"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The rushing table pairs Bo Jackson with nine carries, 83 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858432",
+          "excerpts": [
+            "|[Bo Jackson](https://www.espn.com/college-football/player/_/id/5141517/bo-jackson) \\#25 |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|8 |83 |1 |49 |",
+            "|9 |83 |1 |65 |"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The rushing table pairs Ja'Kobi Jackson with eight carries, 83 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858432",
+          "excerpts": [
+            "|[Ja'Kobi Jackson](https://www.espn.com/college-football/player/_/id/5151892/jakobi-jackson) \\#24 |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|8 |83 |1 |49 |"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The play-by-play records Sayin's 48-yard scoring pass to Smith at 8:47 of the first quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858432",
+          "excerpts": [
+            "48-yd Touchdown Pass",
+            "8:47 - 1st",
+            "\\#10 J.Sayin pass complete deep right to #4 J.Smith caught at BallSt00, for 48 yards to the BallSt00 TOUCHDOWN, clock 08:47, 1ST DOWN #96 C.Hawkins kick attempt good (H: #42 J.McGuire, LS: #55 D.Riggs)",
+            "2nd & 6 at BALL 48"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The play-by-play records Sayin's three-yard touchdown run on fourth-and-goal at 12:08 of the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858432",
+          "excerpts": [
+            "3-yd Touchdown Run",
+            "12:08 - 2nd",
+            "Shotgun #10 J.Sayin rush middle for 3 yards gain to the BallSt00 TOUCHDOWN, clock 12:08 #96 C.Hawkins kick attempt good (H: #42 J.McGuire, LS: #55 D.Riggs)",
+            "4th & Goal at BALL 3"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The play-by-play records Sayin's three-yard touchdown pass to Smith with ten seconds left in the second quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858432",
+          "excerpts": [
+            "3-yd Touchdown Pass",
+            "0:10 - 2nd",
+            "Jeremiah Smith 3 Yd pass from Julian Sayin (Connor Hawkins Kick)",
+            "2nd & Goal at BALL 3"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The play-by-play records Bo Jackson's 65-yard touchdown run at 11:29 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858432",
+          "excerpts": [
+            "65-yd Touchdown Run",
+            "11:29 - 3rd",
+            "Shotgun #25 B.Jackson rush left for 65 yards gain to the BallSt00 TOUCHDOWN, clock 11:29, 1ST DOWN #96 C.Hawkins kick attempt good (H: #42 J.McGuire, LS: #55 D.Riggs)"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play records Ja'Kobi Jackson's 49-yard touchdown run at 8:20 of the third quarter.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/playbyplay/_/gameId/401858432",
+          "excerpts": [
+            "49-yd Touchdown Run",
+            "8:20 - 3rd",
+            "Shotgun #24 J.Jackson rush right for 49 yards gain to the BallSt00 TOUCHDOWN, clock 08:20, 1ST DOWN #96 C.Hawkins kick attempt good (H: #42 J.McGuire, LS: #55 D.Riggs)"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The box score lists Keldric Luster with 18 completions on 33 attempts, 89 yards and one interception.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/boxscore/_/gameId/401858432",
+          "excerpts": [
+            "|[Keldric Luster](https://www.espn.com/college-football/player/_/id/5075392/keldric-luster) \\#6 |",
+            "|[Tyler Mizzell](https://www.espn.com/college-football/player/_/id/5152153/tyler-mizzell) \\#9 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |",
+            "| --- | --- | --- | --- |",
+            "|18/33 |89 |0 |1 |"
+          ],
+          "title": "Ohio State 56-3 Ball State (Sep 5, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "away_score",
+      "away_team",
+      "game_was_played",
+      "home_record_after",
+      "home_score",
+      "home_team",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "56 points lit up the day for No. 1 Ohio State in Ohio. The Buckeyes beat Ball State 56-3! Julian Sayin zipped a 48-yard touchdown pass to Jeremiah Smith. Sayin also ran for his first career touchdown on fourth-and-goal. Then Bo Jackson dashed 65 yards for another score! The win gave Ohio State a 1-0 start before a trip to No. 5 Texas.",
+    "big_words": [
+      {
+        "word": "career",
+        "definition": "The time someone spends doing a job or playing a sport.",
+        "example": "Hana hopes to be a park ranger when she starts her career."
+      }
+    ],
+    "opener": "Start with a striking number from the facts (yards, points, a streak, a record).",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1315,
+        "output": 171
+      },
+      {
+        "input": 1507,
+        "output": 139
+      }
+    ]
+  }
+}

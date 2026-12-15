@@ -1,0 +1,885 @@
+{
+  "run_id": "trun_64eebd575c494505aefa95ca4b6cb883",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 158.6,
+  "input": {
+    "away_team": "Minnesota Vikings",
+    "home_team": "New England Patriots",
+    "game_date": "2026-12-10",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Minnesota Vikings",
+    "home_team": "New England Patriots",
+    "away_score": 10,
+    "home_score": 9,
+    "away_record_after": "10-3",
+    "home_record_after": "7-6",
+    "top_performers": [
+      {
+        "name": "Justin Jefferson",
+        "team": "Minnesota Vikings",
+        "stat_line": "7 receptions, 83 yards"
+      },
+      {
+        "name": "Jordan Mason",
+        "team": "Minnesota Vikings",
+        "stat_line": "12 carries, 38 yards, 1 TD"
+      },
+      {
+        "name": "Andy Borregales",
+        "team": "New England Patriots",
+        "stat_line": "3 of 3 FG, long 60 yards, 9 points"
+      },
+      {
+        "name": "Jacob Thomas",
+        "team": "Minnesota Vikings",
+        "stat_line": "1 INT, 14 interception return yards"
+      },
+      {
+        "name": "Will Reichard",
+        "team": "Minnesota Vikings",
+        "stat_line": "1 of 1 FG, long 57 yards, 1 of 1 XP, 4 points"
+      }
+    ],
+    "key_plays": [
+      "Q3 6:09: Jordan Mason 3-yard touchdown run (Will Reichard extra point).",
+      "Q4 14:56: Andy Borregales 60-yard field goal.",
+      "Q4 11:03: Will Reichard 57-yard field goal.",
+      "Q4 5:49: Andy Borregales 29-yard field goal.",
+      "Q4 0:47: Jacob Thomas intercepted Tommy DeVito\u2019s pass intended for Efton Chism III."
+    ],
+    "tough_day": [
+      {
+        "name": "Tommy DeVito",
+        "team": "New England Patriots",
+        "stat_line": "16 of 33, 163 yards, 0 TD, 2 INT"
+      },
+      {
+        "name": "Kirk Cousins",
+        "team": "Minnesota Vikings",
+        "stat_line": "24 of 38, 266 yards, 0 TD, 2 INT"
+      },
+      {
+        "name": "New England rushing offense",
+        "team": "New England Patriots",
+        "stat_line": "54 yards on 23 carries"
+      }
+    ],
+    "storyline": "Minnesota improved to 10-3 while New England fell to 7-6; the Patriots had gone six quarters without a touchdown."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The box score identifies Minnesota at New England, marks the game Final, and gives the completed score. The official game summary dates the matchup to December 10, 2026.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "[Minnesota Vikings Vikings MIN](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings)",
+            "10-3 , 5-2 Away",
+            "10",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Vikings](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings) MIN |0 |0 |7 |3 |10 |",
+            "|[Patriots](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots) NE |0 |3 |0 |6 |9 |",
+            "[](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots)",
+            "[New England Patriots Patriots NE](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots)",
+            "7-6 , 4-2 Home",
+            "9",
+            "# Minnesota Vikings @ New England Patriots"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://static.clubs.nfl.com/image/upload/patriots/xulpiqykfpgxud25xcsn.pdf",
+          "excerpts": [
+            "Date: Thursday, 12/10/2026"
+          ],
+          "title": "National Football League Game Summary"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The final box score names Minnesota Vikings as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "[Minnesota Vikings Vikings MIN](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings)",
+            "10-3 , 5-2 Away",
+            "10",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Vikings](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings) MIN |0 |0 |7 |3 |10 |",
+            "|[Patriots](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots) NE |0 |3 |0 |6 |9 |",
+            "[](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots)",
+            "[New England Patriots Patriots NE](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots)",
+            "7-6 , 4-2 Home"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The final box score names New England Patriots as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "[Minnesota Vikings Vikings MIN](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings)",
+            "10-3 , 5-2 Away",
+            "10",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Vikings](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings) MIN |0 |0 |7 |3 |10 |",
+            "|[Patriots](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots) NE |0 |3 |0 |6 |9 |",
+            "[](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots)",
+            "[New England Patriots Patriots NE](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots)",
+            "7-6 , 4-2 Home"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final scoreboard assigns Minnesota 10 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Vikings](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings) MIN |0 |0 |7 |3 |10 |",
+            "|[Patriots](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots) NE |0 |3 |0 |6 |9 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final scoreboard assigns New England 9 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Vikings](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings) MIN |0 |0 |7 |3 |10 |",
+            "|[Patriots](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots) NE |0 |3 |0 |6 |9 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The postgame box score lists Minnesota at 10-3, and the standings list the same record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "[Minnesota Vikings Vikings MIN](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings)",
+            "10-3 , 5-2 Away",
+            "10"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873109",
+          "excerpts": [
+            "## 2026 Standings",
+            "National Football Conference",
+            "|NFC North |W |L |T |PCT |PF |PA |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+            "|[Chicago](https://www.espn.com/nfl/team/_/name/chi/chicago-bears) |10 |2 |0 |.833 |328 |241 |",
+            "|[Minnesota](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings) |10 |3 |0 |.769 |254 |201 |",
+            "|[Detroit](https://www.espn.com/nfl/team/_/name/det/detroit-lions) |9 |3 |0 |.750 |343 |271 |",
+            "|[Green Bay](https://www.espn.com/nfl/team/_/name/gb/green-bay-packers) |7 |5 |0 |.583 |272 |267 |",
+            "American Football Conference",
+            "|AFC East |W |L |T |PCT |PF |PA |",
+            "|[Buffalo](https://www.espn.com/nfl/team/_/name/buf/buffalo-bills) |10 |2 |0 |.833 |350 |244 |",
+            "|[New England](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots) |7 |6 |0 |.538 |291 |286 |",
+            "|[New York](https://www.espn.com/nfl/team/_/name/nyj/new-york-jets) |4 |8 |0 |.333 |244 |290 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The postgame box score lists New England at 7-6, and the standings list the same record.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "[New England Patriots Patriots NE](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots)",
+            "7-6 , 4-2 Home",
+            "9"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873109",
+          "excerpts": [
+            "## 2026 Standings",
+            "National Football Conference",
+            "|NFC North |W |L |T |PCT |PF |PA |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+            "|[Chicago](https://www.espn.com/nfl/team/_/name/chi/chicago-bears) |10 |2 |0 |.833 |328 |241 |",
+            "|[Minnesota](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings) |10 |3 |0 |.769 |254 |201 |",
+            "|[Detroit](https://www.espn.com/nfl/team/_/name/det/detroit-lions) |9 |3 |0 |.750 |343 |271 |",
+            "|[Green Bay](https://www.espn.com/nfl/team/_/name/gb/green-bay-packers) |7 |5 |0 |.583 |272 |267 |",
+            "American Football Conference",
+            "|AFC East |W |L |T |PCT |PF |PA |",
+            "|[Buffalo](https://www.espn.com/nfl/team/_/name/buf/buffalo-bills) |10 |2 |0 |.833 |350 |244 |",
+            "|[New England](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots) |7 |6 |0 |.538 |291 |286 |",
+            "|[New York](https://www.espn.com/nfl/team/_/name/nyj/new-york-jets) |4 |8 |0 |.333 |244 |290 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box score supplies Jefferson\u2019s receiving totals, Mason\u2019s rushing touchdown and yardage, Borregales\u2019 three made field goals, Thomas\u2019 interception return, and Reichard\u2019s made field goal and extra point.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## Minnesota Receiving",
+            "| |",
+            "| --- |",
+            "|[Justin Jefferson](https://www.espn.com/nfl/player/_/id/4262921/justin-jefferson) \\#18 |",
+            "|[Jordan Addison](https://www.espn.com/nfl/player/_/id/4429205/jordan-addison) \\#3 |",
+            "|[T.J. Hockenson](https://www.espn.com/nfl/player/_/id/4036133/tj-hockenson) \\#87 |",
+            "|[Aaron Jones Sr.](https://www.espn.com/nfl/player/_/id/3042519/aaron-jones-sr) \\#33 |",
+            "|[Ben Yurosek](https://www.espn.com/nfl/player/_/id/4433959/ben-yurosek) \\#85 |",
+            "|[DeeJay Dallas](https://www.espn.com/nfl/player/_/id/4240631/deejay-dallas) \\#31 |",
+            "|[Jordan Mason](https://www.espn.com/nfl/player/_/id/4360569/jordan-mason) \\#27 |",
+            "|[Cody White](https://www.espn.com/nfl/player/_/id/4241983/cody-white) \\#14 |",
+            "|team |",
+            "|REC |YDS |TD |LONG |TGTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|7 |83 |0 |27 |14 |",
+            "## Minnesota Rushing",
+            "|[Kirk Cousins](https://www.espn.com/nfl/player/_/id/14880/kirk-cousins) \\#8 |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|12 |38 |1 |12 |",
+            "|10 |34 |0 |9 |",
+            "|1 |0 |0 |0 |",
+            "|2 |\\-1 |0 |0 |",
+            "|25 |71 |1 |12 |",
+            "## New England Kicking",
+            "|[Andy Borregales](https://www.espn.com/nfl/player/_/id/4569923/andy-borregales) \\#8 |",
+            "|FG |PCT |LONG |XP |PTS |",
+            "|3/3 |100\\.0 |60 |0/0 |9 |",
+            "## Minnesota Interceptions",
+            "|[Jacob Thomas](https://www.espn.com/nfl/player/_/id/5082397/jacob-thomas) \\#29 |",
+            "|[Charles Demmings](https://www.espn.com/nfl/player/_/id/5091793/charles-demmings) \\#20 |",
+            "|INT |YDS |TD |",
+            "| --- | --- | --- |",
+            "|1 |14 |0 |",
+            "## Minnesota Kicking",
+            "|[Will Reichard](https://www.espn.com/nfl/player/_/id/4567104/will-reichard) \\#16 |",
+            "|1/1 |100\\.0 |57 |1/1 |4 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The play-by-play gives the quarter, time, scoring action and the final interception; the box-score roster and stat tables identify the full player names.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873109",
+          "excerpts": [
+            "3-yd Touchdown Run",
+            "6:09 - 3rd",
+            "J.Mason up the middle for 3 yards, TOUCHDOWN. W.Reichard extra point is GOOD, Center-A.DePaola, Holder-B.Thorson.",
+            "1st & Goal at NE 3",
+            "Field Goal Good",
+            "14:56 - 4th",
+            "A.Borregales 60 yard field goal is GOOD, Center-J.Ashby, Holder-M.Wishnowsky.",
+            "11:03 - 4th",
+            "W.Reichard 57 yard field goal is GOOD, Center-A.DePaola, Holder-B.Thorson.",
+            "5:49 - 4th",
+            "A.Borregales 29 yard field goal is GOOD, Center-J.Ashby, Holder-M.Wishnowsky.",
+            "Interception",
+            "0:47 - 4th",
+            "(Shotgun) T.DeVito pass deep right intended for E.Chism INTERCEPTED by Jac.Thomas (B.Murphy) at MIN 41. Jac.Thomas to NE 45 for 14 yards."
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## Minnesota Rushing",
+            "| |",
+            "| --- |",
+            "|[Jordan Mason](https://www.espn.com/nfl/player/_/id/4360569/jordan-mason) \\#27 |",
+            "|[Aaron Jones Sr.](https://www.espn.com/nfl/player/_/id/3042519/aaron-jones-sr) \\#33 |",
+            "|[Jordan Addison](https://www.espn.com/nfl/player/_/id/4429205/jordan-addison) \\#3 |",
+            "|[Kirk Cousins](https://www.espn.com/nfl/player/_/id/14880/kirk-cousins) \\#8 |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|12 |38 |1 |12 |",
+            "|10 |34 |0 |9 |",
+            "|1 |0 |0 |0 |",
+            "|2 |\\-1 |0 |0 |",
+            "|25 |71 |1 |12 |",
+            "## New England Kicking",
+            "|[Andy Borregales](https://www.espn.com/nfl/player/_/id/4569923/andy-borregales) \\#8 |",
+            "|FG |PCT |LONG |XP |PTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|3/3 |100\\.0 |60 |0/0 |9 |",
+            "## Minnesota Kicking",
+            "|[Will Reichard](https://www.espn.com/nfl/player/_/id/4567104/will-reichard) \\#16 |",
+            "|1/1 |100\\.0 |57 |1/1 |4 |",
+            "## Minnesota Interceptions",
+            "|[Jacob Thomas](https://www.espn.com/nfl/player/_/id/5082397/jacob-thomas) \\#29 |",
+            "|[Charles Demmings](https://www.espn.com/nfl/player/_/id/5091793/charles-demmings) \\#20 |",
+            "|INT |YDS |TD |",
+            "| --- | --- | --- |",
+            "|1 |14 |0 |",
+            "## New England Passing",
+            "|[Tommy DeVito](https://www.espn.com/nfl/player/_/id/4240391/tommy-devito) \\#16 |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "|16/33 |163 |0 |2 |3-24 |",
+            "|16/33 |139 |0 |2 |3-24 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The passing tables show both quarterbacks threw two interceptions without a touchdown. The rushing total was 54 yards on 23 attempts, and the recap states the Patriots had gone six quarters without reaching the end zone.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## New England Passing",
+            "| |",
+            "| --- |",
+            "|[Tommy DeVito](https://www.espn.com/nfl/player/_/id/4240391/tommy-devito) \\#16 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|16/33 |163 |0 |2 |3-24 |",
+            "|16/33 |139 |0 |2 |3-24 |",
+            "## Minnesota Passing",
+            "|[Kirk Cousins](https://www.espn.com/nfl/player/_/id/14880/kirk-cousins) \\#8 |",
+            "|24/38 |266 |0 |2 |2-14 |",
+            "## New England Rushing",
+            "|[Rhamondre Stevenson](https://www.espn.com/nfl/player/_/id/4569173/rhamondre-stevenson) \\#38 |",
+            "|[Corey Kiner](https://www.espn.com/nfl/player/_/id/4431431/corey-kiner) \\#9 |",
+            "|[Lan Larison](https://www.espn.com/nfl/player/_/id/4698253/lan-larison) \\#34 |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|13 |34 |0 |5 |",
+            "|5 |11 |0 |4 |",
+            "|2 |6 |0 |4 |",
+            "|3 |3 |0 |3 |",
+            "|23 |54 |0 |5 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873109",
+          "excerpts": [
+            "A fourth field-goal try never materialized after [Tommy DeVito](http://www.espn.com/nfl/player/_/id/4240391/tommy-devito) was intercepted with 47 seconds remaining, a sequence that closed the books on a night when the quarterback was held in check and the Patriots\u2019 run game struggled to get on track with just 54 yards on 23 attempts.",
+            "\u201cIt\u2019s tough. We knew it was going to be a gritty game. We knew it was going to be ugly,\u201d DeVito said.",
+            "New England has now gone six quarters without reaching the end zone, a stretch that dates to the second half of Sunday\u2019s 26-24 win over Buffalo. Facing a Minnesota defense that came in second in fewest total yards allowed per game (286.7) and first in sacks (44.0), the Patriots managed 11 first downs by rushing or passing and were 5 of 15 on third-down attempts."
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The postgame standings show the teams at 10-3 and 7-6; the recap says New England had gone six quarters without a touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873109",
+          "excerpts": [
+            "## 2026 Standings",
+            "National Football Conference",
+            "|NFC North |W |L |T |PCT |PF |PA |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+            "|[Chicago](https://www.espn.com/nfl/team/_/name/chi/chicago-bears) |10 |2 |0 |.833 |328 |241 |",
+            "|[Minnesota](https://www.espn.com/nfl/team/_/name/min/minnesota-vikings) |10 |3 |0 |.769 |254 |201 |",
+            "|[Detroit](https://www.espn.com/nfl/team/_/name/det/detroit-lions) |9 |3 |0 |.750 |343 |271 |",
+            "|[Green Bay](https://www.espn.com/nfl/team/_/name/gb/green-bay-packers) |7 |5 |0 |.583 |272 |267 |",
+            "American Football Conference",
+            "|AFC East |W |L |T |PCT |PF |PA |",
+            "|[Buffalo](https://www.espn.com/nfl/team/_/name/buf/buffalo-bills) |10 |2 |0 |.833 |350 |244 |",
+            "|[New England](https://www.espn.com/nfl/team/_/name/ne/new-england-patriots) |7 |6 |0 |.538 |291 |286 |",
+            "|[New York](https://www.espn.com/nfl/team/_/name/nyj/new-york-jets) |4 |8 |0 |.333 |244 |290 |",
+            "A fourth field-goal try never materialized after [Tommy DeVito](http://www.espn.com/nfl/player/_/id/4240391/tommy-devito) was intercepted with 47 seconds remaining, a sequence that closed the books on a night when the quarterback was held in check and the Patriots\u2019 run game struggled to get on track with just 54 yards on 23 attempts.",
+            "\u201cIt\u2019s tough. We knew it was going to be a gritty game. We knew it was going to be ugly,\u201d DeVito said.",
+            "New England has now gone six quarters without reaching the end zone, a stretch that dates to the second half of Sunday\u2019s 26-24 win over Buffalo. Facing a Minnesota defense that came in second in fewest total yards allowed per game (286.7) and first in sacks (44.0), the Patriots managed 11 first downs by rushing or passing and were 5 of 15 on third-down attempts."
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The Minnesota receiving table lists Jefferson with 7 receptions and 83 yards.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## Minnesota Receiving",
+            "| |",
+            "| --- |",
+            "|[Justin Jefferson](https://www.espn.com/nfl/player/_/id/4262921/justin-jefferson) \\#18 |",
+            "|[Jordan Addison](https://www.espn.com/nfl/player/_/id/4429205/jordan-addison) \\#3 |",
+            "|[T.J. Hockenson](https://www.espn.com/nfl/player/_/id/4036133/tj-hockenson) \\#87 |",
+            "|[Aaron Jones Sr.](https://www.espn.com/nfl/player/_/id/3042519/aaron-jones-sr) \\#33 |",
+            "|[Ben Yurosek](https://www.espn.com/nfl/player/_/id/4433959/ben-yurosek) \\#85 |",
+            "|[DeeJay Dallas](https://www.espn.com/nfl/player/_/id/4240631/deejay-dallas) \\#31 |",
+            "|[Jordan Mason](https://www.espn.com/nfl/player/_/id/4360569/jordan-mason) \\#27 |",
+            "|[Cody White](https://www.espn.com/nfl/player/_/id/4241983/cody-white) \\#14 |",
+            "|team |",
+            "|REC |YDS |TD |LONG |TGTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|7 |83 |0 |27 |14 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The Minnesota rushing table lists Mason with 12 carries, 38 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## Minnesota Rushing",
+            "| |",
+            "| --- |",
+            "|[Jordan Mason](https://www.espn.com/nfl/player/_/id/4360569/jordan-mason) \\#27 |",
+            "|[Aaron Jones Sr.](https://www.espn.com/nfl/player/_/id/3042519/aaron-jones-sr) \\#33 |",
+            "|[Jordan Addison](https://www.espn.com/nfl/player/_/id/4429205/jordan-addison) \\#3 |",
+            "|[Kirk Cousins](https://www.espn.com/nfl/player/_/id/14880/kirk-cousins) \\#8 |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|12 |38 |1 |12 |",
+            "|10 |34 |0 |9 |",
+            "|1 |0 |0 |0 |",
+            "|2 |\\-1 |0 |0 |",
+            "|25 |71 |1 |12 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The New England kicking table lists Borregales at 3-for-3, with a 60-yard long and 9 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## New England Kicking",
+            "| |",
+            "| --- |",
+            "|[Andy Borregales](https://www.espn.com/nfl/player/_/id/4569923/andy-borregales) \\#8 |",
+            "|team |",
+            "|FG |PCT |LONG |XP |PTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|3/3 |100\\.0 |60 |0/0 |9 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The interception table records Thomas with one interception for 14 yards, and the play-by-play shows his late interception.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## Minnesota Interceptions",
+            "| |",
+            "| --- |",
+            "|[Jacob Thomas](https://www.espn.com/nfl/player/_/id/5082397/jacob-thomas) \\#29 |",
+            "|[Charles Demmings](https://www.espn.com/nfl/player/_/id/5091793/charles-demmings) \\#20 |",
+            "|team |",
+            "|INT |YDS |TD |",
+            "| --- | --- | --- |",
+            "|1 |14 |0 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873109",
+          "excerpts": [
+            "Interception",
+            "0:47 - 4th",
+            "(Shotgun) T.DeVito pass deep right intended for E.Chism INTERCEPTED by Jac.Thomas (B.Murphy) at MIN 41. Jac.Thomas to NE 45 for 14 yards."
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Play-by-Play - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.4",
+      "reasoning": "The Minnesota kicking table records Reichard\u2019s made 57-yard field goal, extra point, and 4 points.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## Minnesota Kicking",
+            "| |",
+            "| --- |",
+            "|[Will Reichard](https://www.espn.com/nfl/player/_/id/4567104/will-reichard) \\#16 |",
+            "|team |",
+            "|FG |PCT |LONG |XP |PTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|1/1 |100\\.0 |57 |1/1 |4 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The third-quarter play-by-play records Mason\u2019s 3-yard touchdown run and successful extra point.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873109",
+          "excerpts": [
+            "3-yd Touchdown Run",
+            "6:09 - 3rd",
+            "J.Mason up the middle for 3 yards, TOUCHDOWN. W.Reichard extra point is GOOD, Center-A.DePaola, Holder-B.Thorson.",
+            "1st & Goal at NE 3"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## Minnesota Rushing",
+            "| |",
+            "| --- |",
+            "|[Jordan Mason](https://www.espn.com/nfl/player/_/id/4360569/jordan-mason) \\#27 |",
+            "|[Aaron Jones Sr.](https://www.espn.com/nfl/player/_/id/3042519/aaron-jones-sr) \\#33 |",
+            "|[Jordan Addison](https://www.espn.com/nfl/player/_/id/4429205/jordan-addison) \\#3 |",
+            "|[Kirk Cousins](https://www.espn.com/nfl/player/_/id/14880/kirk-cousins) \\#8 |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|12 |38 |1 |12 |",
+            "|10 |34 |0 |9 |",
+            "|1 |0 |0 |0 |",
+            "|2 |\\-1 |0 |0 |",
+            "|25 |71 |1 |12 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The fourth-quarter play-by-play records Borregales making a 60-yard field goal.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873109",
+          "excerpts": [
+            "Field Goal Good",
+            "14:56 - 4th",
+            "A.Borregales 60 yard field goal is GOOD, Center-J.Ashby, Holder-M.Wishnowsky."
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## New England Kicking",
+            "| |",
+            "| --- |",
+            "|[Andy Borregales](https://www.espn.com/nfl/player/_/id/4569923/andy-borregales) \\#8 |",
+            "|team |",
+            "|FG |PCT |LONG |XP |PTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|3/3 |100\\.0 |60 |0/0 |9 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The fourth-quarter play-by-play records Reichard making a 57-yard field goal.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873109",
+          "excerpts": [
+            "Field Goal Good",
+            "11:03 - 4th",
+            "W.Reichard 57 yard field goal is GOOD, Center-A.DePaola, Holder-B.Thorson."
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## Minnesota Kicking",
+            "| |",
+            "| --- |",
+            "|[Will Reichard](https://www.espn.com/nfl/player/_/id/4567104/will-reichard) \\#16 |",
+            "|team |",
+            "|FG |PCT |LONG |XP |PTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|1/1 |100\\.0 |57 |1/1 |4 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The fourth-quarter play-by-play records Borregales making a 29-yard field goal.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873109",
+          "excerpts": [
+            "Field Goal Good",
+            "5:49 - 4th",
+            "A.Borregales 29 yard field goal is GOOD, Center-J.Ashby, Holder-M.Wishnowsky."
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## New England Kicking",
+            "| |",
+            "| --- |",
+            "|[Andy Borregales](https://www.espn.com/nfl/player/_/id/4569923/andy-borregales) \\#8 |",
+            "|team |",
+            "|FG |PCT |LONG |XP |PTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|3/3 |100\\.0 |60 |0/0 |9 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The play-by-play records Thomas intercepting DeVito\u2019s pass intended for Chism with 47 seconds remaining; the player tables identify their full names.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873109",
+          "excerpts": [
+            "Interception",
+            "0:47 - 4th",
+            "(Shotgun) T.DeVito pass deep right intended for E.Chism INTERCEPTED by Jac.Thomas (B.Murphy) at MIN 41. Jac.Thomas to NE 45 for 14 yards."
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Play-by-Play - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## Minnesota Interceptions",
+            "| |",
+            "| --- |",
+            "|[Jacob Thomas](https://www.espn.com/nfl/player/_/id/5082397/jacob-thomas) \\#29 |",
+            "|[Charles Demmings](https://www.espn.com/nfl/player/_/id/5091793/charles-demmings) \\#20 |",
+            "|team |",
+            "|INT |YDS |TD |",
+            "| --- | --- | --- |",
+            "|1 |14 |0 |",
+            "## New England Passing",
+            "|[Tommy DeVito](https://www.espn.com/nfl/player/_/id/4240391/tommy-devito) \\#16 |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|16/33 |163 |0 |2 |3-24 |",
+            "|16/33 |139 |0 |2 |3-24 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "DeVito\u2019s passing line shows two interceptions and no touchdowns; the recap documents the Patriots\u2019 extended touchdown drought.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## New England Passing",
+            "| |",
+            "| --- |",
+            "|[Tommy DeVito](https://www.espn.com/nfl/player/_/id/4240391/tommy-devito) \\#16 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|16/33 |163 |0 |2 |3-24 |",
+            "|16/33 |139 |0 |2 |3-24 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873109",
+          "excerpts": [
+            "A fourth field-goal try never materialized after [Tommy DeVito](http://www.espn.com/nfl/player/_/id/4240391/tommy-devito) was intercepted with 47 seconds remaining, a sequence that closed the books on a night when the quarterback was held in check and the Patriots\u2019 run game struggled to get on track with just 54 yards on 23 attempts.",
+            "\u201cIt\u2019s tough. We knew it was going to be a gritty game. We knew it was going to be ugly,\u201d DeVito said.",
+            "New England has now gone six quarters without reaching the end zone, a stretch that dates to the second half of Sunday\u2019s 26-24 win over Buffalo. Facing a Minnesota defense that came in second in fewest total yards allowed per game (286.7) and first in sacks (44.0), the Patriots managed 11 first downs by rushing or passing and were 5 of 15 on third-down attempts."
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.1",
+      "reasoning": "Cousins\u2019 passing line shows two interceptions and no touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## Minnesota Passing",
+            "| |",
+            "| --- |",
+            "|[Kirk Cousins](https://www.espn.com/nfl/player/_/id/14880/kirk-cousins) \\#8 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|24/38 |266 |0 |2 |2-14 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.2",
+      "reasoning": "The Patriots rushing total was 54 yards on 23 carries; the recap describes the run game as struggling.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873109",
+          "excerpts": [
+            "## New England Rushing",
+            "| |",
+            "| --- |",
+            "|[Rhamondre Stevenson](https://www.espn.com/nfl/player/_/id/4569173/rhamondre-stevenson) \\#38 |",
+            "|[Corey Kiner](https://www.espn.com/nfl/player/_/id/4431431/corey-kiner) \\#9 |",
+            "|[Lan Larison](https://www.espn.com/nfl/player/_/id/4698253/lan-larison) \\#34 |",
+            "|[Tommy DeVito](https://www.espn.com/nfl/player/_/id/4240391/tommy-devito) \\#16 |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|13 |34 |0 |5 |",
+            "|5 |11 |0 |4 |",
+            "|2 |6 |0 |4 |",
+            "|3 |3 |0 |3 |",
+            "|23 |54 |0 |5 |"
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Box Score - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873109",
+          "excerpts": [
+            "A fourth field-goal try never materialized after [Tommy DeVito](http://www.espn.com/nfl/player/_/id/4240391/tommy-devito) was intercepted with 47 seconds remaining, a sequence that closed the books on a night when the quarterback was held in check and the Patriots\u2019 run game struggled to get on track with just 54 yards on 23 attempts.",
+            "\u201cIt\u2019s tough. We knew it was going to be a gritty game. We knew it was going to be ugly,\u201d DeVito said.",
+            "New England has now gone six quarters without reaching the end zone, a stretch that dates to the second half of Sunday\u2019s 26-24 win over Buffalo. Facing a Minnesota defense that came in second in fewest total yards allowed per game (286.7) and first in sacks (44.0), the Patriots managed 11 first downs by rushing or passing and were 5 of 15 on third-down attempts."
+          ],
+          "title": "Vikings 10-9 Patriots (Dec 10, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "away_record_after",
+      "home_record_after",
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "top_performers.4",
+      "tough_day",
+      "tough_day.0",
+      "tough_day.1",
+      "tough_day.2"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "Jacob Thomas snags a pass with 47 seconds left! His clutch catch helps the Vikings seal a 10-9 win in New England. Jordan Mason ran 3 yards for a Minnesota touchdown. Andy Borregales booted a 60-yard field goal for the Patriots. Will Reichard then kicked one from 57 yards! Minnesota improved to 10-3, while New England fell to 7-6.",
+    "big_words": [
+      {
+        "word": "clutch",
+        "definition": "Coming through at a very important time.",
+        "example": "Leo made a clutch grab as his dog dashed toward the open gate."
+      }
+    ],
+    "opener": "Start with the single biggest play, told as action, as if it is happening now.",
+    "attempts": 2,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1266,
+        "output": 135
+      },
+      {
+        "input": 1422,
+        "output": 133
+      }
+    ]
+  }
+}

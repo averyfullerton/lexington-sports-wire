@@ -1,0 +1,162 @@
+{
+  "run_id": "trun_415f3f698c1f435b9aaf7517fea44349",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 61.8,
+  "input": {
+    "player": "John Bates",
+    "team": "Washington Commanders",
+    "position": "Tight End",
+    "season": 2026
+  },
+  "content": {
+    "college": "Boise State",
+    "draft": "2021, round 4, pick 124",
+    "fun_facts": [
+      "At the 2015 Oregon 5A state meet, John Bates won the 110-meter hurdles and javelin, setting personal bests in both events.",
+      "At Lebanon High School, John Bates played wide receiver, defensive back, and punter.",
+      "In four seasons at Boise State, John Bates caught 47 passes for 579 yards and two touchdowns.",
+      "When Washington drafted him, John Bates was Boise State\u2019s highest-drafted tight end and the school\u2019s first tight end drafted since 2007.",
+      "As a rookie, John Bates caught 20 passes for 249 yards and a touchdown; he was Washington\u2019s first rookie tight end with 20-plus catches since Jordan Reed in 2013."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The Commanders\u2019 John Bates bio identifies Boise State as his college, and its accompanying career summary describes his time with the Broncos.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/john-bates-bio-things-to-know",
+          "excerpts": [
+            "[### John Bates \\#87 TE * Height: 6-6 * Weight: 256 lbs * College: Boise State](https://www.commanders.com/team/players-roster/john-bates/)",
+            "A Nyssa, Oregon, native, Bates projects as more of a blocking tight end with pass-catching potential. He finished his Broncos career with 47 receptions for 579 yards and a pair of touchdowns, earning honorable mention All-Mountain West twice."
+          ],
+          "title": "Washington Tight End John Bates: 5 Things To Know"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "Washington\u2019s 2021 draft list places John Bates under Round 4, Pick 124 and names Boise State, directly establishing the requested draft year, round, and pick.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/washington-2021-nfl-draft-picks",
+          "excerpts": [
+            "### **Round 4 (Pick 124)**",
+            "### **TE John Bates, Boise State**",
+            "[### John Bates \\#87 TE * Height: 6-6 * Weight: 256 lbs * College: Boise State](https://www.commanders.com/team/players-roster/john-bates/)",
+            "Washington grabbed another tight end for **[Pete Hoener](https://www.washingtonfootball.com/team/coaches-roster/pete-hoener)** to develop by taking Boise State's John Bates with the 124th overall pick."
+          ],
+          "title": "2021 NFL Draft: Washington 2021 Draft Picks"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The Commanders\u2019 biographical and draft coverage describes Bates\u2019s high-school track wins and football positions, his Boise State receiving totals and draft distinction, and his rookie receiving milestone.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/john-bates-bio-things-to-know",
+          "excerpts": [
+            "**1\\. He was a high school track \u2b50\ufe0f**",
+            "Bates dominated at wide receiver, defensive back and punter at Lebanon High School, earning All-Conference and All-State honors his final two seasons while emerging as a three-star recruit, **[according to 247Sports](https://247sports.com/Player/John-Bates-86373/high-school-156280/)** .",
+            "However, perhaps his greatest athletic feat during those years was his 2015 outdoor track and field campaign. He never finished worse than fourth at any meet in the 110-meter hurdles, javelin, long jump or triple jump and peaked during the OSAA 5A State Championships to secure boys athlete of the meet. He won the state title in the hurdles and the javelin, setting personal records in both events. He also recorded a personal best in the triple jump to claim second and added a fourth-place finish in the long jump.",
+            "A Nyssa, Oregon, native, Bates projects as more of a blocking tight end with pass-catching potential. He finished his Broncos career with 47 receptions for 579 yards and a pair of touchdowns, earning honorable mention All-Mountain West twice.",
+            "**2\\. He is Washington's first offensive draft pick from Boise State.**",
+            "Washington drafted three Boise State players before Bates, but all of them were defensive players in ninth-round defensive tackle Randy Trautman (1982), second-round defensive end Markus Koch (1986) and seventh-round cornerback Brandyn Thompson (2011). Koch was by far the most successful of the trio, appearing in 68 games (34 starts) from 1986-91 and being a part of two Super Bowl teams.",
+            "In Bates, Washington is getting the highest-drafted tight end in Boise State history and the first drafted since 2007."
+          ],
+          "title": "Washington Tight End John Bates: 5 Things To Know"
+        },
+        {
+          "url": "https://www.commanders.com/news/commanders-re-sign-te-john-bates",
+          "excerpts": [
+            "In 2022, Bates played in 16 games (seven starts) and tallied 14 catches for 108 yards and a touchdown. His rookie season Bates played in 17 games with eight starts and registered 20 receptions for 249 yards and a touchdown. He became the first rookie tight end to have 20-plus receptions in his first season since Jordan Reed did so with Washington in 2013."
+          ],
+          "title": "Commanders re-sign TE John Bates"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The team bio says Bates won the state titles in the hurdles and javelin and set personal records in both.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/john-bates-bio-things-to-know",
+          "excerpts": [
+            "However, perhaps his greatest athletic feat during those years was his 2015 outdoor track and field campaign. He never finished worse than fourth at any meet in the 110-meter hurdles, javelin, long jump or triple jump and peaked during the OSAA 5A State Championships to secure boys athlete of the meet. He won the state title in the hurdles and the javelin, setting personal records in both events. He also recorded a personal best in the triple jump to claim second and added a fourth-place finish in the long jump."
+          ],
+          "title": "Washington Tight End John Bates: 5 Things To Know"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The team bio lists wide receiver, defensive back, and punter among Bates\u2019s high-school roles.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/john-bates-bio-things-to-know",
+          "excerpts": [
+            "**1\\. He was a high school track \u2b50\ufe0f**",
+            "Bates dominated at wide receiver, defensive back and punter at Lebanon High School, earning All-Conference and All-State honors his final two seasons while emerging as a three-star recruit, **[according to 247Sports](https://247sports.com/Player/John-Bates-86373/high-school-156280/)** ."
+          ],
+          "title": "Washington Tight End John Bates: 5 Things To Know"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The Commanders\u2019 bio reports Bates\u2019s Boise State career totals of 47 catches, 579 yards, and two touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/john-bates-bio-things-to-know",
+          "excerpts": [
+            "A Nyssa, Oregon, native, Bates projects as more of a blocking tight end with pass-catching potential. He finished his Broncos career with 47 receptions for 579 yards and a pair of touchdowns, earning honorable mention All-Mountain West twice."
+          ],
+          "title": "Washington Tight End John Bates: 5 Things To Know"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The bio says that, when selected, Bates was Boise State\u2019s highest-drafted tight end and first tight end drafted since 2007.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/john-bates-bio-things-to-know",
+          "excerpts": [
+            "**2\\. He is Washington's first offensive draft pick from Boise State.**",
+            "Washington drafted three Boise State players before Bates, but all of them were defensive players in ninth-round defensive tackle Randy Trautman (1982), second-round defensive end Markus Koch (1986) and seventh-round cornerback Brandyn Thompson (2011). Koch was by far the most successful of the trio, appearing in 68 games (34 starts) from 1986-91 and being a part of two Super Bowl teams.",
+            "In Bates, Washington is getting the highest-drafted tight end in Boise State history and the first drafted since 2007."
+          ],
+          "title": "Washington Tight End John Bates: 5 Things To Know"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The Commanders\u2019 later team report gives Bates\u2019s rookie-year receiving line and identifies him as Washington\u2019s first rookie tight end with 20-plus catches since Jordan Reed in 2013.",
+      "citations": [
+        {
+          "url": "https://www.commanders.com/news/commanders-re-sign-te-john-bates",
+          "excerpts": [
+            "In 2022, Bates played in 16 games (seven starts) and tallied 14 catches for 108 yards and a touchdown. His rookie season Bates played in 17 games with eight starts and registered 20 receptions for 249 yards and a touchdown. He became the first rookie tight end to have 20-plus receptions in his first season since Jordan Reed did so with Washington in 2013."
+          ],
+          "title": "Commanders re-sign TE John Bates"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [],
+    "off_allowlist_citations": []
+  }
+}

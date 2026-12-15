@@ -1,0 +1,838 @@
+{
+  "run_id": "trun_64eebd575c4945058fd6f47949c5a662",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 140.2,
+  "input": {
+    "away_team": "Los Angeles Rams",
+    "home_team": "San Francisco 49ers",
+    "game_date": "2026-12-13",
+    "season": 2026,
+    "week": 14
+  },
+  "content": {
+    "game_was_played": true,
+    "away_team": "Los Angeles Rams",
+    "home_team": "San Francisco 49ers",
+    "away_score": 12,
+    "home_score": 27,
+    "away_record_after": "7-6",
+    "home_record_after": "12-1",
+    "top_performers": [
+      {
+        "name": "Brock Purdy",
+        "team": "San Francisco 49ers",
+        "stat_line": "20/28, 217 yards, 2 TD, 0 INT"
+      },
+      {
+        "name": "Kaelon Black",
+        "team": "San Francisco 49ers",
+        "stat_line": "6 carries, 54 yards, 1 TD"
+      },
+      {
+        "name": "Deebo Samuel Sr.",
+        "team": "San Francisco 49ers",
+        "stat_line": "6 catches, 80 yards, 0 TD"
+      },
+      {
+        "name": "George Kittle",
+        "team": "San Francisco 49ers",
+        "stat_line": "3 catches, 20 yards, 1 TD"
+      }
+    ],
+    "key_plays": [
+      "Q1 4:15: Brock Purdy 13-yard TD pass to George Kittle",
+      "Q2 7:04: Brock Purdy 5-yard TD pass to Kyle Juszczyk",
+      "Q2 0:16: Eddy Pineiro 51-yard field goal",
+      "Q3 11:57: Kaelon Black 24-yard TD run",
+      "Q4 10:07: Eddy Pineiro 42-yard field goal"
+    ],
+    "tough_day": [
+      {
+        "name": "Matthew Stafford",
+        "team": "Los Angeles Rams",
+        "stat_line": "20/34, 236 yards, 0 TD, 2 INT"
+      }
+    ],
+    "storyline": "San Francisco clinched the NFC West and a playoff berth with four weeks remaining. The win left the 49ers at 12-1 and the Rams at 7-6."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The box score marks this Rams\u201349ers game Final and displays its completed quarter-by-quarter score.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)",
+            "[Los Angeles Rams Rams LAR](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)",
+            "7-6 , 4-2 Away",
+            "12",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Rams](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) LAR |3 |3 |3 |3 |12 |",
+            "|[49ers](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) SF |7 |10 |7 |3 |27 |",
+            "[](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers)",
+            "[San Francisco 49ers 49ers SF](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers)",
+            "12-1 , 8-0 Home",
+            "27",
+            "# Los Angeles Rams @ San Francisco 49ers",
+            "* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers)",
+            "* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873120)",
+            "* [Box Score](https://www.espn.com/nfl/boxscore/_/gameId/401873120)",
+            "* [Play-by-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873120)"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The matchup heading and score table identify Los Angeles as the visiting team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)",
+            "[Los Angeles Rams Rams LAR](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)",
+            "7-6 , 4-2 Away",
+            "12",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Rams](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) LAR |3 |3 |3 |3 |12 |",
+            "|[49ers](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) SF |7 |10 |7 |3 |27 |",
+            "[](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers)",
+            "[San Francisco 49ers 49ers SF](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers)",
+            "12-1 , 8-0 Home",
+            "27",
+            "# Los Angeles Rams @ San Francisco 49ers",
+            "* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers)",
+            "* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873120)",
+            "* [Box Score](https://www.espn.com/nfl/boxscore/_/gameId/401873120)",
+            "* [Play-by-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873120)"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The matchup heading and score table identify San Francisco as the home team.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)",
+            "[Los Angeles Rams Rams LAR](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)",
+            "7-6 , 4-2 Away",
+            "12",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Rams](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) LAR |3 |3 |3 |3 |12 |",
+            "|[49ers](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) SF |7 |10 |7 |3 |27 |",
+            "[](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers)",
+            "[San Francisco 49ers 49ers SF](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers)",
+            "12-1 , 8-0 Home",
+            "27",
+            "# Los Angeles Rams @ San Francisco 49ers",
+            "* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers)",
+            "* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873120)",
+            "* [Box Score](https://www.espn.com/nfl/boxscore/_/gameId/401873120)",
+            "* [Play-by-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873120)"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_score",
+      "reasoning": "The final score table assigns 12 points to Los Angeles.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)",
+            "[Los Angeles Rams Rams LAR](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)",
+            "7-6 , 4-2 Away",
+            "12",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Rams](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) LAR |3 |3 |3 |3 |12 |",
+            "|[49ers](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) SF |7 |10 |7 |3 |27 |",
+            "[](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers)",
+            "[San Francisco 49ers 49ers SF](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers)",
+            "12-1 , 8-0 Home",
+            "27",
+            "# Los Angeles Rams @ San Francisco 49ers",
+            "* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers)",
+            "* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873120)",
+            "* [Box Score](https://www.espn.com/nfl/boxscore/_/gameId/401873120)",
+            "* [Play-by-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873120)"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_score",
+      "reasoning": "The final score table assigns 27 points to San Francisco.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)",
+            "[Los Angeles Rams Rams LAR](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)",
+            "7-6 , 4-2 Away",
+            "12",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Rams](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) LAR |3 |3 |3 |3 |12 |",
+            "|[49ers](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) SF |7 |10 |7 |3 |27 |",
+            "[](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers)",
+            "[San Francisco 49ers 49ers SF](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers)",
+            "12-1 , 8-0 Home",
+            "27",
+            "# Los Angeles Rams @ San Francisco 49ers",
+            "* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers)",
+            "* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873120)",
+            "* [Box Score](https://www.espn.com/nfl/boxscore/_/gameId/401873120)",
+            "* [Play-by-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873120)"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record_after",
+      "reasoning": "The final box score lists Los Angeles at 7-6 after the game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)",
+            "[Los Angeles Rams Rams LAR](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)",
+            "7-6 , 4-2 Away",
+            "12",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Rams](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) LAR |3 |3 |3 |3 |12 |",
+            "|[49ers](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) SF |7 |10 |7 |3 |27 |",
+            "[](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers)",
+            "[San Francisco 49ers 49ers SF](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers)",
+            "12-1 , 8-0 Home",
+            "27",
+            "# Los Angeles Rams @ San Francisco 49ers",
+            "* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers)",
+            "* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873120)",
+            "* [Box Score](https://www.espn.com/nfl/boxscore/_/gameId/401873120)",
+            "* [Play-by-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873120)"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record_after",
+      "reasoning": "The final box score lists San Francisco at 12-1 after the game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)",
+            "[Los Angeles Rams Rams LAR](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams)",
+            "7-6 , 4-2 Away",
+            "12",
+            "Final",
+            "| |1 |2 |3 |4 |T |",
+            "| --- | --- | --- | --- | --- | --- |",
+            "|[Rams](https://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) LAR |3 |3 |3 |3 |12 |",
+            "|[49ers](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) SF |7 |10 |7 |3 |27 |",
+            "[](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers)",
+            "[San Francisco 49ers 49ers SF](https://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers)",
+            "12-1 , 8-0 Home",
+            "27",
+            "# Los Angeles Rams @ San Francisco 49ers",
+            "* [Gamecast](https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers)",
+            "* [Recap](https://www.espn.com/nfl/recap/_/gameId/401873120)",
+            "* [Box Score](https://www.espn.com/nfl/boxscore/_/gameId/401873120)",
+            "* [Play-by-Play](https://www.espn.com/nfl/playbyplay/_/gameId/401873120)"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "top_performers",
+      "reasoning": "The box-score passing, rushing, and receiving tables give the listed players' game totals; their combination of production and scoring supports their selection as standout performances.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "## San Francisco Passing",
+            "| |",
+            "| --- |",
+            "|[Brock Purdy](https://www.espn.com/nfl/player/_/id/4361741/brock-purdy) \\#13 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|20/28 |217 |2 |0 |1-8 |",
+            "|[Christian McCaffrey](https://www.espn.com/nfl/player/_/id/3117251/christian-mccaffrey) \\#23 |",
+            "|[Kaelon Black](https://www.espn.com/nfl/player/_/id/4696044/kaelon-black) \\#26 |",
+            "|[Deebo Samuel Sr.](https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr) \\#19 |",
+            "|[Kyle Juszczyk](https://www.espn.com/nfl/player/_/id/16002/kyle-juszczyk) \\#44 |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|16 |69 |0 |11 |",
+            "|6 |54 |1 |24 |",
+            "|8 |28 |0 |13 |",
+            "|1 |2 |0 |2 |",
+            "|1 |0 |0 |0 |",
+            "|32 |153 |1 |24 |",
+            "## San Francisco Receiving",
+            "|[Keenan Allen](https://www.espn.com/nfl/player/_/id/15818/keenan-allen) \\#3 |",
+            "|[George Kittle](https://www.espn.com/nfl/player/_/id/3040151/george-kittle) \\#85 |",
+            "|[Mike Evans](https://www.espn.com/nfl/player/_/id/16737/mike-evans) \\#5 |",
+            "|[Demarcus Robinson](https://www.espn.com/nfl/player/_/id/3043116/demarcus-robinson) \\#11 |",
+            "|REC |YDS |TD |LONG |TGTS |",
+            "|6 |80 |0 |52 |8 |",
+            "|3 |37 |0 |30 |4 |",
+            "|3 |29 |0 |13 |3 |",
+            "|3 |20 |1 |13 |4 |",
+            "|1 |18 |0 |18 |3 |",
+            "|1 |16 |0 |16 |1 |",
+            "|2 |11 |1 |6 |3 |",
+            "|1 |6 |0 |6 |1 |"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays",
+      "reasoning": "The official scoring summary supplies the sequence, quarters, times, play descriptions, and scores; the box score identifies the players by their full roster names.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247471/gamecenter/ac4134f5-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Rams B.McManus 27 yd. Field Goal (8-71, 3:42) 3 0 1 7:35",
+            "49ers G.Kittle 13 yd. pass from B.Purdy (E.Pineiro kick) (6-80, 3:20) 3 7 1 4:15",
+            "Rams B.McManus 29 yd. Field Goal (8-61, 4:19) 6 7 2 14:56",
+            "49ers K.Juszczyk 5 yd. pass from B.Purdy (E.Pineiro kick) (13-73, 7:52) 6 14 2 7:04",
+            "49ers E.Pineiro 51 yd. Field Goal (9-55, 3:39) 6 17 2 0:16",
+            "49ers K.Black 24 yd. run (E.Pineiro kick) (6-73, 3:03) 6 24 3 11:57",
+            "Rams B.McManus 49 yd. Field Goal (8-22, 4:26) 9 24 3 4:13",
+            "49ers E.Pineiro 42 yd. Field Goal (14-41, 9:06) 9 27 4 10:07",
+            "Rams B.McManus 33 yd. Field Goal (11-50, 5:03) 12 27 4 2:20"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "## San Francisco Passing",
+            "| |",
+            "| --- |",
+            "|[Brock Purdy](https://www.espn.com/nfl/player/_/id/4361741/brock-purdy) \\#13 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|20/28 |217 |2 |0 |1-8 |",
+            "|[Christian McCaffrey](https://www.espn.com/nfl/player/_/id/3117251/christian-mccaffrey) \\#23 |",
+            "|[Kaelon Black](https://www.espn.com/nfl/player/_/id/4696044/kaelon-black) \\#26 |",
+            "|[Deebo Samuel Sr.](https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr) \\#19 |",
+            "|[Kyle Juszczyk](https://www.espn.com/nfl/player/_/id/16002/kyle-juszczyk) \\#44 |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|16 |69 |0 |11 |",
+            "|6 |54 |1 |24 |",
+            "|8 |28 |0 |13 |",
+            "|1 |2 |0 |2 |",
+            "|1 |0 |0 |0 |",
+            "|32 |153 |1 |24 |",
+            "## San Francisco Receiving",
+            "|[Keenan Allen](https://www.espn.com/nfl/player/_/id/15818/keenan-allen) \\#3 |",
+            "|[George Kittle](https://www.espn.com/nfl/player/_/id/3040151/george-kittle) \\#85 |",
+            "|[Mike Evans](https://www.espn.com/nfl/player/_/id/16737/mike-evans) \\#5 |",
+            "|[Demarcus Robinson](https://www.espn.com/nfl/player/_/id/3043116/demarcus-robinson) \\#11 |",
+            "|REC |YDS |TD |LONG |TGTS |",
+            "|6 |80 |0 |52 |8 |",
+            "|3 |37 |0 |30 |4 |",
+            "|3 |29 |0 |13 |3 |",
+            "|3 |20 |1 |13 |4 |",
+            "|1 |18 |0 |18 |3 |",
+            "|1 |16 |0 |16 |1 |",
+            "|2 |11 |1 |6 |3 |",
+            "|1 |6 |0 |6 |1 |",
+            "## San Francisco Kicking",
+            "|[Eddy Pineiro](https://www.espn.com/nfl/player/_/id/4034949/eddy-pineiro) \\#18 |",
+            "|FG |PCT |LONG |XP |PTS |",
+            "|2/3 |66\\.7 |51 |3/3 |9 |"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day",
+      "reasoning": "The Rams passing row records Stafford's completions, yards, touchdowns, and two interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "## Los Angeles Passing",
+            "| |",
+            "| --- |",
+            "|[Matthew Stafford](https://www.espn.com/nfl/player/_/id/12483/matthew-stafford) \\#9 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|20/34 |236 |0 |2 |4-37 |"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The recap states that San Francisco clinched the NFC West and a playoff berth with four weeks left; it also gives the teams' resulting 12-1 and 7-6 records.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873120",
+          "excerpts": [
+            "SANTA CLARA, Calif. -- \u2014 The [](https://apnews.com/hub/san-francisco-49ers) [San Francisco 49ers](http://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers) knocked off their first goals for the season with plenty of time to spare, clinching the NFC West with four weeks remaining. Next up is wrapping up the No. 1 seed and making a long playoff run.",
+            "[Brock Purdy](http://www.espn.com/nfl/player/_/id/4361741/brock-purdy) threw two touchdown passes and the 49ers became the first team to clinch a playoff berth with a 27-12 victory over the [](https://apnews.com/hub/los-angeles-rams) [Los Angeles Rams](http://www.espn.com/nfl/team/_/name/lar/los-angeles-rams) on Sunday.",
+            "\u201cIt comes pretty early in the season, so we have a few games left,\u201d left tackle [Trent Williams](http://www.espn.com/nfl/player/_/id/13241/trent-williams) said. \u201cIt\u2019s sweet to be able to put these shirts and hats on, but it will be short-lived.\u201d",
+            "A season that began with the Rams as the favorites to win the Super Bowl and Seattle as defending Super Bowl champions will go into the postseason with the 49ers (12-1) as NFC West champions and possibly the No. 1 seed.",
+            "San Francisco is off to its best start to a season since 1990 and remains one game ahead of Chicago in the race for the first-round bye in the NFC. The Niners clinched the division with four games remaining in the season for the first time since 2011.",
+            "\u201cIt\u2019s real hard, especially with some real good teams in this division,\u201d coach Kyle Shanahan said. \u201cI\u2019m real proud of the guys for that. It feels good, but it\u2019s definitely not our goal. It\u2019s always nice to do that, though. Guarantee that we\u2019re in there, guarantee that we get to play a game at Levi\u2019s, which is huge. Now, the next goal is to get that bye week.\u201d",
+            "The Rams (7-6) are currently outside of playoff position and are in serious danger of missing the postseason in a year that began with so much hype following the acquisition of [Myles Garrett](http://www.espn.com/nfl/player/_/id/3122132/myles-garrett) and the return of [Aaron Donald](http://www.espn.com/nfl/player/_/id/16716/aaron-donald) ."
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.0",
+      "reasoning": "The passing table lists Purdy at 20/28 for 217 yards, two touchdowns, and no interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "## San Francisco Passing",
+            "| |",
+            "| --- |",
+            "|[Brock Purdy](https://www.espn.com/nfl/player/_/id/4361741/brock-purdy) \\#13 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|20/28 |217 |2 |0 |1-8 |"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.1",
+      "reasoning": "The rushing table lists Black with six carries for 54 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "|[Christian McCaffrey](https://www.espn.com/nfl/player/_/id/3117251/christian-mccaffrey) \\#23 |",
+            "|[Kaelon Black](https://www.espn.com/nfl/player/_/id/4696044/kaelon-black) \\#26 |",
+            "|[Brock Purdy](https://www.espn.com/nfl/player/_/id/4361741/brock-purdy) \\#13 |",
+            "|[Deebo Samuel Sr.](https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr) \\#19 |",
+            "|[Kyle Juszczyk](https://www.espn.com/nfl/player/_/id/16002/kyle-juszczyk) \\#44 |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|16 |69 |0 |11 |",
+            "|6 |54 |1 |24 |",
+            "|8 |28 |0 |13 |",
+            "|1 |2 |0 |2 |",
+            "|1 |0 |0 |0 |",
+            "|32 |153 |1 |24 |"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.2",
+      "reasoning": "The receiving table lists Samuel with six receptions for 80 yards and no touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "## San Francisco Receiving",
+            "| |",
+            "| --- |",
+            "|[Deebo Samuel Sr.](https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr) \\#19 |",
+            "|[Christian McCaffrey](https://www.espn.com/nfl/player/_/id/3117251/christian-mccaffrey) \\#23 |",
+            "|[Keenan Allen](https://www.espn.com/nfl/player/_/id/15818/keenan-allen) \\#3 |",
+            "|[George Kittle](https://www.espn.com/nfl/player/_/id/3040151/george-kittle) \\#85 |",
+            "|[Mike Evans](https://www.espn.com/nfl/player/_/id/16737/mike-evans) \\#5 |",
+            "|[Demarcus Robinson](https://www.espn.com/nfl/player/_/id/3043116/demarcus-robinson) \\#11 |",
+            "|[Kyle Juszczyk](https://www.espn.com/nfl/player/_/id/16002/kyle-juszczyk) \\#44 |",
+            "|[Kaelon Black](https://www.espn.com/nfl/player/_/id/4696044/kaelon-black) \\#26 |",
+            "|team |",
+            "|REC |YDS |TD |LONG |TGTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|6 |80 |0 |52 |8 |",
+            "|3 |37 |0 |30 |4 |",
+            "|3 |29 |0 |13 |3 |",
+            "|3 |20 |1 |13 |4 |",
+            "|1 |18 |0 |18 |3 |",
+            "|1 |16 |0 |16 |1 |",
+            "|2 |11 |1 |6 |3 |",
+            "|1 |6 |0 |6 |1 |"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "top_performers.3",
+      "reasoning": "The receiving table lists Kittle with three receptions for 20 yards and one touchdown.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "## San Francisco Receiving",
+            "| |",
+            "| --- |",
+            "|[Deebo Samuel Sr.](https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr) \\#19 |",
+            "|[Christian McCaffrey](https://www.espn.com/nfl/player/_/id/3117251/christian-mccaffrey) \\#23 |",
+            "|[Keenan Allen](https://www.espn.com/nfl/player/_/id/15818/keenan-allen) \\#3 |",
+            "|[George Kittle](https://www.espn.com/nfl/player/_/id/3040151/george-kittle) \\#85 |",
+            "|[Mike Evans](https://www.espn.com/nfl/player/_/id/16737/mike-evans) \\#5 |",
+            "|[Demarcus Robinson](https://www.espn.com/nfl/player/_/id/3043116/demarcus-robinson) \\#11 |",
+            "|[Kyle Juszczyk](https://www.espn.com/nfl/player/_/id/16002/kyle-juszczyk) \\#44 |",
+            "|[Kaelon Black](https://www.espn.com/nfl/player/_/id/4696044/kaelon-black) \\#26 |",
+            "|team |",
+            "|REC |YDS |TD |LONG |TGTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|6 |80 |0 |52 |8 |",
+            "|3 |37 |0 |30 |4 |",
+            "|3 |29 |0 |13 |3 |",
+            "|3 |20 |1 |13 |4 |",
+            "|1 |18 |0 |18 |3 |",
+            "|1 |16 |0 |16 |1 |",
+            "|2 |11 |1 |6 |3 |",
+            "|1 |6 |0 |6 |1 |"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.0",
+      "reasoning": "The scoring summary records the first-quarter touchdown at 4:15, and the passing and receiving tables identify Purdy and Kittle by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247471/gamecenter/ac4134f5-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Rams B.McManus 27 yd. Field Goal (8-71, 3:42) 3 0 1 7:35",
+            "49ers G.Kittle 13 yd. pass from B.Purdy (E.Pineiro kick) (6-80, 3:20) 3 7 1 4:15",
+            "Rams B.McManus 29 yd. Field Goal (8-61, 4:19) 6 7 2 14:56",
+            "49ers K.Juszczyk 5 yd. pass from B.Purdy (E.Pineiro kick) (13-73, 7:52) 6 14 2 7:04",
+            "49ers E.Pineiro 51 yd. Field Goal (9-55, 3:39) 6 17 2 0:16",
+            "49ers K.Black 24 yd. run (E.Pineiro kick) (6-73, 3:03) 6 24 3 11:57",
+            "Rams B.McManus 49 yd. Field Goal (8-22, 4:26) 9 24 3 4:13",
+            "49ers E.Pineiro 42 yd. Field Goal (14-41, 9:06) 9 27 4 10:07",
+            "Rams B.McManus 33 yd. Field Goal (11-50, 5:03) 12 27 4 2:20"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "## San Francisco Passing",
+            "| |",
+            "| --- |",
+            "|[Brock Purdy](https://www.espn.com/nfl/player/_/id/4361741/brock-purdy) \\#13 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|20/28 |217 |2 |0 |1-8 |",
+            "## San Francisco Receiving",
+            "|[Deebo Samuel Sr.](https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr) \\#19 |",
+            "|[Christian McCaffrey](https://www.espn.com/nfl/player/_/id/3117251/christian-mccaffrey) \\#23 |",
+            "|[Keenan Allen](https://www.espn.com/nfl/player/_/id/15818/keenan-allen) \\#3 |",
+            "|[George Kittle](https://www.espn.com/nfl/player/_/id/3040151/george-kittle) \\#85 |",
+            "|[Mike Evans](https://www.espn.com/nfl/player/_/id/16737/mike-evans) \\#5 |",
+            "|[Demarcus Robinson](https://www.espn.com/nfl/player/_/id/3043116/demarcus-robinson) \\#11 |",
+            "|[Kyle Juszczyk](https://www.espn.com/nfl/player/_/id/16002/kyle-juszczyk) \\#44 |",
+            "|[Kaelon Black](https://www.espn.com/nfl/player/_/id/4696044/kaelon-black) \\#26 |",
+            "|REC |YDS |TD |LONG |TGTS |",
+            "|6 |80 |0 |52 |8 |",
+            "|3 |37 |0 |30 |4 |",
+            "|3 |29 |0 |13 |3 |",
+            "|3 |20 |1 |13 |4 |",
+            "|1 |18 |0 |18 |3 |",
+            "|1 |16 |0 |16 |1 |",
+            "|2 |11 |1 |6 |3 |",
+            "|1 |6 |0 |6 |1 |"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.1",
+      "reasoning": "The scoring summary records Purdy's second-quarter touchdown pass at 7:04; the box score identifies the passer and receiver by full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247471/gamecenter/ac4134f5-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Rams B.McManus 27 yd. Field Goal (8-71, 3:42) 3 0 1 7:35",
+            "49ers G.Kittle 13 yd. pass from B.Purdy (E.Pineiro kick) (6-80, 3:20) 3 7 1 4:15",
+            "Rams B.McManus 29 yd. Field Goal (8-61, 4:19) 6 7 2 14:56",
+            "49ers K.Juszczyk 5 yd. pass from B.Purdy (E.Pineiro kick) (13-73, 7:52) 6 14 2 7:04",
+            "49ers E.Pineiro 51 yd. Field Goal (9-55, 3:39) 6 17 2 0:16",
+            "49ers K.Black 24 yd. run (E.Pineiro kick) (6-73, 3:03) 6 24 3 11:57",
+            "Rams B.McManus 49 yd. Field Goal (8-22, 4:26) 9 24 3 4:13",
+            "49ers E.Pineiro 42 yd. Field Goal (14-41, 9:06) 9 27 4 10:07",
+            "Rams B.McManus 33 yd. Field Goal (11-50, 5:03) 12 27 4 2:20"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "## San Francisco Passing",
+            "| |",
+            "| --- |",
+            "|[Brock Purdy](https://www.espn.com/nfl/player/_/id/4361741/brock-purdy) \\#13 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|20/28 |217 |2 |0 |1-8 |",
+            "## San Francisco Receiving",
+            "|[Deebo Samuel Sr.](https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr) \\#19 |",
+            "|[Christian McCaffrey](https://www.espn.com/nfl/player/_/id/3117251/christian-mccaffrey) \\#23 |",
+            "|[Keenan Allen](https://www.espn.com/nfl/player/_/id/15818/keenan-allen) \\#3 |",
+            "|[George Kittle](https://www.espn.com/nfl/player/_/id/3040151/george-kittle) \\#85 |",
+            "|[Mike Evans](https://www.espn.com/nfl/player/_/id/16737/mike-evans) \\#5 |",
+            "|[Demarcus Robinson](https://www.espn.com/nfl/player/_/id/3043116/demarcus-robinson) \\#11 |",
+            "|[Kyle Juszczyk](https://www.espn.com/nfl/player/_/id/16002/kyle-juszczyk) \\#44 |",
+            "|[Kaelon Black](https://www.espn.com/nfl/player/_/id/4696044/kaelon-black) \\#26 |",
+            "|REC |YDS |TD |LONG |TGTS |",
+            "|6 |80 |0 |52 |8 |",
+            "|3 |37 |0 |30 |4 |",
+            "|3 |29 |0 |13 |3 |",
+            "|3 |20 |1 |13 |4 |",
+            "|1 |18 |0 |18 |3 |",
+            "|1 |16 |0 |16 |1 |",
+            "|2 |11 |1 |6 |3 |",
+            "|1 |6 |0 |6 |1 |"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.2",
+      "reasoning": "The scoring summary records San Francisco's 51-yard field goal at 0:16 of the second quarter, and the kicking table identifies Eddy Pineiro.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247471/gamecenter/ac4134f5-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Rams B.McManus 27 yd. Field Goal (8-71, 3:42) 3 0 1 7:35",
+            "49ers G.Kittle 13 yd. pass from B.Purdy (E.Pineiro kick) (6-80, 3:20) 3 7 1 4:15",
+            "Rams B.McManus 29 yd. Field Goal (8-61, 4:19) 6 7 2 14:56",
+            "49ers K.Juszczyk 5 yd. pass from B.Purdy (E.Pineiro kick) (13-73, 7:52) 6 14 2 7:04",
+            "49ers E.Pineiro 51 yd. Field Goal (9-55, 3:39) 6 17 2 0:16",
+            "49ers K.Black 24 yd. run (E.Pineiro kick) (6-73, 3:03) 6 24 3 11:57",
+            "Rams B.McManus 49 yd. Field Goal (8-22, 4:26) 9 24 3 4:13",
+            "49ers E.Pineiro 42 yd. Field Goal (14-41, 9:06) 9 27 4 10:07",
+            "Rams B.McManus 33 yd. Field Goal (11-50, 5:03) 12 27 4 2:20"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "## San Francisco Kicking",
+            "| |",
+            "| --- |",
+            "|[Eddy Pineiro](https://www.espn.com/nfl/player/_/id/4034949/eddy-pineiro) \\#18 |",
+            "|team |",
+            "|FG |PCT |LONG |XP |PTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|2/3 |66\\.7 |51 |3/3 |9 |"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.3",
+      "reasoning": "The scoring summary records the 24-yard third-quarter touchdown run at 11:57; the rushing table supplies Kaelon Black's full name.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247471/gamecenter/ac4134f5-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Rams B.McManus 27 yd. Field Goal (8-71, 3:42) 3 0 1 7:35",
+            "49ers G.Kittle 13 yd. pass from B.Purdy (E.Pineiro kick) (6-80, 3:20) 3 7 1 4:15",
+            "Rams B.McManus 29 yd. Field Goal (8-61, 4:19) 6 7 2 14:56",
+            "49ers K.Juszczyk 5 yd. pass from B.Purdy (E.Pineiro kick) (13-73, 7:52) 6 14 2 7:04",
+            "49ers E.Pineiro 51 yd. Field Goal (9-55, 3:39) 6 17 2 0:16",
+            "49ers K.Black 24 yd. run (E.Pineiro kick) (6-73, 3:03) 6 24 3 11:57",
+            "Rams B.McManus 49 yd. Field Goal (8-22, 4:26) 9 24 3 4:13",
+            "49ers E.Pineiro 42 yd. Field Goal (14-41, 9:06) 9 27 4 10:07",
+            "Rams B.McManus 33 yd. Field Goal (11-50, 5:03) 12 27 4 2:20"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "|[Christian McCaffrey](https://www.espn.com/nfl/player/_/id/3117251/christian-mccaffrey) \\#23 |",
+            "|[Kaelon Black](https://www.espn.com/nfl/player/_/id/4696044/kaelon-black) \\#26 |",
+            "|[Brock Purdy](https://www.espn.com/nfl/player/_/id/4361741/brock-purdy) \\#13 |",
+            "|[Deebo Samuel Sr.](https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr) \\#19 |",
+            "|[Kyle Juszczyk](https://www.espn.com/nfl/player/_/id/16002/kyle-juszczyk) \\#44 |",
+            "|team |",
+            "|CAR |YDS |TD |LONG |",
+            "| --- | --- | --- | --- |",
+            "|16 |69 |0 |11 |",
+            "|6 |54 |1 |24 |",
+            "|8 |28 |0 |13 |",
+            "|1 |2 |0 |2 |",
+            "|1 |0 |0 |0 |",
+            "|32 |153 |1 |24 |"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "key_plays.4",
+      "reasoning": "The scoring summary records Eddy Pineiro's 42-yard field goal at 10:07 of the fourth quarter.",
+      "citations": [
+        {
+          "url": "https://static.www.nfl.com/image/upload/v1797247471/gamecenter/ac4134f5-4feb-11f1-abca-2c54536568a9.pdf",
+          "excerpts": [
+            "**Play Description (Extra Point) (Drive Info) Team Qtr Time Visitor Home**",
+            "Rams B.McManus 27 yd. Field Goal (8-71, 3:42) 3 0 1 7:35",
+            "49ers G.Kittle 13 yd. pass from B.Purdy (E.Pineiro kick) (6-80, 3:20) 3 7 1 4:15",
+            "Rams B.McManus 29 yd. Field Goal (8-61, 4:19) 6 7 2 14:56",
+            "49ers K.Juszczyk 5 yd. pass from B.Purdy (E.Pineiro kick) (13-73, 7:52) 6 14 2 7:04",
+            "49ers E.Pineiro 51 yd. Field Goal (9-55, 3:39) 6 17 2 0:16",
+            "49ers K.Black 24 yd. run (E.Pineiro kick) (6-73, 3:03) 6 24 3 11:57",
+            "Rams B.McManus 49 yd. Field Goal (8-22, 4:26) 9 24 3 4:13",
+            "49ers E.Pineiro 42 yd. Field Goal (14-41, 9:06) 9 27 4 10:07",
+            "Rams B.McManus 33 yd. Field Goal (11-50, 5:03) 12 27 4 2:20"
+          ],
+          "title": "National Football League Game Summary"
+        },
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "## San Francisco Kicking",
+            "| |",
+            "| --- |",
+            "|[Eddy Pineiro](https://www.espn.com/nfl/player/_/id/4034949/eddy-pineiro) \\#18 |",
+            "|team |",
+            "|FG |PCT |LONG |XP |PTS |",
+            "| --- | --- | --- | --- | --- |",
+            "|2/3 |66\\.7 |51 |3/3 |9 |"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "tough_day.0",
+      "reasoning": "The passing table records Stafford's 20 completions in 34 attempts for 236 yards, no touchdowns, and two interceptions.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873120",
+          "excerpts": [
+            "## Los Angeles Passing",
+            "| |",
+            "| --- |",
+            "|[Matthew Stafford](https://www.espn.com/nfl/player/_/id/12483/matthew-stafford) \\#9 |",
+            "|team |",
+            "|C/ATT |YDS |TD |INT |SACKS |",
+            "| --- | --- | --- | --- | --- |",
+            "|20/34 |236 |0 |2 |4-37 |"
+          ],
+          "title": "49ers 27-12 Rams (Dec 13, 2026) Box Score - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "key_plays",
+      "key_plays.0",
+      "key_plays.1",
+      "key_plays.2",
+      "key_plays.3",
+      "key_plays.4",
+      "storyline",
+      "top_performers",
+      "top_performers.0",
+      "top_performers.1",
+      "top_performers.2",
+      "top_performers.3",
+      "tough_day",
+      "tough_day.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "In San Francisco, the 49ers had a division title in sight. Brock Purdy zipped a 13-yard touchdown pass to George Kittle! He later hit Kyle Juszczyk for another score. Kaelon Black burst free for a 24-yard touchdown run. The 49ers beat the Rams 27-12 and clinched the NFC West! The win also sent San Francisco to the playoffs at 12-1.",
+    "big_words": [
+      {
+        "word": "clinched",
+        "definition": "Made sure of winning something.",
+        "example": "Zoe clinched the block contest with a tall tower."
+      }
+    ],
+    "opener": "Start by setting the scene with drama: where the game was and what was at stake.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1170,
+        "output": 131
+      }
+    ]
+  }
+}

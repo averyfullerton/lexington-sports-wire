@@ -1,0 +1,172 @@
+{
+  "run_id": "trun_415f3f698c1f435bb2d8bb80bbc098a2",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 43.8,
+  "input": {
+    "player": "Will Reichard",
+    "team": "Minnesota Vikings",
+    "position": "Place Kicker",
+    "season": 2026
+  },
+  "content": {
+    "college": "Alabama",
+    "draft": "2024, round 6, pick 203",
+    "fun_facts": [
+      "Will Reichard is from Hoover, Alabama, and attended Hoover High School.",
+      "He chose Alabama even though he had not grown up a Crimson Tide fan, because he wanted to help overcome the school\u2019s kicking curse.",
+      "Will Reichard scored 547 career points at Alabama, making him the NCAA\u2019s all-time leading scorer at that time.",
+      "He set Alabama career records with 84 made field goals and 295 converted extra points.",
+      "The special-teams coach who recruited him praised his strong focus on technique."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The NFL draft coverage identifies Will Reichard as Alabama\u2019s kicker, directly supporting Alabama as his college.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/vikings-take-alabama-s-will-reichard-in-round-6-of-2024-nfl-draft-to-start-run-on-kickers",
+          "excerpts": [
+            "The kicker market has undergone a bit of a course correction. The first player at the position was finally selected in the sixth round of the 2024 NFL Draft on Saturday when Minnesota spent the 203rd pick on Alabama's [Will Reichard](https://www.nfl.com/prospects/will-reichard/32005245-4903-7913-8590-ea14fc89ba01) \\-- although it did begin a run on the position."
+          ],
+          "title": "Vikings take Alabama's Will Reichard in Round 6 of 2024 NFL Draft to start run on kickers | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The NFL report states Minnesota used the 203rd pick on Reichard in the sixth round of the 2024 draft.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/vikings-take-alabama-s-will-reichard-in-round-6-of-2024-nfl-draft-to-start-run-on-kickers",
+          "excerpts": [
+            "The kicker market has undergone a bit of a course correction. The first player at the position was finally selected in the sixth round of the 2024 NFL Draft on Saturday when Minnesota spent the 203rd pick on Alabama's [Will Reichard](https://www.nfl.com/prospects/will-reichard/32005245-4903-7913-8590-ea14fc89ba01) \\-- although it did begin a run on the position."
+          ],
+          "title": "Vikings take Alabama's Will Reichard in Round 6 of 2024 NFL Draft to start run on kickers | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited NFL profile gives Hoover as his hometown and says he attended Hoover High School. NFL reporting says he chose Alabama despite not growing up a Tide fan, describes his 547-point scoring milestone, lists Alabama records for field goals and extra points, and recounts his recruiter\u2019s praise for his technique.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/will-reichard/",
+          "excerpts": [
+            "Hometown Hoover, AL"
+          ],
+          "title": "Will Reichard Stats, News and Video - K | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/why-will-reichard-vikings-automatic-kicker-may-be-the-mvp-of-team-s-4-0-start",
+          "excerpts": [
+            "Not only did Reichard attend Hoover (Ala.) High School, a football powerhouse featured in the MTV show \"Two-A-Days\" in 2006 and 2007.",
+            "He also chose to attend Alabama -- not because he had grown up a Tide fan, but because he understood what it would mean to overcome the school's kicking curse.",
+            "Over five seasons, he became the NCAA's all-time leading scorer with 547 career points.",
+            "\"The best way to explain it is that he's a relentless competitor and perfectionist of technique,\" said Jeff Banks, the special teams coordinator now at the University of Texas who recruited Reichard at Alabama. \"A lot of times, kids have the leg talent, but they're immature in other aspects. I was always enamored with the fact that it meant so much to him to be really good with technique.\""
+          ],
+          "title": "Why Will Reichard, Vikings' 'automatic' kicker, may be the MVP of team's 4-0 start | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/vikings-take-alabama-s-will-reichard-in-round-6-of-2024-nfl-draft-to-start-run-on-kickers",
+          "excerpts": [
+            "Reichard arrives in Minneapolis as a third-team All-American, a two-time Lou Groza Award finalist and the reigning SEC Special Teams Player of the Year, honors earned after setting an FBS record with 547 career points scored. He holds Alabama records with 84 field goals made and 295 extra points converted in his four-year career with the Crimson Tide."
+          ],
+          "title": "Vikings take Alabama's Will Reichard in Round 6 of 2024 NFL Draft to start run on kickers | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The NFL player profile names Hoover, Alabama as his hometown, and the NFL article says he attended Hoover High School.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/players/will-reichard/",
+          "excerpts": [
+            "Hometown Hoover, AL"
+          ],
+          "title": "Will Reichard Stats, News and Video - K | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/news/why-will-reichard-vikings-automatic-kicker-may-be-the-mvp-of-team-s-4-0-start",
+          "excerpts": [
+            "Not only did Reichard attend Hoover (Ala.) High School, a football powerhouse featured in the MTV show \"Two-A-Days\" in 2006 and 2007."
+          ],
+          "title": "Why Will Reichard, Vikings' 'automatic' kicker, may be the MVP of team's 4-0 start | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The NFL article says he did not grow up a Tide fan and chose Alabama because he understood the challenge of overcoming its kicking curse.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/why-will-reichard-vikings-automatic-kicker-may-be-the-mvp-of-team-s-4-0-start",
+          "excerpts": [
+            "He also chose to attend Alabama -- not because he had grown up a Tide fan, but because he understood what it would mean to overcome the school's kicking curse."
+          ],
+          "title": "Why Will Reichard, Vikings' 'automatic' kicker, may be the MVP of team's 4-0 start | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The NFL article states that his 547 career points made him the NCAA\u2019s all-time leading scorer; the fact is framed as the record at that time.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/why-will-reichard-vikings-automatic-kicker-may-be-the-mvp-of-team-s-4-0-start",
+          "excerpts": [
+            "Over five seasons, he became the NCAA's all-time leading scorer with 547 career points."
+          ],
+          "title": "Why Will Reichard, Vikings' 'automatic' kicker, may be the MVP of team's 4-0 start | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The NFL draft article says he held Alabama records for 84 field goals and 295 extra points converted.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/vikings-take-alabama-s-will-reichard-in-round-6-of-2024-nfl-draft-to-start-run-on-kickers",
+          "excerpts": [
+            "Reichard arrives in Minneapolis as a third-team All-American, a two-time Lou Groza Award finalist and the reigning SEC Special Teams Player of the Year, honors earned after setting an FBS record with 547 career points scored. He holds Alabama records with 84 field goals made and 295 extra points converted in his four-year career with the Crimson Tide."
+          ],
+          "title": "Vikings take Alabama's Will Reichard in Round 6 of 2024 NFL Draft to start run on kickers | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "His recruiter describes him as a perfectionist about technique and says he cared strongly about doing it well.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/why-will-reichard-vikings-automatic-kicker-may-be-the-mvp-of-team-s-4-0-start",
+          "excerpts": [
+            "\"The best way to explain it is that he's a relentless competitor and perfectionist of technique,\" said Jeff Banks, the special teams coordinator now at the University of Texas who recruited Reichard at Alabama. \"A lot of times, kids have the leg talent, but they're immature in other aspects. I was always enamored with the fact that it meant so much to him to be really good with technique.\""
+          ],
+          "title": "Why Will Reichard, Vikings' 'automatic' kicker, may be the MVP of team's 4-0 start | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "fun_facts",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

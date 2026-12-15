@@ -1,0 +1,145 @@
+{
+  "run_id": "trun_415f3f698c1f435b848ddb6fa3679f89",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 58.8,
+  "input": {
+    "player": "Luther Burden III",
+    "team": "Chicago Bears",
+    "position": "Wide Receiver",
+    "season": 2026
+  },
+  "content": {
+    "college": "Missouri",
+    "draft": "2025, round 2, pick 39",
+    "fun_facts": [
+      "Growing up in East St. Louis, Luther Burden III was known by the nickname \u201cTouchdown Luther.\u201d",
+      "Luther Burden III finished his Missouri career with 192 catches (fourth in school history), 2,263 receiving yards (sixth), and 21 receiving touchdowns (tied for fifth).",
+      "Luther Burden III scored 26 total touchdowns at Missouri: 21 receiving, four rushing, and one on special teams.",
+      "Luther Burden III\u2019s 1,212 receiving yards in 2023 were the third-most in a single season in Missouri history."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "ESPN\u2019s biography identifies Missouri as Luther Burden III\u2019s college.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4685278/luther-burden-iii",
+          "excerpts": [
+            "College [Missouri](https://www.espn.com/college-football/team/_/id/142/missouri-tigers)",
+            "Draft Info 2025: Rd 2, Pk 39 (CHI)"
+          ],
+          "title": "Luther Burden III Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "ESPN\u2019s player biography lists the 2025 draft as round 2, pick 39 for Luther Burden III.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4685278/luther-burden-iii",
+          "excerpts": [
+            "College [Missouri](https://www.espn.com/college-football/team/_/id/142/missouri-tigers)",
+            "Draft Info 2025: Rd 2, Pk 39 (CHI)"
+          ],
+          "title": "Luther Burden III Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The sources support the nickname and childhood location, his Missouri career reception/yardage/touchdown rankings, the breakdown of his 26 touchdowns, and his 2023 single-season receiving-yard milestone.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/luther-burden-put-on-a-show-in-primetime-the-bears-say-it-s-only-the-beginning",
+          "excerpts": [
+            "This, Burden said, is why he embraced the nickname \"Touchdown Luther\" growing up in East St. Louis, Ill. \"The stuff you don't think is going to go to the crib,\" he said, \"it goes to the crib.\""
+          ],
+          "title": "Luther Burden put on a show in primetime. The Bears say it's only the beginning | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/42740046/missouri-wr-luther-burden-iii-skip-bowl-enter-nfl-draft",
+          "excerpts": [
+            "After just three seasons at Missouri, Burden will leave as one of the program's most prolific and productive receivers. He's No. 6 on the school's career receiving list (2,263 yards), is tied for No. 5 in receiving touchdowns (21) and is No. 4 in receptions (192).",
+            "He finished his career with 26 touchdowns -- 21 receiving, 4 rushing and 1 on special teams. His 1,212 receiving yards in 2023 is the third most in a single-season in program history."
+          ],
+          "title": "Missouri WR Luther Burden III to skip bowl, enter NFL draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "An NFL.com feature says Burden embraced the nickname \u201cTouchdown Luther\u201d while growing up in East St. Louis.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/luther-burden-put-on-a-show-in-primetime-the-bears-say-it-s-only-the-beginning",
+          "excerpts": [
+            "This, Burden said, is why he embraced the nickname \"Touchdown Luther\" growing up in East St. Louis, Ill. \"The stuff you don't think is going to go to the crib,\" he said, \"it goes to the crib.\""
+          ],
+          "title": "Luther Burden put on a show in primetime. The Bears say it's only the beginning | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The ESPN report gives his Missouri career totals and corresponding school rankings for receptions, receiving yards, and receiving touchdowns.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/42740046/missouri-wr-luther-burden-iii-skip-bowl-enter-nfl-draft",
+          "excerpts": [
+            "After just three seasons at Missouri, Burden will leave as one of the program's most prolific and productive receivers. He's No. 6 on the school's career receiving list (2,263 yards), is tied for No. 5 in receiving touchdowns (21) and is No. 4 in receptions (192)."
+          ],
+          "title": "Missouri WR Luther Burden III to skip bowl, enter NFL draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The ESPN report states that his 26 career touchdowns included receiving, rushing, and special-teams scores in the stated totals.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/42740046/missouri-wr-luther-burden-iii-skip-bowl-enter-nfl-draft",
+          "excerpts": [
+            "He finished his career with 26 touchdowns -- 21 receiving, 4 rushing and 1 on special teams. His 1,212 receiving yards in 2023 is the third most in a single-season in program history."
+          ],
+          "title": "Missouri WR Luther Burden III to skip bowl, enter NFL draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The ESPN report states that his 1,212 receiving yards in 2023 ranked third for a single season in Missouri program history.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/42740046/missouri-wr-luther-burden-iii-skip-bowl-enter-nfl-draft",
+          "excerpts": [
+            "He finished his career with 26 touchdowns -- 21 receiving, 4 rushing and 1 on special teams. His 1,212 receiving yards in 2023 is the third most in a single-season in program history."
+          ],
+          "title": "Missouri WR Luther Burden III to skip bowl, enter NFL draft - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "draft",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3"
+    ],
+    "off_allowlist_citations": []
+  }
+}

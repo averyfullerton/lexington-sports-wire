@@ -1,0 +1,184 @@
+{
+  "run_id": "trun_415f3f698c1f435bbafd9ebc7796ffdb",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 46.1,
+  "input": {
+    "player": "Kyle Monangai",
+    "team": "Chicago Bears",
+    "position": "Running Back",
+    "season": 2026
+  },
+  "content": {
+    "college": "Rutgers",
+    "draft": "2025, round 7, pick 233",
+    "fun_facts": [
+      "Kyle Monangai is from Roseland, New Jersey.",
+      "Kyle Monangai started playing football in elementary school.",
+      "As a high school senior, Kyle Monangai recorded more than 1,300 all-purpose yards and 16 touchdowns.",
+      "In 2023, Kyle Monangai led the Big Ten in rushing with 1,099 yards and earned second-team All-Big Ten honors.",
+      "Kyle Monangai rushed for 2,541 yards across the 2023 and 2024 seasons, the most in the Big Ten over that span.",
+      "Kyle Monangai had 669 carries at Rutgers without a fumble\u2014the most by any FBS player over that span."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The ESPN biography identifies Kyle Monangai and lists Rutgers as his college.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4608686/kyle-monangai",
+          "excerpts": [
+            "Kyle Monangai [Chicago Bears Bears](https://www.espn.com/nfl/team/_/name/chi/chicago-bears) \\#25 Running Back RB HT/WT 5' 8\", 207 lbs Birthdate 6/6/2002 (24) College [Rutgers](https://www.espn.com/college-football/team/_/id/164/rutgers-scarlet-knights) Follow HT/WT 5' 8\", 207 lbs Birthdate 6/6/2002 (24) College [Rutgers](https://www.espn.com/college-football/team/_/id/164/rutgers-scarlet-knights) Draft Info 2025: Rd 7, Pk 233 (CHI)"
+          ],
+          "title": "Kyle Monangai Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The biography lists his draft information as 2025, round 7, pick 233, for Chicago.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4608686/kyle-monangai",
+          "excerpts": [
+            "Kyle Monangai [Chicago Bears Bears](https://www.espn.com/nfl/team/_/name/chi/chicago-bears) \\#25 Running Back RB HT/WT 5' 8\", 207 lbs Birthdate 6/6/2002 (24) College [Rutgers](https://www.espn.com/college-football/team/_/id/164/rutgers-scarlet-knights) Follow HT/WT 5' 8\", 207 lbs Birthdate 6/6/2002 (24) College [Rutgers](https://www.espn.com/college-football/team/_/id/164/rutgers-scarlet-knights) Draft Info 2025: Rd 7, Pk 233 (CHI)"
+          ],
+          "title": "Kyle Monangai Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited passages give his hometown and early start in football, senior high-school production, 2023 Big Ten rushing lead and honors, two-season Big Ten rushing total, and college ball-security milestone.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/47013529/chicago-bears-rookie-kyle-monangai",
+          "excerpts": [
+            "The waiting game wasn't all that unsettling for the 23-year-old from Roseland, New Jersey.",
+            "Comparing who racked up the most yards and touchdowns in their previous game began when Kyle started playing football in elementary school.",
+            "Monangai capped his senior season in high school with more than 1,300 all-purpose yards and 16 touchdowns."
+          ],
+          "title": "Rookie RB Kyle Monangai delivers for Bears - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/39090544/big-ten-top-rusher-kyle-monangai-returns-rutgers",
+          "excerpts": [
+            "Tailback [Kyle Monangai](https://www.espn.com/college-football/player/_/id/4608686/kyle-monangai) , the Big Ten's leading rusher in 2023, told ESPN on Monday that he plans to return to Rutgers in 2024 for a fifth season. Monangai had a breakout year in 2023, starting all 12 games for the Scarlet Knights and earning second-team All-Big Ten honors from the media and from the coaches. Monangai averaged 5.1 yards per carry in 2023 and scored seven touchdowns. He finished the season with 1,099 yards, which put him ahead of Michigan's Blake Corum (1,028) and Wisconsin's Braelon Allen (984)."
+          ],
+          "title": "Big Ten top rusher Kyle Monangai returns to Rutgers - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/45011206/nfl-bears-kyle-monangai-draft-running-backs-rutgers",
+          "excerpts": [
+            "LAKE FOREST, Ill. -- Layered within [Kyle Monangai](https://www.espn.com/nfl/player/_/id/4608686/kyle-monangai) 's achievements at Rutgers, including a Big Ten-leading 2,541 rushing yards from 2023 to 2024, is one he holds in particular regard.",
+            "Monangai, who was drafted by the [Chicago Bears](https://www.espn.com/nfl/team/_/name/chi/chicago-bears) in the seventh round last month, has zero career fumbles. That's 669 rushes since 2021 without a fumble, the most by any FBS player in that span."
+          ],
+          "title": "Is Kyle Monangai enough to solidify Bears' RB room? - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The article describes Kyle Monangai as being from Roseland, New Jersey.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/47013529/chicago-bears-rookie-kyle-monangai",
+          "excerpts": [
+            "The waiting game wasn't all that unsettling for the 23-year-old from Roseland, New Jersey."
+          ],
+          "title": "Rookie RB Kyle Monangai delivers for Bears - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The article says his football comparisons began when he started playing football in elementary school.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/47013529/chicago-bears-rookie-kyle-monangai",
+          "excerpts": [
+            "Comparing who racked up the most yards and touchdowns in their previous game began when Kyle started playing football in elementary school."
+          ],
+          "title": "Rookie RB Kyle Monangai delivers for Bears - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The passage reports over 1,300 all-purpose yards and 16 touchdowns in his senior high-school season.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/47013529/chicago-bears-rookie-kyle-monangai",
+          "excerpts": [
+            "Monangai capped his senior season in high school with more than 1,300 all-purpose yards and 16 touchdowns."
+          ],
+          "title": "Rookie RB Kyle Monangai delivers for Bears - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The passage identifies him as the 2023 Big Ten leading rusher, records his 1,099 yards, and notes his second-team All-Big Ten honors.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/39090544/big-ten-top-rusher-kyle-monangai-returns-rutgers",
+          "excerpts": [
+            "Tailback [Kyle Monangai](https://www.espn.com/college-football/player/_/id/4608686/kyle-monangai) , the Big Ten's leading rusher in 2023, told ESPN on Monday that he plans to return to Rutgers in 2024 for a fifth season. Monangai had a breakout year in 2023, starting all 12 games for the Scarlet Knights and earning second-team All-Big Ten honors from the media and from the coaches. Monangai averaged 5.1 yards per carry in 2023 and scored seven touchdowns. He finished the season with 1,099 yards, which put him ahead of Michigan's Blake Corum (1,028) and Wisconsin's Braelon Allen (984)."
+          ],
+          "title": "Big Ten top rusher Kyle Monangai returns to Rutgers - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The passage states his 2,541 rushing yards over 2023\u201324 led the Big Ten.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/45011206/nfl-bears-kyle-monangai-draft-running-backs-rutgers",
+          "excerpts": [
+            "LAKE FOREST, Ill. -- Layered within [Kyle Monangai](https://www.espn.com/nfl/player/_/id/4608686/kyle-monangai) 's achievements at Rutgers, including a Big Ten-leading 2,541 rushing yards from 2023 to 2024, is one he holds in particular regard."
+          ],
+          "title": "Is Kyle Monangai enough to solidify Bears' RB room? - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.5",
+      "reasoning": "The passage states he had 669 fumble-free rushes and that this was the most by an FBS player in that period.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/45011206/nfl-bears-kyle-monangai-draft-running-backs-rutgers",
+          "excerpts": [
+            "Monangai, who was drafted by the [Chicago Bears](https://www.espn.com/nfl/team/_/name/chi/chicago-bears) in the seventh round last month, has zero career fumbles. That's 669 rushes since 2021 without a fumble, the most by any FBS player in that span."
+          ],
+          "title": "Is Kyle Monangai enough to solidify Bears' RB room? - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "college",
+      "draft",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4",
+      "fun_facts.5"
+    ],
+    "off_allowlist_citations": []
+  }
+}

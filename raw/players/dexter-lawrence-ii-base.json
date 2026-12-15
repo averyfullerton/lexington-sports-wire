@@ -1,0 +1,178 @@
+{
+  "run_id": "trun_415f3f698c1f435bb32bc949ee11aeec",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 65.4,
+  "input": {
+    "player": "Dexter Lawrence II",
+    "team": "Cincinnati Bengals",
+    "position": "Defensive Tackle",
+    "season": 2026
+  },
+  "content": {
+    "college": "Clemson",
+    "draft": "2019, round 1, pick 17",
+    "fun_facts": [
+      "Dexter Lawrence II is from Wake Forest, North Carolina, and attended Wake Forest High School.",
+      "As a Clemson freshman, Dexter Lawrence II was named ACC Defensive Rookie of the Year after recording 71 tackles, 7.5 tackles for loss, and five sacks.",
+      "Dexter Lawrence II played three seasons at Clemson, won two national titles, and earned All-ACC honors each year.",
+      "Dexter Lawrence II finished his Clemson career with 11 sacks and 20 tackles for loss in 40 games, and he was a three-time All-ACC selection.",
+      "Dexter Lawrence II made the Pro Bowl three years in a row, from 2022 through 2024."
+    ]
+  },
+  "basis": [
+    {
+      "field": "college",
+      "reasoning": "The Bengals roster identifies Dexter Lawrence at defensive tackle and lists Clemson as his college.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/teams/cincinnati-bengals/roster",
+          "excerpts": [
+            "Dexter Lawrence](https://www.nfl.com/players/dexter-lawrence/) |97 |DT |ACT |77 |350 |8 |Clemson"
+          ],
+          "title": "Cincinnati Bengals 2026 Player Roster | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "draft",
+      "reasoning": "The player biography states that Dexter Lawrence II was drafted in 2019 in round one, with pick 17.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/player/bio/_/id/4035483/dexter-lawrence-ii",
+          "excerpts": [
+            "Draft Info 2019: Rd 1, Pk 17 (NYG)"
+          ],
+          "title": "Dexter Lawrence II Biography - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts",
+      "reasoning": "The cited sources support each listed biographical or achievement detail: his hometown and high school; his award-winning freshman production; his Clemson championships and yearly conference honors; his career totals and three All-ACC selections; and his three consecutive Pro Bowl selections.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/news/_/id/195970/dexter-lawrence",
+          "excerpts": [
+            "Hometown [Wake Forest, N.C.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/33/hometown/6901/class/2016) School [Wake Forest High School]"
+          ],
+          "title": "Dexter Lawrence Defensive Tackle News - ESPN"
+        },
+        {
+          "url": "http://www.espn.com/college-football/story/_/id/18242368/alabama-qb-jalen-hurts-leads-true-freshman-all-america-team",
+          "excerpts": [
+            "**DL: [Dexter Lawrence](https://www.espn.com/college-football/player/_/id/4035483/dexter-lawrence) , Clemson** The ACC Defensive Rookie of the Year made an outstanding Tigers defensive line even better, finishing with 71 tackles, 7.5 for loss and five sacks."
+          ],
+          "title": "Alabama QB Jalen Hurts leads true freshman All-America team - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/news/giants-sign-rookies-dexter-lawrence-deandre-baker-0ap3000001033877",
+          "excerpts": [
+            "Lawrence played three seasons at Clemson, winning two national titles and being named an All-ACC selection each year."
+          ],
+          "title": "Giants sign rookies Dexter Lawrence, DeAndre Baker | Latest NFL News, Analysis & Updates | NFL.com"
+        },
+        {
+          "url": "https://www.espn.com/nfl/draft2019/story/_/id/26127889/clemson-dt-lawrence-hurts-leg-40-combine",
+          "excerpts": [
+            "Lawrence played in 40 games at Clemson, including 36 starts, as he finished his career with 20 tackles for loss and 11 sacks. He was a three-time All-Atlantic Coast Conference selection."
+          ],
+          "title": "Clemson DT Lawrence hurts leg in 40 at combine - ESPN"
+        },
+        {
+          "url": "http://www.nfl.com/news/nfl-network-giants-trading-dt-dexter-lawrence-to-bengals-in-exchange-for-2026-no-10-overall-pick",
+          "excerpts": [
+            "Lawrence, 28, has spent all seven of his NFL seasons with Big Blue and made three straight Pro Bowls from 2022-24."
+          ],
+          "title": "NFL Network: Bengals acquire Dexter Lawrence from Giants for No. 10 pick, give DT 1-year, $28M extension | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.0",
+      "reasoning": "The recruiting profile names Wake Forest, North Carolina, as his hometown and Wake Forest High School as his school.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/college-sports/football/recruiting/player/news/_/id/195970/dexter-lawrence",
+          "excerpts": [
+            "Hometown [Wake Forest, N.C.](https://www.espn.com/college-sports/football/recruiting/databaseresults/_/state/33/hometown/6901/class/2016) School [Wake Forest High School]"
+          ],
+          "title": "Dexter Lawrence Defensive Tackle News - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.1",
+      "reasoning": "The report identifies him as the ACC Defensive Rookie of the Year and gives his freshman-season tackle, tackle-for-loss, and sack totals.",
+      "citations": [
+        {
+          "url": "http://www.espn.com/college-football/story/_/id/18242368/alabama-qb-jalen-hurts-leads-true-freshman-all-america-team",
+          "excerpts": [
+            "**DL: [Dexter Lawrence](https://www.espn.com/college-football/player/_/id/4035483/dexter-lawrence) , Clemson** The ACC Defensive Rookie of the Year made an outstanding Tigers defensive line even better, finishing with 71 tackles, 7.5 for loss and five sacks."
+          ],
+          "title": "Alabama QB Jalen Hurts leads true freshman All-America team - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.2",
+      "reasoning": "The NFL account says he played three seasons at Clemson, won two national titles, and was an All-ACC selection each season.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/news/giants-sign-rookies-dexter-lawrence-deandre-baker-0ap3000001033877",
+          "excerpts": [
+            "Lawrence played three seasons at Clemson, winning two national titles and being named an All-ACC selection each year."
+          ],
+          "title": "Giants sign rookies Dexter Lawrence, DeAndre Baker | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.3",
+      "reasoning": "The account reports his 40 Clemson games, 11 sacks, 20 tackles for loss, and three All-ACC selections.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/draft2019/story/_/id/26127889/clemson-dt-lawrence-hurts-leg-40-combine",
+          "excerpts": [
+            "Lawrence played in 40 games at Clemson, including 36 starts, as he finished his career with 20 tackles for loss and 11 sacks. He was a three-time All-Atlantic Coast Conference selection."
+          ],
+          "title": "Clemson DT Lawrence hurts leg in 40 at combine - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "fun_facts.4",
+      "reasoning": "The report states that he earned Pro Bowl selections in three consecutive seasons, 2022 through 2024.",
+      "citations": [
+        {
+          "url": "http://www.nfl.com/news/nfl-network-giants-trading-dt-dexter-lawrence-to-bengals-in-exchange-for-2026-no-10-overall-pick",
+          "excerpts": [
+            "Lawrence, 28, has spent all seven of his NFL seasons with Big Blue and made three straight Pro Bowls from 2022-24."
+          ],
+          "title": "NFL Network: Bengals acquire Dexter Lawrence from Giants for No. 10 pick, give DT 1-year, $28M extension | Latest NFL News, Analysis & Updates | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "draft",
+      "fun_facts",
+      "fun_facts.0",
+      "fun_facts.1",
+      "fun_facts.2",
+      "fun_facts.3",
+      "fun_facts.4"
+    ],
+    "off_allowlist_citations": []
+  }
+}

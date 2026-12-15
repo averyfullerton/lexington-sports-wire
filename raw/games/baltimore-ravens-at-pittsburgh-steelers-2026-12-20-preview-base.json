@@ -1,0 +1,351 @@
+{
+  "run_id": "trun_1714e31eeb204d32af04ab2da391ac7a",
+  "processor": "base",
+  "status": "completed",
+  "elapsed_s": 123.4,
+  "input": {
+    "away_team": "Baltimore Ravens",
+    "home_team": "Pittsburgh Steelers",
+    "game_date": "2026-12-20",
+    "season": 2026,
+    "week": 15
+  },
+  "content": {
+    "game_was_played": false,
+    "away_team": "Baltimore Ravens",
+    "home_team": "Pittsburgh Steelers",
+    "away_record": "4-9",
+    "home_record": "8-5",
+    "players_to_watch": [
+      {
+        "name": "Zay Flowers",
+        "team": "Baltimore Ravens",
+        "stat_line": "999 receiving yards, 66 receptions, 5 TD"
+      },
+      {
+        "name": "Aaron Rodgers",
+        "team": "Pittsburgh Steelers",
+        "stat_line": "2,241 passing yards, 16 TD, 6 INT"
+      }
+    ],
+    "matchup_notes": [
+      "Baltimore's 33-32 loss to Tampa Bay on Dec. 13 was its eighth straight defeat.",
+      "Pittsburgh lost 27-9 at Jacksonville on Dec. 14 and entered the week at 8-5.",
+      "The AFC North standings have Cincinnati at 9-4, Pittsburgh and Cleveland at 8-5, and Baltimore at 4-9.",
+      "Pittsburgh is 6-0 at home in the 2026 regular season."
+    ],
+    "storyline": "Pittsburgh is tied with Cleveland at 8-5 and one game behind Cincinnati (9-4) in the AFC North, while Baltimore enters at 4-9 after eight consecutive losses."
+  },
+  "basis": [
+    {
+      "field": "game_was_played",
+      "reasoning": "The game information identifies this as a Dec. 20, 2026 matchup at Acrisure Stadium. Since the supplied current date is Dec. 15, the scheduled game is still in the future.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873128/ravens-steelers",
+          "excerpts": [
+            "## Game Information",
+            "#### 6:00 PM, December 20, 2026",
+            "#### Acrisure Stadium",
+            "Pittsburgh, PA"
+          ],
+          "title": "Ravens vs. Steelers (Dec 20, 2026) Live Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_team",
+      "reasoning": "The matchup heading lists Baltimore Ravens as the visiting team at Pittsburgh.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873128/ravens-steelers",
+          "excerpts": [
+            "# Baltimore Ravens @ Pittsburgh Steelers"
+          ],
+          "title": "Ravens vs. Steelers (Dec 20, 2026) Live Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_team",
+      "reasoning": "The matchup heading lists Pittsburgh Steelers as the home team receiving Baltimore.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873128/ravens-steelers",
+          "excerpts": [
+            "# Baltimore Ravens @ Pittsburgh Steelers"
+          ],
+          "title": "Ravens vs. Steelers (Dec 20, 2026) Live Score - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "away_record",
+      "reasoning": "The NFL regular-season standings list Baltimore at four wins, nine losses, and no ties before the scheduled matchup.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[Baltimore Ravens Ravens](https://www.nfl.com/teams/baltimore-ravens/) |4 |9 |0 |0\\.308 |297 |353 |\\-56 |1 - 5 - 0 |3 - 4 - 0 |0 - 2 - 0 |0\\.000 |2 - 6 - 0 |0\\.250 |2 - 3 - 0 |8L |0 - 5 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "home_record",
+      "reasoning": "The NFL standings give Pittsburgh an 8-5 record, and the latest game recap confirms its Week 14 loss at Jacksonville. The upcoming-game page itself retains an older 8-4 figure, so the post-Week-14 standings and final result support 8-5.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[Pittsburgh Steelers Steelers](https://www.nfl.com/teams/pittsburgh-steelers/) |8 |5 |0 |0\\.615 |263 |243 |20 |6 - 0 - 0 |2 - 5 - 0 |2 - 2 - 0 |0\\.500 |5 - 4 - 0 |0\\.556 |3 - 1 - 0 |1L |2 - 3 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873123",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) [Pittsburgh Steelers Steelers PIT](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) 8-5 , 2-5 Away 9 8-5 , 2-5 Away Final | |1 |2 |3 |4 |T | |[Steelers](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) PIT |3 |3 |3 |0 |9 | |[Jaguars](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) JAX |3 |14 |3 |7 |27 | [](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) [Jacksonville Jaguars Jaguars JAX](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) 9-4 , 6-1 Home 27 9-4 , 6-1 Home Pittsburgh Steelers @ Jacksonville Jaguars"
+          ],
+          "title": "Jaguars 27-9 Steelers (Dec 14, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch",
+      "reasoning": "The Week 15 matchup leaders identify Flowers and Rodgers with their 2026 totals; Flowers is named in full in his player profile and the ESPN season-stat excerpt independently shows 999 yards and 66 receptions. Rodgers\u2019 NFL player-stat row confirms his passing-yard, touchdown, and interception totals. An older NFL player summary has a lower Flowers total, so the current matchup leader and matching ESPN season line are used and this field is medium confidence.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/ravens-at-steelers-2026-reg-15?tab=overview",
+          "excerpts": [
+            "RECEIVING",
+            "[X. Flowers 999 YDS 66REC 5TD 15\\.1AVG](https://www.nfl.com/players/zay-flowers/stats)",
+            "[D. Metcalf 529 YDS 43REC 3TD 12\\.3AVG](https://www.nfl.com/players/dk-metcalf/stats)"
+          ],
+          "title": "Baltimore Ravens at Pittsburgh Steelers 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/player/stats/_/id/4429615/zay-flowers",
+          "excerpts": [
+            "2026 regular season stats REC 66 Tied-14th YDS 999",
+            "|2026 |BAL [BAL](https://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) | |Career | | |GP |REC |TGTS |YDS |AVG |TD |LNG |FD |FUM |LST | |16 |77 |108 |858 |11\\.1 |5 |75 |41 |0 |0 | |17 |74 |116 |1,059 |14\\.3 |4 |53 |48 |0 |0 | |17 |86 |118 |1,211 |14\\.1 |5 |64 |48 |3 |3 | |12 |66 |100 |999 |15\\.1 |5 |75 |37 |2 |2 |"
+          ],
+          "title": "Zay Flowers Career Stats - NFL - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/players/aaron-rodgers/stats",
+          "excerpts": [
+            "Aaron Rodgers QB \u2022 \\#8 [Info](https://www.nfl.com/players/aaron-rodgers/) [Stats](https://www.nfl.com/players/aaron-rodgers/stats)"
+          ],
+          "title": "Aaron Rodgers Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/aaron-rodgers/stats/career",
+          "excerpts": [
+            "|2026 |Pittsburgh Steelers |10 |361 |220 |60\\.9 |2241 |6\\.2 |80 |16 |6 |99 |27\\.4 |29 |31 |257 |86\\.6 |"
+          ],
+          "title": "Aaron Rodgers Career Stats | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "matchup_notes",
+      "reasoning": "The cited results establish Baltimore\u2019s 33-32 defeat and eight-game losing streak and Pittsburgh\u2019s 27-9 Week 14 loss; the NFL standings give the AFC North records and Pittsburgh\u2019s 6-0 home mark.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/scoreboard/_/season/2/week/14",
+          "excerpts": [
+            "[](https://africa.espn.com/nfl/team/_/name/bal/baltimore-ravens) [Ravens](https://africa.espn.com/nfl/team/_/name/bal/baltimore-ravens) ( 4-9 1-5 Home ) 9 7 0 16 32 1:13 Buccaneers send Ravens to their 8th-straight loss with thrilling win"
+          ],
+          "title": "NFL Scores - %{seasonType} Week 14, 2026 - ESPN"
+        },
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873123",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) [Pittsburgh Steelers Steelers PIT](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) 8-5 , 2-5 Away 9 8-5 , 2-5 Away Final | |1 |2 |3 |4 |T | |[Steelers](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) PIT |3 |3 |3 |0 |9 | |[Jaguars](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) JAX |3 |14 |3 |7 |27 | [](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) [Jacksonville Jaguars Jaguars JAX](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) 9-4 , 6-1 Home 27 9-4 , 6-1 Home Pittsburgh Steelers @ Jacksonville Jaguars"
+          ],
+          "title": "Jaguars 27-9 Steelers (Dec 14, 2026) Game Recap - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[Cincinnati Bengals Bengals](https://www.nfl.com/teams/cincinnati-bengals/) |9 |4 |0 |0\\.692 |357 |271 |86 |5 - 1 - 0 |4 - 3 - 0 |2 - 2 - 0 |0\\.500 |6 - 3 - 0 |0\\.667 |3 - 1 - 0 |1W |3 - 2 - 0 | ... |[Pittsburgh Steelers Steelers](https://www.nfl.com/teams/pittsburgh-steelers/) |8 |5 |0 |0\\.615 |263 |243 |20 |6 - 0 - 0 |2 - 5 - 0 |2 - 2 - 0 |0\\.500 |5 - 4 - 0 |0\\.556 |3 - 1 - 0 |1L |2 - 3 - 0 | |[Baltimore Ravens Ravens](https://www.nfl.com/teams/baltimore-ravens/) |4 |9 |0 |0\\.308 |297 |353 |\\-56 |1 - 5 - 0 |3 - 4 - 0 |0 - 2 - 0 |0\\.000 |2 - 6 - 0 |0\\.250 |2 - 3 - 0 |8L |0 - 5 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "storyline",
+      "reasoning": "The standings place Pittsburgh level with Cleveland and one win behind Cincinnati, while Baltimore\u2019s recent result extended its losing streak to eight. These current-season facts explain the divisional and late-season significance without making a prediction.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[Cincinnati Bengals Bengals](https://www.nfl.com/teams/cincinnati-bengals/) |9 |4 |0 |0\\.692 |357 |271 |86 |5 - 1 - 0 |4 - 3 - 0 |2 - 2 - 0 |0\\.500 |6 - 3 - 0 |0\\.667 |3 - 1 - 0 |1W |3 - 2 - 0 | ... |[Pittsburgh Steelers Steelers](https://www.nfl.com/teams/pittsburgh-steelers/) |8 |5 |0 |0\\.615 |263 |243 |20 |6 - 0 - 0 |2 - 5 - 0 |2 - 2 - 0 |0\\.500 |5 - 4 - 0 |0\\.556 |3 - 1 - 0 |1L |2 - 3 - 0 | |[Baltimore Ravens Ravens](https://www.nfl.com/teams/baltimore-ravens/) |4 |9 |0 |0\\.308 |297 |353 |\\-56 |1 - 5 - 0 |3 - 4 - 0 |0 - 2 - 0 |0\\.000 |2 - 6 - 0 |0\\.250 |2 - 3 - 0 |8L |0 - 5 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        },
+        {
+          "url": "https://africa.espn.com/nfl/scoreboard/_/season/2/week/14",
+          "excerpts": [
+            "1:13 Buccaneers send Ravens to their 8th-straight loss with thrilling win"
+          ],
+          "title": "NFL Scores - %{seasonType} Week 14, 2026 - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "players_to_watch.0",
+      "reasoning": "The NFL matchup leaders give Flowers 999 yards, 66 catches, and five touchdowns. ESPN\u2019s 2026 stat excerpt agrees on the 999 yards and 66 receptions, and the Ravens player profile identifies him by full name.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/ravens-at-steelers-2026-reg-15?tab=overview",
+          "excerpts": [
+            "RECEIVING",
+            "[X. Flowers 999 YDS 66REC 5TD 15\\.1AVG](https://www.nfl.com/players/zay-flowers/stats)"
+          ],
+          "title": "Baltimore Ravens at Pittsburgh Steelers 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.espn.com/nfl/player/stats/_/id/4429615/zay-flowers",
+          "excerpts": [
+            "2026 regular season stats REC 66 Tied-14th YDS 999",
+            "|2026 |BAL [BAL](https://www.espn.com/nfl/team/_/name/bal/baltimore-ravens) | |Career | | |GP |REC |TGTS |YDS |AVG |TD |LNG |FD |FUM |LST | |16 |77 |108 |858 |11\\.1 |5 |75 |41 |0 |0 | |17 |74 |116 |1,059 |14\\.3 |4 |53 |48 |0 |0 | |17 |86 |118 |1,211 |14\\.1 |5 |64 |48 |3 |3 | |12 |66 |100 |999 |15\\.1 |5 |75 |37 |2 |2 |"
+          ],
+          "title": "Zay Flowers Career Stats - NFL - ESPN"
+        },
+        {
+          "url": "https://www.nfl.com/players/zay-flowers/stats",
+          "excerpts": [
+            "Zay Flowers WR \u2022 \\#4 [Baltimore Ravens](https://www.nfl.com/teams/baltimore-ravens/)"
+          ],
+          "title": "Zay Flowers Stats Summary | NFL.com"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "field": "players_to_watch.1",
+      "reasoning": "The matchup leaders show Rodgers at 2,241 passing yards, 16 touchdowns, and six interceptions; his NFL player-stat entry identifies him by full name and confirms those same totals.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/games/ravens-at-steelers-2026-reg-15?tab=overview",
+          "excerpts": [
+            "PASSING",
+            "[A. Rodgers 2241 YDS 60\\.9%CMP 16TD 6INT](https://www.nfl.com/players/aaron-rodgers/stats)"
+          ],
+          "title": "Baltimore Ravens at Pittsburgh Steelers 2026 REG 15 - Game Center"
+        },
+        {
+          "url": "https://www.nfl.com/players/aaron-rodgers/stats",
+          "excerpts": [
+            "Aaron Rodgers QB \u2022 \\#8 [Info](https://www.nfl.com/players/aaron-rodgers/) [Stats](https://www.nfl.com/players/aaron-rodgers/stats)"
+          ],
+          "title": "Aaron Rodgers Stats Summary | NFL.com"
+        },
+        {
+          "url": "https://www.nfl.com/players/aaron-rodgers/stats/career",
+          "excerpts": [
+            "|2026 |Pittsburgh Steelers |10 |361 |220 |60\\.9 |2241 |6\\.2 |80 |16 |6 |99 |27\\.4 |29 |31 |257 |86\\.6 |"
+          ],
+          "title": "Aaron Rodgers Career Stats | NFL.com"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.0",
+      "reasoning": "The Ravens-Buccaneers result shows Baltimore lost 33-32, and the recap notes this was the Ravens\u2019 eighth straight loss.",
+      "citations": [
+        {
+          "url": "https://africa.espn.com/nfl/scoreboard/_/season/2/week/14",
+          "excerpts": [
+            "[](https://africa.espn.com/nfl/team/_/name/bal/baltimore-ravens) [Ravens](https://africa.espn.com/nfl/team/_/name/bal/baltimore-ravens) ( 4-9 1-5 Home ) 9 7 0 16 32 1:13 Buccaneers send Ravens to their 8th-straight loss with thrilling win"
+          ],
+          "title": "NFL Scores - %{seasonType} Week 14, 2026 - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.1",
+      "reasoning": "The Steelers-Jaguars recap records Pittsburgh\u2019s final 27-9 loss and its 8-5 record after the game.",
+      "citations": [
+        {
+          "url": "https://www.espn.com/nfl/recap?gameId=401873123",
+          "excerpts": [
+            "[](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) [Pittsburgh Steelers Steelers PIT](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) 8-5 , 2-5 Away 9 8-5 , 2-5 Away Final | |1 |2 |3 |4 |T | |[Steelers](https://www.espn.com/nfl/team/_/name/pit/pittsburgh-steelers) PIT |3 |3 |3 |0 |9 | |[Jaguars](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) JAX |3 |14 |3 |7 |27 | [](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) [Jacksonville Jaguars Jaguars JAX](https://www.espn.com/nfl/team/_/name/jax/jacksonville-jaguars) 9-4 , 6-1 Home 27 9-4 , 6-1 Home Pittsburgh Steelers @ Jacksonville Jaguars"
+          ],
+          "title": "Jaguars 27-9 Steelers (Dec 14, 2026) Game Recap - ESPN"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.2",
+      "reasoning": "The AFC North standings list Cincinnati at 9-4, Pittsburgh and Cleveland at 8-5, and Baltimore at 4-9.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[Cincinnati Bengals Bengals](https://www.nfl.com/teams/cincinnati-bengals/) |9 |4 |0 |0\\.692 |357 |271 |86 |5 - 1 - 0 |4 - 3 - 0 |2 - 2 - 0 |0\\.500 |6 - 3 - 0 |0\\.667 |3 - 1 - 0 |1W |3 - 2 - 0 | ... |[Pittsburgh Steelers Steelers](https://www.nfl.com/teams/pittsburgh-steelers/) |8 |5 |0 |0\\.615 |263 |243 |20 |6 - 0 - 0 |2 - 5 - 0 |2 - 2 - 0 |0\\.500 |5 - 4 - 0 |0\\.556 |3 - 1 - 0 |1L |2 - 3 - 0 | |[Baltimore Ravens Ravens](https://www.nfl.com/teams/baltimore-ravens/) |4 |9 |0 |0\\.308 |297 |353 |\\-56 |1 - 5 - 0 |3 - 4 - 0 |0 - 2 - 0 |0\\.000 |2 - 6 - 0 |0\\.250 |2 - 3 - 0 |8L |0 - 5 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "field": "matchup_notes.3",
+      "reasoning": "Pittsburgh\u2019s row in the standings lists a 6-0 home record.",
+      "citations": [
+        {
+          "url": "https://www.nfl.com/standings/division/2026/REG",
+          "excerpts": [
+            "|[Pittsburgh Steelers Steelers](https://www.nfl.com/teams/pittsburgh-steelers/) |8 |5 |0 |0\\.615 |263 |243 |20 |6 - 0 - 0 |2 - 5 - 0 |2 - 2 - 0 |0\\.500 |5 - 4 - 0 |0\\.556 |3 - 1 - 0 |1L |2 - 3 - 0 |"
+          ],
+          "title": "2026 NFL Division Standings"
+        }
+      ],
+      "confidence": "high"
+    }
+  ],
+  "flags": {
+    "drop": [],
+    "medium_confidence": [
+      "home_record",
+      "players_to_watch",
+      "players_to_watch.0"
+    ],
+    "off_allowlist_citations": []
+  },
+  "recap": {
+    "paragraph": "The 4-9 Ravens head to Pittsburgh to face the 8-5 Steelers. Baltimore\u2019s Zay Flowers has 999 receiving yards and 5 TDs! Pittsburgh\u2019s Aaron Rodgers has 2,241 passing yards and 16 TDs. The spotlight is on the AFC North race. A win would keep Pittsburgh in the chase for first place.",
+    "big_words": [
+      {
+        "word": "spotlight",
+        "definition": "Special attention on someone or something.",
+        "example": "The spotlight is on Nia as she rides her bike up the hill."
+      }
+    ],
+    "opener": "Start with the road team's side of the story.",
+    "attempts": 1,
+    "problems": [],
+    "usage": [
+      {
+        "input": 1047,
+        "output": 168
+      }
+    ]
+  }
+}
